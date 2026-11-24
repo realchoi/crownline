@@ -1,12 +1,27 @@
+import { useMemo, useState } from "react";
+
+import type { HistoricalYearBounds } from "../domain/browseState";
 import { formatHistoricalYear, formatPeriods } from "../domain/chronology";
 import { DISPLAY_CATEGORY_NAMES } from "../domain/displayCategories";
 import { formatEntityNameWithLocal } from "../domain/entityNames";
-import type { MatchedEntity } from "../domain/selectors";
+import { computeLifespanProgress } from "../domain/lifespanProgress";
 import { getRegionNames, type RegionScope } from "../domain/regionScope";
+import type { MatchedEntity } from "../domain/selectors";
+import { groupTimepointPolitiesByRegion, stepHistoricalYear } from "../domain/timelineInteraction";
 import { sortTimepointMatches } from "../domain/timepointOrder";
 import type { Region } from "../domain/types";
 import { ComparisonToggle } from "./ComparisonToggle";
 import { EntityLocalName } from "./EntityLocalName";
+
+const ERA_NAV_STEPS = [
+  { delta: -50, label: "−50年" },
+  { delta: -10, label: "−10年" },
+  { delta: 10, label: "+10年" },
+  { delta: 50, label: "+50年" }
+] as const;
+
+/** 仅在多地区范围且政权数量较多时提供“按地区分组”切换。 */
+const REGION_GROUP_MIN_POLITIES = 7;
 
 interface TimepointViewProps {
   year: number;
@@ -16,18 +31,22 @@ interface TimepointViewProps {
   regionScope: RegionScope;
   polityEmptyReason: "unindexed" | "limited-coverage" | "filtered-out" | null;
   comparisonEntityIds: string[];
+  yearBounds?: HistoricalYearBounds;
+  onSelectYear?: (year: number) => void;
   onToggleComparison: (entityId: string) => void;
   onSelect: (entityId: string) => void;
 }
 
 function TimepointCard({
   match,
+  year,
   onSelect,
   regions,
   comparisonEntityIds,
   onToggleComparison
 }: {
   match: MatchedEntity;
+  year: number;
   onSelect: TimepointViewProps["onSelect"];
   regions: Region[];
   comparisonEntityIds: string[];
@@ -36,9 +55,8 @@ function TimepointCard({
   const { entity, section } = match;
   const regionNames = getRegionNames(regions, entity.historicalRegionIds);
   const periods = formatPeriods(entity.existencePeriods, entity.displayRangeOverride);
-  const isApproximate = entity.existencePeriods.some((period) => {
-    return period.start.precision !== "exact" || period.end.precision !== "exact";
-  });
+  const lifespan = computeLifespanProgress(entity, year);
+  const isApproximate = lifespan.isApproximate;
 
   const comparisonSelected = comparisonEntityIds.includes(entity.id);
   // 中国阶段与历史地区合并为一行；世界政权没有阶段时只显示地区，避免重复。
@@ -62,6 +80,27 @@ function TimepointCard({
         <strong className="timepoint-card-name">{entity.names.primary}</strong>
         <EntityLocalName names={entity.names} className="timepoint-local-name" />
         <span className="timepoint-card-periods">{periods}</span>
+        {lifespan.segments.length > 0 && (
+          <span className="timepoint-lifespan">
+            <span className="timepoint-lifespan-track" aria-hidden="true">
+              {lifespan.segments.map((segment, index) => (
+                <span
+                  key={index}
+                  className={`timepoint-lifespan-segment${segment.isCurrent ? " is-current" : ""}`}
+                  style={{
+                    left: `${segment.leftPercent}%`,
+                    width: `${segment.widthPercent}%`
+                  }}
+                />
+              ))}
+              <span
+                className="timepoint-lifespan-needle"
+                style={{ left: `${lifespan.markerPercent}%` }}
+              />
+            </span>
+            <span className="timepoint-lifespan-label">{lifespan.summaryLabel}</span>
+          </span>
+        )}
         <span className="timepoint-card-regions">{placement}</span>
         {(isApproximate || entity.chronologyStatus === "disputed") && (
           <span className="timepoint-card-flags">
@@ -92,9 +131,12 @@ export function TimepointView({
   regionScope,
   polityEmptyReason,
   comparisonEntityIds,
+  yearBounds,
+  onSelectYear,
   onToggleComparison,
   onSelect
 }: TimepointViewProps) {
+  const [polityOrder, setPolityOrder] = useState<"flat" | "region">("flat");
   const formattedYear = formatHistoricalYear({ year, precision: "exact" });
   const scopeRegions =
     regionScope.mode === "custom"
@@ -106,8 +148,17 @@ export function TimepointView({
       : regionScope.mode === "global"
         ? "全球已收录范围"
         : scopeRegions.map(({ names }) => names.primary).join("、");
-  const sortedPolities = sortTimepointMatches(polities);
-  const sortedPeriods = sortTimepointMatches(historicalPeriods);
+  const sortedPolities = useMemo(() => sortTimepointMatches(polities), [polities]);
+  const sortedPeriods = useMemo(() => sortTimepointMatches(historicalPeriods), [historicalPeriods]);
+  const canGroupByRegion =
+    regionScope.mode !== "china" && sortedPolities.length >= REGION_GROUP_MIN_POLITIES;
+  const groupByRegion = canGroupByRegion && polityOrder === "region";
+  const polityRegionGroups = useMemo(
+    () =>
+      groupByRegion ? groupTimepointPolitiesByRegion(sortedPolities, regions, regionScope) : [],
+    [groupByRegion, sortedPolities, regions, regionScope]
+  );
+
   const allMatches = [...polities, ...historicalPeriods];
   const hasApproximateChronology = allMatches.some(({ entity }) => {
     return entity.existencePeriods.some((period) => {
@@ -128,7 +179,27 @@ export function TimepointView({
       <header className="timepoint-heading">
         <p className="timepoint-kicker">历史切片</p>
         <h2>{formattedYear}年 · 当时存在</h2>
-        <p>依据当前收录数据与“年份内任一时刻存在”的统一口径。</p>
+        <p className="timepoint-heading-note">依据当前收录数据与“年份内任一时刻存在”的统一口径。</p>
+        {onSelectYear && (
+          <div className="timepoint-era-nav" role="group" aria-label="快捷年份跳转">
+            {ERA_NAV_STEPS.map(({ delta, label }) => {
+              const targetYear = stepHistoricalYear(year, delta, yearBounds);
+              const targetLabel = formatHistoricalYear({ year: targetYear, precision: "exact" });
+              return (
+                <button
+                  key={delta}
+                  type="button"
+                  className="timepoint-era-button"
+                  disabled={targetYear === year}
+                  title={`跳转到 ${targetLabel}年`}
+                  onClick={() => onSelectYear(targetYear)}
+                >
+                  {label}
+                </button>
+              );
+            })}
+          </div>
+        )}
       </header>
 
       {(hasApproximateChronology || hasDisputedChronology || isBoundaryYear) && (
@@ -144,21 +215,70 @@ export function TimepointView({
       <section className="timepoint-section" aria-label="当时存在的政权">
         <div className="timepoint-section-heading">
           <h3>当时存在的政权</h3>
-          <span>{polities.length} 个</span>
+          <div className="timepoint-section-meta">
+            {canGroupByRegion && (
+              <div className="timepoint-order-toggle" role="group" aria-label="政权排列方式">
+                <button
+                  type="button"
+                  className={`timepoint-order-button${polityOrder === "flat" ? " is-active" : ""}`}
+                  aria-pressed={polityOrder === "flat"}
+                  onClick={() => setPolityOrder("flat")}
+                >
+                  按默认排序
+                </button>
+                <button
+                  type="button"
+                  className={`timepoint-order-button${polityOrder === "region" ? " is-active" : ""}`}
+                  aria-pressed={polityOrder === "region"}
+                  onClick={() => setPolityOrder("region")}
+                >
+                  按地区分组
+                </button>
+              </div>
+            )}
+            <span className="timepoint-section-count">{polities.length} 个</span>
+          </div>
         </div>
         {polities.length > 0 ? (
-          <div className="timepoint-grid">
-            {sortedPolities.map((match) => (
-              <TimepointCard
-                key={match.entity.id}
-                match={match}
-                onSelect={onSelect}
-                regions={regions}
-                comparisonEntityIds={comparisonEntityIds}
-                onToggleComparison={onToggleComparison}
-              />
-            ))}
-          </div>
+          groupByRegion ? (
+            <div className="timepoint-region-groups">
+              {polityRegionGroups.map((group) => (
+                <div className="timepoint-region-group" key={group.id}>
+                  <div className="timepoint-region-group-heading">
+                    <h4>{group.title}</h4>
+                    <span>{group.matches.length} 个</span>
+                  </div>
+                  <div className="timepoint-grid">
+                    {group.matches.map((match) => (
+                      <TimepointCard
+                        key={match.entity.id}
+                        match={match}
+                        year={year}
+                        onSelect={onSelect}
+                        regions={regions}
+                        comparisonEntityIds={comparisonEntityIds}
+                        onToggleComparison={onToggleComparison}
+                      />
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="timepoint-grid">
+              {sortedPolities.map((match) => (
+                <TimepointCard
+                  key={match.entity.id}
+                  match={match}
+                  year={year}
+                  onSelect={onSelect}
+                  regions={regions}
+                  comparisonEntityIds={comparisonEntityIds}
+                  onToggleComparison={onToggleComparison}
+                />
+              ))}
+            </div>
+          )
         ) : (
           <div className="empty-state compact-empty">
             {polityEmptyReason === "unindexed" && (
@@ -193,13 +313,14 @@ export function TimepointView({
                 <p className="timepoint-kicker">不计入政权结果</p>
                 <h3>历史背景</h3>
               </div>
-              <span>{historicalPeriods.length} 条</span>
+              <span className="timepoint-section-count">{historicalPeriods.length} 条</span>
             </div>
             <div className="timepoint-grid context-grid">
               {sortedPeriods.map((match) => (
                 <TimepointCard
                   key={match.entity.id}
                   match={match}
+                  year={year}
                   onSelect={onSelect}
                   regions={regions}
                   comparisonEntityIds={comparisonEntityIds}
