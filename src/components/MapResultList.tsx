@@ -21,6 +21,8 @@ interface MapResultListProps {
   /** 传入地图当前取景时，点位按视野内外分组；全部在视野内时不分组。 */
   viewport?: MapViewport;
   ref?: Ref<HTMLElement>;
+  /** 地图悬停或聚焦点位时，同步高亮对应列表卡片。 */
+  highlightedPointId?: string | null;
   /** 悬停或聚焦某个点位行时通知地图高亮；离开该行时传 null。 */
   onHighlightPoint?: (pointId: string | null) => void;
   onSelect: (entityId: string) => void;
@@ -42,6 +44,7 @@ export function MapResultList({
   comparisonEntityIds,
   viewport,
   ref,
+  highlightedPointId = null,
   onHighlightPoint,
   onSelect,
   onToggleComparison
@@ -54,9 +57,10 @@ export function MapResultList({
     <ul className={`map-results-list map-result-list${outOfView ? " is-out-of-view" : ""}`}>
       {groupPoints.map((point) => {
         const selected = comparisonEntityIds.includes(point.entity.id);
+        const isHighlighted = point.snapshot.id === highlightedPointId;
         return (
           <li
-            className={`map-result-item${selected ? " is-comparison-selected" : ""}`}
+            className={`map-result-item${selected ? " is-comparison-selected" : ""}${isHighlighted ? " is-map-highlighted" : ""}`}
             key={point.snapshot.id}
             onMouseEnter={() => onHighlightPoint?.(point.snapshot.id)}
             onMouseLeave={() => onHighlightPoint?.(null)}
@@ -101,7 +105,7 @@ export function MapResultList({
     <section className="map-results" aria-label="地图结果列表" ref={ref}>
       <div className="map-results-heading">
         <div>
-          <p className="timepoint-kicker">可访问结果</p>
+          <p className="timepoint-kicker">政权点位名录</p>
           <h2>
             {mapLayer === "boundaries"
               ? isOverview

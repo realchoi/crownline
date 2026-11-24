@@ -32,15 +32,32 @@
   aspect-ratio: 2 / 1;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--period) 34%, var(--border));
-  border-radius: calc(var(--radius-lg) - 8px);
+  border-radius: calc(var(--radius-lg, 20px) - 8px);
   background: color-mix(in srgb, var(--surface-soft) 72%, var(--period) 8%);
   isolation: isolate;
+  cursor: grab;
+  touch-action: pan-y;
 }
 
-/* 底图、经纬网与疆域一起按视野缩放平移；标记另按视野坐标定位，大小不变。 */
+.world-map.is-zoomed {
+  touch-action: none;
+}
+
+.world-map.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+/* 底图、经纬网与疆域一起按视野 GPU 缩放平移；标记另按视野坐标定位，大小不变。 */
 .map-world-layer {
   position: absolute;
+  top: 0;
+  left: 0;
   z-index: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 0;
+  will-change: transform;
   background:
     linear-gradient(
       to right,
@@ -53,11 +70,11 @@
       transparent 1px
     );
   background-size: 12.5% 25%;
-  transition:
-    left 0.25s ease,
-    top 0.25s ease,
-    width 0.25s ease,
-    height 0.25s ease;
+  transition: transform 240ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.map-world-layer.is-dragging {
+  transition: none;
 }
 
 .map-viewport-controls {
@@ -67,6 +84,47 @@
   justify-content: space-between;
   gap: 8px 12px;
   margin-bottom: 6px;
+}
+
+.map-viewport-actions {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.map-relationships-toggle {
+  min-height: 36px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control, 8px);
+  background: var(--surface-soft);
+  color: var(--muted);
+  padding: 4px 10px;
+  font-size: var(--text-xs);
+  font-weight: 750;
+  white-space: nowrap;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.map-relationships-toggle:hover {
+  border-color: color-mix(in srgb, var(--accent) 44%, var(--border));
+  background: color-mix(in srgb, var(--surface-strong) 78%, transparent);
+  color: var(--text);
+}
+
+.map-relationships-toggle[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--accent) 56%, var(--border));
+  background: var(--accent-soft);
+  color: var(--accent-on-soft);
+  box-shadow: var(--shadow-control);
+}
+
+.map-relationships-toggle:active:not(:disabled) {
+  transform: scale(0.97);
 }
 
 .map-viewport-presets,
@@ -127,6 +185,61 @@
   width: 100%;
   height: 100%;
   opacity: 0.2;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.map-relationship-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.map-relationship-arc {
+  opacity: 0.78;
+  stroke: var(--period);
+  stroke-width: 1.5;
+  transition:
+    opacity 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    stroke-width 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.map-relationship-arc.is-war {
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-dasharray: 6 4;
+}
+
+.map-relationship-arc.is-trade {
+  stroke: var(--parallel);
+  stroke-width: 1.9;
+  stroke-dasharray: 2 4;
+  stroke-linecap: round;
+}
+
+.map-relationship-arc.is-tribute,
+.map-relationship-arc.is-vassalage {
+  stroke: var(--regional);
+}
+
+.map-relationship-hit {
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.map-relationship-hit:focus-visible {
+  outline: none;
+}
+
+.map-relationship-arc-group:hover .map-relationship-arc,
+.map-relationship-arc-group:focus-within .map-relationship-arc {
+  opacity: 1;
+  stroke-width: 2.6;
 }
 
 .map-boundary-layer {
@@ -191,6 +304,61 @@
   z-index: 8;
   transform: translate(-50%, -50%) scale(1.18);
   box-shadow: var(--shadow-marker-active);
+}
+
+/* 保留定位平移，避免全局按钮按压缩放破坏标记锚点。 */
+.map-marker:active:not(:disabled) {
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+.map-marker-callout {
+  position: absolute;
+  z-index: 14;
+  max-width: min(240px, 72%);
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--accent) 44%, var(--border));
+  border-radius: var(--radius-sm, 8px);
+  background: var(--surface-strong);
+  color: var(--text);
+  box-shadow: var(--shadow-floating);
+  padding: 4px 9px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 18px));
+  animation: mapCalloutFade 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.map-marker-callout.is-below {
+  transform: translate(-50%, 18px);
+}
+
+.map-marker-callout.is-align-left {
+  transform: translate(-12px, calc(-100% - 18px));
+}
+
+.map-marker-callout.is-below.is-align-left {
+  transform: translate(-12px, 18px);
+}
+
+.map-marker-callout.is-align-right {
+  transform: translate(calc(-100% + 12px), calc(-100% - 18px));
+}
+
+.map-marker-callout.is-below.is-align-right {
+  transform: translate(calc(-100% + 12px), 18px);
+}
+
+@keyframes mapCalloutFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .map-marker span {
@@ -284,6 +452,307 @@
   border: 1px solid color-mix(in srgb, var(--text) 58%, transparent);
   border-radius: 3px;
   background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.map-relationship-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin: 0 4px;
+  color: var(--muted);
+  font-size: var(--text-2xs);
+}
+
+.map-relationship-legend-samples {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.map-relationship-sample {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--period);
+}
+
+.map-relationship-sample.is-war {
+  border-top-color: var(--accent);
+  border-top-style: dashed;
+}
+
+.map-relationship-sample.is-trade {
+  border-top-color: var(--parallel);
+  border-top-style: dotted;
+}
+
+.map-relationship-legend-caveat {
+  color: var(--muted);
+}
+
+/* 嵌入地图卡片内部的时代漫游条：位于画布下方、图例上方，不改变双栏高度对齐契约。 */
+.map-chrono-scrubber {
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 12px);
+  background: var(--surface-soft);
+  padding: 9px 12px 8px;
+}
+
+.map-chrono-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  margin-bottom: 6px;
+}
+
+.map-chrono-primary,
+.map-chrono-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.map-chrono-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  border: 1px solid color-mix(in srgb, var(--accent) 44%, var(--border));
+  border-radius: var(--radius-control, 8px);
+  background: var(--surface-strong);
+  color: var(--accent);
+  padding: 3px 10px;
+  font-size: var(--text-xs);
+  font-weight: 750;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.map-chrono-play:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface-strong));
+}
+
+.map-chrono-play[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface-strong);
+}
+
+.map-chrono-play:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.map-chrono-play-icon {
+  font-size: 0.68rem;
+  line-height: 1;
+}
+
+.map-chrono-readout {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.map-chrono-readout.is-overview {
+  color: var(--period);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+}
+
+.map-chrono-reset {
+  min-height: 28px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-strong);
+  color: var(--muted);
+  padding: 2px 9px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    color 140ms ease;
+}
+
+.map-chrono-reset:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.map-chrono-reset:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.map-chrono-quick-steps,
+.map-chrono-step-selector {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control, 8px);
+  background: color-mix(in srgb, var(--surface-strong) 55%, var(--surface-soft));
+}
+
+.map-chrono-quick-steps button,
+.map-chrono-step-selector button {
+  min-height: 26px;
+  border: 0;
+  border-radius: calc(var(--radius-control, 8px) - 2px);
+  background: transparent;
+  color: var(--muted);
+  padding: 2px 7px;
+  font-size: var(--text-2xs);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.map-chrono-quick-steps button:hover:not(:disabled),
+.map-chrono-step-selector button:hover {
+  background: color-mix(in srgb, var(--surface-strong) 80%, transparent);
+  color: var(--text);
+}
+
+.map-chrono-quick-steps button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.map-chrono-step-selector button[aria-pressed="true"] {
+  background: var(--surface-strong);
+  color: var(--period);
+  box-shadow: var(--shadow-control);
+}
+
+.map-chrono-quick-steps button:active:not(:disabled),
+.map-chrono-step-selector button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.map-chrono-track {
+  position: relative;
+  height: 36px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 4px;
+}
+
+.map-chrono-sparkline {
+  position: absolute;
+  inset: 0 0 8px;
+  width: 100%;
+  height: 28px;
+  pointer-events: none;
+}
+
+.map-chrono-bar {
+  fill: color-mix(in srgb, var(--parallel) 42%, var(--border));
+  transition: fill 140ms ease;
+}
+
+.map-chrono-bar.is-active {
+  fill: var(--accent);
+}
+
+.map-chrono-slider {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 20px;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.map-chrono-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    var(--accent) 0%,
+    var(--accent) var(--scrubber-progress, 0%),
+    color-mix(in srgb, var(--border) 88%, transparent) var(--scrubber-progress, 0%),
+    color-mix(in srgb, var(--border) 88%, transparent) 100%
+  );
+}
+
+.map-chrono-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border: 2px solid var(--surface-strong);
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: var(--shadow-marker-small);
+  transition: transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.map-chrono-slider:hover::-webkit-slider-thumb,
+.map-chrono-slider:focus-visible::-webkit-slider-thumb {
+  transform: scale(1.16);
+}
+
+.map-chrono-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border) 88%, transparent);
+}
+
+.map-chrono-slider::-moz-range-progress {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.map-chrono-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--surface-strong);
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: var(--shadow-marker-small);
+}
+
+.map-chrono-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 10px;
+  margin-top: 2px;
+}
+
+.map-chrono-bound {
+  color: var(--muted);
+  font-size: var(--text-2xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.map-chrono-caption {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-2xs);
+  text-align: center;
 }
 
 .map-marker-legend li {
@@ -580,7 +1049,10 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: var(--surface-strong);
-  transition: border-color 0.16s ease;
+  transition:
+    border-color 0.16s ease,
+    background-color 0.16s ease,
+    box-shadow 0.16s ease;
 }
 
 .map-result-item:hover,
@@ -590,6 +1062,13 @@
 
 .map-result-item.is-comparison-selected {
   border-color: color-mix(in srgb, var(--accent) 64%, var(--border));
+  box-shadow: inset 3px 0 var(--accent);
+}
+
+/* 地图悬停或聚焦点位时的反向高亮：仅改色彩与内阴影，不改变卡片几何尺寸。 */
+.map-result-item.is-map-highlighted {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 44%, var(--surface-strong));
   box-shadow: inset 3px 0 var(--accent);
 }
 
@@ -748,4 +1227,67 @@
   background: color-mix(in srgb, var(--parallel) 10%, var(--surface-strong));
   color: var(--text);
   padding: 10px 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .map-chrono-bar {
+    fill: color-mix(in srgb, var(--parallel) 52%, var(--border));
+  }
+
+  .map-relationship-arc {
+    opacity: 0.86;
+  }
+
+  .map-marker-callout {
+    border-color: color-mix(in srgb, var(--accent) 56%, var(--border));
+  }
+}
+
+@media (max-width: 640px) {
+  .map-chrono-scrubber {
+    padding: 8px 10px 7px;
+  }
+
+  .map-chrono-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .map-chrono-footer {
+    justify-content: center;
+  }
+
+  .map-chrono-bound {
+    display: none;
+  }
+}
+
+@media (pointer: coarse) {
+  .map-relationships-toggle {
+    min-height: 44px;
+  }
+
+  .map-chrono-play,
+  .map-chrono-reset,
+  .map-chrono-quick-steps button,
+  .map-chrono-step-selector button {
+    min-height: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-world-layer,
+  .map-relationship-arc,
+  .map-relationships-toggle,
+  .map-chrono-play,
+  .map-chrono-reset,
+  .map-chrono-quick-steps button,
+  .map-chrono-step-selector button,
+  .map-chrono-slider::-webkit-slider-thumb {
+    transition-duration: 0.001ms;
+  }
+
+  .map-marker-callout {
+    animation: none;
+  }
 }
