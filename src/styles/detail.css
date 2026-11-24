@@ -1014,37 +1014,7 @@ body:has(dialog[open]) {
   }
 }
 
-/* 基础原生 dialog 柔和淡入缩放；使用 :where([open]) 保持低优先级，不覆盖专用弹窗。 */
-dialog {
-  opacity: 0;
-  transform: scale(0.97) translateY(6px);
-  transition:
-    opacity 180ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    transform 180ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    overlay 180ms allow-discrete,
-    display 180ms allow-discrete;
-  transition-behavior: allow-discrete;
-}
-
-dialog:where([open]) {
-  opacity: 1;
-  transform: scale(1) translateY(0);
-}
-
-dialog::backdrop {
-  opacity: 0;
-  transition:
-    opacity 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    overlay 200ms allow-discrete,
-    display 200ms allow-discrete;
-  transition-behavior: allow-discrete;
-}
-
-dialog:where([open])::backdrop {
-  opacity: 1;
-}
-
-/* 桌面端：右侧悬浮档案检视抽屉。 */
+/* 桌面端：右侧悬浮档案检视抽屉。仅平滑位移动效、保持满不透明度，避免入场帧对比度衰减与关闭滞留。 */
 @media (min-width: 801px) {
   dialog.detail-dialog {
     margin: 12px 12px 12px auto;
@@ -1056,24 +1026,15 @@ dialog:where([open])::backdrop {
     box-shadow:
       -12px 0 44px rgba(38, 29, 25, 0.16),
       0 18px 48px rgba(38, 29, 25, 0.14);
-    opacity: 0;
-    transform: translateX(28px);
-    transition:
-      transform 240ms var(--ease-drawer, cubic-bezier(0.32, 0.72, 0, 1)),
-      opacity 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-      overlay 240ms allow-discrete,
-      display 240ms allow-discrete;
-    transition-behavior: allow-discrete;
-  }
-
-  dialog.detail-dialog[open] {
-    opacity: 1;
     transform: translateX(0);
+    transition: transform 240ms var(--ease-drawer, cubic-bezier(0.32, 0.72, 0, 1));
   }
 
   dialog.detail-dialog::backdrop {
     background: color-mix(in srgb, var(--backdrop) 62%, transparent);
     backdrop-filter: blur(2.5px);
+    opacity: 1;
+    transition: opacity 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
   }
 
   dialog.detail-dialog .dialog-shell {
@@ -1094,19 +1055,13 @@ dialog:where([open])::backdrop {
     border-bottom: 0;
     border-radius: 20px 20px 0 0;
     box-shadow: var(--shadow-sheet);
-    opacity: 0;
-    transform: translateY(20px);
-    transition:
-      transform 240ms var(--ease-drawer, cubic-bezier(0.32, 0.72, 0, 1)),
-      opacity 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-      overlay 240ms allow-discrete,
-      display 240ms allow-discrete;
-    transition-behavior: allow-discrete;
+    transform: translateY(0);
+    transition: transform 240ms var(--ease-drawer, cubic-bezier(0.32, 0.72, 0, 1));
   }
 
-  dialog.detail-dialog[open] {
+  dialog.detail-dialog::backdrop {
     opacity: 1;
-    transform: translateY(0);
+    transition: opacity 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
   }
 
   dialog.detail-dialog .dialog-shell {
@@ -1184,12 +1139,7 @@ dialog:where([open])::backdrop {
 }
 
 @starting-style {
-  dialog:where([open]) {
-    opacity: 0;
-    transform: scale(0.97) translateY(6px);
-  }
-
-  dialog:where([open])::backdrop {
+  dialog.detail-dialog[open]::backdrop {
     opacity: 0;
   }
 }
@@ -1197,7 +1147,6 @@ dialog:where([open])::backdrop {
 @media (min-width: 801px) {
   @starting-style {
     dialog.detail-dialog[open] {
-      opacity: 0;
       transform: translateX(28px);
     }
   }
@@ -1206,7 +1155,6 @@ dialog:where([open])::backdrop {
 @media (max-width: 800px) {
   @starting-style {
     dialog.detail-dialog[open] {
-      opacity: 0;
       transform: translateY(20px);
     }
   }

@@ -131,7 +131,16 @@ export function MapChronoScrubber({
             onClick={togglePlayback}
           >
             <span className="map-chrono-play-icon" aria-hidden="true">
-              {isPlaying ? "❚❚" : "▶"}
+              {isPlaying ? (
+                <svg viewBox="0 0 10 10" width="10" height="10" fill="currentColor">
+                  <rect x="1.5" y="1.25" width="2.5" height="7.5" rx="0.6" />
+                  <rect x="6" y="1.25" width="2.5" height="7.5" rx="0.6" />
+                </svg>
+              ) : (
+                <svg viewBox="0 0 10 10" width="10" height="10" fill="currentColor">
+                  <path d="M2.25 1.35 8.65 5 2.25 8.65Z" />
+                </svg>
+              )}
             </span>
             <span>{isPlaying ? "暂停漫游" : "时代漫游"}</span>
           </button>

@@ -296,11 +296,11 @@
   }
   .hero {
     display: block;
-    padding: 20px 0 14px;
+    padding: 14px 0 10px;
   }
 
   h1 {
-    margin-bottom: 10px;
+    margin-bottom: 6px;
   }
 
   .site-title-brand {
@@ -308,9 +308,15 @@
   }
 
   .site-title-sub {
-    margin-top: 8px;
+    margin-top: 6px;
     font-size: var(--text-md);
     letter-spacing: 0.06em;
+  }
+
+  .hero-aside {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px 10px;
   }
 
   .hero-stats {
@@ -320,6 +326,10 @@
 
   .hero-stats span + span {
     padding-left: 10px;
+  }
+
+  .filter-sheet .curated-moment-chip {
+    max-width: 100%;
   }
 }
 @media (max-width: 760px) {
@@ -656,7 +666,24 @@
   }
 
   .site-shell {
-    width: min(100% - 32px, 1120px);
+    width: min(100% - 32px, 1360px);
+  }
+  .hero-command-kbd {
+    display: none;
+  }
+  .hero-command-trigger {
+    padding: 3px 9px;
+  }
+  .command-palette-header {
+    padding: 8px 10px 8px 12px;
+  }
+  .command-palette-list {
+    overflow-x: hidden;
+    padding: 6px;
+  }
+  .command-palette-item {
+    gap: 8px;
+    padding: 7px 8px;
   }
   .detail-grid {
     grid-template-columns: 1fr;
@@ -711,6 +738,21 @@
   .year-range span:last-child {
     text-align: right;
   }
+  .timepoint-era-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .timepoint-era-button {
+    padding-inline: 4px;
+    text-align: center;
+  }
+  .timepoint-order-toggle {
+    max-width: 100%;
+  }
+  .timepoint-lifespan-label {
+    overflow-wrap: anywhere;
+  }
   .timepoint-grid,
   .context-grid {
     grid-template-columns: 1fr;
@@ -721,6 +763,16 @@
   .comparison-panel-heading {
     align-items: flex-start;
     flex-direction: column;
+  }
+  .comparison-probe-slider {
+    min-width: 100%;
+  }
+  .comparison-probe-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .comparison-picker-popover {
+    width: min(260px, calc(100vw - 44px));
   }
   .comparison-slots,
   .comparison-columns {
@@ -745,6 +797,25 @@
   }
   .historical-map {
     padding: 8px;
+  }
+  .map-viewport-controls {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .map-viewport-presets {
+    flex: 1 1 100%;
+  }
+  .map-viewport-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .map-chrono-quick-steps,
+  .map-chrono-step-selector {
+    max-width: 100%;
+  }
+  .map-chrono-quick-steps button,
+  .map-chrono-step-selector button {
+    padding-inline: 6px;
   }
   .map-results {
     padding: 0 16px 16px;
@@ -797,6 +868,10 @@
     min-width: 44px;
     min-height: 44px;
   }
+  .command-palette-close {
+    width: 44px;
+    min-height: 44px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -815,6 +890,13 @@
     color: black;
   }
   .controls-panel,
+  .curated-moments-bar,
+  .hero-command-trigger,
+  .map-chrono-scrubber,
+  .timepoint-era-nav,
+  .timepoint-order-toggle,
+  .timeline-hover-card,
+  .timeline-crosshair-overlay,
   .scope-note,
   dialog,
   .skip-link {

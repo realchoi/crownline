@@ -1,9 +1,11 @@
 import { Timeline } from "../components/Timeline";
 import { TimepointView } from "../components/TimepointView";
+import type { CrownlineDetailLoader } from "../data/loadCrownlineDetail";
 import {
   getEffectiveTimeWindow,
   type BrowseState,
-  type HistoricalYearBounds
+  type HistoricalYearBounds,
+  type TimeRange
 } from "../domain/browseState";
 import type { BoundarySelection } from "../domain/boundarySnapshots";
 import type { MapSelection } from "../domain/mapSnapshots";
@@ -29,6 +31,12 @@ interface BrowseContentProps {
   onMapLayerChange: (layer: BrowseState["mapLayer"]) => void;
   yearBounds: HistoricalYearBounds;
   onTimeWindowChange: (window: TimeWindow | null) => void;
+  onSelectYear: (year: number) => void;
+  onTimeRangeChange: (timeRange: TimeRange) => void;
+  loadDetail: CrownlineDetailLoader;
+  focusEntityId: string | null;
+  onFocusEntityHandled: () => void;
+  onComparePair: (leftEntityId: string, rightEntityId: string) => void;
   onSelect: (entityId: string) => void;
   onToggleComparison: (entityId: string) => void;
 }
@@ -48,6 +56,12 @@ export function BrowseContent({
   onMapLayerChange,
   yearBounds,
   onTimeWindowChange,
+  onSelectYear,
+  onTimeRangeChange,
+  loadDetail,
+  focusEntityId,
+  onFocusEntityHandled,
+  onComparePair,
   onSelect,
   onToggleComparison
 }: BrowseContentProps) {
@@ -63,6 +77,14 @@ export function BrowseContent({
         boundarySelection={boundarySelection}
         onRetryGeography={onRetryGeography}
         onRetryBoundaries={onRetryBoundaries}
+        entities={data.entities}
+        yearBounds={yearBounds}
+        loadDetail={loadDetail}
+        focusEntityId={focusEntityId}
+        onFocusEntityHandled={onFocusEntityHandled}
+        onSelectYear={onSelectYear}
+        onTimeRangeChange={onTimeRangeChange}
+        onComparePair={onComparePair}
         onSelect={onSelect}
         onToggleComparison={onToggleComparison}
       />
@@ -81,6 +103,7 @@ export function BrowseContent({
         yearBounds={yearBounds}
         comparisonEntityIds={browseState.compareEntityIds}
         onTimeWindowChange={onTimeWindowChange}
+        onSelectYear={onSelectYear}
         onToggleComparison={onToggleComparison}
         onSelect={onSelect}
       />
@@ -96,6 +119,8 @@ export function BrowseContent({
       regionScope={browseState.regionScope}
       polityEmptyReason={results.polityEmptyReason}
       comparisonEntityIds={browseState.compareEntityIds}
+      yearBounds={yearBounds}
+      onSelectYear={onSelectYear}
       onToggleComparison={onToggleComparison}
       onSelect={onSelect}
     />

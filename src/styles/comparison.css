@@ -845,16 +845,12 @@
   padding: 8px;
   box-shadow: var(--shadow-floating);
   transform-origin: top right;
-  opacity: 1;
   transform: scale(1) translateY(0);
-  transition:
-    opacity 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    transform 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+  transition: transform 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 
 @starting-style {
   .comparison-picker-popover {
-    opacity: 0;
     transform: scale(0.96) translateY(-4px);
   }
 }
@@ -1311,48 +1307,26 @@ dialog.comparison-dialog {
   max-width: none;
   max-height: calc(100dvh - 48px);
   overflow: hidden;
-  opacity: 0;
-  transform: scale(0.96) translateY(8px);
-  transition:
-    opacity 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    transform 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    overlay 220ms,
-    display 220ms;
-  transition-behavior: allow-discrete;
-}
-
-dialog.comparison-dialog[open] {
-  opacity: 1;
   transform: none;
+  transition: transform 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 
 @starting-style {
   dialog.comparison-dialog[open] {
-    opacity: 0;
-    transform: scale(0.96) translateY(8px);
+    transform: translateY(10px);
   }
 }
 
 dialog.comparison-dialog::backdrop {
-  background-color: transparent;
-  backdrop-filter: blur(0px);
-  transition:
-    background-color 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    backdrop-filter 220ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
-    overlay 220ms,
-    display 220ms;
-  transition-behavior: allow-discrete;
-}
-
-dialog.comparison-dialog[open]::backdrop {
   background-color: var(--backdrop);
   backdrop-filter: blur(4px);
+  opacity: 1;
+  transition: opacity 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 
 @starting-style {
   dialog.comparison-dialog[open]::backdrop {
-    background-color: transparent;
-    backdrop-filter: blur(0px);
+    opacity: 0;
   }
 }
 

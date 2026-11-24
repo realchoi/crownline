@@ -1090,16 +1090,12 @@ a:focus-visible {
   box-shadow: var(--shadow-floating);
   padding: 12px 14px 14px;
   transform-origin: top right;
-  opacity: 1;
   transform: scale(1) translateY(0);
-  transition:
-    opacity 160ms var(--ease-out),
-    transform 160ms var(--ease-out);
+  transition: transform 160ms var(--ease-out);
 }
 
 @starting-style {
   .region-scope-popover {
-    opacity: 0;
     transform: scale(0.96) translateY(-4px);
   }
 }

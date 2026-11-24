@@ -1,5 +1,6 @@
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { CommandPalette } from "../components/CommandPalette";
 import { DetailDialog } from "../components/DetailDialog";
 import { ComparisonDialog } from "../components/ComparisonDialog";
 import { useDialogReturnFocus } from "./useDialogReturnFocus";
@@ -7,15 +8,21 @@ import { ComparisonTray } from "../components/ComparisonTray";
 import {
   getEffectiveTimeWindow,
   getHistoricalYearBounds,
-  type MapLayer
+  selectBrowseYear,
+  selectTimeRange,
+  type HistoricalYearBounds,
+  type MapLayer,
+  type TimeRange
 } from "../domain/browseState";
 import { selectBoundarySnapshots, type BoundarySelection } from "../domain/boundarySnapshots";
+import { fromOrdinal, isYearInPeriods, toOrdinal } from "../domain/chronology";
+import { applyCuratedMoment, type CuratedMoment } from "../domain/curatedMoments";
 import { buildOverviewTimelineGroups } from "../domain/overviewTimeline";
 import { selectMapSnapshots } from "../domain/mapSnapshots";
 import { createRegionScopeMatcher } from "../domain/regionScope";
 import { selectBrowseResults } from "../domain/selectors";
-import type { TimeWindow } from "../domain/timeWindow";
-import type { CrownlineIndex, TimelineSection } from "../domain/types";
+import { sanitizeTimeWindow, type TimeWindow } from "../domain/timeWindow";
+import type { CrownlineIndex, HistoricalEntity, TimelineSection } from "../domain/types";
 import type { CrownlineDetailLoader } from "../data/loadCrownlineDetail";
 import type { CrownlineGeographyLoader } from "../data/loadCrownlineGeography";
 import type { CrownlineBoundariesLoader } from "../data/loadCrownlineBoundaries";
@@ -36,6 +43,38 @@ interface AppProps {
   loadDetail: CrownlineDetailLoader;
   loadGeography: CrownlineGeographyLoader;
   loadBoundaries: CrownlineBoundariesLoader;
+}
+
+function isEditableElement(node: EventTarget | null): boolean {
+  if (!(node instanceof HTMLElement)) return false;
+  return (
+    node.tagName === "INPUT" ||
+    node.tagName === "TEXTAREA" ||
+    node.tagName === "SELECT" ||
+    node.isContentEditable ||
+    node.getAttribute("contenteditable") === "true" ||
+    Boolean(node.closest('[contenteditable="true"]'))
+  );
+}
+
+/** 按政权存续跨度生成带前后留白的时间轴放大窗口，避免落到不存在的公元 0 年。 */
+function computeEntityFocusWindow(
+  entity: HistoricalEntity,
+  yearBounds: HistoricalYearBounds
+): TimeWindow | null {
+  if (entity.existencePeriods.length === 0) return null;
+  const startOrdinals = entity.existencePeriods.map((period) => toOrdinal(period.start.year));
+  const endOrdinals = entity.existencePeriods.map((period) => toOrdinal(period.end.year));
+  const minStart = Math.min(...startOrdinals);
+  const maxEnd = Math.max(...endOrdinals);
+  const padding = Math.max(20, Math.round((maxEnd - minStart) * 0.2));
+  const minBound = toOrdinal(yearBounds.min);
+  const maxBound = toOrdinal(yearBounds.max);
+  return sanitizeTimeWindow(
+    fromOrdinal(Math.max(minBound, minStart - padding)),
+    fromOrdinal(Math.min(maxBound, maxEnd + padding)),
+    yearBounds
+  );
 }
 
 /** 组合筛选状态、时间轴、详情弹窗和 URL 同步的应用根组件。 */
@@ -63,8 +102,42 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     loadBoundaries
   );
   const [comparisonOrigin, setComparisonOrigin] = useState<string | null>(null);
+  const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
+  const [detailHistory, setDetailHistory] = useState<string[]>([]);
+  const [mapFocusEntityId, setMapFocusEntityId] = useState<string | null>(null);
   const mainRef = useRef<HTMLElement>(null);
   useDialogReturnFocus(Boolean(browseState.detailEntityId || browseState.comparisonOpen), mainRef);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.isComposing) return;
+      if ((event.metaKey || event.ctrlKey) && !event.altKey && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setCommandPaletteOpen((current) => !current);
+        return;
+      }
+      if (
+        event.key === "/" &&
+        !event.metaKey &&
+        !event.ctrlKey &&
+        !event.altKey &&
+        !event.shiftKey
+      ) {
+        if (
+          isEditableElement(document.activeElement) ||
+          isEditableElement(event.target) ||
+          document.querySelector("dialog[open]") !== null
+        ) {
+          return;
+        }
+        event.preventDefault();
+        setCommandPaletteOpen(true);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
   const { query, category, regionScope } = browseState;
   const selectedYear = browseState.timeRange === "year" ? browseState.year : undefined;
   const timeWindow = getEffectiveTimeWindow(browseState);
@@ -113,6 +186,12 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const selectedEntity = browseState.detailEntityId
     ? entityById.get(browseState.detailEntityId)
     : undefined;
+  const historyTrail = useMemo(() => {
+    return detailHistory.flatMap((entityId) => {
+      const entity = entityById.get(entityId);
+      return entity ? [entity] : [];
+    });
+  }, [detailHistory, entityById]);
   const overviewGroups = useMemo(() => {
     return buildOverviewTimelineGroups(data, results.all, regionScope);
   }, [data, regionScope, results.all]);
@@ -156,9 +235,68 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     [setBrowseState]
   );
 
-  const openDetail = (entityId: string) => {
-    setBrowseState((current) => ({ ...current, detailEntityId: entityId, comparisonOpen: false }));
-  };
+  const handleSelectYear = useCallback(
+    (year: number) => {
+      setBrowseState((current) => selectBrowseYear(current, year));
+    },
+    [setBrowseState]
+  );
+
+  const handleTimeRangeChange = useCallback(
+    (timeRange: TimeRange) => {
+      setBrowseState((current) => selectTimeRange(current, timeRange));
+    },
+    [setBrowseState]
+  );
+
+  const handleApplyMoment = useCallback(
+    (moment: CuratedMoment) => {
+      setDetailHistory([]);
+      setMapFocusEntityId(null);
+      setBrowseState((current) => applyCuratedMoment(current, moment, yearBounds));
+    },
+    [setBrowseState, yearBounds]
+  );
+
+  const openCommandPalette = useCallback(() => setCommandPaletteOpen(true), []);
+  const closeCommandPalette = useCallback(() => setCommandPaletteOpen(false), []);
+  const handleFocusEntityHandled = useCallback(() => setMapFocusEntityId(null), []);
+
+  const openDetail = useCallback(
+    (entityId: string) => {
+      setDetailHistory([]);
+      setBrowseState((current) => ({
+        ...current,
+        detailEntityId: entityId,
+        comparisonOpen: false
+      }));
+    },
+    [setBrowseState]
+  );
+
+  const navigateDetailEntity = useCallback(
+    (nextEntityId: string) => {
+      if (!selectedEntity || nextEntityId === selectedEntity.id) return;
+      setDetailHistory((current) => [...current, selectedEntity.id]);
+      setBrowseState((current) => ({
+        ...current,
+        detailEntityId: nextEntityId,
+        comparisonOpen: false
+      }));
+    },
+    [selectedEntity, setBrowseState]
+  );
+
+  const navigateDetailBack = useCallback(() => {
+    const previousId = detailHistory.at(-1);
+    if (!previousId) return;
+    setDetailHistory((current) => current.slice(0, -1));
+    setBrowseState((current) => ({
+      ...current,
+      detailEntityId: previousId,
+      comparisonOpen: false
+    }));
+  }, [detailHistory, setBrowseState]);
 
   const closeComparison = useCallback(() => {
     setBrowseState((current) => ({ ...current, comparisonOpen: false }));
@@ -166,19 +304,134 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
 
   /** 关闭详情；焦点与浏览位置由 useDialogReturnFocus 统一恢复。 */
   const closeDetail = useCallback(() => {
+    setDetailHistory([]);
     setBrowseState((current) => ({ ...current, detailEntityId: null }));
   }, [setBrowseState]);
 
-  const compareFromDetail = (relatedEntityId: string) => {
-    if (!selectedEntity) return;
-    setComparisonOrigin(selectedEntity.id);
-    setBrowseState((current) => ({
-      ...current,
-      detailEntityId: null,
-      compareEntityIds: [selectedEntity.id, relatedEntityId],
-      comparisonOpen: true
-    }));
-  };
+  const compareFromDetail = useCallback(
+    (relatedEntityId: string) => {
+      if (!selectedEntity) return;
+      setComparisonOrigin(selectedEntity.id);
+      setDetailHistory([]);
+      setBrowseState((current) => ({
+        ...current,
+        detailEntityId: null,
+        compareEntityIds: [selectedEntity.id, relatedEntityId],
+        comparisonOpen: true
+      }));
+    },
+    [selectedEntity, setBrowseState]
+  );
+
+  const handleComparePair = useCallback(
+    (leftId: string, rightId: string) => {
+      if (leftId === rightId) return;
+      setComparisonOrigin(null);
+      setDetailHistory([]);
+      setBrowseState((current) => ({
+        ...current,
+        detailEntityId: null,
+        compareEntityIds: [leftId, rightId],
+        comparisonOpen: true
+      }));
+    },
+    [setBrowseState]
+  );
+
+  const handleReplaceCompareEntity = useCallback(
+    (slotIndex: 0 | 1, entityId: string) => {
+      const candidate = entityById.get(entityId);
+      if (!candidate || candidate.entityKind !== "polity") return;
+      setBrowseState((current) => {
+        const next = [...current.compareEntityIds];
+        const otherIndex = slotIndex === 0 ? 1 : 0;
+        if (next[otherIndex] === entityId) return current;
+        if (slotIndex === 0) {
+          next[0] = entityId;
+        } else if (next.length === 0) {
+          next.push(entityId);
+        } else {
+          next[1] = entityId;
+        }
+        const unique = [...new Set(next.filter((id): id is string => Boolean(id)))].slice(0, 2);
+        return { ...current, compareEntityIds: unique };
+      });
+    },
+    [entityById, setBrowseState]
+  );
+
+  const locateOnMap = useCallback(
+    (entity: HistoricalEntity) => {
+      setDetailHistory([]);
+      setMapFocusEntityId(entity.id);
+      setBrowseState((current) => {
+        const scopeMatches = createRegionScopeMatcher(data.regions, current.regionScope)(entity);
+        const nextRegionScope = scopeMatches ? current.regionScope : { mode: "global" as const };
+        const nextTimeRange =
+          current.timeRange === "year" && !isYearInPeriods(current.year, entity.existencePeriods)
+            ? "all"
+            : current.timeRange;
+        const nextCategory =
+          current.category !== "all" && current.category !== entity.displayCategory
+            ? "all"
+            : current.category;
+        const queryKeepsEntity =
+          !current.query.trim() ||
+          selectBrowseResults(data, {
+            query: current.query,
+            category: "all",
+            regionScope: { mode: "global" }
+          }).all.some((match) => match.entity.id === entity.id);
+        return {
+          ...current,
+          detailEntityId: null,
+          comparisonOpen: false,
+          viewMode: "map",
+          mapLayer: current.mapLayer === "boundaries" ? "points" : current.mapLayer,
+          timeRange: nextTimeRange,
+          regionScope: nextRegionScope,
+          category: nextCategory,
+          query: queryKeepsEntity ? current.query : ""
+        };
+      });
+    },
+    [data, setBrowseState]
+  );
+
+  const focusTimelineWindow = useCallback(
+    (entity: HistoricalEntity) => {
+      const focusWindow = computeEntityFocusWindow(entity, yearBounds);
+      setDetailHistory([]);
+      setMapFocusEntityId(null);
+      setBrowseState((current) => {
+        const scopeMatches = createRegionScopeMatcher(data.regions, current.regionScope)(entity);
+        const nextRegionScope = scopeMatches ? current.regionScope : { mode: "global" as const };
+        const nextCategory =
+          current.category !== "all" && current.category !== entity.displayCategory
+            ? "all"
+            : current.category;
+        const queryKeepsEntity =
+          !current.query.trim() ||
+          selectBrowseResults(data, {
+            query: current.query,
+            category: "all",
+            regionScope: { mode: "global" }
+          }).all.some((match) => match.entity.id === entity.id);
+        return {
+          ...current,
+          detailEntityId: null,
+          comparisonOpen: false,
+          viewMode: "timeline",
+          timeRange: "all",
+          timeWindow: focusWindow,
+          regionScope: nextRegionScope,
+          category: nextCategory,
+          query: queryKeepsEntity ? current.query : ""
+        };
+      });
+    },
+    [data, setBrowseState, yearBounds]
+  );
 
   return (
     <>
@@ -190,6 +443,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
         historicalPeriodCount={
           data.entities.filter(({ entityKind }) => entityKind === "historical-period").length
         }
+        onOpenCommandPalette={openCommandPalette}
       />
 
       <main
@@ -235,6 +489,12 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
             onMapLayerChange={setMapLayer}
             yearBounds={yearBounds}
             onTimeWindowChange={setTimeWindow}
+            onSelectYear={handleSelectYear}
+            onTimeRangeChange={handleTimeRangeChange}
+            loadDetail={loadDetail}
+            focusEntityId={mapFocusEntityId}
+            onFocusEntityHandled={handleFocusEntityHandled}
+            onComparePair={handleComparePair}
             onSelect={openDetail}
             onToggleComparison={toggleComparison}
           />
@@ -266,6 +526,9 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           {...(browseState.timeRange === "year" ? { currentYear: browseState.year } : {})}
           loadDetail={loadDetail}
           onRemove={toggleComparison}
+          allEntities={data.entities}
+          onReplaceEntity={handleReplaceCompareEntity}
+          onSyncYear={handleSelectYear}
           onClear={() =>
             setBrowseState((current) => ({
               ...current,
@@ -289,8 +552,29 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           onRetry={retryDetail}
           onClose={closeDetail}
           onCompare={compareFromDetail}
+          isComparisonSelected={browseState.compareEntityIds.includes(selectedEntity.id)}
+          comparisonFull={browseState.compareEntityIds.length >= 2}
+          onToggleComparison={toggleComparison}
+          onLocateOnMap={locateOnMap}
+          onFocusTimelineWindow={focusTimelineWindow}
+          historyTrail={historyTrail}
+          onNavigateEntity={navigateDetailEntity}
+          onNavigateBack={navigateDetailBack}
         />
       )}
+
+      <CommandPalette
+        open={commandPaletteOpen}
+        onClose={closeCommandPalette}
+        entities={data.entities}
+        regions={data.regions}
+        yearBounds={yearBounds}
+        browseState={browseState}
+        onSelectEntity={openDetail}
+        onSelectYear={handleSelectYear}
+        onApplyMoment={handleApplyMoment}
+        onUpdateBrowseState={setBrowseState}
+      />
     </>
   );
 }

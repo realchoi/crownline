@@ -554,8 +554,11 @@
 }
 
 .map-chrono-play-icon {
-  font-size: 0.68rem;
-  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 10px;
+  height: 10px;
 }
 
 .map-chrono-readout {
