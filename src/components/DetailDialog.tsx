@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 
 import {
   calculatePeriodsDuration,
@@ -20,7 +20,7 @@ import { RulerOverview } from "./RulerOverview";
 import { RelatedPolities } from "./RelatedPolities";
 import { useModalDialog } from "./useModalDialog";
 
-interface DetailDialogProps {
+export interface DetailDialogProps {
   entity: HistoricalEntity;
   entities: readonly HistoricalEntity[];
   sectionTitle: string | undefined;
@@ -30,6 +30,14 @@ interface DetailDialogProps {
   onRetry: () => void;
   onClose: () => void;
   onCompare: (relatedEntityId: string) => void;
+  isComparisonSelected?: boolean;
+  comparisonFull?: boolean;
+  onToggleComparison?: (entityId: string) => void;
+  onLocateOnMap?: (entity: HistoricalEntity) => void;
+  onFocusTimelineWindow?: (entity: HistoricalEntity) => void;
+  historyTrail?: readonly HistoricalEntity[];
+  onNavigateEntity?: (entityId: string) => void;
+  onNavigateBack?: () => void;
 }
 
 /** 收集实体、人物和任期来源；同一来源只展示一次，同时保留页码等定位信息。 */
@@ -76,10 +84,20 @@ export function DetailDialog({
   currentYear,
   onRetry,
   onClose,
-  onCompare
+  onCompare,
+  isComparisonSelected,
+  comparisonFull,
+  onToggleComparison,
+  onLocateOnMap,
+  onFocusTimelineWindow,
+  historyTrail,
+  onNavigateEntity,
+  onNavigateBack
 }: DetailDialogProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+  const previousEntityIdRef = useRef(entity.id);
   const duration = calculatePeriodsDuration(entity.existencePeriods);
   const regionNames = getRegionNames(regions, entity.historicalRegionIds);
   const detail = detailState.status === "ready" ? detailState.detail : undefined;
@@ -88,8 +106,23 @@ export function DetailDialog({
       ? selectRulerSnapshot(entity, detail, currentYear)
       : undefined;
   const sourceGroups = detail ? collectSourceGroups(detail, entity, snapshot) : [];
+  const previousEntity = historyTrail?.at(-1);
+  const comparisonSelected = Boolean(isComparisonSelected);
+  const comparisonDisabled = Boolean(comparisonFull && !comparisonSelected);
+  const hasActionBar =
+    entity.entityKind === "polity" &&
+    Boolean(onLocateOnMap || onFocusTimelineWindow || onToggleComparison);
 
   useModalDialog(dialogRef, { onClose, initialFocusRef: closeButtonRef });
+
+  useEffect(() => {
+    if (previousEntityIdRef.current === entity.id) return;
+    previousEntityIdRef.current = entity.id;
+    if (bodyRef.current) bodyRef.current.scrollTop = 0;
+    if (dialogRef.current && !dialogRef.current.contains(document.activeElement)) {
+      closeButtonRef.current?.focus({ preventScroll: true });
+    }
+  }, [entity.id]);
 
   const rulerHeading =
     currentYear === undefined
@@ -99,10 +132,20 @@ export function DetailDialog({
   return (
     <dialog
       ref={dialogRef}
+      className="detail-dialog"
       aria-labelledby="detail-name"
       onClick={(event) => event.currentTarget === event.target && onClose()}
     >
       <div className="dialog-shell">
+        {previousEntity && onNavigateBack && (
+          <nav className="detail-breadcrumb" aria-label="详情浏览历史">
+            <button type="button" className="detail-breadcrumb-back" onClick={onNavigateBack}>
+              <span className="detail-breadcrumb-arrow">←</span>{" "}
+              <span>{`返回 ${previousEntity.names.primary}`}</span>
+            </button>
+          </nav>
+        )}
+
         <div className="dialog-head">
           <div>
             <span className={`type-badge detail-${entity.displayCategory}`}>
@@ -125,7 +168,91 @@ export function DetailDialog({
           />
         </div>
 
-        <div className="dialog-body">
+        {hasActionBar && (
+          <div className="detail-action-bar" role="group" aria-label="快捷操作">
+            {onLocateOnMap && (
+              <button
+                type="button"
+                className="detail-action-button"
+                onClick={() => onLocateOnMap(entity)}
+              >
+                <svg
+                  className="detail-action-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M8 1.75a4.25 4.25 0 0 0-4.25 4.25c0 3.05 4.25 8.25 4.25 8.25s4.25-5.2 4.25-8.25A4.25 4.25 0 0 0 8 1.75Z"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinejoin="round"
+                  />
+                  <circle cx="8" cy="6" r="1.4" stroke="currentColor" strokeWidth="1.5" />
+                </svg>
+                <span>在地图上定位</span>
+              </button>
+            )}
+            {onFocusTimelineWindow && (
+              <button
+                type="button"
+                className="detail-action-button"
+                onClick={() => onFocusTimelineWindow(entity)}
+              >
+                <svg
+                  className="detail-action-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2.5 8h11M4.5 5v6M11.5 5v6"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                  />
+                </svg>
+                <span>聚焦年代窗口</span>
+              </button>
+            )}
+            {onToggleComparison && (
+              <button
+                type="button"
+                className="detail-action-button is-comparison-action"
+                aria-pressed={comparisonSelected}
+                disabled={comparisonDisabled}
+                {...(comparisonDisabled ? { title: "最多对比两个政权" } : {})}
+                onClick={() => onToggleComparison(entity.id)}
+              >
+                {comparisonSelected && (
+                  <svg
+                    className="detail-action-icon"
+                    viewBox="0 0 16 16"
+                    width="14"
+                    height="14"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3.25 8.5 6.5 11.75 12.75 4.75"
+                      stroke="currentColor"
+                      strokeWidth="1.7"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                )}
+                <span>{comparisonSelected ? "已选对比" : "+ 加入对比"}</span>
+              </button>
+            )}
+          </div>
+        )}
+
+        <div className="dialog-body" ref={bodyRef}>
           <p className="detail-summary">{entity.description}</p>
           {entity.chronologyNote && (
             <p className="chronology-note">采用口径：{entity.chronologyNote}</p>
@@ -184,6 +311,7 @@ export function DetailDialog({
               entities={entities}
               detail={detail}
               onCompare={onCompare}
+              {...(onNavigateEntity ? { onNavigateEntity } : {})}
             />
           )}
 

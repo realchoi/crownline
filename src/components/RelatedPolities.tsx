@@ -7,14 +7,21 @@ import {
 import type { CrownlineDetail, HistoricalEntity } from "../domain/types";
 import { EntityLocalName } from "./EntityLocalName";
 
-interface RelatedPolitiesProps {
+export interface RelatedPolitiesProps {
   entity: HistoricalEntity;
   entities: readonly HistoricalEntity[];
   detail: CrownlineDetail;
   onCompare: (relatedEntityId: string) => void;
+  onNavigateEntity?: (entityId: string) => void;
 }
 
-export function RelatedPolities({ entity, entities, detail, onCompare }: RelatedPolitiesProps) {
+export function RelatedPolities({
+  entity,
+  entities,
+  detail,
+  onCompare,
+  onNavigateEntity
+}: RelatedPolitiesProps) {
   const selection = selectRelatedPolities(entity.id, entities, detail);
 
   return (
@@ -29,7 +36,21 @@ export function RelatedPolities({ entity, entities, detail, onCompare }: Related
             {selection.polities.map(({ entity: related, relationships }) => (
               <li className="related-polity" key={related.id}>
                 <div>
-                  <h4>{related.names.primary}</h4>
+                  <h4>
+                    {onNavigateEntity ? (
+                      <button
+                        type="button"
+                        className="related-polity-link"
+                        aria-label={`查看${related.names.primary}详情`}
+                        onClick={() => onNavigateEntity(related.id)}
+                      >
+                        <span>{related.names.primary}</span>
+                        <span className="related-polity-link-chevron" aria-hidden="true" />
+                      </button>
+                    ) : (
+                      related.names.primary
+                    )}
+                  </h4>
                   <EntityLocalName names={related.names} />
                   <ul
                     className="related-polity-records"
