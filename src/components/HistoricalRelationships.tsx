@@ -104,7 +104,7 @@ export function HistoricalRelationships({ left, right, details }: HistoricalRela
     <section className="historical-relationships" aria-labelledby="historical-relationships-title">
       <header className="historical-relationships-heading">
         <div>
-          <p>阶段 4B · 人工校订</p>
+          <p>史料校订 · 结构化关系</p>
           <h3 id="historical-relationships-title">已校订历史关系</h3>
           <span>与上方自动计算的时间关系分开呈现</span>
         </div>

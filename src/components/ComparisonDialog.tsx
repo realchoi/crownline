@@ -3,7 +3,7 @@ import { useRef } from "react";
 import { ComparisonPanel, type ComparisonPanelProps } from "./ComparisonPanel";
 import { useModalDialog } from "./useModalDialog";
 
-interface ComparisonDialogProps extends ComparisonPanelProps {
+export interface ComparisonDialogProps extends ComparisonPanelProps {
   onClose: () => void;
   onClear: () => void;
   onReturnToDetail?: () => void;
@@ -14,6 +14,7 @@ export function ComparisonDialog({
   onClose,
   onClear,
   onReturnToDetail,
+  onReplaceEntity,
   ...panelProps
 }: ComparisonDialogProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -60,6 +61,16 @@ export function ComparisonDialog({
               panelProps.onRemove(entityId);
               closeRef.current?.focus({ preventScroll: true });
             }}
+            {...(onReplaceEntity
+              ? {
+                  onReplaceEntity: (slotIndex: 0 | 1, entityId: string) => {
+                    onReplaceEntity(slotIndex, entityId);
+                    if (panelProps.entities.length < 2) {
+                      closeRef.current?.focus({ preventScroll: true });
+                    }
+                  }
+                }
+              : {})}
           />
         </div>
       </div>

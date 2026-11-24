@@ -4,6 +4,7 @@ import type { CrownlineDetailLoader } from "../data/loadCrownlineDetail";
 import { formatHistoricalYear, formatPeriods, isYearInPeriods } from "../domain/chronology";
 import { COMPARISON_POLITY_FORM_NAMES, COMPARISON_REIGN_ROLE_NAMES } from "../domain/displayLabels";
 import { formatEntityNameWithLocal } from "../domain/entityNames";
+import { selectHistoricalRelationships } from "../domain/historicalRelationships";
 import {
   buildPolityComparison,
   selectRulersDuringPeriods,
@@ -12,6 +13,7 @@ import {
 import { getRegionNames } from "../domain/regionScope";
 import { selectRulerSnapshot, type RulerSnapshot } from "../domain/rulerSnapshot";
 import type { CrownlineDetail, HistoricalEntity, Region } from "../domain/types";
+import { ComparisonPolityPicker } from "./ComparisonPolityPicker";
 import { ComparisonTimelineChart } from "./ComparisonTimelineChart";
 import { HistoricalRelationships } from "./HistoricalRelationships";
 import { EntityLocalName } from "./EntityLocalName";
@@ -27,12 +29,32 @@ export interface ComparisonPanelProps {
   currentYear?: number;
   loadDetail: CrownlineDetailLoader;
   onRemove: (entityId: string) => void;
+  allEntities?: readonly HistoricalEntity[];
+  onReplaceEntity?: (slotIndex: 0 | 1, entityId: string) => void;
+  onSyncYear?: (year: number) => void;
 }
 
-function CurrentYearStatus({ snapshot, year }: { snapshot: RulerSnapshot; year: number }) {
+function CurrentYearStatus({
+  snapshot,
+  year,
+  listedReignIds
+}: {
+  snapshot: RulerSnapshot;
+  year: number;
+  listedReignIds: ReadonlySet<string>;
+}) {
   const formattedYear = formatHistoricalYear({ year, precision: "exact" });
   if (snapshot.status === "vacant") return <p>{formattedYear}年已有资料记为空位期。</p>;
   if (snapshot.status === "unrecorded") return <p>{formattedYear}年的统治者资料尚未校订。</p>;
+  const allListed = snapshot.entries.every(({ reign }) => listedReignIds.has(reign.id));
+  if (!allListed) {
+    const names = snapshot.entries.map(({ person }) => person.names.primary).join("、");
+    return (
+      <p>
+        {formattedYear}年在位：{names}（{snapshot.status === "disputed" ? "存在争议" : "已收录"}）。
+      </p>
+    );
+  }
   return (
     <p>
       {formattedYear}年命中下方 {snapshot.entries.length} 位
@@ -80,26 +102,39 @@ function ComparisonRulerList({
 
 function PolityColumn({
   slot,
+  slotIndex,
   entity,
+  otherEntityId,
   regions,
   detail,
   overlapPeriods,
   currentYear,
-  onRemove
+  onRemove,
+  allEntities,
+  onReplaceEntity
 }: {
   slot: "A" | "B";
+  slotIndex: 0 | 1;
   entity: HistoricalEntity;
+  otherEntityId: string;
   regions: Region[];
   detail?: CrownlineDetail;
   overlapPeriods: ReturnType<typeof buildPolityComparison>["overlapPeriods"];
   currentYear?: number;
   onRemove: (entityId: string) => void;
+  allEntities?: readonly HistoricalEntity[];
+  onReplaceEntity?: (slotIndex: 0 | 1, entityId: string) => void;
 }) {
   const headingId = useId();
   const regionNames = getRegionNames(regions, entity.historicalRegionIds);
   const entries = detail ? selectRulersDuringPeriods(entity, detail, overlapPeriods) : [];
+  const listedReignIds = new Set(entries.map(({ reign }) => reign.id));
+  const yearInExistence =
+    currentYear !== undefined ? isYearInPeriods(currentYear, entity.existencePeriods) : false;
   const snapshot =
-    detail && currentYear ? selectRulerSnapshot(entity, detail, currentYear) : undefined;
+    detail && currentYear !== undefined && yearInExistence
+      ? selectRulerSnapshot(entity, detail, currentYear)
+      : undefined;
 
   return (
     <article className="comparison-column" aria-labelledby={headingId}>
@@ -109,14 +144,26 @@ function PolityColumn({
             {slot}
           </span>
           <h3 id={headingId}>{entity.names.primary}</h3>
-          <button
-            className="comparison-column-remove"
-            type="button"
-            aria-label={`从对比中移除${formatEntityNameWithLocal(entity.names)}`}
-            onClick={() => onRemove(entity.id)}
-          >
-            移除
-          </button>
+          <div className="comparison-column-actions">
+            {allEntities && onReplaceEntity && (
+              <ComparisonPolityPicker
+                entities={allEntities}
+                excludedEntityId={otherEntityId}
+                currentEntityId={entity.id}
+                triggerLabel="更换"
+                triggerAriaLabel={`更换对比政权${formatEntityNameWithLocal(entity.names)}`}
+                onSelect={(entityId) => onReplaceEntity(slotIndex, entityId)}
+              />
+            )}
+            <button
+              className="comparison-column-remove"
+              type="button"
+              aria-label={`从对比中移除${formatEntityNameWithLocal(entity.names)}`}
+              onClick={() => onRemove(entity.id)}
+            >
+              移除
+            </button>
+          </div>
         </div>
         <EntityLocalName names={entity.names} className="comparison-local-name" />
         <span>{formatPeriods(entity.existencePeriods, entity.displayRangeOverride)}</span>
@@ -135,10 +182,21 @@ function PolityColumn({
           <dd>{entity.chronologyStatus === "disputed" ? "存在争议" : "当前采用"}</dd>
         </div>
       </dl>
-      {snapshot && currentYear && (
+      {detail && currentYear !== undefined && (
         <div className="comparison-current-ruler">
           <strong>{formatHistoricalYear({ year: currentYear, precision: "exact" })}年统治者</strong>
-          <CurrentYearStatus snapshot={snapshot} year={currentYear} />
+          {snapshot ? (
+            <CurrentYearStatus
+              snapshot={snapshot}
+              year={currentYear}
+              listedReignIds={listedReignIds}
+            />
+          ) : (
+            <p>
+              {formatHistoricalYear({ year: currentYear, precision: "exact" })}
+              年不在当前采用的存续期内。
+            </p>
+          )}
         </div>
       )}
       {detail && (
@@ -158,7 +216,10 @@ export function ComparisonPanel({
   regions,
   currentYear,
   loadDetail,
-  onRemove
+  onRemove,
+  allEntities,
+  onReplaceEntity,
+  onSyncYear
 }: ComparisonPanelProps) {
   const [retrySequence, setRetrySequence] = useState(0);
   const [detailState, setDetailState] = useState<ComparisonDetailState>({ status: "idle" });
@@ -166,6 +227,9 @@ export function ComparisonPanel({
     return entities.length === 2 ? buildPolityComparison(entities[0]!, entities[1]!) : null;
   }, [entities]);
   const entityKey = entities.map(({ id }) => id).join("|");
+  const scrubScopeKey = `${entityKey}::${currentYear ?? ""}`;
+  const [scrubState, setScrubState] = useState<{ scopeKey: string; year: number } | null>(null);
+  const scrubYear = scrubState?.scopeKey === scrubScopeKey ? scrubState.year : null;
 
   useEffect(() => {
     if (entities.length !== 2) return;
@@ -209,9 +273,21 @@ export function ComparisonPanel({
     detailState.status === "ready" && detailState.entityIds.join("|") === entityKey
       ? detailState.details
       : undefined;
+  const comparisonEvents = useMemo(() => {
+    if (!comparison || !readyDetails) return [];
+    const selection = selectHistoricalRelationships(
+      comparison.left.id,
+      comparison.right.id,
+      readyDetails
+    );
+    return selection.groups.flatMap((group) =>
+      group.relationships.flatMap((record) => record.events)
+    );
+  }, [comparison, readyDetails]);
   const currentYearOverlaps =
     comparison && currentYear ? isYearInPeriods(currentYear, comparison.overlapPeriods) : false;
-  const comparisonYear = currentYearOverlaps ? currentYear : undefined;
+  const comparisonYear =
+    scrubYear !== null ? scrubYear : currentYearOverlaps ? currentYear : undefined;
 
   return (
     <section className="comparison-panel" aria-labelledby="comparison-title">
@@ -237,6 +313,14 @@ export function ComparisonPanel({
               <div className="comparison-slot" key={index}>
                 <span>B</span>
                 <strong>再选择一个政权</strong>
+                {allEntities && onReplaceEntity && (
+                  <ComparisonPolityPicker
+                    entities={allEntities}
+                    {...(entities[0] ? { excludedEntityId: entities[0].id } : {})}
+                    triggerLabel="选择政权"
+                    onSelect={(entityId) => onReplaceEntity(1, entityId)}
+                  />
+                )}
                 <small>可先搜索或切换地区，再点击“+ 对比”</small>
               </div>
             );
@@ -268,28 +352,40 @@ export function ComparisonPanel({
             )}
             <ComparisonTimelineChart
               comparison={comparison}
+              events={comparisonEvents}
+              onProbeYearChange={(year) => setScrubState({ scopeKey: scrubScopeKey, year })}
               {...(currentYear !== undefined ? { currentYear } : {})}
+              {...(scrubYear !== null ? { probeYear: scrubYear } : {})}
+              {...(onSyncYear ? { onSyncYear } : {})}
             />
           </div>
 
           <div className="comparison-columns">
             <PolityColumn
               slot="A"
+              slotIndex={0}
               entity={comparison.left}
+              otherEntityId={comparison.right.id}
               onRemove={onRemove}
               regions={regions}
               overlapPeriods={comparison.overlapPeriods}
               {...(readyDetails?.[0] ? { detail: readyDetails[0] } : {})}
               {...(comparisonYear !== undefined ? { currentYear: comparisonYear } : {})}
+              {...(allEntities ? { allEntities } : {})}
+              {...(onReplaceEntity ? { onReplaceEntity } : {})}
             />
             <PolityColumn
               slot="B"
+              slotIndex={1}
               entity={comparison.right}
+              otherEntityId={comparison.left.id}
               onRemove={onRemove}
               regions={regions}
               overlapPeriods={comparison.overlapPeriods}
               {...(readyDetails?.[1] ? { detail: readyDetails[1] } : {})}
               {...(comparisonYear !== undefined ? { currentYear: comparisonYear } : {})}
+              {...(allEntities ? { allEntities } : {})}
+              {...(onReplaceEntity ? { onReplaceEntity } : {})}
             />
           </div>
 
