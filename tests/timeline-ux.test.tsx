@@ -257,8 +257,8 @@ describe("TimelineStage 与 Timeline 准星与悬停预览", () => {
 
     const byzantineBar = screen.getByRole("button", { name: /^拜占庭帝国，/ });
     const abbasidBar = screen.getByRole("button", { name: /^阿拔斯哈里发，/ });
-    mockRect(byzantineBar, { left: 400, top: 300, width: 120, height: 12 });
-    mockRect(abbasidBar, { left: 500, top: 120, width: 90, height: 12 });
+    mockRect(byzantineBar, { left: 400, top: 460, width: 120, height: 12 });
+    mockRect(abbasidBar, { left: 500, top: 320, width: 90, height: 12 });
 
     // 短暂划过（< 180ms）不弹出预览。
     fireEvent.pointerEnter(byzantineBar, { pointerType: "mouse" });
@@ -285,13 +285,14 @@ describe("TimelineStage 与 Timeline 准星与悬停预览", () => {
     const card = container.querySelector(".timeline-hover-card")!;
     expect(card).toHaveAttribute("aria-hidden", "true");
     expect(card).not.toHaveAttribute("data-instant");
+    expect(card).not.toHaveClass("is-below");
     expect(card).toHaveTextContent("拜占庭帝国");
     expect(card.querySelector(".timeline-hover-card-local")).toHaveAttribute("dir", "auto");
     expect(card).toHaveTextContent("区域政权");
     expect(card).toHaveTextContent(/约?存续 \d+ 年/);
     expect(card).toHaveTextContent("欧洲");
 
-    // 离开后 200ms（<= 300ms）进入另一时间条：0ms 立即切换且带 data-instant="true"。
+    // 离开后 200ms（<= 300ms）进入靠近分组顶部的另一时间条：0ms 立即切换并向下翻转避免遮挡刻度轴。
     fireEvent.pointerLeave(byzantineBar, { pointerType: "mouse" });
     expect(container.querySelector(".timeline-hover-card")).toBeNull();
     act(() => {

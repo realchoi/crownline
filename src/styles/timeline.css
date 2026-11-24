@@ -576,7 +576,7 @@
   --hover-y: calc(-100% - 10px);
   --hover-enter-shift: 4px;
   position: absolute;
-  z-index: 12;
+  z-index: 26;
   width: max-content;
   max-width: min(300px, calc(100% - 16px));
   pointer-events: none;

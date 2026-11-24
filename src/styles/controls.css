@@ -1513,6 +1513,10 @@ dialog.command-palette::backdrop {
   color: var(--muted);
 }
 
+.command-palette-input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
 .command-palette-close {
   display: grid;
   flex: none;
@@ -1573,6 +1577,11 @@ dialog.command-palette::backdrop {
 .command-palette-item.is-active {
   background: color-mix(in srgb, var(--accent) 10%, var(--surface-soft));
   box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.command-palette-item.is-active .command-palette-item-subtitle,
+.command-palette-item.is-active .command-palette-local {
+  color: color-mix(in srgb, var(--text) 82%, var(--muted));
 }
 
 .command-palette-item-main {

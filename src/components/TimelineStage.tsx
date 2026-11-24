@@ -143,7 +143,7 @@ export function TimelineStage({
       if (shellRect && shellRect.width > 0) {
         const barCenterX = barRect.left + barRect.width / 2 - shellRect.left;
         anchorLeftPercent = Math.min(100, Math.max(0, (barCenterX / shellRect.width) * 100));
-        placeBelow = barRect.top < 200;
+        placeBelow = barRect.top < 240 || barRect.top - shellRect.top < 170;
         anchorTopPx = placeBelow ? barRect.bottom - shellRect.top : barRect.top - shellRect.top;
       }
 
