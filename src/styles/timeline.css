@@ -9,7 +9,7 @@
   gap: 14px;
   align-items: end;
   margin-bottom: 8px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-sm, 8px);
   background: color-mix(in srgb, var(--page) 92%, transparent);
   padding: 6px 27px 4px 21px;
   color: var(--muted);
@@ -46,18 +46,29 @@
 .axis-window-button {
   min-height: 24px;
   border: 1px solid var(--border);
-  border-radius: var(--radius-control);
+  border-radius: var(--radius-control, 8px);
   background: var(--surface-strong);
   color: var(--accent);
   padding: 0 8px;
   font-size: var(--text-2xs);
   font-weight: 700;
   letter-spacing: 0;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
 }
 
-.axis-window-button:hover {
-  border-color: var(--accent);
-  background: var(--accent-soft);
+@media (hover: hover) and (pointer: fine) {
+  .axis-window-button:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+}
+
+.axis-window-button:active:not(:disabled) {
+  transform: scale(0.97);
 }
 
 .empty-state .axis-window-button {
@@ -80,7 +91,7 @@
   margin-bottom: 16px;
   padding: 16px 20px 12px;
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg, 20px);
   background: var(--surface);
   box-shadow: var(--shadow);
 }
@@ -155,6 +166,16 @@
   font-variant-numeric: tabular-nums;
 }
 
+.axis-labels.is-brushable {
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.axis-labels.is-brushing,
+.axis-labels.is-brushing .axis-zoom-segment {
+  cursor: col-resize;
+}
+
 .axis-tick {
   position: absolute;
   top: 0;
@@ -199,17 +220,20 @@
   bottom: -3px;
   z-index: 1;
   border: 0;
-  border-radius: var(--radius-control);
+  border-radius: var(--radius-control, 8px);
   background: transparent;
   padding: 0;
   cursor: zoom-in;
-  transition: background 0.12s ease;
+  transition:
+    background-color 140ms ease,
+    box-shadow 140ms ease;
 }
 
-/* 仅在可悬停设备上提示；触屏点按后 :hover 会滞留。 */
-@media (hover: hover) {
+/* 仅在精确指针且可悬停设备上提示；触屏点按后 :hover 会滞留。 */
+@media (hover: hover) and (pointer: fine) {
   .axis-zoom-segment:hover {
-    background: color-mix(in srgb, var(--accent) 9%, transparent);
+    background: color-mix(in srgb, var(--parallel) 12%, transparent);
+    box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--parallel) 52%, transparent);
   }
 }
 
@@ -218,20 +242,84 @@
   background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
-.timeline-row {
-  align-items: center;
-  border-radius: var(--radius-sm);
-  padding: 2px 6px 2px 0;
-  transition: background 0.12s ease;
+/* 坐标轴拖拽框选带：青铜色半透明选区与实时起止年份读数。 */
+.axis-brush-selection {
+  position: absolute;
+  top: -5px;
+  bottom: -3px;
+  z-index: 3;
+  pointer-events: none;
+  border-inline: 1.5px solid var(--parallel);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--parallel) 22%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--parallel) 18%, transparent);
 }
 
-.timeline-row:hover {
-  background: color-mix(in srgb, var(--accent) 5%, transparent);
+.axis-brush-selection.is-too-narrow {
+  border-inline-style: dashed;
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+}
+
+.axis-brush-readout {
+  position: absolute;
+  bottom: calc(100% + 5px);
+  left: 50%;
+  border-radius: var(--radius-control, 8px);
+  background: var(--text);
+  color: var(--page);
+  padding: 2px 8px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+  white-space: nowrap;
+  box-shadow: var(--shadow-floating);
+  transform: translateX(-50%);
+}
+
+.axis-brush-readout.is-align-start {
+  left: 0;
+  transform: none;
+}
+
+.axis-brush-readout.is-align-end {
+  right: 0;
+  left: auto;
+  transform: none;
+}
+
+.timeline-rows-shell {
+  position: relative;
+}
+
+.timeline-row {
+  align-items: center;
+  border-radius: var(--radius-sm, 8px);
+  padding: 2px 6px 2px 0;
+  transition: background-color 120ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .timeline-row:hover {
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+}
+
+.timeline-row.is-crosshair-hit {
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+
+.timeline-row.is-crosshair-hit .row-name {
+  color: var(--accent);
 }
 
 .timeline-row.is-comparison-selected {
   background: color-mix(in srgb, var(--accent) 8%, transparent);
   box-shadow: inset 3px 0 var(--accent);
+}
+
+.timeline-row.is-comparison-selected.is-crosshair-hit {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
 .timeline-row + .timeline-row {
@@ -268,10 +356,13 @@
   text-align: left;
   text-overflow: ellipsis;
   white-space: nowrap;
+  transition: color 140ms ease;
 }
 
-.row-name:hover {
-  color: var(--accent);
+@media (hover: hover) and (pointer: fine) {
+  .row-name:hover {
+    color: var(--accent);
+  }
 }
 
 .row-name:focus-visible {
@@ -316,6 +407,12 @@
   background: var(--timeline-grid, none), var(--surface-soft);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .track.is-selectable {
+    cursor: crosshair;
+  }
+}
+
 /* 极短政权在长比例尺下保持 4px 可视宽度；真实年代由名称旁年份和可访问名称提供。 */
 .timeline-bar {
   position: absolute;
@@ -326,9 +423,10 @@
   border-radius: 999px;
   background: var(--accent);
   padding: 0;
+  cursor: pointer;
   transition:
-    transform 0.12s ease,
-    filter 0.12s ease;
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    filter 140ms ease;
 }
 
 /* 略微扩大细条的指针命中区域，不改变视觉宽度。 */
@@ -338,7 +436,14 @@
   content: "";
 }
 
-.timeline-bar:hover,
+@media (hover: hover) and (pointer: fine) {
+  .timeline-bar:hover {
+    z-index: 2;
+    transform: scaleY(1.35);
+    filter: brightness(1.08);
+  }
+}
+
 .timeline-bar:focus-visible {
   z-index: 2;
   transform: scaleY(1.35);
@@ -372,6 +477,207 @@
   background: transparent;
 }
 
+/* 纵向朱砂准星与吸顶年份徽标：覆盖轨道列，精确对齐时间条百分比坐标。 */
+.timeline-crosshair-overlay {
+  position: absolute;
+  inset: 0 6px 0 calc(var(--label-column) + 14px);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.timeline-crosshair {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: color-mix(in srgb, var(--accent) 82%, transparent);
+  box-shadow: 0 0 0 0.5px color-mix(in srgb, var(--accent) 18%, transparent);
+  pointer-events: none;
+  transform: translateX(-0.5px);
+}
+
+.timeline-crosshair-badge-rail {
+  position: sticky;
+  top: calc(var(--sticky-header-offset, 0px) + 38px);
+  z-index: 6;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.timeline-crosshair-badge {
+  --badge-x: -50%;
+  position: absolute;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid color-mix(in srgb, var(--accent) 52%, var(--border));
+  border-radius: 999px;
+  background: var(--surface-strong);
+  color: var(--accent);
+  padding: 3px 10px;
+  font-size: var(--text-2xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-shadow: var(--shadow-floating);
+  transform: translate(var(--badge-x), -4px);
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.timeline-crosshair-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline-crosshair-badge.is-interactive {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .timeline-crosshair-badge.is-interactive:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-on-soft, var(--accent));
+  }
+}
+
+.timeline-crosshair-badge.is-interactive:active:not(:disabled) {
+  transform: translate(var(--badge-x), -4px) scale(0.97);
+}
+
+.timeline-crosshair-badge.is-interactive:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.timeline-crosshair-badge.is-align-start {
+  --badge-x: 0%;
+}
+
+.timeline-crosshair-badge.is-align-end {
+  --badge-x: -100%;
+}
+
+/* 时间条悬停浮层卡片：完全透传指针与读屏，避免阻挡点击或污染辅助技术。 */
+.timeline-hover-card {
+  --hover-x: -50%;
+  --hover-y: calc(-100% - 10px);
+  --hover-enter-shift: 4px;
+  position: absolute;
+  z-index: 12;
+  width: max-content;
+  max-width: min(300px, calc(100% - 16px));
+  pointer-events: none;
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--border));
+  border-radius: var(--radius-md, 12px);
+  background: var(--surface-strong);
+  color: var(--text);
+  padding: 11px 13px;
+  box-shadow: var(--shadow-floating);
+  opacity: 1;
+  transform: translate(var(--hover-x), var(--hover-y)) scale(1);
+  transform-origin: bottom center;
+  transition:
+    opacity 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    transform 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+@starting-style {
+  .timeline-hover-card {
+    opacity: 0;
+    transform: translate(var(--hover-x), calc(var(--hover-y) + var(--hover-enter-shift)))
+      scale(0.96);
+  }
+}
+
+.timeline-hover-card.is-below {
+  --hover-y: 10px;
+  --hover-enter-shift: -4px;
+  transform-origin: top center;
+}
+
+.timeline-hover-card.is-align-start {
+  --hover-x: 0%;
+  transform-origin: bottom left;
+}
+
+.timeline-hover-card.is-align-end {
+  --hover-x: -100%;
+  transform-origin: bottom right;
+}
+
+.timeline-hover-card.is-below.is-align-start {
+  transform-origin: top left;
+}
+
+.timeline-hover-card.is-below.is-align-end {
+  transform-origin: top right;
+}
+
+.timeline-hover-card[data-instant="true"] {
+  transition-duration: 0ms;
+}
+
+.timeline-hover-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.timeline-hover-card-duration {
+  color: var(--muted);
+  font-size: var(--text-2xs);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.timeline-hover-card-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  line-height: 1.25;
+}
+
+.timeline-hover-card-local {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: var(--text-xs);
+  line-height: 1.35;
+}
+
+.timeline-hover-card-periods {
+  margin-top: 5px;
+  color: var(--text);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-hover-card-regions {
+  margin-top: 5px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+  padding-top: 5px;
+  color: var(--period);
+  font-size: var(--text-2xs);
+  font-weight: 700;
+}
+
 /* 分组预览开关只在手机布局显示（见 responsive.css）。 */
 .timeline-rows-toggle {
   display: none;
@@ -380,7 +686,7 @@
 .empty-state {
   padding: 52px 24px;
   border: 1px dashed var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg, 20px);
   color: var(--muted);
   text-align: center;
 }
@@ -388,7 +694,7 @@
 .timepoint-view {
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-lg, 20px);
   background: var(--surface);
   box-shadow: var(--shadow);
 }
@@ -431,10 +737,52 @@
   line-height: 1.15;
 }
 
-.timepoint-heading > p:last-child {
+.timepoint-heading-note {
   max-width: 620px;
   margin: 0;
   color: var(--muted);
+}
+
+.timepoint-era-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.timepoint-era-button {
+  min-height: 30px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control, 8px);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0 11px;
+  font-size: var(--text-xs);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .timepoint-era-button:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-on-soft, var(--accent));
+  }
+}
+
+.timepoint-era-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.timepoint-era-button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
 }
 
 .timepoint-notices {
@@ -443,7 +791,7 @@
   margin: 22px clamp(20px, 4vw, 40px) 0;
   padding: 14px 16px;
   border-left: 3px solid var(--period);
-  border-radius: 0 12px 12px 0;
+  border-radius: 0 var(--radius-md, 12px) var(--radius-md, 12px) 0;
   background: color-mix(in srgb, var(--period) 9%, transparent);
   color: var(--muted);
   font-size: var(--text-md);
@@ -463,9 +811,10 @@
 
 .timepoint-section-heading {
   display: flex;
+  flex-wrap: wrap;
   align-items: end;
   justify-content: space-between;
-  gap: 20px;
+  gap: 12px 20px;
   margin-bottom: 18px;
 }
 
@@ -474,9 +823,93 @@
   font-size: clamp(1.25rem, 3vw, 1.75rem);
 }
 
+.timepoint-section-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.timepoint-section-count,
 .timepoint-section-heading > span {
   color: var(--muted);
   font-size: var(--text-md);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 同心圆角分段开关：外层 padding 2px + 内层 --radius-control，外圆角严格 +2px。 */
+.timepoint-order-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius-control, 8px) + 2px);
+  background: var(--surface-soft);
+  padding: 2px;
+}
+
+.timepoint-order-button {
+  min-height: 28px;
+  border: 0;
+  border-radius: var(--radius-control, 8px);
+  background: transparent;
+  color: var(--muted);
+  padding: 0 10px;
+  font-size: var(--text-xs);
+  font-weight: 650;
+  transition:
+    transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    background-color 140ms ease,
+    color 140ms ease,
+    box-shadow 140ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .timepoint-order-button:hover:not(.is-active) {
+    color: var(--text);
+  }
+}
+
+.timepoint-order-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.timepoint-order-button.is-active {
+  background: var(--surface-strong);
+  color: var(--text);
+  box-shadow: var(--shadow-control);
+}
+
+.timepoint-region-groups {
+  display: grid;
+  gap: 22px;
+}
+
+.timepoint-region-group + .timepoint-region-group {
+  border-top: 1px dashed var(--border);
+  padding-top: 18px;
+}
+
+.timepoint-region-group-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.timepoint-region-group-heading h4 {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  line-height: 1.3;
+}
+
+.timepoint-region-group-heading span {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
 }
 
 .timepoint-grid {
@@ -523,21 +956,27 @@
   align-items: flex-start;
   border: 1px solid var(--border);
   border-top: 3px solid var(--card-accent);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-md, 12px);
   background: var(--surface-strong);
   color: var(--text);
   padding: 16px;
   text-align: left;
   transition:
-    transform 0.15s ease,
-    border-color 0.15s ease,
-    box-shadow 0.15s ease;
+    transform 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+    border-color 150ms ease,
+    box-shadow 150ms ease;
 }
 
-.timepoint-card:hover {
-  border-color: color-mix(in srgb, var(--card-accent) 64%, var(--border));
-  box-shadow: var(--shadow-card-hover);
-  transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+  .timepoint-card:hover {
+    border-color: color-mix(in srgb, var(--card-accent) 64%, var(--border));
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-2px);
+  }
+}
+
+.timepoint-card:active {
+  transform: scale(0.985);
 }
 
 .timepoint-contemporary {
@@ -573,6 +1012,56 @@
   color: var(--muted);
   font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
+}
+
+/* 政权存续进度带：按真实分段保留中断空隙，以朱砂细针指示当前年份位置。 */
+.timepoint-lifespan {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.timepoint-lifespan-track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border) 48%, transparent);
+}
+
+.timepoint-lifespan-segment {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--card-accent) 34%, transparent);
+}
+
+.timepoint-lifespan-segment.is-current {
+  background: color-mix(in srgb, var(--card-accent) 76%, transparent);
+}
+
+.timepoint-lifespan-needle {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 1.5px var(--surface-strong);
+  transform: translateX(-50%);
+}
+
+.timepoint-lifespan-label {
+  display: block;
+  color: var(--muted);
+  font-size: var(--text-2xs);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
 }
 
 .timepoint-card-regions {
@@ -637,4 +1126,75 @@
   color: var(--period);
   font-family: var(--font-display);
   font-size: var(--text-lg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .axis-brush-selection {
+    background: color-mix(in srgb, var(--parallel) 28%, transparent);
+  }
+
+  .timeline-crosshair-badge {
+    border-color: color-mix(in srgb, var(--accent) 62%, var(--border));
+    background: var(--surface-strong);
+    color: var(--accent-hover);
+  }
+
+  .timeline-hover-card {
+    border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.44);
+  }
+
+  .timepoint-lifespan-track {
+    background: color-mix(in srgb, var(--border) 62%, transparent);
+  }
+
+  .timepoint-lifespan-needle {
+    background: var(--accent-hover);
+  }
+}
+
+@media (max-width: 640px) {
+  .timeline-crosshair-overlay {
+    inset: 0;
+  }
+}
+
+@media (pointer: coarse) {
+  .timepoint-era-button {
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 12px;
+  }
+
+  .timepoint-order-button {
+    min-height: 40px;
+    padding-inline: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .axis-window-button,
+  .axis-zoom-segment,
+  .timeline-row,
+  .row-name,
+  .timeline-bar,
+  .timeline-crosshair-badge,
+  .timeline-hover-card,
+  .timepoint-era-button,
+  .timepoint-order-button,
+  .timepoint-card {
+    transition-duration: 0.001ms;
+  }
+
+  .axis-window-button:active:not(:disabled),
+  .timepoint-era-button:active:not(:disabled),
+  .timepoint-order-button:active:not(:disabled),
+  .timepoint-card:hover,
+  .timepoint-card:active {
+    transform: none;
+  }
+
+  .timeline-crosshair-badge.is-interactive:active:not(:disabled) {
+    transform: translate(var(--badge-x), -4px);
+  }
 }

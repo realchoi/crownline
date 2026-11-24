@@ -223,6 +223,22 @@ export function RulerOverview({ entity, detail }: RulerOverviewProps) {
 
 function RulerCoverage({ coverage }: { coverage: PolityTemporalCoverage }) {
   const ruler = coverage.rulerDetails;
+  const total = coverage.totalExistenceYears;
+  const coveredPercent = ruler.rulerCoveragePercentage;
+  const vacantPercent =
+    total > 0 && ruler.explicitVacancyYears > 0
+      ? Number(
+          Math.min(
+            (ruler.explicitVacancyYears / total) * 100,
+            Math.max(0, 100 - coveredPercent)
+          ).toFixed(2)
+        )
+      : 0;
+  const unknownPercent =
+    total > 0 && ruler.unknownYears > 0
+      ? Number(Math.max(0, 100 - coveredPercent - vacantPercent).toFixed(2))
+      : 0;
+
   return (
     <section className="ruler-coverage" aria-label="统治者资料年度覆盖">
       <div className="ruler-coverage-heading">
@@ -231,16 +247,35 @@ function RulerCoverage({ coverage }: { coverage: PolityTemporalCoverage }) {
         </strong>
         <span>年度覆盖 {ruler.rulerCoveragePercentage}%</span>
       </div>
-      <progress
-        aria-label={`正式统治者年度覆盖 ${ruler.rulerCoveragePercentage}%`}
-        max={coverage.totalExistenceYears}
-        value={ruler.rulerCoveredYears}
-      />
+      <div
+        className="ruler-coverage-bar"
+        role="img"
+        aria-label={`正式统治者年度覆盖 ${ruler.rulerCoveragePercentage}%，明确空位 ${ruler.explicitVacancyYears} 年，资料未知 ${ruler.unknownYears} 年`}
+      >
+        <span
+          className={`ruler-coverage-segment is-covered${ruler.rulerCoveredYears === 0 ? " is-empty" : ""}`}
+          style={{ width: `${coveredPercent}%` }}
+        />
+        {ruler.explicitVacancyYears > 0 && (
+          <span
+            className="ruler-coverage-segment is-vacant"
+            style={{ width: `${vacantPercent}%` }}
+          />
+        )}
+        {ruler.unknownYears > 0 && (
+          <span
+            className="ruler-coverage-segment is-unknown"
+            style={{ width: `${unknownPercent}%` }}
+          />
+        )}
+      </div>
       <div className="ruler-coverage-notes">
         {ruler.explicitVacancyYears > 0 && (
-          <span>有来源的明确空位 {ruler.explicitVacancyYears} 年</span>
+          <span className="ruler-coverage-note is-vacant">
+            有来源的明确空位 {ruler.explicitVacancyYears} 年
+          </span>
         )}
-        <span>资料未知 {ruler.unknownYears} 年</span>
+        <span className="ruler-coverage-note is-unknown">资料未知 {ruler.unknownYears} 年</span>
       </div>
       {ruler.unknownPeriods.length > 0 && (
         <details className="ruler-coverage-gaps">

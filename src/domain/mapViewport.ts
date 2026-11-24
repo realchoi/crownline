@@ -81,6 +81,60 @@ export function zoomViewport(viewport: MapViewport, factor: number): MapViewport
   return clampViewport({ ...viewport, zoom: viewport.zoom * factor });
 }
 
+/** 按拖拽位移（视口宽高百分比，向右/向下拖底图为正）平移地图视野。 */
+export function panViewport(
+  viewport: MapViewport,
+  deltaXViewportPercent: number,
+  deltaYViewportPercent: number
+): MapViewport {
+  const clamped = clampViewport(viewport);
+  return clampViewport({
+    zoom: clamped.zoom,
+    centerX: clamped.centerX - deltaXViewportPercent / clamped.zoom,
+    centerY: clamped.centerY - deltaYViewportPercent / clamped.zoom
+  });
+}
+
+/** 围绕视口内指定锚点缩放，使该锚点下的底图坐标尽量保持不动。 */
+export function zoomViewportAt(
+  viewport: MapViewport,
+  factor: number,
+  anchorXViewportPercent: number,
+  anchorYViewportPercent: number
+): MapViewport {
+  const clamped = clampViewport(viewport);
+  if (!Number.isFinite(factor) || factor <= 0) return clamped;
+  const nextZoom = Math.min(MAX_MAP_ZOOM, Math.max(MIN_MAP_ZOOM, clamped.zoom * factor));
+  const worldAnchorX = clamped.centerX + (anchorXViewportPercent - 50) / clamped.zoom;
+  const worldAnchorY = clamped.centerY + (anchorYViewportPercent - 50) / clamped.zoom;
+  return clampViewport({
+    zoom: nextZoom,
+    centerX: worldAnchorX - (anchorXViewportPercent - 50) / nextZoom,
+    centerY: worldAnchorY - (anchorYViewportPercent - 50) / nextZoom
+  });
+}
+
+/** 以单个底图点位为中心聚焦取景，自动约束缩放倍数与边界。 */
+export function viewportFromPoint(point: ProjectedCoordinates, zoom = 3.2): MapViewport {
+  return clampViewport({
+    zoom,
+    centerX: point.xPercent,
+    centerY: point.yPercent
+  });
+}
+
+function normalizeZero(value: number): number {
+  return Object.is(value, -0) || Math.abs(value) < 1e-12 ? 0 : value;
+}
+
+/** 生成与 transform-origin: 0 0 配合的底图层变换，使视野左上角严格落在 (0, 0)。 */
+export function getWorldLayerTransform(viewport: MapViewport): string {
+  const clamped = clampViewport(viewport);
+  const offsetX = normalizeZero(-(clamped.centerX - 50 / clamped.zoom));
+  const offsetY = normalizeZero(-(clamped.centerY - 50 / clamped.zoom));
+  return `scale(${clamped.zoom}) translate3d(${offsetX}%, ${offsetY}%, 0)`;
+}
+
 /** 把世界底图坐标换算为当前视野内的百分比坐标。 */
 export function projectToViewport(
   { xPercent, yPercent }: ProjectedCoordinates,

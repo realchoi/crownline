@@ -20,6 +20,7 @@ interface TimelineProps {
   yearBounds: HistoricalYearBounds;
   comparisonEntityIds: string[];
   onTimeWindowChange: (window: TimeWindow | null) => void;
+  onSelectYear?: (year: number) => void;
   onToggleComparison: (entityId: string) => void;
   onSelect: (entityId: string) => void;
 }
@@ -35,6 +36,7 @@ export function Timeline({
   yearBounds,
   comparisonEntityIds,
   onTimeWindowChange,
+  onSelectYear,
   onToggleComparison,
   onSelect
 }: TimelineProps) {
@@ -127,7 +129,12 @@ export function Timeline({
               </span>
             )}
           </div>
-          <TimelineAxisTicks axis={sharedAxis} range={sharedRange} onZoom={onTimeWindowChange} />
+          <TimelineAxisTicks
+            axis={sharedAxis}
+            range={sharedRange}
+            yearBounds={yearBounds}
+            onZoom={onTimeWindowChange}
+          />
         </div>
       )}
       {groups.map((group) => (
@@ -137,8 +144,10 @@ export function Timeline({
           regions={regions}
           scaleRange={sharedRange ?? group.range}
           showAxis={!sharedRange}
+          yearBounds={yearBounds}
           comparisonEntityIds={comparisonEntityIds}
           onZoom={onTimeWindowChange}
+          {...(onSelectYear ? { onSelectYear } : {})}
           onToggleComparison={onToggleComparison}
           onSelect={onSelect}
         />
