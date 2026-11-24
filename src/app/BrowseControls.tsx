@@ -9,6 +9,7 @@ import {
 } from "react";
 
 import { ActiveFilterChips } from "../components/ActiveFilterChips";
+import { CuratedMomentsBar } from "../components/CuratedMomentsBar";
 import { FilterPanel } from "../components/FilterPanel";
 import { TimeRangeControl } from "../components/TimeRangeControl";
 import { ViewModeControl } from "../components/ViewModeControl";
@@ -21,6 +22,7 @@ import {
   type BrowseState,
   type HistoricalYearBounds
 } from "../domain/browseState";
+import { applyCuratedMoment, type CuratedMoment } from "../domain/curatedMoments";
 import { getRegionScopeLabel } from "../domain/regionScope";
 import { formatTimeWindow } from "../domain/timeWindow";
 import type { Region } from "../domain/types";
@@ -29,7 +31,7 @@ import { useStickyHeaderOffset } from "./useStickyHeaderOffset";
 /** 与 controls.css 中 .compact-console-slot 的 top 保持一致。 */
 const COMPACT_CONSOLE_TOP = 8;
 
-interface BrowseControlsProps {
+export interface BrowseControlsProps {
   browseState: BrowseState;
   setBrowseState: Dispatch<SetStateAction<BrowseState>>;
   yearBounds: HistoricalYearBounds;
@@ -159,7 +161,15 @@ export function BrowseControls({
     [setBrowseState]
   );
 
-  const renderConsole = (layout: "full" | "toolbar") => (
+  const handleSelectMoment = useCallback(
+    (moment: CuratedMoment, shouldCloseSheet = false) => {
+      setBrowseState((current) => applyCuratedMoment(current, moment, yearBounds));
+      if (shouldCloseSheet) setIsSheetOpen(false);
+    },
+    [setBrowseState, yearBounds]
+  );
+
+  const renderConsole = (layout: "full" | "toolbar", includeCuratedMoments: boolean) => (
     <>
       <FilterPanel
         layout={layout}
@@ -178,6 +188,13 @@ export function BrowseControls({
         onCategoryChange={updateState.onCategoryChange}
         onRegionScopeChange={updateState.onRegionScopeChange}
       />
+      {includeCuratedMoments && (
+        <CuratedMomentsBar
+          browseState={browseState}
+          yearBounds={yearBounds}
+          onSelectMoment={(moment) => handleSelectMoment(moment, layout === "full")}
+        />
+      )}
       <ActiveFilterChips
         query={browseState.query}
         category={browseState.category}
@@ -265,7 +282,7 @@ export function BrowseControls({
       ) : (
         <>
           <section ref={fullConsoleRef} className="full-exploration-console" tabIndex={-1}>
-            {renderConsole("toolbar")}
+            {renderConsole("toolbar", true)}
           </section>
           <div className="compact-console-slot">
             {isCompact && (
@@ -314,7 +331,9 @@ export function BrowseControls({
               <span aria-hidden="true">×</span>
             </button>
           </header>
-          <div className="filter-sheet-scroll">{isSheetOpen && renderConsole("full")}</div>
+          <div className="filter-sheet-scroll">
+            {isSheetOpen && renderConsole("full", isMobile)}
+          </div>
           <footer className="filter-sheet-footer">
             <button type="button" onClick={closeSheet}>
               查看 {resultCount} 个结果

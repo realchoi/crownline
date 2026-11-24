@@ -37,6 +37,8 @@
 
 :root {
   color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   --page: #f5f0e8;
   --surface: rgba(255, 252, 246, 0.92);
   --surface-strong: #fffdf8;
@@ -68,6 +70,10 @@
   --parallel-on-soft: #6d4a18;
   /* 时间轴刻度网格线；引用 --muted，深色模式随之切换。 */
   --track-grid: color-mix(in srgb, var(--muted) 26%, transparent);
+  /* 交互动效曲线：快起缓落用于进出与按压，顺滑加减速用于屏内位移，抽屉曲线用于侧栏/底抽屉。 */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   /* 字号阶梯（1rem 及以下）；--text-2xs 是全站最小字号，保证中文小字可读。
      标题等展示字号仍在各组件中按需设置。 */
   --text-2xs: 0.72rem;
@@ -76,10 +82,10 @@
   --text-md: 0.86rem;
   --text-lg: 0.92rem;
   --text-base: 1rem;
-  --radius-lg: 24px;
-  --radius-md: 16px;
-  --radius-sm: 10px;
-  --radius-control: 4px;
+  --radius-lg: 20px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-control: 8px;
   --label-column: 19rem;
   --font-body:
     "Crownline Latin Sans", "Crownline Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei",
@@ -123,13 +129,25 @@ body {
   min-width: 320px;
   background:
     radial-gradient(
-      circle at 12% 0%,
-      color-mix(in srgb, var(--accent) 10%, transparent),
-      transparent 30rem
+      ellipse 48rem 26rem at 10% 0%,
+      color-mix(in srgb, var(--accent) 9%, transparent),
+      transparent 72%
     ),
-    var(--page);
+    radial-gradient(
+      ellipse 42rem 24rem at 92% 4%,
+      color-mix(in srgb, var(--parallel) 8%, transparent),
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--surface-strong) 45%, var(--page)) 0%,
+      var(--page) 28rem
+    );
+  background-color: var(--page);
   color: var(--text);
   line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 button,
@@ -145,6 +163,29 @@ select {
 button,
 select {
   cursor: pointer;
+}
+
+/* 触感按压反馈：保持零特异性以免覆盖专用控件，并排除依赖定位位移的地图点位与时间条。 */
+:where(button:not(.map-marker):not(.timeline-bar):not(.command-palette-item)) {
+  transition:
+    transform 140ms var(--ease-out),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+:where(
+  button:not(.map-marker):not(.timeline-bar):not(.command-palette-item):active:not(:disabled)
+) {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    button:not(.map-marker):not(.timeline-bar):not(.command-palette-item):active:not(:disabled)
+  ) {
+    transform: none;
+  }
 }
 
 a {
@@ -171,11 +212,11 @@ a:hover {
   left: 12px;
   z-index: 100;
   padding: 10px 14px;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   background: var(--text);
   color: var(--page);
   transform: translateY(-180%);
-  transition: transform 0.15s ease;
+  transition: transform 0.15s var(--ease-out);
 }
 
 .skip-link:focus {
@@ -200,6 +241,6 @@ a:hover {
 }
 
 .site-shell {
-  width: min(1120px, calc(100% - 32px));
+  width: min(1360px, calc(100% - 40px));
   margin: 0 auto;
 }

@@ -1,11 +1,21 @@
 .footer-note {
   margin-top: 34px;
   padding-top: 24px;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid color-mix(in srgb, var(--border) 84%, transparent);
   color: var(--muted);
   font-size: var(--text-md);
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.footer-note p:last-child {
+  margin-bottom: 0;
 }
 
 .footer-note strong {
   color: var(--text);
+}
+
+.footer-note a {
+  text-underline-offset: 0.2em;
 }

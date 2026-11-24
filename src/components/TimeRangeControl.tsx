@@ -1,4 +1,4 @@
-import { useId, useMemo } from "react";
+import { useEffect, useId, useMemo, useState, type CSSProperties } from "react";
 
 import {
   formatHistoricalYear,
@@ -44,11 +44,41 @@ export function TimeRangeControl({
   const isAllTime = value === "all";
   const formattedYear = formatHistoricalYear({ year, precision: "exact" });
   const yearHelpId = useId();
+  const [isDragging, setIsDragging] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
+
+  useEffect(() => {
+    if (!isDragging) return;
+    const stopDragging = () => setIsDragging(false);
+    window.addEventListener("pointerup", stopDragging);
+    window.addEventListener("pointercancel", stopDragging);
+    return () => {
+      window.removeEventListener("pointerup", stopDragging);
+      window.removeEventListener("pointercancel", stopDragging);
+    };
+  }, [isDragging]);
+
   const ruler = useMemo(
     () =>
       buildTimelineAxis({ startYear: yearBounds.min, endYear: yearBounds.max }, RULER_MAX_TICKS),
     [yearBounds.min, yearBounds.max]
   );
+
+  const minOrdinal = toOrdinal(yearBounds.min);
+  const maxOrdinal = toOrdinal(yearBounds.max);
+  const currentOrdinal = toOrdinal(year);
+  const ordinalSpan = maxOrdinal - minOrdinal;
+  const progressPercent =
+    ordinalSpan > 0
+      ? Math.min(100, Math.max(0, ((currentOrdinal - minOrdinal) / ordinalSpan) * 100))
+      : 0;
+  const sliderStyle = {
+    "--slider-progress": `${progressPercent}%`
+  } as CSSProperties;
+  const calloutStyle = {
+    left: `clamp(2.4rem, calc(8px + (100% - 16px) * ${progressPercent / 100}), calc(100% - 2.4rem))`
+  } as CSSProperties;
+  const showCallout = isDragging || isFocused;
 
   const allTimeButton = (
     <button
@@ -124,17 +154,33 @@ export function TimeRangeControl({
       <div className="year-slider-row">
         {previousButton}
         <div className="year-slider-wrap">
+          <span
+            className={`year-slider-callout${showCallout ? " is-visible" : ""}`}
+            style={calloutStyle}
+            aria-hidden="true"
+          >
+            {formattedYear}年
+          </span>
           <input
             className="year-slider"
             type="range"
-            min={toOrdinal(yearBounds.min)}
-            max={toOrdinal(yearBounds.max)}
-            value={toOrdinal(year)}
+            min={minOrdinal}
+            max={maxOrdinal}
+            value={currentOrdinal}
+            style={sliderStyle}
             aria-label={isAllTime ? "选择历史年份，调整后进入指定年份" : "历史年份滑杆"}
             aria-valuetext={
               isAllTime ? `${formattedYear}年，调整后进入指定年份` : `${formattedYear}年`
             }
             aria-describedby={yearHelpId}
+            onPointerDown={() => setIsDragging(true)}
+            onPointerUp={() => setIsDragging(false)}
+            onPointerCancel={() => setIsDragging(false)}
+            onFocus={() => setIsFocused(true)}
+            onBlur={() => {
+              setIsFocused(false);
+              setIsDragging(false);
+            }}
             onChange={(event) => onYearChange(fromOrdinal(Number(event.currentTarget.value)))}
           />
           {/* 刻度与滑杆轨道对齐，只作视觉参照；读屏以 aria-valuetext 与下方说明为准。 */}
