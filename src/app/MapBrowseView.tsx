@@ -45,6 +45,7 @@ export interface MapBrowseViewProps {
   onSelectYear?: (year: number) => void;
   onTimeRangeChange?: (timeRange: TimeRange) => void;
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
+  onEnterAtlas?: () => void;
 }
 
 const EMPTY_MAP_SELECTION: MapSelection = { points: [], missingEntities: [] };
@@ -93,7 +94,8 @@ export function MapBrowseView({
   onFocusEntityHandled,
   onSelectYear,
   onTimeRangeChange,
-  onComparePair
+  onComparePair,
+  onEnterAtlas
 }: MapBrowseViewProps) {
   const needs = getMapLayerNeeds(browseState.mapLayer);
   const readyPoints = geographyState.status === "ready" ? mapSelection : null;
@@ -324,6 +326,7 @@ export function MapBrowseView({
             onToggleRelationships={() => setRelationshipsEnabled((current) => !current)}
             {...(onComparePair ? { onComparePair } : {})}
             {...(scrubberSlot ? { scrubberSlot } : {})}
+            {...(onEnterAtlas ? { onEnterAtlas } : {})}
             onSelect={onSelect}
           />
           <MapResultList

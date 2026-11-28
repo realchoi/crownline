@@ -27,6 +27,9 @@ export function ViewModeControl({ value, onChange, appearance = "switch" }: View
         <button type="button" aria-pressed={value === "map"} onClick={() => onChange("map")}>
           地图
         </button>
+        <button type="button" aria-pressed={value === "atlas"} onClick={() => onChange("atlas")}>
+          文明图谱
+        </button>
       </div>
     </section>
   );

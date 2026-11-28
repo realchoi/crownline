@@ -120,7 +120,7 @@ export function getBrowseResultsSummary({
   mapSelection,
   boundarySelection
 }: BrowseResultsSummaryInput): BrowseResultsSummary {
-  if (browseState.viewMode === "map") {
+  if (browseState.viewMode === "map" || browseState.viewMode === "atlas") {
     return {
       primary: getMapPrimaryText(browseState, mapPolityCount, mapSelection, boundarySelection),
       secondary: mapSecondaryText(browseState)

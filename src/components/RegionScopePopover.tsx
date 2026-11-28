@@ -43,6 +43,7 @@ export function RegionScopePopover({ regions, scope, onChange }: RegionScopePopo
       onKeyDown={(event) => {
         if (open && event.key === "Escape") {
           event.preventDefault();
+          event.stopPropagation();
           close(true);
         }
       }}

@@ -63,6 +63,8 @@ interface HistoricalMapProps {
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
   /** 嵌入地图卡片内部（画布下方、图例上方）的时代漫游插槽。 */
   scrubberSlot?: ReactNode;
+  /** 从轻量示意地图一键切入全屏沉浸式文明图谱。 */
+  onEnterAtlas?: () => void;
   onSelect: (entityId: string) => void;
 }
 
@@ -139,6 +141,7 @@ export function HistoricalMap({
   onToggleRelationships,
   onComparePair,
   scrubberSlot,
+  onEnterAtlas,
   onSelect
 }: HistoricalMapProps) {
   const canvasRef = useRef<HTMLDivElement>(null);
@@ -387,11 +390,18 @@ export function HistoricalMap({
           </div>
         </div>
       </div>
-      <p className="map-viewport-status" role="status">
-        {hiddenPointCount > 0
-          ? `视野内 ${visiblePoints.length} 个点位，另有 ${hiddenPointCount} 个在视野外，列在结果列表的“视野外”分组中。`
-          : `视野内 ${visiblePoints.length} 个点位。`}
-      </p>
+      <div className="map-viewport-status-row">
+        <p className="map-viewport-status" role="status">
+          {hiddenPointCount > 0
+            ? `视野内 ${visiblePoints.length} 个点位，另有 ${hiddenPointCount} 个在视野外，列在结果列表的“视野外”分组中。`
+            : `视野内 ${visiblePoints.length} 个点位。`}
+        </p>
+        {onEnterAtlas && (
+          <button type="button" className="map-enter-atlas-button" onClick={onEnterAtlas}>
+            进入沉浸式文明图谱
+          </button>
+        )}
+      </div>
       <div
         className={`historical-map-canvas world-map${isDragging ? " is-dragging" : ""}${viewport.zoom > MIN_MAP_ZOOM ? " is-zoomed" : ""}`}
         ref={canvasRef}

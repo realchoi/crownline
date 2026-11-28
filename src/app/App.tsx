@@ -1,15 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { AtlasView } from "../components/atlas/AtlasView";
 import { CommandPalette } from "../components/CommandPalette";
 import { DetailDialog } from "../components/DetailDialog";
 import { ComparisonDialog } from "../components/ComparisonDialog";
 import { useDialogReturnFocus } from "./useDialogReturnFocus";
 import { ComparisonTray } from "../components/ComparisonTray";
 import {
+  clearAdditionalFilters,
   getEffectiveTimeWindow,
   getHistoricalYearBounds,
   selectBrowseYear,
   selectTimeRange,
+  type AtlasProjection,
   type HistoricalYearBounds,
   type MapLayer,
   type TimeRange
@@ -19,8 +22,8 @@ import { fromOrdinal, isYearInPeriods, toOrdinal } from "../domain/chronology";
 import { applyCuratedMoment, type CuratedMoment } from "../domain/curatedMoments";
 import { buildOverviewTimelineGroups } from "../domain/overviewTimeline";
 import { selectMapSnapshots } from "../domain/mapSnapshots";
-import { createRegionScopeMatcher } from "../domain/regionScope";
-import { selectBrowseResults } from "../domain/selectors";
+import { createRegionScopeMatcher, type RegionScope } from "../domain/regionScope";
+import { selectBrowseResults, type CategoryFilter } from "../domain/selectors";
 import { sanitizeTimeWindow, type TimeWindow } from "../domain/timeWindow";
 import type { CrownlineIndex, HistoricalEntity, TimelineSection } from "../domain/types";
 import type { CrownlineDetailLoader } from "../data/loadCrownlineDetail";
@@ -249,11 +252,54 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     [setBrowseState]
   );
 
+  const handleEnterAtlas = useCallback(() => {
+    setBrowseState((current) => ({ ...current, viewMode: "atlas" }));
+  }, [setBrowseState]);
+
+  const handleExitAtlasToTimeline = useCallback(() => {
+    setBrowseState((current) => ({ ...current, viewMode: "timeline" }));
+  }, [setBrowseState]);
+
+  const handleAtlasProjectionChange = useCallback(
+    (projection: AtlasProjection) => {
+      setBrowseState((current) => {
+        if (projection === "globe") {
+          const { atlasProjection: _removed, ...rest } = current;
+          return rest;
+        }
+        return { ...current, atlasProjection: projection };
+      });
+    },
+    [setBrowseState]
+  );
+
+  const handleRegionScopeChange = useCallback(
+    (regionScope: RegionScope) => {
+      setBrowseState((current) => ({ ...current, regionScope }));
+    },
+    [setBrowseState]
+  );
+
+  const handleCategoryChange = useCallback(
+    (category: CategoryFilter) => {
+      setBrowseState((current) => ({ ...current, category }));
+    },
+    [setBrowseState]
+  );
+
+  const handleClearAdditionalFilters = useCallback(() => {
+    setBrowseState(clearAdditionalFilters);
+  }, [setBrowseState]);
+
   const handleApplyMoment = useCallback(
     (moment: CuratedMoment) => {
       setDetailHistory([]);
       setMapFocusEntityId(null);
-      setBrowseState((current) => applyCuratedMoment(current, moment, yearBounds));
+      setBrowseState((current) => {
+        const applied = applyCuratedMoment(current, moment, yearBounds);
+        // 在文明图谱内通过 ⌘K 选择经典切片时保持留在图谱视图，只同步年份与范围。
+        return current.viewMode === "atlas" ? { ...applied, viewMode: "atlas" } : applied;
+      });
     },
     [setBrowseState, yearBounds]
   );
@@ -386,7 +432,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           ...current,
           detailEntityId: null,
           comparisonOpen: false,
-          viewMode: "map",
+          viewMode: current.viewMode === "atlas" ? "atlas" : "map",
           mapLayer: current.mapLayer === "boundaries" ? "points" : current.mapLayer,
           timeRange: nextTimeRange,
           regionScope: nextRegionScope,
@@ -433,75 +479,115 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     [data, setBrowseState, yearBounds]
   );
 
+  const isAtlasView = browseState.viewMode === "atlas";
+
   return (
     <>
       <a className="skip-link" href="#main-content">
         跳到主要内容
       </a>
-      <AppHeader
-        polityCount={data.entities.filter(({ entityKind }) => entityKind === "polity").length}
-        historicalPeriodCount={
-          data.entities.filter(({ entityKind }) => entityKind === "historical-period").length
-        }
-        onOpenCommandPalette={openCommandPalette}
-      />
-
-      <main
-        ref={mainRef}
-        id="main-content"
-        tabIndex={-1}
-        className={`site-shell${browseState.viewMode === "map" ? " map-view-active" : ""}${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
-      >
-        <BrowseControls
-          browseState={browseState}
-          setBrowseState={setBrowseState}
-          yearBounds={yearBounds}
-          regions={data.regions}
-          resultCount={results.all.length}
+      {!isAtlasView && (
+        <AppHeader
+          polityCount={data.entities.filter(({ entityKind }) => entityKind === "polity").length}
+          historicalPeriodCount={
+            data.entities.filter(({ entityKind }) => entityKind === "historical-period").length
+          }
+          onOpenCommandPalette={openCommandPalette}
         />
+      )}
 
-        <section className="exploration-summary" aria-label="当前范围和结果摘要">
-          <BrowseResultsSummary
-            browseState={browseState}
-            regions={data.regions}
-            resultCount={results.all.length}
-            overviewTotal={overviewTotal}
-            overviewGroupCount={overviewGroups.length}
-            mapPolityCount={results.polities.length}
-            mapSelection={mapSelection}
-            boundarySelection={boundarySelection}
-          />
-          <BrowseScopeNote regionScope={browseState.regionScope} />
-        </section>
-
-        <section className="exploration-content" aria-label="主要探索内容">
-          <BrowseContent
+      {isAtlasView ? (
+        <main
+          ref={mainRef}
+          id="main-content"
+          tabIndex={-1}
+          className={`atlas-main-shell${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
+        >
+          <AtlasView
             data={data}
             browseState={browseState}
-            results={results}
-            overviewGroups={overviewGroups}
+            yearBounds={yearBounds}
             geographyState={geographyState}
             mapSelection={mapSelection}
-            boundarySelection={boundarySelection}
             boundaryState={boundaryState}
-            onRetryGeography={retryGeography}
-            onRetryBoundaries={retryBoundaries}
-            onMapLayerChange={setMapLayer}
-            yearBounds={yearBounds}
-            onTimeWindowChange={setTimeWindow}
-            onSelectYear={handleSelectYear}
-            onTimeRangeChange={handleTimeRangeChange}
+            boundarySelection={boundarySelection}
+            polityCount={results.polities.length}
             loadDetail={loadDetail}
             focusEntityId={mapFocusEntityId}
             onFocusEntityHandled={handleFocusEntityHandled}
-            onComparePair={handleComparePair}
-            onSelect={openDetail}
+            onRetryGeography={retryGeography}
+            onRetryBoundaries={retryBoundaries}
+            onExitToTimeline={handleExitAtlasToTimeline}
+            onOpenCommandPalette={openCommandPalette}
+            onProjectionChange={handleAtlasProjectionChange}
+            onRegionScopeChange={handleRegionScopeChange}
+            onCategoryChange={handleCategoryChange}
+            onClearAdditionalFilters={handleClearAdditionalFilters}
+            onSelectYear={handleSelectYear}
+            onTimeRangeChange={handleTimeRangeChange}
+            onOpenFullDetail={openDetail}
             onToggleComparison={toggleComparison}
           />
-        </section>
+        </main>
+      ) : (
+        <main
+          ref={mainRef}
+          id="main-content"
+          tabIndex={-1}
+          className={`site-shell${browseState.viewMode === "map" ? " map-view-active" : ""}${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
+        >
+          <BrowseControls
+            browseState={browseState}
+            setBrowseState={setBrowseState}
+            yearBounds={yearBounds}
+            regions={data.regions}
+            resultCount={results.all.length}
+          />
 
-        <AppFooter />
-      </main>
+          <section className="exploration-summary" aria-label="当前范围和结果摘要">
+            <BrowseResultsSummary
+              browseState={browseState}
+              regions={data.regions}
+              resultCount={results.all.length}
+              overviewTotal={overviewTotal}
+              overviewGroupCount={overviewGroups.length}
+              mapPolityCount={results.polities.length}
+              mapSelection={mapSelection}
+              boundarySelection={boundarySelection}
+            />
+            <BrowseScopeNote regionScope={browseState.regionScope} />
+          </section>
+
+          <section className="exploration-content" aria-label="主要探索内容">
+            <BrowseContent
+              data={data}
+              browseState={browseState}
+              results={results}
+              overviewGroups={overviewGroups}
+              geographyState={geographyState}
+              mapSelection={mapSelection}
+              boundarySelection={boundarySelection}
+              boundaryState={boundaryState}
+              onRetryGeography={retryGeography}
+              onRetryBoundaries={retryBoundaries}
+              onMapLayerChange={setMapLayer}
+              yearBounds={yearBounds}
+              onTimeWindowChange={setTimeWindow}
+              onSelectYear={handleSelectYear}
+              onTimeRangeChange={handleTimeRangeChange}
+              loadDetail={loadDetail}
+              focusEntityId={mapFocusEntityId}
+              onFocusEntityHandled={handleFocusEntityHandled}
+              onComparePair={handleComparePair}
+              onEnterAtlas={handleEnterAtlas}
+              onSelect={openDetail}
+              onToggleComparison={toggleComparison}
+            />
+          </section>
+
+          <AppFooter />
+        </main>
+      )}
 
       {comparisonEntities.length > 0 && (
         <ComparisonTray

@@ -37,6 +37,7 @@ interface BrowseContentProps {
   focusEntityId: string | null;
   onFocusEntityHandled: () => void;
   onComparePair: (leftEntityId: string, rightEntityId: string) => void;
+  onEnterAtlas?: () => void;
   onSelect: (entityId: string) => void;
   onToggleComparison: (entityId: string) => void;
 }
@@ -62,6 +63,7 @@ export function BrowseContent({
   focusEntityId,
   onFocusEntityHandled,
   onComparePair,
+  onEnterAtlas,
   onSelect,
   onToggleComparison
 }: BrowseContentProps) {
@@ -85,6 +87,7 @@ export function BrowseContent({
         onSelectYear={onSelectYear}
         onTimeRangeChange={onTimeRangeChange}
         onComparePair={onComparePair}
+        {...(onEnterAtlas ? { onEnterAtlas } : {})}
         onSelect={onSelect}
         onToggleComparison={onToggleComparison}
       />

@@ -5,8 +5,12 @@ import { sanitizeTimeWindow, type TimeWindow } from "./timeWindow";
 
 /** 用户选择的时间范围；URL 继续使用旧的 mode=point 契约。 */
 export type TimeRange = "all" | "year";
-export type ViewMode = "timeline" | "map";
+export type ViewMode = "timeline" | "map" | "atlas";
 export type MapLayer = "points" | "boundaries" | "combined";
+/** 文明图谱投影方式：默认 3D 古典地球仪，可无缝切换至 2D 墨卡托平面。 */
+export type AtlasProjection = "globe" | "mercator";
+
+export const DEFAULT_ATLAS_PROJECTION: AtlasProjection = "globe";
 
 export interface HistoricalYearBounds {
   min: number;
@@ -16,6 +20,8 @@ export interface HistoricalYearBounds {
 export interface BrowseState {
   viewMode: ViewMode;
   mapLayer: MapLayer;
+  /** 文明图谱非默认投影；缺省时等价于 "globe"，写入 URL 时默认省略。 */
+  atlasProjection?: AtlasProjection;
   timeRange: TimeRange;
   /** 最近一次浏览的有效年份；全时期状态下仅保留，不参与结果筛选。 */
   year: number;
@@ -27,6 +33,13 @@ export interface BrowseState {
   comparisonOpen: boolean;
   /** 全时期时间轴的放大窗口；null 表示完整范围。切换视图或年份时保留，仅在全时期时间轴生效。 */
   timeWindow: TimeWindow | null;
+}
+
+/** 返回当前生效的文明图谱投影方式；未显式指定时回退为默认的 3D 地球仪。 */
+export function getEffectiveAtlasProjection(
+  state: Pick<BrowseState, "atlasProjection">
+): AtlasProjection {
+  return state.atlasProjection ?? DEFAULT_ATLAS_PROJECTION;
 }
 
 /** 时间窗口只作用于全时期时间轴；地图与指定年份视图保留但不应用。 */
@@ -89,7 +102,12 @@ export function readBrowseState(
       : bounds.max;
   const rawCategory = params.get("type") ?? "all";
   const mappedCategory = LEGACY_CATEGORY_MAP[rawCategory] ?? rawCategory;
-  const viewMode: ViewMode = params.get("view") === "map" ? "map" : "timeline";
+  const rawView = params.get("view");
+  const viewMode: ViewMode = rawView === "map" ? "map" : rawView === "atlas" ? "atlas" : "timeline";
+  const isSpatialView = viewMode === "map" || viewMode === "atlas";
+  const rawProj = params.get("proj");
+  const atlasProjection: AtlasProjection | undefined =
+    rawProj === "mercator" ? "mercator" : undefined;
   const rawLayer = params.get("layer");
   const mapLayer: MapLayer =
     boundariesAvailable && (rawLayer === "boundaries" || rawLayer === "combined")
@@ -98,7 +116,7 @@ export function readBrowseState(
   const hasExplicitYear = params.has("year") && Number.isSafeInteger(rawYear) && rawYear !== 0;
   const rawMode = params.get("mode");
   const timeRange: TimeRange =
-    rawMode === "point" || (rawMode !== "overview" && viewMode === "map" && hasExplicitYear)
+    rawMode === "point" || (rawMode !== "overview" && isSpatialView && hasExplicitYear)
       ? "year"
       : "all";
   const rawScope = params.get("scope");
@@ -133,6 +151,7 @@ export function readBrowseState(
   return {
     viewMode,
     mapLayer,
+    ...(atlasProjection ? { atlasProjection } : {}),
     timeRange,
     year,
     query: params.get("q") ?? "",
@@ -157,6 +176,7 @@ export function writeBrowseState(
   const params = new URLSearchParams(currentSearch);
   [
     "view",
+    "proj",
     "mode",
     "year",
     "q",
@@ -172,7 +192,13 @@ export function writeBrowseState(
   ].forEach((name) => params.delete(name));
 
   if (state.viewMode === "map") params.set("view", "map");
-  if (state.viewMode === "map" && state.mapLayer !== "points") {
+  if (state.viewMode === "atlas") {
+    params.set("view", "atlas");
+    if (state.atlasProjection === "mercator") {
+      params.set("proj", "mercator");
+    }
+  }
+  if ((state.viewMode === "map" || state.viewMode === "atlas") && state.mapLayer !== "points") {
     params.set("layer", state.mapLayer);
   }
   if (state.timeRange === "year") params.set("mode", "point");

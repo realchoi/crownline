@@ -10,3 +10,4 @@ docs/
 ROADMAP.md
 src/data/source/
 src/data/crownline-data.schema.json
+src/assets/atlas/*.geojson

@@ -1,0 +1,58 @@
+import type { BoundaryMapShape } from "../../domain/boundarySnapshots";
+import type { AtlasCameraState } from "../../domain/atlasCamera";
+import type { AtlasProjectedPoint } from "../../domain/atlasLabels";
+import type { AtlasProjection } from "../../domain/browseState";
+import type { MapPoint } from "../../domain/mapSnapshots";
+import type { AtlasTheme } from "./atlasMapStyle";
+
+export interface AtlasEngineInitOptions {
+  container: HTMLElement;
+  initialCamera: AtlasCameraState;
+  projection: AtlasProjection;
+  theme: AtlasTheme;
+  boundaries?: readonly BoundaryMapShape[];
+  onCameraSync: (camera: AtlasCameraState) => void;
+  onUserInteract?: () => void;
+  onError?: (error: Error) => void;
+}
+
+export interface AtlasEngineHandle {
+  setProjection: (projection: AtlasProjection) => void;
+  setTheme: (theme: AtlasTheme) => void;
+  flyTo: (camera: AtlasCameraState, options?: { instant?: boolean }) => void;
+  stopAnimation: () => void;
+  setBoundaries: (boundaries: readonly BoundaryMapShape[]) => void;
+  projectPoints: (points: readonly MapPoint[]) => AtlasProjectedPoint[];
+  getCamera: () => AtlasCameraState;
+  resize: () => void;
+  destroy: () => void;
+}
+
+export type AtlasEngineFactory = (options: AtlasEngineInitOptions) => Promise<AtlasEngineHandle>;
+
+/** 安全探测 WebGL 上下文可用性；无 WebGL 的 jsdom 或受限环境返回 false 而不抛异常。 */
+export function detectWebGLSupport(): boolean {
+  if (
+    typeof document === "undefined" ||
+    typeof window === "undefined" ||
+    (typeof window.WebGL2RenderingContext !== "function" &&
+      typeof window.WebGLRenderingContext !== "function")
+  ) {
+    return false;
+  }
+  try {
+    const canvas = document.createElement("canvas");
+    const gl =
+      canvas.getContext("webgl2", { failIfMajorPerformanceCaveat: false }) ??
+      canvas.getContext("webgl", { failIfMajorPerformanceCaveat: false });
+    return Boolean(gl);
+  } catch {
+    return false;
+  }
+}
+
+/** 动态按需加载 MapLibre GL JS 适配器，确保时间轴首屏主包不包含 WebGL 引擎代码。 */
+export const loadMapLibreAtlasEngine: AtlasEngineFactory = async (options) => {
+  const { createMapLibreAtlasEngine } = await import("./maplibreAdapter");
+  return createMapLibreAtlasEngine(options);
+};
