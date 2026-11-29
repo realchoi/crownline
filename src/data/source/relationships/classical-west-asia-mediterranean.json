@@ -1,0 +1,494 @@
+[
+  {
+    "id": "relationship-achaemenid-kush-frontier-tribute",
+    "type": "tribute",
+    "participants": [
+      { "entityId": "polity-achaemenid-empire", "role": "受礼方" },
+      { "entityId": "polity-kingdom-of-kush", "role": "致礼与边境往来方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -525, "precision": "circa" },
+        "end": { "year": -486, "precision": "circa" }
+      }
+    ],
+    "summary": "冈比西斯二世前525年征服埃及并南征努比亚后，波斯帝国控制埃及南境，与库施王国沿尼罗河上游形成相邻格局。希罗多德卷三第97节记紧邻埃及的埃塞俄比亚（库施）人并非行省常规纳赋对象，而是每两年（希腊文首尾计作每第三年）向波斯大王呈献黄金、乌木与象牙礼品；大流士一世铭文亦列 Kūšiyā 致礼。本条严格记作边疆礼仪贡礼框架，不写成阿契美尼德对麦罗埃核心王权的直接政治吞并。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-herodotus-histories",
+        "locator": "Book 3, section 97：bordering Ethiopians brought gifts of gold, ebony, and ivory rather than regular assessed tribute"
+      },
+      {
+        "sourceId": "source-iranica-achaemenid-dynasty",
+        "locator": "Cambyses II & Darius I：Egyptian conquest (525 BCE) and Kush (Kūšiyā) in royal inscriptions"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "致礼范围主要限于邻近埃及的下努比亚边界群体，库施纳帕塔—麦罗埃本土保持独立王统，具体起止按冈比西斯入埃至大流士一世卒年记作约年。"
+  },
+  {
+    "id": "relationship-seleucid-maurya-indus-treaty",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-seleucid-empire", "role": "缔约方" },
+      { "entityId": "polity-maurya-empire", "role": "缔约方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -305, "precision": "circa" },
+        "end": { "year": -303, "precision": "circa" }
+      }
+    ],
+    "summary": "塞琉古一世东征印度河流域与孔雀帝国月护王（旃陀罗笈多）交锋后，双方约在前305—前303年间缔结和约：塞琉古将帕罗帕米萨达伊、阿拉霍西亚、格德罗西亚及阿里亚等印度河以西边区让予孔雀帝国，换取五百头战象并订立通婚与使节往来协议（塞琉古随后遣使麦加斯梯尼赴华氏城）。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-strabo-geography-book-15",
+        "locator": "Book 15, Chapter 2, Section 9：Seleucus Nicator gave borderlands to Sandrocottus upon terms of intermarriage and receiving 500 elephants"
+      },
+      {
+        "sourceId": "source-britannica-seleucid",
+        "locator": "Seleucus I：c. 305–303 BCE treaty with Chandragupta Maurya for 500 war elephants"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "古典文献斯特拉波与阿庇安未载缔约精确单年，学界通行定于约前305—前303年间。"
+  },
+  {
+    "id": "relationship-seleucid-ptolemaic-syrian-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-seleucid-empire", "role": "交战方" },
+      { "entityId": "polity-ptolemaic-kingdom", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -274, "precision": "exact" }, "end": { "year": -271, "precision": "exact" } },
+      { "start": { "year": -260, "precision": "exact" }, "end": { "year": -253, "precision": "exact" } },
+      { "start": { "year": -246, "precision": "exact" }, "end": { "year": -241, "precision": "exact" } },
+      { "start": { "year": -219, "precision": "exact" }, "end": { "year": -217, "precision": "exact" } },
+      { "start": { "year": -202, "precision": "exact" }, "end": { "year": -195, "precision": "exact" } },
+      { "start": { "year": -170, "precision": "exact" }, "end": { "year": -168, "precision": "exact" } }
+    ],
+    "summary": "前3至前2世纪塞琉古帝国与托勒密王国围绕柯里叙利亚、黎凡特港口及东地中海霸权爆发六次叙利亚战争：前217年托勒密四世胜拉菲亚战役，前200年安条克三世胜帕尼翁战役并最终夺取巴勒斯坦与黎凡特；前168年安条克四世进逼亚历山大里亚，因罗马使者波皮利乌斯·莱纳斯最后通牒被迫撤军，两大希腊化强权均因连年消耗而渐趋衰弱。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-seleucid",
+        "locator": "Syrian Wars (274–168 BCE)：六次战争分期、拉菲亚与帕尼翁之战及前168年罗马干预"
+      },
+      {
+        "sourceId": "source-britannica-ptolemaic",
+        "locator": "Syrian Wars：托勒密二世至托勒密六世与塞琉古争夺柯里叙利亚"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-seleucid-parthian-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-parthian-empire", "role": "进攻与扩张方" },
+      { "entityId": "polity-seleucid-empire", "role": "防守与反攻方" }
+    ],
+    "periods": [
+      { "start": { "year": -141, "precision": "exact" }, "end": { "year": -129, "precision": "exact" } }
+    ],
+    "summary": "前3世纪中叶帕提亚脱离塞琉古后，两方在前2世纪中后期爆发决定性争夺：前141年安息王米特拉达梯一世攻占巴比伦尼亚与塞琉西亚，前138年俘获反攻的塞琉古王德米特里二世；前130—前129年安条克七世发动最后一次大规模东征一度收复巴比伦，但在前129年败死于弗拉特斯二世，塞琉古从此永久丧失幼发拉底河以东领土。",
+    "eventIds": ["event-parthian-capture-seleucia-141"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-parthian",
+        "locator": "Expansion under Mithridates I and Phraates II (141–129 BCE)：capture of Seleucia, Demetrius II, and defeat of Antiochus VII"
+      },
+      {
+        "sourceId": "source-britannica-seleucid",
+        "locator": "Loss of the East (141–129 BCE)：Demetrius II captivity and death of Antiochus VII"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-carthage-punic-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "交战方" },
+      { "entityId": "polity-carthage", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -264, "precision": "exact" }, "end": { "year": -241, "precision": "exact" } },
+      { "start": { "year": -218, "precision": "exact" }, "end": { "year": -201, "precision": "exact" } },
+      { "start": { "year": -149, "precision": "exact" }, "end": { "year": -146, "precision": "exact" } }
+    ],
+    "summary": "罗马共和国与迦太基为争夺西地中海霸权进行三次布匿战争：第一次（前264—前241）罗马夺取西西里并建立海军优势；第二次（前218—前201）汉尼拔翻越阿尔卑斯山重创罗马于坎尼，但终在前202年扎马战役败于西庇阿；第三次（前149—前146）罗马围攻并于前146年攻毁迦太基城、设立阿非利加行省。",
+    "eventIds": ["event-destruction-of-carthage-146"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-punic-wars",
+        "locator": "First (264–241), Second (218–201), and Third (149–146 BCE) Punic Wars"
+      },
+      {
+        "sourceId": "source-britannica-roman-republic",
+        "locator": "Punic Wars and Mediterranean hegemony (264–146 BCE)"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-numidia-carthage-border-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-numidia", "role": "交战与扩张方" },
+      { "entityId": "polity-carthage", "role": "防守方" }
+    ],
+    "periods": [
+      { "start": { "year": -202, "precision": "exact" }, "end": { "year": -201, "precision": "exact" } },
+      { "start": { "year": -151, "precision": "exact" }, "end": { "year": -146, "precision": "exact" } }
+    ],
+    "summary": "努米底亚国王马西尼萨在第二次布匿战争末期率骑兵协助罗马于前202年扎马战役击败迦太基；战后马西尼萨持续蚕食迦太基周边农业领地，引发前151—前150年迦太基对努米底亚的自卫反击，成为罗马发动第三次布匿战争（前149—前146）的直接借口。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-punic-wars",
+        "locator": "Zama (202 BCE) and Numidian border conflict (151–146 BCE)：Masinissa vs. Carthage"
+      },
+      {
+        "sourceId": "source-numidia-history",
+        "locator": "Masinissa：alliance with Rome at Zama and territorial encroachments on Carthage"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-numidia-alliance",
+    "type": "alliance",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "盟友方" },
+      { "entityId": "polity-numidia", "role": "盟友方" }
+    ],
+    "periods": [
+      { "start": { "year": -202, "precision": "circa" }, "end": { "year": -146, "precision": "exact" } }
+    ],
+    "summary": "马西尼萨在第二次布匿战争后期倒向罗马并统一努米底亚，前202年扎马战役中努米底亚骑兵成为罗马获胜关键；此后半个多世纪间双方维持反迦太基同盟，罗马长期在边界仲裁中偏袒努米底亚直至前146年迦太基覆亡。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-numidia-history",
+        "locator": "Masinissa：前202年前后与罗马结盟并共同对抗迦太基"
+      },
+      {
+        "sourceId": "source-britannica-punic-wars",
+        "locator": "Second and Third Punic Wars：Roman alliance with Masinissa of Numidia"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-numidia-jugurthine-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "交战方" },
+      { "entityId": "polity-numidia", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -112, "precision": "exact" }, "end": { "year": -105, "precision": "exact" } }
+    ],
+    "summary": "努米底亚国王朱古达在王位争夺中攻占锡尔塔并杀害城中意大利商人，引发罗马与努米底亚之间的朱古达战争（前112—前105）。罗马经梅特鲁斯与马略连年苦战，最终由苏拉经外交手腕促使毛里塔尼亚交出朱古达，前105年战事结束。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-roman-republic",
+        "locator": "Jugurthine War (112–105 BCE)：Marius, Sulla, and capture of Jugurtha"
+      },
+      {
+        "sourceId": "source-numidia-history",
+        "locator": "Jugurtha：112–105 BCE war against Rome"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-seleucid-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "交战方" },
+      { "entityId": "polity-seleucid-empire", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -192, "precision": "exact" }, "end": { "year": -188, "precision": "exact" } }
+    ],
+    "summary": "塞琉古国王安条克三世率军进入希腊与罗马爆发罗马—塞琉古战争（前192—前188）。罗马联军先后于温泉关（前191）与小亚细亚马格尼西亚（前190）大胜安条克三世，前188年双方签订《阿帕米亚和约》，塞琉古被迫放弃托罗斯山脉以西全部领地、缴付巨额赔款并缩减舰队。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-seleucid",
+        "locator": "Antiochus III：192–188 BCE war with Rome, Battle of Magnesia (190), Treaty of Apamea (188)"
+      },
+      {
+        "sourceId": "source-britannica-roman-republic",
+        "locator": "Eastern expansion：Roman-Syrian War (192–188 BCE) and Peace of Apamea"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-ptolemaic-final-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "交战与兼并方" },
+      { "entityId": "polity-ptolemaic-kingdom", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -32, "precision": "exact" }, "end": { "year": -30, "precision": "exact" } }
+    ],
+    "summary": "罗马后三头决裂后，屋大维于前32年推动罗马元老院正式向托勒密女王克娄巴特拉七世宣战；前31年屋大维在亚克兴海战击败安东尼与克娄巴特拉联军，前30年8月攻占亚历山大里亚并吞托勒密王国。本条仅记录前32—前30年正式战争阶段，不含此前罗马对托勒密宫廷的长期外交庇护。",
+    "eventIds": ["event-fall-of-alexandria-30"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-ptolemaic",
+        "locator": "Cleopatra VII：32–30 BCE war with Octavian, Actium (31 BCE), fall of Alexandria (30 BCE)"
+      },
+      {
+        "sourceId": "source-britannica-roman-republic",
+        "locator": "Final war of the Republic (32–30 BCE)：war declared on Cleopatra and annexation of Egypt"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-republic-parthia-carrhae-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-republic", "role": "交战方" },
+      { "entityId": "polity-parthian-empire", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": -54, "precision": "exact" }, "end": { "year": -53, "precision": "exact" } },
+      { "start": { "year": -40, "precision": "exact" }, "end": { "year": -38, "precision": "exact" } }
+    ],
+    "summary": "罗马设立叙利亚行省后与安息在幼发拉底河正面接壤。前54—前53年罗马三头克拉苏越境东征，于前53年卡莱战役遭安息名将苏莱纳骑射手与重装铁骑围歼，军团鹰旗被夺；前40—前38年安息王子帕科鲁斯乘罗马内战反攻叙利亚与小亚细亚，终被罗马将领文提狄乌斯击退。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-parthian",
+        "locator": "Wars with Rome：54–53 BCE Crassus and Battle of Carrhae; 40–38 BCE Parthian invasion of Syria"
+      },
+      {
+        "sourceId": "source-britannica-roman-republic",
+        "locator": "Crassus and Parthia (54–53 BCE)：defeat at Carrhae"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-empire-parthia-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-empire", "role": "交战方" },
+      { "entityId": "polity-parthian-empire", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": 58, "precision": "exact" }, "end": { "year": 63, "precision": "exact" } },
+      { "start": { "year": 114, "precision": "exact" }, "end": { "year": 117, "precision": "exact" } },
+      { "start": { "year": 161, "precision": "exact" }, "end": { "year": 166, "precision": "exact" } },
+      { "start": { "year": 197, "precision": "exact" }, "end": { "year": 198, "precision": "exact" } }
+    ],
+    "summary": "罗马帝国与安息帝国围绕亚美尼亚宗主权及上美索不达米亚爆发四次大规模战争：58—63年尼禄朝科尔布洛战事促成拉恩德亚折中；114—117年图拉真东征攻克安息冬都泰西封（116）；161—166年卢修斯·维鲁斯与197—198年塞普蒂米乌斯·塞维鲁再度攻掠泰西封并设立罗马美索不达米亚行省。",
+    "eventIds": ["event-trajan-captures-ctesiphon-116"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-parthian",
+        "locator": "Roman-Parthian wars (58–63, 114–117, 161–166, 197–198 CE)"
+      },
+      {
+        "sourceId": "source-iranica-ctesiphon",
+        "locator": "Parthian period：116, 165, and 198 CE Roman captures of Ctesiphon"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-empire-parthia-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-roman-empire", "role": "缔约方" },
+      { "entityId": "polity-parthian-empire", "role": "缔约方" }
+    ],
+    "periods": [
+      { "start": { "year": -20, "precision": "exact" }, "end": { "year": -20, "precision": "exact" } },
+      { "start": { "year": 63, "precision": "exact" }, "end": { "year": 63, "precision": "exact" } }
+    ],
+    "summary": "公元前20年奥古斯都与安息王弗拉特斯四世达成重大外交和解，安息归还卡莱等战役缴获的罗马鹰旗与俘虏，双方以幼发拉底河维持均势；公元63年尼禄与沃洛吉斯一世在亚美尼亚战事后缔结《拉恩德亚和约》，约定由安息阿萨息斯王族提里达底一世出任亚美尼亚国王并赴罗马接受尼禄加冕，维持近半世纪边境和平。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-parthian",
+        "locator": "Diplomacy with Rome：20 BCE return of standards to Augustus; 63 CE Treaty of Rhandeia"
+      },
+      {
+        "sourceId": "source-britannica-roman-empire",
+        "locator": "Augustus (20 BCE Parthian settlement) & Nero (63 CE Rhandeia compromise)"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-empire-parthia-silk-trade",
+    "type": "trade",
+    "participants": [
+      { "entityId": "polity-roman-empire", "role": "消费与海陆商贸方" },
+      { "entityId": "polity-parthian-empire", "role": "陆上转口商贸方" }
+    ],
+    "periods": [
+      { "start": { "year": 1, "precision": "circa" }, "end": { "year": 224, "precision": "exact" } }
+    ],
+    "summary": "公元1至3世纪初，来自汉朝的丝绸、东方香料与罗马玻璃、金银币经安息控制的伊朗高原与两河商道，通过帕尔米拉与黎凡特商队网络在罗马与安息之间持续流通。《后汉书·西域传》明确记载安息「欲以汉缯彩与之（大秦）交市」，反映中转商贸利益格局。本条仅描述跨商队与中转网络贸易，不推定为两国中央政府间长期自由贸易条约。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-parthian",
+        "locator": "正文：Parthian control of overland trade routes linking the Roman Mediterranean and Asia"
+      },
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷八十八 西域传第七十八·大秦国：其王常欲通使于汉，而安息欲以汉缯彩与之交市，故遮阂不得自达；至桓帝延熹九年（166）始乃一通"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "贸易主要由帕尔米拉、美索不达米亚及叙利亚商队与民间网络承担，常随罗安战事波动；起点采用公元1世纪初约年。"
+  },
+  {
+    "id": "relationship-roman-empire-kush-samos-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-roman-empire", "role": "缔约方" },
+      { "entityId": "polity-kingdom-of-kush", "role": "缔约方" }
+    ],
+    "periods": [
+      { "start": { "year": -21, "precision": "exact" }, "end": { "year": -20, "precision": "exact" } }
+    ],
+    "summary": "罗马吞并埃及后，库施统治者（坎达克）阿曼尼雷纳斯约在前25—前24年反击上埃及赛伊尼与菲莱，罗马埃及长官佩特罗尼乌斯随后南征一度攻入纳帕塔并在普里米斯对峙。前21—前20年间，库施使团在萨摩斯岛面见奥古斯都并缔结《萨摩斯和约》：罗马撤军并确立下努比亚南界，豁免库施全部贡赋，奠定尼罗河上游数百年和平边界。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-strabo-geography-book-17",
+        "locator": "Book 17, Chapter 1, Sections 53–54：Petronius campaign against Candace and envoys meeting Augustus at Samos (21–20 BCE) remitting tribute"
+      },
+      {
+        "sourceId": "source-britannica-meroe",
+        "locator": "Roman Egypt frontier：Petronius expeditions (c. 24–22 BCE), Queen Candace, and peace settlement under Augustus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-roman-empire-sasanian-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-roman-empire", "role": "交战方" },
+      { "entityId": "polity-sasanian-empire", "role": "交战方" }
+    ],
+    "periods": [
+      { "start": { "year": 230, "precision": "exact" }, "end": { "year": 232, "precision": "exact" } },
+      { "start": { "year": 242, "precision": "exact" }, "end": { "year": 244, "precision": "exact" } },
+      { "start": { "year": 252, "precision": "exact" }, "end": { "year": 260, "precision": "exact" } },
+      { "start": { "year": 296, "precision": "exact" }, "end": { "year": 298, "precision": "exact" } },
+      { "start": { "year": 337, "precision": "exact" }, "end": { "year": 363, "precision": "exact" } }
+    ],
+    "summary": "萨珊帝国取代安息后，与罗马帝国在美索不达米亚、叙利亚及亚美尼亚展开高烈度军事对抗：230—232年阿尔达希尔一世首启战端；252—260年沙普尔一世三征罗马并于260年埃德萨战役生擒皇帝瓦勒里安；298年加莱里乌斯大败纳尔塞迫签《尼西比斯和约》；337—363年沙普尔二世与君士坦提乌斯二世、尤利安反复拉锯，363年尤利安阵亡后约维安割让底格里斯河东岸诸州议和。",
+    "eventIds": ["event-battle-of-edessa-260"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-shapur-i",
+        "locator": "Three Roman campaigns (242–244, 252–256, 260 CE)：capture of Valerian at Edessa"
+      },
+      {
+        "sourceId": "source-sasanian-history",
+        "locator": "Wars with Rome：Ardashir I, Shapur I, Narseh (298), and Shapur II (337–363)"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-western-han-parthia-embassy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-cn-western-han", "role": "遣使方" },
+      { "entityId": "polity-parthian-empire", "role": "受使与回聘方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -115, "precision": "circa" },
+        "end": { "year": -105, "precision": "circa" }
+      }
+    ],
+    "summary": "张骞通西域后，汉武帝遣使首访安息，安息王（学界多比定为米特拉达梯二世）派两万骑兵迎于东界；汉使归国时，安息遣使随行入汉观视汉土广大，并以大鸟卵（鸵鸟蛋）及黎轩善眩人献于汉廷。此为东亚汉王朝与伊朗高原安息帝国首次有明确正史记载的官方遣使互动。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-shiji",
+        "locator": "卷一百二十三 大宛列传第六十三：初汉使至安息（约前115—前105年），安息王令将二万骑迎于东界……发使随汉使来观汉广大，以大鸟卵及黎轩善眩人献于汉"
+      },
+      {
+        "sourceId": "source-iranica-chinese-iranian-relations-i",
+        "locator": "Parthian period：late 2nd-century BCE embassy exchange between Emperor Wu of Han and Mithridates II"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "《史记·大宛列传》未系具体单年，学界按张骞二次出使后至太初年间推算为约前115—前105年。"
+  },
+  {
+    "id": "relationship-eastern-han-parthia-diplomacy-trade",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-cn-eastern-han", "role": "受使与遣使方" },
+      { "entityId": "polity-parthian-empire", "role": "遣使与接待方" }
+    ],
+    "periods": [
+      { "start": { "year": 87, "precision": "exact" }, "end": { "year": 87, "precision": "exact" } },
+      { "start": { "year": 97, "precision": "exact" }, "end": { "year": 97, "precision": "exact" } },
+      { "start": { "year": 101, "precision": "exact" }, "end": { "year": 101, "precision": "exact" } }
+    ],
+    "summary": "东汉复通西域后与安息恢复正式遣使：章和元年（87年）安息遣使献狮子与符拔；永元九年（97年）西域都护班超遣甘英使大秦，经安息抵条支临海而还；永元十三年（101年）安息王满屈（帕科鲁斯二世）再遣使献狮子及条支大鸟。区间仅录《后汉书》明确系年的三次官方使节节点。",
+    "eventIds": ["event-parthia-embassy-eastern-han-101"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷八十八 西域传第七十八：章和元年（87）遣使献师子、符拔；永元九年（97）班超遣甘英使大秦至安息西界；永元十三年（101）安息王满屈复献师子及条支大鸟"
+      },
+      {
+        "sourceId": "source-iranica-chinese-iranian-relations-i",
+        "locator": "Parthian period：87, 97 (Gan Ying), and 101 CE diplomatic contacts between Eastern Han and Parthia"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-ptolemaic-kush-nubia-exchange",
+    "type": "cultural-exchange",
+    "participants": [
+      { "entityId": "polity-ptolemaic-kingdom", "role": "参与方" },
+      { "entityId": "polity-kingdom-of-kush", "role": "参与方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -275, "precision": "circa" },
+        "end": { "year": -180, "precision": "circa" }
+      }
+    ],
+    "summary": "前3至前2世纪初托勒密埃及与库施王国在下努比亚十二舍诺斯（Dodekaschoinos）地带既存在边界拉锯，亦维持密切的宗教、建筑与象牙/战象贸易联系：菲莱与达卡等边境神庙保存托勒密诸王与麦罗埃国王阿卡马尼（Arqamani / Ergamenes II）先后共同营建的铭文，麦罗埃宫廷亦吸收希腊化艺术与书写影响。本条仅描述下努比亚边境文化与宗教互动，不推定为长期政治同盟或宗属关系。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-ptolemaic",
+        "locator": "正文：Ptolemaic Egypt and Nubia/Kush frontier interactions, trade, and shared temple patronage in Lower Nubia"
+      },
+      {
+        "sourceId": "source-britannica-meroe",
+        "locator": "Meroitic culture & Ptolemaic borderlands：Isis worship, Philae/Lower Nubia temples, and Hellenistic-Egyptian exchange"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "下努比亚神庙铭文与考古材料证实两国长期接触，但期间亦夹杂上埃及起义与边界易手，起止作约年。"
+  }
+]

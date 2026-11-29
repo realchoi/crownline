@@ -250,4 +250,59 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       await screen.findByRole("complementary", { name: /时空情报卡：奥斯曼帝国/ })
     ).toBeInTheDocument();
   });
+
+  it("在公元前 146 年展示古典时代事件信标「迦太基城陷落与第三次布匿战争终结」并支持双政权对比", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=-146");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元前 146 年");
+
+    const carthageBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：迦太基城陷落与第三次布匿战争终结/
+    });
+    await user.click(carthageBeacon);
+
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：迦太基城陷落与第三次布匿战争终结"
+    });
+    expect(panel).toHaveTextContent("Carthage");
+    expect(panel).toHaveTextContent("罗马共和国");
+    expect(panel).toHaveTextContent("迦太基");
+    expect(panel).toHaveTextContent("Third Punic War");
+
+    await user.click(within(panel).getByRole("button", { name: "对比参与政权" }));
+    const dialog = await screen.findByRole("dialog", { name: /对比/ });
+    expect(dialog).toHaveTextContent("罗马共和国");
+    expect(dialog).toHaveTextContent("迦太基");
+  });
+
+  it("公元前 1 年两河流域钻芯直达并跨公元前/后步进跳过公元 0 年", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=-1&core=33.31,44.36,150");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元前 1 年");
+
+    const corePanel = await screen.findByRole("complementary", { name: "此地历代政权地层剖面" });
+    expect(corePanel).toHaveTextContent("5 个政权");
+    expect(corePanel).toHaveTextContent("阿契美尼德帝国");
+    expect(corePanel).toHaveTextContent("塞琉古帝国");
+    expect(corePanel).toHaveTextContent("安息帝国");
+    expect(corePanel).toHaveTextContent("萨珊帝国");
+    expect(corePanel).toHaveTextContent("阿拔斯哈里发");
+
+    const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
+    await user.click(within(dock).getByRole("button", { name: "逐年微调" }));
+    await user.click(within(dock).getByRole("button", { name: "下一年" }));
+    await waitFor(() => {
+      expect(atlas).toHaveTextContent("公元 1 年");
+      expect(new URLSearchParams(window.location.search).get("year")).toBe("1");
+    });
+    expect(corePanel).toHaveTextContent("安息帝国");
+  });
 });

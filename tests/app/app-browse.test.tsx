@@ -16,11 +16,11 @@ describe("Crownline 浏览", () => {
   it("初始展示全球已收录的全部实体", () => {
     renderApp();
 
-    expect(screen.getByRole("status")).toHaveTextContent("显示 137 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 144 / 144 个条目");
     expect(screen.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeInTheDocument();
     const overview = within(screen.getByLabelText("时间轴概览"));
     expect(overview.getByText("约前2070—1922")).toBeInTheDocument();
-    expect(overview.getByText("134 个政权")).toBeInTheDocument();
+    expect(overview.getByText("141 个政权")).toBeInTheDocument();
     expect(overview.getByText("3 个历史分期")).toBeInTheDocument();
     expect(screen.getByRole("region", { name: "探索控制区" })).toBeInTheDocument();
     expect(screen.getByRole("region", { name: "当前范围和结果摘要" })).toBeInTheDocument();
@@ -38,7 +38,7 @@ describe("Crownline 浏览", () => {
     expect(search).toHaveAttribute("placeholder", "例如：唐、奥斯曼、前221");
 
     await user.type(search, "殷商");
-    expect(screen.getByRole("status")).toHaveTextContent("显示 1 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 1 / 144 个条目");
 
     await user.clear(search);
     await user.type(search, "不存在的政权");
@@ -53,7 +53,7 @@ describe("Crownline 浏览", () => {
     const categories = within(screen.getByRole("group", { name: "显示类别" }));
 
     await user.click(categories.getByRole("button", { name: "历史分期" }));
-    expect(screen.getByRole("status")).toHaveTextContent("显示 3 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 3 / 144 个条目");
     expect(categories.getByRole("button", { name: "历史分期" })).toHaveAttribute(
       "aria-pressed",
       "true"
@@ -64,7 +64,7 @@ describe("Crownline 浏览", () => {
     );
 
     await user.click(screen.getByRole("button", { name: "清除搜索与类别" }));
-    expect(screen.getByRole("status")).toHaveTextContent("显示 137 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 144 / 144 个条目");
     expect(categories.getByRole("button", { name: "全部" })).toHaveAttribute(
       "aria-pressed",
       "true"
@@ -129,7 +129,7 @@ describe("Crownline 浏览", () => {
       "aria-pressed",
       "true"
     );
-    expect(screen.getByRole("status")).toHaveTextContent("显示 2 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 2 / 144 个条目");
 
     await user.click(categories.getByRole("button", { name: "全部" }));
     expect(new URLSearchParams(window.location.search).has("type")).toBe(false);
@@ -238,7 +238,7 @@ describe("Crownline 浏览", () => {
     window.history.replaceState(null, "", "/?scope=global");
     renderApp();
 
-    expect(screen.getByRole("status")).toHaveTextContent("显示 137 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 144 / 144 个条目");
     expect(screen.getByRole("heading", { name: "跨地区政权" })).toBeInTheDocument();
     expect(screen.getAllByText("拜占庭帝国")).toHaveLength(1);
     expect(screen.getAllByText("阿拔斯哈里发")).toHaveLength(1);
@@ -266,15 +266,15 @@ describe("Crownline 浏览", () => {
     renderApp();
 
     expect(
-      screen.getAllByRole("group", { name: "统一时间刻度：前322—1922，每500年一格" })
+      screen.getAllByRole("group", { name: "统一时间刻度：前509—1922，每500年一格" })
     ).toHaveLength(1);
 
     const cholaBar = screen.getByRole("button", { name: /^朱罗帝国，/ });
     const holyRomanEmpireBar = screen.getByRole("button", { name: /^神圣罗马帝国，/ });
-    expect(Number.parseFloat(cholaBar.style.left)).toBeCloseTo(52.21, 1);
-    expect(Number.parseFloat(cholaBar.style.width)).toBeCloseTo(19.13, 1);
-    expect(Number.parseFloat(holyRomanEmpireBar.style.left)).toBeCloseTo(57.2, 1);
-    expect(Number.parseFloat(holyRomanEmpireBar.style.width)).toBeCloseTo(37.63, 1);
+    expect(Number.parseFloat(cholaBar.style.left)).toBeCloseTo(55.88, 1);
+    expect(Number.parseFloat(cholaBar.style.width)).toBeCloseTo(17.65, 1);
+    expect(Number.parseFloat(holyRomanEmpireBar.style.left)).toBeCloseTo(60.49, 1);
+    expect(Number.parseFloat(holyRomanEmpireBar.style.width)).toBeCloseTo(34.73, 1);
   });
 
   it("超过 6 行的分组提供展开开关，并以 aria-controls 指向行容器", () => {
@@ -323,7 +323,7 @@ describe("Crownline 浏览", () => {
     expect(screen.getByRole("region", { name: "多地区完整时间轴" })).not.toHaveAttribute(
       "aria-live"
     );
-    expect(screen.getByRole("status")).toHaveTextContent(/显示 \d+ \/ 137 个条目/);
+    expect(screen.getByRole("status")).toHaveTextContent(/显示 \d+ \/ 144 个条目/);
   });
 
   it("自选多地区在两种浏览模式间保持并同步 URL", async () => {

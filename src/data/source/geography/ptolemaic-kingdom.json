@@ -1,0 +1,28 @@
+[
+  {
+    "id": "geo-ptolemaic-alexandria",
+    "polityId": "polity-ptolemaic-kingdom",
+    "periods": [
+      {
+        "start": { "year": -305, "precision": "exact" },
+        "end": { "year": -30, "precision": "exact" }
+      }
+    ],
+    "placeName": "Alexandria",
+    "role": "capital",
+    "coordinates": { "latitude": 31.20176, "longitude": 29.91582 },
+    "positionPrecision": "approximate",
+    "positionNote": "大都会博物馆与大英百科资料确认托勒密一世确立亚历山大里亚为托勒密王国首都直至前30年屋大维进城吞并埃及；坐标采用 GeoNames 现代亚历山大城市级记录作古城区域锚点，不表示王宫精准位置或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-ptolemaic",
+        "locator": "正文：Alexandria 作为托勒密王朝前305—前30年政治与文化首都"
+      },
+      {
+        "sourceId": "source-geonames-alexandria",
+        "locator": "Feature 361058 (Alexandria)：31.20176, 29.91582"
+      }
+    ],
+    "confidence": "high"
+  }
+]

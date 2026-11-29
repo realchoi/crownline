@@ -1,0 +1,191 @@
+{
+  "order": 1060,
+  "entities": [
+    {
+      "id": "polity-carthage",
+      "entityKind": "polity",
+      "polityForms": ["state", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "迦太基",
+        "aliases": [
+          "迦太基共和国",
+          "古迦太基",
+          "Carthage",
+          "Carthaginian Republic",
+          "Punic Carthage"
+        ],
+        "local": "Qart-ḥadašt",
+        "localLanguageTag": "xpu-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -814, "precision": "circa" },
+          "end": { "year": -146, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用古典文献传统建城年代约前814年（提洛腓尼基移民建城）至前146年第三次布匿战争罗马攻毁迦太基的通行口径；考古地层亦证实前8世纪建城，而其作为独立于母邦提洛的西地中海城邦霸权与共和体制主要形成于前6世纪中叶，另列替代口径。前146年城毁导致布匿官方档案散佚，无法复原历年苏菲特（执政法官）年表；本条目仅录入古典史料可核的代表性马戈家族、巴卡家族与战时统帅，其余年份保持资料尚未校订，不推断为空位。",
+      "alternativeChronologies": [
+        {
+          "label": "约前550—前146年（自独立西地中海霸权与马戈家族时期起算）",
+          "existencePeriods": [
+            {
+              "start": { "year": -550, "precision": "circa" },
+              "end": { "year": -146, "precision": "exact" }
+            }
+          ],
+          "note": "区分早期腓尼基殖民城邦阶段与前6世纪中叶提洛衰落后迦太基独立主导西地中海商贸与政治联盟的帝国期。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-carthage",
+              "locator": "History：814 BCE traditional founding vs. 6th-century BCE independent western Mediterranean power"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古代北非突尼斯湾畔由腓尼基城邦提洛移民建立的海上贸易与共和制强权，布匿语自称「新城」（Qart-ḥadašt）。前6世纪起迦太基逐步独立并掌控西地中海贸易网络，影响范围辐射撒丁岛、西西里西部与伊比利亚南部，城邦政治以两名年选苏菲特（Suffete）、元老院及公民大会为核心。前264—前146年间迦太基与罗马共和国爆发三次布匿战争，汉尼拔·巴卡曾在第二次布匿战争率军翻越阿尔卑斯山重创罗马，但最终败于扎马并受到努米底亚持续侵蚀，前146年城破被毁。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-unesco-carthage",
+          "locator": "Brief synthesis：前9世纪建于突尼斯湾、发展为地中海贸易强权及前146年被罗马摧毁"
+        },
+        {
+          "sourceId": "source-britannica-carthage",
+          "locator": "History & Government：迦太基城邦建制、苏菲特共和政体与西地中海霸权"
+        },
+        {
+          "sourceId": "source-britannica-punic-wars",
+          "locator": "First, Second, and Third Punic Wars (264–146 BCE) 与前146年毁城"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "传统前814年建城起点属古典文献口径且早期城邦政治结构缺乏同期布匿档案。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-carthage-mago-i",
+      "names": { "primary": "马戈一世", "aliases": ["Mago I"] },
+      "description": "前6世纪中后期迦太基马戈家族奠基人，整顿陆海常备与雇佣军制，奠定迦太基西地中海霸权基础。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-carthage", "locator": "Early expansion & Magonid ascendancy (mid-6th century BCE)" }
+      ]
+    },
+    {
+      "id": "person-carthage-hamilcar-i",
+      "names": { "primary": "哈米尔卡一世", "aliases": ["Hamilcar I", "Hamilcar Mago"] },
+      "description": "马戈家族统治者与统帅，前480年率大军远征西西里，在希梅拉战役中败亡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-carthage", "locator": "Sicilian campaigns & Battle of Himera (480 BCE)：Hamilcar" }
+      ]
+    },
+    {
+      "id": "person-carthage-hamilcar-barca",
+      "names": { "primary": "哈米尔卡·巴卡", "aliases": ["Hamilcar Barca"] },
+      "description": "第一次布匿战争后期西西里战区统帅，战后平定雇佣军叛乱并开拓伊比利亚巴卡家族根据地。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-punic-wars", "locator": "First Punic War：Hamilcar Barca command in Sicily (247–241 BCE)" },
+        { "sourceId": "source-britannica-hannibal", "locator": "Early life：Hamilcar Barca in Iberia (237–229/228 BCE)" }
+      ]
+    },
+    {
+      "id": "person-carthage-hannibal-barca",
+      "names": { "primary": "汉尼拔·巴卡", "aliases": ["Hannibal", "Hannibal Barca"] },
+      "description": "哈米尔卡·巴卡之子，第二次布匿战争期间率军越阿尔卑斯山取得坎尼等大捷，战后于前196年当选苏菲特推行财政与宪制改革。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hannibal", "locator": "Command in Spain & Italy (221–201 BCE) and suffete reforms (196–195 BCE)" },
+        { "sourceId": "source-britannica-punic-wars", "locator": "Second Punic War (218–201 BCE)：Hannibal" }
+      ]
+    },
+    {
+      "id": "person-carthage-hasdrubal-boetharch",
+      "names": { "primary": "哈斯德鲁巴", "aliases": ["Hasdrubal the Boetharch"] },
+      "description": "第三次布匿战争期间迦太基守城总司令，领导对罗马围城军队的最后抵抗直至前146年城破被俘。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-punic-wars", "locator": "Third Punic War (149–146 BCE)：Hasdrubal defense of Carthage" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-carthage-mago-i",
+      "personId": "person-carthage-mago-i",
+      "polityId": "polity-carthage",
+      "titles": ["军事与政治领袖"],
+      "localTitles": ["Shofet / Rab"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -550, "precision": "circa" }, "end": { "year": -530, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "仅见于查士丁等晚期拉丁史料转述，具体起止年份属约略推算。",
+      "sourceRefs": [{ "sourceId": "source-britannica-carthage", "locator": "Early expansion & Magonid ascendancy (mid-6th century BCE)" }],
+      "confidence": "medium",
+      "confidenceNote": "早期马戈家族在位年代缺乏同时代铭文，采用通史约年。"
+    },
+    {
+      "id": "reign-carthage-hamilcar-i",
+      "personId": "person-carthage-hamilcar-i",
+      "polityId": "polity-carthage",
+      "titles": ["统治者兼统帅"],
+      "localTitles": ["Basileus / Shofet"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -510, "precision": "circa" }, "end": { "year": -480, "precision": "exact" } }],
+      "chronologyStatus": "disputed",
+      "note": "希罗多德称其为迦太基之王（或指资深苏菲特），前480年战死于西西里希梅拉。",
+      "sourceRefs": [{ "sourceId": "source-britannica-carthage", "locator": "Sicilian campaigns & Battle of Himera (480 BCE)：Hamilcar" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-carthage-hamilcar-barca",
+      "personId": "person-carthage-hamilcar-barca",
+      "polityId": "polity-carthage",
+      "titles": ["陆军统帅"],
+      "localTitles": ["Strategos"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -247, "precision": "exact" }, "end": { "year": -228, "precision": "circa" } }],
+      "chronologyStatus": "accepted",
+      "note": "先后任西西里战区与伊比利亚总司令，非世袭君主或苏菲特而为共和体制下具主导权之外战统帅；阵亡于前229/前228年冬。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-punic-wars", "locator": "First Punic War：Hamilcar Barca command in Sicily (247–241 BCE)" },
+        { "sourceId": "source-britannica-hannibal", "locator": "Early life：Hamilcar Barca in Iberia (237–229/228 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-carthage-hannibal-barca",
+      "personId": "person-carthage-hannibal-barca",
+      "polityId": "polity-carthage",
+      "titles": ["统帅", "苏菲特（执政法官）"],
+      "localTitles": ["Strategos", "Shofet"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -221, "precision": "exact" }, "end": { "year": -201, "precision": "exact" } },
+        { "start": { "year": -196, "precision": "exact" }, "end": { "year": -195, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前221—前201年任迦太基伊比利亚及意大利战区总司令（战时军事统帅，非民政长官）；前196—前195年出任民政最高长官苏菲特并推行改革，旋即流亡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hannibal", "locator": "Command in Spain & Italy (221–201 BCE) and suffete reforms (196–195 BCE)" },
+        { "sourceId": "source-britannica-punic-wars", "locator": "Second Punic War (218–201 BCE)：Hannibal" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-carthage-hasdrubal-boetharch",
+      "personId": "person-carthage-hasdrubal-boetharch",
+      "polityId": "polity-carthage",
+      "titles": ["战时统帅"],
+      "localTitles": ["Strategos"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -149, "precision": "exact" }, "end": { "year": -146, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "第三次布匿战争期间掌握迦太基城防最高军政权力直至城陷。",
+      "sourceRefs": [{ "sourceId": "source-britannica-punic-wars", "locator": "Third Punic War (149–146 BCE)：Hasdrubal defense of Carthage" }],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

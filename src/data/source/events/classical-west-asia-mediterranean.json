@@ -1,0 +1,152 @@
+[
+  {
+    "id": "event-destruction-of-carthage-146",
+    "type": "dissolution",
+    "title": "迦太基城陷落与第三次布匿战争终结",
+    "periods": [
+      {
+        "start": { "year": -146, "precision": "exact" },
+        "end": { "year": -146, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-roman-republic", "polity-carthage"],
+    "regionIds": ["region-north-africa", "region-europe"],
+    "summary": "前146年春，罗马前执政官小西庇阿历经三年围攻攻破迦太基城，焚毁城市并奴役残余居民，在故地设立罗马阿非利加行省，迦太基独立政权就此终结。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-punic-wars",
+        "locator": "Third Punic War (149–146 BCE)：146 BCE capture and destruction of Carthage by Scipio Aemilianus"
+      },
+      {
+        "sourceId": "source-unesco-carthage",
+        "locator": "Brief synthesis：前146年布匿战争末期罗马摧毁迦太基城（ID 37）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-parthian-capture-seleucia-141",
+    "type": "battle",
+    "title": "安息米特拉达梯一世攻占底格里斯河塞琉西亚",
+    "periods": [
+      {
+        "start": { "year": -141, "precision": "exact" },
+        "end": { "year": -141, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-parthian-empire", "polity-seleucid-empire"],
+    "regionIds": ["region-west-asia"],
+    "summary": "前141年夏，安息国王米特拉达梯一世挥师进入巴比伦尼亚并攻占塞琉古东部都城底格里斯河塞琉西亚，两河流域政治重心由希腊化塞琉古帝国转向伊朗阿萨息斯王朝。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-parthian",
+        "locator": "Mithridates I：141 BCE conquest of Babylonia and Seleucia on the Tigris"
+      },
+      {
+        "sourceId": "source-iranica-seleucus",
+        "locator": "Seleucia on the Tigris：141 BCE capture by Parthian king Mithridates I"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-fall-of-alexandria-30",
+    "type": "dissolution",
+    "title": "屋大维进驻亚历山大里亚与托勒密王国终结",
+    "periods": [
+      {
+        "start": { "year": -30, "precision": "exact" },
+        "end": { "year": -30, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-roman-republic", "polity-ptolemaic-kingdom"],
+    "regionIds": ["region-north-africa", "region-europe"],
+    "summary": "前30年8月屋大维攻入亚历山大里亚，安东尼与克娄巴特拉七世相继自尽，罗马将埃及收为直辖领地，延续近三百年的希腊化托勒密王朝终结。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-ptolemaic",
+        "locator": "Cleopatra VII：August 30 BCE capture of Alexandria by Octavian and Roman annexation of Egypt"
+      },
+      {
+        "sourceId": "source-met-ptolemaic",
+        "locator": "正文：30 BCE fall of Alexandria and end of the Ptolemaic dynasty"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-parthia-embassy-eastern-han-101",
+    "type": "diplomatic",
+    "title": "安息王满屈遣使献师子与大鸟于东汉",
+    "periods": [
+      {
+        "start": { "year": 101, "precision": "exact" },
+        "end": { "year": 101, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-parthian-empire", "polity-cn-eastern-han"],
+    "regionIds": ["region-east-asia", "region-west-asia"],
+    "summary": "东汉和帝永元十三年（101年），安息王满屈（学界多比定为帕科鲁斯二世）再遣使团抵东汉洛阳宫廷，进献狮子及条支大鸟（鸵鸟，汉时称「安息雀」），见证东汉与安息在丝绸之路上的官方遣使往来。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷八十八 西域传第七十八：永元十三年（101），安息王满屈复献师子及条支大鸟，时谓之安息雀"
+      },
+      {
+        "sourceId": "source-iranica-chinese-iranian-relations-i",
+        "locator": "Parthian period：101 CE Parthian embassy of Pacorus II (Manqu) to Eastern Han court"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-trajan-captures-ctesiphon-116",
+    "type": "battle",
+    "title": "罗马皇帝图拉真攻占安息都城泰西封",
+    "periods": [
+      {
+        "start": { "year": 116, "precision": "exact" },
+        "end": { "year": 116, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-roman-empire", "polity-parthian-empire"],
+    "regionIds": ["region-west-asia", "region-europe"],
+    "summary": "公元116年，罗马皇帝图拉真率军沿幼发拉底河与底格里斯河南下攻占安息冬都泰西封，一度在两河流域设立行省并拥立亲罗马傀儡王；117年图拉真去世后，继任皇帝哈德良放弃两河新占领土，幼发拉底河界得以恢复。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-ctesiphon",
+        "locator": "Parthian period：116 CE capture of Ctesiphon by Roman emperor Trajan"
+      },
+      {
+        "sourceId": "source-britannica-roman-empire",
+        "locator": "Trajan：114–117 CE Parthian campaign and capture of Ctesiphon in 116 CE"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-battle-of-edessa-260",
+    "type": "battle",
+    "title": "埃德萨战役与罗马皇帝瓦勒里安被俘",
+    "periods": [
+      {
+        "start": { "year": 260, "precision": "exact" },
+        "end": { "year": 260, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-roman-empire", "polity-sasanian-empire"],
+    "regionIds": ["region-west-asia", "region-europe"],
+    "summary": "公元260年，萨珊帝国沙普尔一世在美索不达米亚北部的埃德萨附近击败罗马东方军团并生擒罗马皇帝瓦勒里安；沙普尔一世在纳克什鲁斯塔姆三语铭文（ŠKZ）及摩崖浮雕中详细记述此役战果。战役发生于埃德萨周边而非双方都城，故地图不虚构事件锚点。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-shapur-i",
+        "locator": "Third Roman campaign (260 CE)：defeat and capture of Emperor Valerian near Edessa and Carrhae; ŠKZ inscription"
+      },
+      {
+        "sourceId": "source-britannica-roman-empire",
+        "locator": "Crisis of the 3rd Century：260 CE capture of Valerian by Shapur I"
+      }
+    ],
+    "confidence": "high"
+  }
+]

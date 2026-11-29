@@ -1,0 +1,54 @@
+[
+  {
+    "id": "geo-seleucid-seleucia",
+    "polityId": "polity-seleucid-empire",
+    "periods": [
+      {
+        "start": { "year": -305, "precision": "circa" },
+        "end": { "year": -141, "precision": "exact" }
+      }
+    ],
+    "placeName": "Seleucia on the Tigris",
+    "role": "capital",
+    "coordinates": { "latitude": 33.09444, "longitude": 44.52222 },
+    "positionPrecision": "approximate",
+    "positionNote": "Encyclopaedia Iranica 确认塞琉古一世约前305年营建底格里斯河塞琉西亚作为两河东部都城，前141年为安息米特拉达梯一世攻占；坐标取 Pleiades 894084 古城中心锚点，前312—前306年早期巴比伦驻地暂不另立点位，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-seleucus",
+        "locator": "Foundations：Seleucia on the Tigris founded c. 305 BCE as eastern capital; lost to Parthians in 141 BCE"
+      },
+      {
+        "sourceId": "source-pleiades-seleucia-tigris",
+        "locator": "Place 894084 (Seleucia on the Tigris / Tell Umar)：33.09444, 44.52222"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-seleucid-antioch",
+    "polityId": "polity-seleucid-empire",
+    "periods": [
+      {
+        "start": { "year": -300, "precision": "exact" },
+        "end": { "year": -63, "precision": "exact" }
+      }
+    ],
+    "placeName": "Antioch",
+    "role": "capital",
+    "coordinates": { "latitude": 36.20655, "longitude": 36.15722 },
+    "positionPrecision": "approximate",
+    "positionNote": "资料确认塞琉古一世于前300年在奥龙特斯河畔建安条克城，作为西部核心都城延续至前64—前63年罗马设立叙利亚行省；坐标取 GeoNames 现代安塔基亚城市级记录作区域锚点，不表示古代城垣范围或帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-seleucid",
+        "locator": "Antioch on the Orontes：founded 300 BCE by Seleucus I, primary western capital until 64/63 BCE"
+      },
+      {
+        "sourceId": "source-geonames-antakya",
+        "locator": "Feature 323779 (Antakya)：36.20655, 36.15722"
+      }
+    ],
+    "confidence": "high"
+  }
+]

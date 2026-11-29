@@ -104,9 +104,11 @@ describe("多地区全览分组", () => {
     const scope: RegionScope = { mode: "custom", regionIds: ["region-europe"] };
     const [europe] = buildOverviewTimelineGroups(data, overviewMatches(scope), scope);
 
-    expect(europe!.range).toEqual({ startYear: 330, endYear: 1922 });
+    expect(europe!.range).toEqual({ startYear: -509, endYear: 1922 });
     expect(europe!.matches.map(({ entity }) => entity.names.primary)).toEqual(
       expect.arrayContaining([
+        "罗马共和国",
+        "罗马帝国",
         "法兰克王国",
         "英格兰王国",
         "拜占庭帝国",

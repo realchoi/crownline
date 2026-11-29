@@ -1,0 +1,28 @@
+[
+  {
+    "id": "geo-carthage-carthage",
+    "polityId": "polity-carthage",
+    "periods": [
+      {
+        "start": { "year": -814, "precision": "circa" },
+        "end": { "year": -146, "precision": "exact" }
+      }
+    ],
+    "placeName": "Carthage",
+    "role": "capital",
+    "coordinates": { "latitude": 36.8528, "longitude": 10.3233 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认迦太基考古遗址位于突尼斯湾畔，始建于前9世纪并于前146年遭罗马共和国摧毁；坐标采用 UNESCO 37 号遗产核心丘陵区登记点位作城邦锚点，不表示海外商站控制范围或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-carthage",
+        "locator": "Brief synthesis：前9世纪建于突尼斯湾畔、发展为地中海贸易强权并于前146年毁于罗马（ID 37）"
+      },
+      {
+        "sourceId": "source-unesco-carthage-maps",
+        "locator": "WHC ID 37-001 Archaeological Site of Carthage：N36 51 10 / E10 19 23.9（36.8528, 10.3233）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

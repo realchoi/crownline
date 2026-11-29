@@ -61,7 +61,14 @@ export const WORLD_MAP_POLITY_IDS = [
   "polity-chimu-empire",
   "polity-purepecha-empire",
   "polity-numidia",
-  "polity-almohad-caliphate"
+  "polity-almohad-caliphate",
+  "polity-achaemenid-empire",
+  "polity-seleucid-empire",
+  "polity-parthian-empire",
+  "polity-carthage",
+  "polity-ptolemaic-kingdom",
+  "polity-roman-republic",
+  "polity-roman-empire"
 ] as const;
 
 export const CHINA_MAP_POLITY_IDS = [

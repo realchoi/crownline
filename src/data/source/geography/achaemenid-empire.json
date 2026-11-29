@@ -1,0 +1,110 @@
+[
+  {
+    "id": "geo-achaemenid-pasargadae",
+    "polityId": "polity-achaemenid-empire",
+    "periods": [
+      {
+        "start": { "year": -550, "precision": "exact" },
+        "end": { "year": -522, "precision": "exact" }
+      }
+    ],
+    "placeName": "Pasargadae",
+    "role": "capital",
+    "coordinates": { "latitude": 30.1938, "longitude": 53.1673 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认帕萨尔加德由居鲁士二世于前6世纪建为阿契美尼德王朝首座都城，至大流士一世营建苏萨与波斯波利斯前为早期王室中心；坐标取遗产登记点位作古城区域锚点，不表示宫苑边界或帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-pasargadae",
+        "locator": "Brief synthesis：帕萨尔加德为居鲁士大帝于前6世纪建立的阿契美尼德帝国首座王朝都城（ID 1106）"
+      },
+      {
+        "sourceId": "source-unesco-pasargadae-maps",
+        "locator": "WHC ID 1106 Pasargadae：N30 11 37.788 / E53 10 2.244（30.1938, 53.1673）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-achaemenid-babylon",
+    "polityId": "polity-achaemenid-empire",
+    "periods": [
+      {
+        "start": { "year": -539, "precision": "exact" },
+        "end": { "year": -331, "precision": "exact" }
+      }
+    ],
+    "placeName": "Babylon",
+    "role": "political-center",
+    "coordinates": { "latitude": 32.542, "longitude": 44.4208 },
+    "positionPrecision": "approximate",
+    "positionNote": "前539年居鲁士二世入主巴比伦后，该城作为阿契美尼德帝国在两河流域的核心行宫与行政中心延续至前331年亚历山大进驻；坐标取 UNESCO 巴比伦遗址登记点位作区域锚点，不表示帝国唯一首都或疆域范围。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-achaemenid-dynasty",
+        "locator": "Cyrus II & Capital centers：539 BCE conquest of Babylon; Babylon as Achaemenid Mesopotamian royal center until 331 BCE"
+      },
+      {
+        "sourceId": "source-unesco-babylon",
+        "locator": "Brief synthesis：巴比伦古城遗址与两河流域古代政治中心（ID 278rev）"
+      },
+      {
+        "sourceId": "source-unesco-babylon-maps",
+        "locator": "WHC ID 278rev Babylon：N32 32 31.09 / E44 25 15（32.5420, 44.4208）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-achaemenid-susa",
+    "polityId": "polity-achaemenid-empire",
+    "periods": [
+      {
+        "start": { "year": -521, "precision": "exact" },
+        "end": { "year": -331, "precision": "exact" }
+      }
+    ],
+    "placeName": "Susa",
+    "role": "capital",
+    "coordinates": { "latitude": 32.1895, "longitude": 48.2564 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 与 Iranica 资料确认苏萨自大流士一世起成为阿契美尼德帝国重要行政与冬季王宫都城，延续至前331年马其顿军攻入；坐标取苏萨遗址登记点位作区域锚点，不表示古城范围或帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-susa",
+        "locator": "Brief synthesis：大流士一世营建阿帕达纳宫，苏萨成为阿契美尼德帝国行政与冬宫都城（ID 1455）"
+      },
+      {
+        "sourceId": "source-unesco-susa-maps",
+        "locator": "WHC ID 1455-001 Susa：N32 11 22.05 / E48 15 22.94（32.1895, 48.2564）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-achaemenid-persepolis",
+    "polityId": "polity-achaemenid-empire",
+    "periods": [
+      {
+        "start": { "year": -518, "precision": "circa" },
+        "end": { "year": -330, "precision": "exact" }
+      }
+    ],
+    "placeName": "Persepolis",
+    "role": "capital",
+    "coordinates": { "latitude": 29.9344, "longitude": 52.8903 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认波斯波利斯由大流士一世约前518年营建，为阿契美尼德帝国礼仪都城直至前330年被毁；帝国采取多都城巡幸治理，单一点位不表示全年唯一首都或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-persepolis",
+        "locator": "Brief synthesis：大流士一世于前518年营建波斯波利斯为阿契美尼德礼仪都城，前330年陷落（ID 114）"
+      },
+      {
+        "sourceId": "source-unesco-persepolis-maps",
+        "locator": "WHC ID 114 Persepolis：N29 56 3.984 / E52 53 25.008（29.9344, 52.8903）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

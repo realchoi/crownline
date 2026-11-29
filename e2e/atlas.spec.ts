@@ -2480,4 +2480,85 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     expect(pageErrors).toEqual([]);
   });
+
+  test("阶段 6：公元前—古典时代迦太基事件信标、跨公元前/后两河钻芯跳零与罗马 2.5D 地层", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=-146");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元前 146 年");
+
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "非洲" })
+        .click();
+    }
+
+    const carthageBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：迦太基城陷落与第三次布匿战争终结/
+    });
+    await expect(carthageBeacon).toBeVisible({ timeout: 5000 });
+    await carthageBeacon.click();
+
+    const eventPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：迦太基城陷落与第三次布匿战争终结"
+    });
+    await expect(eventPanel).toBeVisible();
+    await expect(eventPanel).toContainText("Carthage");
+    await expect(eventPanel).toContainText("罗马共和国");
+    await expect(eventPanel).toContainText("迦太基");
+    await expect(eventPanel).toContainText("Third Punic War");
+    await expectNoSeriousA11yViolations(page);
+
+    // 公元前 1 年两河流域钻芯直达 + 逐年步进跳过公元 0 年进入公元 1 年。
+    await page.goto("/?view=atlas&mode=point&year=-1&core=33.31,44.36,150");
+    await expect(atlas).toContainText("公元前 1 年");
+    const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel).toContainText("5 个政权");
+    await expect(corePanel).toContainText("阿契美尼德帝国");
+    await expect(corePanel).toContainText("塞琉古帝国");
+    await expect(corePanel).toContainText("安息帝国");
+    await expect(corePanel).toContainText("萨珊帝国");
+    await expect(corePanel).toContainText("阿拔斯哈里发");
+
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(corePanel).toHaveCount(0);
+    }
+
+    const dock = atlas.getByRole("region", { name: "时空操控坞" });
+    await dock.getByRole("button", { name: "逐年微调" }).click();
+    await dock.getByRole("button", { name: "下一年" }).click();
+    await expect(atlas).toContainText("公元 1 年");
+    expect(new URL(page.url()).searchParams.get("year")).toBe("1");
+
+    if (!isMobile) {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+      await page.goto("/?view=atlas&mode=point&year=-1&strata=1");
+      await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "欧洲" })
+        .click();
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Rome"]')).toBeVisible({
+        timeout: 5000
+      });
+    }
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
 });

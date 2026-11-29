@@ -48,12 +48,12 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     id: "moment-qin-unification",
     year: -221,
     title: "秦统一与欧亚",
-    subtitle: "秦始皇建制，同期已收录孔雀帝国与库施王国",
+    subtitle: "秦始皇建制，同期覆盖孔雀、塞琉古、安息、托勒密、迦太基与罗马共和国",
     regionScope: { mode: "global" },
     viewMode: "timeline",
     voyage: {
-      kicker: "公元前 221 年 · 欧亚非共时切片",
-      summary: "从咸阳出发飞越恒河与尼罗河流域，观照前 221 年已收录的三座早期帝国中心。",
+      kicker: "公元前 221 年 · 欧亚非古典共时切片",
+      summary: "从咸阳出发西望恒河、两河与地中海，观照前 221 年欧亚非主要古典政权共时格局。",
       waypoints: [
         {
           id: "qin-xianyang",
@@ -65,21 +65,31 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
           dwellMs: 5200
         },
         {
-          id: "qin-maurya",
-          title: "恒河华氏城 · 孔雀帝国",
-          caption: "同期南亚次大陆由孔雀帝国以华氏城为中心统治，与秦在欧亚东南部遥相并立。",
-          highlightEntityIds: ["polity-maurya-empire"],
-          camera: { longitude: 85.1, latitude: 25.6, zoom: 3.7, pitch: 18, bearing: 0 },
+          id: "qin-maurya-west-asia",
+          title: "恒河至两河 · 孔雀、塞琉古与安息",
+          caption: "南亚孔雀帝国据华氏城，西亚塞琉古帝国与新兴安息帝国并立伊朗高原与两河流域。",
+          highlightEntityIds: [
+            "polity-maurya-empire",
+            "polity-seleucid-empire",
+            "polity-parthian-empire"
+          ],
+          camera: { longitude: 60, latitude: 31, zoom: 2.6, pitch: 18, bearing: 0 },
           showRelationships: false,
-          dwellMs: 5200
+          dwellMs: 5400
         },
         {
-          id: "qin-kush",
-          title: "尼罗河麦罗埃 · 库施王国",
-          caption: "东非尼罗河中游的库施王国以麦罗埃为都，构成此时已收录的跨洲并存政权。",
-          highlightEntityIds: ["polity-kingdom-of-kush", "polity-cn-qin", "polity-maurya-empire"],
-          camera: { longitude: 52, latitude: 24, zoom: 2.35, pitch: 12, bearing: 0 },
-          showRelationships: false,
+          id: "qin-mediterranean-nile",
+          title: "地中海与尼罗河 · 罗马、迦太基、托勒密与库施",
+          caption:
+            "西地中海罗马共和国与迦太基长期对峙；尼罗河流域托勒密王国与库施王国在下努比亚保持文化交流。",
+          highlightEntityIds: [
+            "polity-roman-republic",
+            "polity-carthage",
+            "polity-ptolemaic-kingdom",
+            "polity-kingdom-of-kush"
+          ],
+          camera: { longitude: 22, latitude: 31, zoom: 2.75, pitch: 16, bearing: 0 },
+          showRelationships: true,
           dwellMs: 5600
         }
       ]
@@ -89,20 +99,31 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     id: "moment-han-silk-road",
     year: 100,
     title: "汉与贵霜丝路",
-    subtitle: "东汉、贵霜帝国与阿克苏姆、蒂卡尔同期并立",
+    subtitle: "东汉、贵霜、安息与罗马连通陆海丝路，同期并立阿克苏姆、库施与蒂卡尔",
     regionScope: { mode: "global" },
     viewMode: "map",
     voyage: {
-      kicker: "公元 100 年 · 丝路与跨洋并立",
-      summary: "循洛阳与贝格拉姆之间的已校订丝路贸易弧线西望，再转向红海与中美洲古典早期。",
+      kicker: "公元 100 年 · 欧亚丝路与跨洋并立",
+      summary:
+        "循洛阳、贝格拉姆、泰西封至罗马的已校订丝路贸易弧线西望，再转向红海与中美洲古典早期。",
       waypoints: [
         {
           id: "han-silk-corridor",
-          title: "洛阳至贝格拉姆 · 丝路通道",
+          title: "洛阳至贝格拉姆 · 东汉与贵霜",
           caption:
             "公元 100 年，东汉都洛阳、贵霜据贝格拉姆；经中亚—南亚通道形成已校订的丝路贸易往来。",
           highlightEntityIds: ["polity-cn-eastern-han", "polity-kushan-empire"],
           camera: { longitude: 91, latitude: 35, zoom: 3.05, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "han-parthia-rome",
+          title: "泰西封至罗马 · 安息与罗马帝国",
+          caption:
+            "安息帝国据守伊朗高原与两河商道，与地中海的罗马帝国保持陆上转口贸易；次年安息王满屈再通使东汉。",
+          highlightEntityIds: ["polity-parthian-empire", "polity-roman-empire"],
+          camera: { longitude: 29, latitude: 37, zoom: 2.9, pitch: 18, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         },

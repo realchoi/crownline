@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-roman-empire-rome",
+    "polityId": "polity-roman-empire",
+    "periods": [
+      {
+        "start": { "year": -27, "precision": "exact" },
+        "end": { "year": 285, "precision": "exact" }
+      }
+    ],
+    "placeName": "Rome",
+    "role": "capital",
+    "coordinates": { "latitude": 41.8902, "longitude": 12.4923 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 与大英百科资料确认罗马在前27年元首制建立至284—286年戴克里先改革前一直为罗马帝国首都，跨公元前后延续（不含公元0年）；286年后罗马仍保有元老院与象征首都地位但宫廷常驻边防行宫。坐标取 UNESCO 91 号遗产登记点位作区域锚点，不表示帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-rome",
+        "locator": "Brief synthesis：罗马历史中心作为罗马帝国首都与元首制宫廷所在（ID 91）"
+      },
+      {
+        "sourceId": "source-britannica-roman-empire",
+        "locator": "Principate to Diocletian (27 BCE–285 CE)：Rome as imperial capital prior to Tetrarchic court relocation"
+      },
+      {
+        "sourceId": "source-unesco-rome-maps",
+        "locator": "WHC ID 91quater-001 Historic Centre of Rome：N41 53 24.8 / E12 29 32.3（41.8902, 12.4923）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-roman-empire-mediolanum",
+    "polityId": "polity-roman-empire",
+    "periods": [
+      {
+        "start": { "year": 286, "precision": "exact" },
+        "end": { "year": 395, "precision": "exact" }
+      }
+    ],
+    "placeName": "Mediolanum",
+    "role": "political-center",
+    "coordinates": { "latitude": 45.46427, "longitude": 9.18951 },
+    "positionPrecision": "approximate",
+    "positionNote": "大英百科资料确认286年马克西米安与戴克里先分治后，梅迪奥拉努（今米兰）成为罗马帝国西部核心行宫，至395年狄奥多西一世去世期间多次作为帝国政令中枢；晚古罗马实行特里尔、尼科米底亚、君士坦丁堡与梅迪奥拉努并存的多中心体制，本点位不把其写成唯一固定皇都，亦不表示帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-roman-empire",
+        "locator": "Tetrarchy and 4th-century imperial residences (286–395 CE)：Mediolanum (Milan) as western imperial residence"
+      },
+      {
+        "sourceId": "source-geonames-milan",
+        "locator": "Feature 3173435 (Milan / ancient Mediolanum)：45.46427, 9.18951"
+      }
+    ],
+    "confidence": "high"
+  }
+]

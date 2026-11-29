@@ -1,0 +1,370 @@
+{
+  "order": 1090,
+  "entities": [
+    {
+      "id": "polity-roman-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "罗马帝国",
+        "aliases": ["罗马帝政时代", "大秦", "Roman Empire", "Principate and Dominate"],
+        "local": "Imperium Romanum",
+        "localLanguageTag": "la"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -27, "precision": "exact" },
+          "end": { "year": 395, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用前27年屋大维获授「奥古斯都」尊号确立元首制至公元395年狄奥多西一世去世、东西罗马帝国永久分治的统一帝国口径；存续跨越公元前与公元后（跳过公元0年）。本数据集已另设「拜占庭帝国」（约330—1453）追踪君士坦丁堡东罗马延续脉络，因此330—395年间两者在君士坦丁建都后的帝国整体与东部中心维度存在口径重叠；常见延伸至476年西罗马末帝罗慕路斯·奥古斯都被废的口径已列为替代年代。统治者录入元首制与四帝共治至统一终结的代表皇帝，三世纪危机等未逐一列入年份保持资料尚未校订。",
+      "alternativeChronologies": [
+        {
+          "label": "前27—476年（含西罗马帝国延续至罗慕路斯·奥古斯都被废）",
+          "existencePeriods": [
+            {
+              "start": { "year": -27, "precision": "exact" },
+              "end": { "year": 476, "precision": "exact" }
+            }
+          ],
+          "note": "以476年奥多亚克废黜西罗马末帝罗慕路斯·奥古斯都为传统西罗马帝国终点；该阶段帝国西部已不再管辖西亚与埃及。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-roman-empire",
+              "locator": "Overview：27 BCE Principate, 395 CE permanent division, 476 CE end of Western Empire"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-europe", "region-north-africa", "region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "由奥古斯都于前27年确立元首制而形成的环地中海古典帝国，拉丁语自称 Imperium Romanum，汉代史籍称「大秦」。帝国鼎盛时期横跨西欧、巴尔干、北非沿海、埃及、黎凡特与安纳托利亚，以罗马法、公民权扩展、军团边防与地中海海陆道路网络维系统治。前期以罗马为首都，在东方先后与安息、萨珊帝国围绕亚美尼亚与两河流域长期战和，并在埃及南界与库施王国缔结《萨摩斯和约》。284年戴克里先推行四帝共治后行宫转向梅迪奥拉努（今米兰）、尼科米底亚与君士坦丁堡等战略重镇，395年狄奥多西一世卒后帝国永久分为东、西两部分。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-roman-empire",
+          "locator": "Overview & History：27 BCE–395 CE 元首制、五贤帝、四帝共治与东西分治"
+        },
+        {
+          "sourceId": "source-met-roman-empire",
+          "locator": "正文：The Roman Empire (27 B.C.–393 A.D.) 帝国演进、文化网络与晚古转型"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-roman-empire-augustus",
+      "names": { "primary": "奥古斯都", "aliases": ["Augustus", "Gaius Julius Caesar Octavianus", "屋大维"] },
+      "description": "罗马帝国开国元首，前27年确立元首制，任内与安息、库施分别达成外交和解，开启罗马和平时期。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Augustus (27 BCE–14 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-tiberius",
+      "names": { "primary": "提比略", "aliases": ["Tiberius"] },
+      "description": "儒略-克劳狄王朝第二任皇帝，审慎守成并稳固莱茵河、多瑙河与东方幼发拉底河防线。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Tiberius (14–37 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-claudius",
+      "names": { "primary": "克劳狄一世", "aliases": ["Claudius"] },
+      "description": "公元41—54年在位的儒略-克劳狄王朝皇帝，发动对不列颠的征服并扩建奥斯提亚港口与中央官僚机构。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Claudius (41–54 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-nero",
+      "names": { "primary": "尼禄", "aliases": ["Nero"] },
+      "description": "儒略-克劳狄王朝末帝，任内与安息沃洛吉斯一世缔结63年《拉恩德亚和约》，68年因叛乱自尽。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Nero (54–68 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-vespasian",
+      "names": { "primary": "韦帕芗", "aliases": ["Vespasian"] },
+      "description": "结束四帝之年动乱并建立弗拉维王朝，整顿财政并兴建罗马斗兽场。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Vespasian (69–79 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-trajan",
+      "names": { "primary": "图拉真", "aliases": ["Trajan"] },
+      "description": "五贤帝之一，征服达契亚并于114—117年东征安息攻克泰西封，使罗马版图臻于极盛。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Trajan (98–117 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-hadrian",
+      "names": { "primary": "哈德良", "aliases": ["Hadrian"] },
+      "description": "放弃两河新占行省转向巩固边防，巡视全境行省并修筑哈德良长城与万神殿。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Hadrian (117–138 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-antoninus-pius",
+      "names": { "primary": "安敦尼·庇护", "aliases": ["Antoninus Pius"] },
+      "description": "五贤帝时代最为承平的皇帝之一，维系法制修明与地中海长期稳定。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Antoninus Pius (138–161 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-marcus-aurelius",
+      "names": { "primary": "马可·奥勒留", "aliases": ["Marcus Aurelius"] },
+      "description": "斯多葛哲学家皇帝，任内与共治帝维鲁斯对安息作战并在多瑙河边疆长期抵御马科曼尼战争。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Marcus Aurelius (161–180 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-septimius-severus",
+      "names": { "primary": "塞普蒂米乌斯·塞维鲁", "aliases": ["Septimius Severus"] },
+      "description": "出身北非大莱普蒂斯，建立塞维鲁王朝，197—198年再度攻克安息都城泰西封并设立美索不达米亚行省。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Septimius Severus (193–211 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-valerian",
+      "names": { "primary": "瓦勒里安", "aliases": ["Valerian"] },
+      "description": "三世纪危机中的罗马皇帝，公元260年在埃德萨战役中被萨珊沙普尔一世生擒，系史上唯一被外敌俘获的罗马皇帝。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Valerian (253–260 CE) and capture by Shapur I" },
+        { "sourceId": "source-iranica-shapur-i", "locator": "Third campaign (260 CE)：capture of Valerian at Edessa" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-aurelian",
+      "names": { "primary": "奥勒良", "aliases": ["Aurelian"] },
+      "description": "平定帕尔米拉与高卢割据政权重新统一帝国，修筑罗马奥勒良城墙，被尊为「世界光复者」。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Aurelian (270–275 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-diocletian",
+      "names": { "primary": "戴克里先", "aliases": ["Diocletian"] },
+      "description": "结束三世纪危机，创立四帝共治与行省管区行政改革，将帝国东西行政重心迁离罗马城。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Diocletian (284–305 CE) and Tetrarchy" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-constantine-i",
+      "names": { "primary": "君士坦丁一世", "aliases": ["Constantine I", "Constantine the Great"] },
+      "description": "313年颁布《米兰敕令》确立基督教合法地位，324年重新统一全帝国，330年营建并启用新都君士坦丁堡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Constantine I (306–337 CE)" }
+      ]
+    },
+    {
+      "id": "person-roman-empire-theodosius-i",
+      "names": { "primary": "狄奥多西一世", "aliases": ["Theodosius I", "Theodosius the Great"] },
+      "description": "最后一位同时统治罗马东西两部的皇帝，395年去世后帝国由两子分治，永久形成西罗马与东罗马（拜占庭）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-empire", "locator": "Theodosius I (379–395 CE) and permanent division of 395 CE" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-roman-empire-augustus",
+      "personId": "person-roman-empire-augustus",
+      "polityId": "polity-roman-empire",
+      "titles": ["奥古斯都", "第一公民（元首）"],
+      "localTitles": ["Imperator Caesar Augustus", "Princeps"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -27, "precision": "exact" }, "end": { "year": 14, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "在位跨公元前27年1月至公元14年8月（跳过公元0年，按含首尾年份计41个历年，实际在位约40年余）。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Augustus (27 BCE–14 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-tiberius",
+      "personId": "person-roman-empire-tiberius",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus", "Princeps"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 14, "precision": "exact" }, "end": { "year": 37, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Tiberius (14–37 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-claudius",
+      "personId": "person-roman-empire-claudius",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 41, "precision": "exact" }, "end": { "year": 54, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Claudius (41–54 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-nero",
+      "personId": "person-roman-empire-nero",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 54, "precision": "exact" }, "end": { "year": 68, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Nero (54–68 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-vespasian",
+      "personId": "person-roman-empire-vespasian",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 69, "precision": "exact" }, "end": { "year": 79, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Vespasian (69–79 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-trajan",
+      "personId": "person-roman-empire-trajan",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 98, "precision": "exact" }, "end": { "year": 117, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Trajan (98–117 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-hadrian",
+      "personId": "person-roman-empire-hadrian",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 117, "precision": "exact" }, "end": { "year": 138, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Hadrian (117–138 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-antoninus-pius",
+      "personId": "person-roman-empire-antoninus-pius",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 138, "precision": "exact" }, "end": { "year": 161, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Antoninus Pius (138–161 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-marcus-aurelius",
+      "personId": "person-roman-empire-marcus-aurelius",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 161, "precision": "exact" }, "end": { "year": 180, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "161—169年与卢修斯·维鲁斯共治，177—180年与康茂德共治。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Marcus Aurelius (161–180 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-septimius-severus",
+      "personId": "person-roman-empire-septimius-severus",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 193, "precision": "exact" }, "end": { "year": 211, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Septimius Severus (193–211 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-valerian",
+      "personId": "person-roman-empire-valerian",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 253, "precision": "exact" }, "end": { "year": 260, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "与子加里恩努斯共治，主政东方战线并于260年被萨珊军俘获。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Valerian (253–260 CE) and capture by Shapur I" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-aurelian",
+      "personId": "person-roman-empire-aurelian",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 270, "precision": "exact" }, "end": { "year": 275, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Aurelian (270–275 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-diocletian",
+      "personId": "person-roman-empire-diocletian",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝（东部奥古斯都）"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 284, "precision": "exact" }, "end": { "year": 305, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "286年起与马克西米安共掌东西两部，293年确立四帝共治，305年主动退位。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Diocletian (284–305 CE) and Tetrarchy" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-constantine-i",
+      "personId": "person-roman-empire-constantine-i",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 306, "precision": "exact" }, "end": { "year": 337, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "306年于西部即位，324年统一全帝国，330年启建君士坦丁堡。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Constantine I (306–337 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-empire-theodosius-i",
+      "personId": "person-roman-empire-theodosius-i",
+      "polityId": "polity-roman-empire",
+      "titles": ["罗马皇帝"],
+      "localTitles": ["Augustus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 379, "precision": "exact" }, "end": { "year": 395, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "379年任东部皇帝，394—395年最后一次短暂统一全罗马帝国。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-empire", "locator": "Theodosius I (379–395 CE) and permanent division of 395 CE" }],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

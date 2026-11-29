@@ -44,7 +44,7 @@ describe("全览时间窗口", () => {
 
     await user.click(screen.getByRole("button", { name: "恢复全时期" }));
     expect(searchParams().has("from")).toBe(false);
-    expect(screen.getByRole("status")).toHaveTextContent("显示 137 / 137 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 144 / 144 个条目");
     expect(
       screen.getByRole("group", { name: "统一时间刻度：前2070—1922，每500年一格" })
     ).toBeInTheDocument();

@@ -211,4 +211,77 @@ describe("时间海拔地层（atlasStrata）纯函数", () => {
       prevSlice = val;
     }
   });
+
+  it("罗马、两河与波斯古都年轮柱跨公元前后严格升序、跳过公元 0 年且精准激活切片", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    const modelBce1 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: -1 });
+    const modelCe1 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 1 });
+
+    // 1. 罗马年轮柱：罗马共和国（-509..-27）在下，罗马帝国（-27..285）在上；-1 与 1 年均点亮罗马帝国且不产生公元 0 年。
+    const romeBce1 = modelBce1.columns.find((col) => col.siteLabel === "Rome");
+    const romeCe1 = modelCe1.columns.find((col) => col.siteLabel === "Rome");
+    expect(romeBce1).toBeDefined();
+    expect(romeBce1!.isMultiLayer).toBe(true);
+    expect(romeBce1!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-roman-republic",
+      "polity-roman-empire"
+    ]);
+    expect(
+      romeBce1!.rings.every((r) => r.startYear !== 0 && r.endYear !== 0 && r.midYear !== 0)
+    ).toBe(true);
+    expect(romeBce1!.rings[1]!.isActiveAtSliceYear).toBe(true);
+    expect(romeCe1!.rings[1]!.isActiveAtSliceYear).toBe(true);
+
+    // 罗马柱跨公元前后切片高度严格单调非降。
+    const towerH = 112;
+    let prevRomeSlice = Number.NEGATIVE_INFINITY;
+    for (const year of [-600, -509, -146, -27, -1, 1, 116, 285, 500]) {
+      const m = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: year });
+      const col = m.columns.find((item) => item.siteLabel === "Rome")!;
+      const elevs = computeStrataRingElevations(col.rings, towerH, 9);
+      const val = computeStrataSliceElevation(col, elevs, m.sliceYear, m.sliceAltitude, towerH)!;
+      expect(val).toBeGreaterThanOrEqual(prevRomeSlice);
+      prevRomeSlice = val;
+    }
+
+    // 2. 两河古都年轮柱：汇聚阿契美尼德巴比伦、塞琉古塞琉西亚、安息泰西封、萨珊泰西封与阿拔斯巴格达，跨公元前后严格升序。
+    const mesoCol = modelBce1.columns.find((col) =>
+      col.rings.some((ring) => ring.snapshot.id === "geo-parthian-ctesiphon")
+    );
+    expect(mesoCol).toBeDefined();
+    expect(mesoCol!.polityCount).toBeGreaterThanOrEqual(5);
+    expect(mesoCol!.rings.map((r) => r.entity.id)).toEqual(
+      expect.arrayContaining([
+        "polity-achaemenid-empire",
+        "polity-seleucid-empire",
+        "polity-parthian-empire",
+        "polity-sasanian-empire",
+        "polity-abbasid-caliphate"
+      ])
+    );
+    for (let i = 1; i < mesoCol!.rings.length; i += 1) {
+      expect(mesoCol!.rings[i]!.startOrdinal).toBeGreaterThanOrEqual(
+        mesoCol!.rings[i - 1]!.startOrdinal
+      );
+      expect(mesoCol!.rings[i]!.midYear).not.toBe(0);
+    }
+    expect(
+      mesoCol!.rings.some(
+        (ring) => ring.entity.id === "polity-parthian-empire" && ring.isActiveAtSliceYear
+      )
+    ).toBe(true);
+
+    // 3. 波斯法尔斯年轮柱：帕萨尔加德（-550..-522）在下、波斯波利斯（-518..-330）在上。
+    const persiaCol = modelBce1.columns.find((col) =>
+      col.rings.some((ring) => ring.snapshot.id === "geo-achaemenid-persepolis")
+    );
+    expect(persiaCol).toBeDefined();
+    expect(persiaCol!.rings.map((r) => r.snapshot.id)).toEqual([
+      "geo-achaemenid-pasargadae",
+      "geo-achaemenid-persepolis"
+    ]);
+  });
 });

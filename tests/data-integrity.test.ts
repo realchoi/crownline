@@ -142,7 +142,7 @@ function mappedTopLevelRegionIds(): Set<string> {
 describe("生产历史数据", () => {
   it("保留中国七个阶段和七十三个时间轴实体，并扩展全球总实体数量", () => {
     expect(data.timelineSections).toHaveLength(7);
-    expect(data.entities).toHaveLength(137);
+    expect(data.entities).toHaveLength(144);
     expect(data.timelineSections.flatMap((section) => section.entityIds)).toHaveLength(73);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([
@@ -158,7 +158,7 @@ describe("生产历史数据", () => {
   });
 
   it("收录全球均衡样本政权并为每条政权接入任期", () => {
-    expect(data.entities).toHaveLength(137);
+    expect(data.entities).toHaveLength(144);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([...GLOBAL_SAMPLE_POLITY_IDS])
     );
@@ -175,14 +175,14 @@ describe("生产历史数据", () => {
       return entityKind === "polity" && !historicalRegionIds.includes("region-china");
     });
 
-    expect(worldPolities).toHaveLength(63);
+    expect(worldPolities).toHaveLength(70);
     expect(worldPolities.every(({ displayCategory }) => displayCategory === "regional")).toBe(true);
   });
 
   it("有本地名称的实体均携带有效语言标签", () => {
     const localizedEntities = data.entities.filter(({ names }) => names.local !== undefined);
 
-    expect(localizedEntities).toHaveLength(48);
+    expect(localizedEntities).toHaveLength(54);
     for (const entity of localizedEntities) {
       expect(entity.names.localLanguageTag, entity.id).toBeTruthy();
       expect(
@@ -192,12 +192,12 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为六十三个世界样本政权提供九十六条可追溯地理快照", () => {
+  it("为七十个世界样本政权提供一百零九条可追溯地理快照", () => {
     const worldSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return WORLD_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(worldSnapshots).toHaveLength(96);
+    expect(worldSnapshots).toHaveLength(109);
     expect(worldSnapshots.every(({ sourceRefs }) => sourceRefs.length > 0)).toBe(true);
     for (const polityId of WORLD_MAP_POLITY_IDS) {
       expect(
@@ -213,7 +213,7 @@ describe("生产历史数据", () => {
     });
 
     expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(195);
+    expect(data.geographicSnapshots).toHaveLength(208);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -436,16 +436,16 @@ describe("生产历史数据", () => {
 
   it("通过结构和跨记录校验", () => {
     expect(validateCrownlineData(data)).toEqual({ valid: true, issues: [] });
-    expect(data.entities).toHaveLength(137);
+    expect(data.entities).toHaveLength(144);
   });
 
   it("结构化关系覆盖七种类型并保持事件与来源闭合", () => {
     expect(new Set(data.relationships.map(({ type }) => type))).toEqual(
       new Set(RELATIONSHIP_TYPES)
     );
-    expect(data.relationships).toHaveLength(132);
-    expect(data.events).toHaveLength(34);
-    expect(data.sources).toHaveLength(314);
+    expect(data.relationships).toHaveLength(151);
+    expect(data.events).toHaveLength(40);
+    expect(data.sources).toHaveLength(357);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -1360,6 +1360,226 @@ describe("生产历史数据", () => {
     ).toEqual(["person-almohad-umar-al-murtada"]);
     expect(activePlaces("polity-almohad-caliphate", 1140)).toEqual(["Tinmel"]);
     expect(activePlaces("polity-almohad-caliphate", 1200)).toEqual(["Marrakesh"]);
+  });
+
+  it("扩展西亚、欧洲与北非古代—古典连续脉络的七个政权、分期点位、替代口径与关系网络", () => {
+    const classicalPolityIds = [
+      "polity-achaemenid-empire",
+      "polity-seleucid-empire",
+      "polity-parthian-empire",
+      "polity-carthage",
+      "polity-ptolemaic-kingdom",
+      "polity-roman-republic",
+      "polity-roman-empire"
+    ] as const;
+    for (const id of classicalPolityIds) {
+      expectWorldPolityDetails(id, 5);
+    }
+
+    // 阿契美尼德：多都城巡幸体系（帕萨尔加德 / 巴比伦 / 苏萨 / 波斯波利斯）与大流士一世在位
+    expect(
+      rulerSnapshot("polity-achaemenid-empire", -500).entries.map(({ person }) => person.id)
+    ).toEqual(["person-achaemenid-darius-i"]);
+    expect(activePlaces("polity-achaemenid-empire", -545)).toEqual(["Pasargadae"]);
+    expect(activePlaces("polity-achaemenid-empire", -500)).toEqual([
+      "Babylon",
+      "Susa",
+      "Persepolis"
+    ]);
+
+    // 塞琉古：德米特里二世被安息俘虏后的两段复立任期，以及塞琉西亚与安条克东西两都
+    expect(
+      rulerSnapshot("polity-seleucid-empire", -140).entries.map(({ person }) => person.id)
+    ).toEqual(["person-seleucid-demetrius-ii"]);
+    expect(
+      rulerSnapshot("polity-seleucid-empire", -135).entries.map(({ person }) => person.id)
+    ).toEqual(["person-seleucid-antiochus-vii"]);
+    expect(
+      rulerSnapshot("polity-seleucid-empire", -127).entries.map(({ person }) => person.id)
+    ).toEqual(["person-seleucid-demetrius-ii"]);
+    expect(activePlaces("polity-seleucid-empire", -200)).toEqual([
+      "Seleucia on the Tigris",
+      "Antioch"
+    ]);
+    expect(activePlaces("polity-seleucid-empire", -100)).toEqual(["Antioch"]);
+
+    // 安息：跨越公元前/后（弗拉特斯五世 -2..4 跳过公元0年），尼萨迁至泰西封
+    expect(
+      rulerSnapshot("polity-parthian-empire", -1).entries.map(({ person }) => person.id)
+    ).toEqual(["person-parthian-phraates-v"]);
+    expect(
+      rulerSnapshot("polity-parthian-empire", 1).entries.map(({ person }) => person.id)
+    ).toEqual(["person-parthian-phraates-v"]);
+    expect(activePlaces("polity-parthian-empire", -200)).toEqual(["Nisa"]);
+    expect(activePlaces("polity-parthian-empire", -1)).toEqual(["Ctesiphon"]);
+    expect(activePlaces("polity-parthian-empire", 1)).toEqual(["Ctesiphon"]);
+
+    // 迦太基：汉尼拔统帅与苏菲特两段任期，以及前814/前550替代口径
+    expect(rulerSnapshot("polity-carthage", -210).entries.map(({ person }) => person.id)).toEqual([
+      "person-carthage-hannibal-barca"
+    ]);
+    expect(rulerSnapshot("polity-carthage", -196).entries.map(({ person }) => person.id)).toEqual([
+      "person-carthage-hannibal-barca"
+    ]);
+    expect(activePlaces("polity-carthage", -146)).toEqual(["Carthage"]);
+
+    // 托勒密王国：托勒密九世两段任期、克娄巴特拉七世与亚历山大里亚都城
+    expect(
+      rulerSnapshot("polity-ptolemaic-kingdom", -110).entries.map(({ person }) => person.id)
+    ).toEqual(["person-ptolemaic-ptolemy-ix"]);
+    expect(
+      rulerSnapshot("polity-ptolemaic-kingdom", -85).entries.map(({ person }) => person.id)
+    ).toEqual(["person-ptolemaic-ptolemy-ix"]);
+    expect(
+      rulerSnapshot("polity-ptolemaic-kingdom", -30).entries.map(({ person }) => person.id)
+    ).toEqual(["person-ptolemaic-cleopatra-vii"]);
+    expect(activePlaces("polity-ptolemaic-kingdom", -30)).toEqual(["Alexandria"]);
+
+    // 罗马共和国与罗马帝国：共和国→元首制替代口径、奥古斯都跨公元前后、罗马→梅迪奥拉努行宫迁移
+    const romanRepublic = data.entities.find(({ id }) => id === "polity-roman-republic");
+    const romanEmpire = data.entities.find(({ id }) => id === "polity-roman-empire");
+    expect(romanRepublic?.chronologyStatus).toBe("disputed");
+    expect(romanRepublic?.alternativeChronologies?.length).toBeGreaterThanOrEqual(2);
+    expect(romanEmpire?.chronologyStatus).toBe("disputed");
+    expect(romanEmpire?.alternativeChronologies).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          existencePeriods: [
+            {
+              start: { year: -27, precision: "exact" },
+              end: { year: 476, precision: "exact" }
+            }
+          ]
+        })
+      ])
+    );
+    expect(
+      rulerSnapshot("polity-roman-republic", -40).entries.map(({ person }) => person.id)
+    ).toEqual(["person-roman-republic-octavian", "person-roman-republic-mark-antony"]);
+    expect(rulerSnapshot("polity-roman-empire", -1).entries.map(({ person }) => person.id)).toEqual(
+      ["person-roman-empire-augustus"]
+    );
+    expect(rulerSnapshot("polity-roman-empire", 1).entries.map(({ person }) => person.id)).toEqual([
+      "person-roman-empire-augustus"
+    ]);
+    expect(activePlaces("polity-roman-republic", -146)).toEqual(["Rome"]);
+    expect(activePlaces("polity-roman-empire", 100)).toEqual(["Rome"]);
+    expect(activePlaces("polity-roman-empire", 350)).toEqual(["Mediolanum"]);
+
+    // 全部 19 条古典批次关系与 6 条事件均带完整定位
+    const batchRelationshipIds = [
+      "relationship-achaemenid-kush-frontier-tribute",
+      "relationship-seleucid-maurya-indus-treaty",
+      "relationship-seleucid-ptolemaic-syrian-wars",
+      "relationship-seleucid-parthian-wars",
+      "relationship-roman-republic-carthage-punic-wars",
+      "relationship-numidia-carthage-border-war",
+      "relationship-roman-republic-numidia-alliance",
+      "relationship-roman-republic-numidia-jugurthine-war",
+      "relationship-roman-republic-seleucid-war",
+      "relationship-roman-republic-ptolemaic-final-war",
+      "relationship-roman-republic-parthia-carrhae-war",
+      "relationship-roman-empire-parthia-wars",
+      "relationship-roman-empire-parthia-diplomacy",
+      "relationship-roman-empire-parthia-silk-trade",
+      "relationship-roman-empire-kush-samos-diplomacy",
+      "relationship-roman-empire-sasanian-wars",
+      "relationship-western-han-parthia-embassy",
+      "relationship-eastern-han-parthia-diplomacy-trade",
+      "relationship-ptolemaic-kush-nubia-exchange"
+    ];
+    const batchEventIds = [
+      "event-destruction-of-carthage-146",
+      "event-parthian-capture-seleucia-141",
+      "event-fall-of-alexandria-30",
+      "event-parthia-embassy-eastern-han-101",
+      "event-trajan-captures-ctesiphon-116",
+      "event-battle-of-edessa-260"
+    ];
+    expect(data.relationships.map(({ id }) => id)).toEqual(
+      expect.arrayContaining(batchRelationshipIds)
+    );
+    expect(data.events.map(({ id }) => id)).toEqual(expect.arrayContaining(batchEventIds));
+
+    // 回归门禁：古波斯王号使用古波斯语转写而非萨珊/现代波斯语，塞琉古不含杜撰别名，
+    // 且古典批次来源不使用已失效/错配链接或泛化 UNESCO 列表首页。
+    const achaemenidReigns = data.reigns.filter(
+      ({ polityId }) => polityId === "polity-achaemenid-empire"
+    );
+    expect(
+      achaemenidReigns.every(({ localTitles }) =>
+        localTitles?.every((title) => title.startsWith("Khshayathiya"))
+      )
+    ).toBe(true);
+    const seleucid = data.entities.find(({ id }) => id === "polity-seleucid-empire");
+    expect(seleucid?.names.aliases).not.toContain("条支前驱");
+    expect(seleucid?.chronologyNote).toContain("前163年");
+    expect(seleucid?.chronologyNote).toContain("前149—前146年");
+    expect(seleucid?.chronologyNote).toContain("前124—前70年");
+    expect(seleucid?.chronologyNote).toContain("前63年");
+
+    const ptolemaic = data.entities.find(({ id }) => id === "polity-ptolemaic-kingdom");
+    expect(ptolemaic?.chronologyNote).toContain("前106—前89年");
+    expect(ptolemaic?.chronologyNote).toContain("前57—前56年");
+
+    const vologasesI = data.reigns.find(({ id }) => id === "reign-parthian-vologases-i");
+    const pacorusII = data.reigns.find(({ id }) => id === "reign-parthian-pacorus-ii");
+    expect(vologasesI?.periods[0]?.start.precision).toBe("circa");
+    expect(vologasesI?.periods[0]?.end.precision).toBe("circa");
+    expect(pacorusII?.periods[0]?.start.precision).toBe("circa");
+    expect(pacorusII?.periods[0]?.end.precision).toBe("circa");
+
+    // 阶段 6 全部古典政权任期：凡引用 c. 约年的起点不得标 exact，相邻交接年精度须一致。
+    for (const polityId of classicalPolityIds) {
+      const polityReigns = data.reigns.filter((reign) => reign.polityId === polityId);
+      for (const reign of polityReigns) {
+        const hasCircaStartLocator = reign.sourceRefs.some(({ locator }) =>
+          /\(c\.\s*\d/.test(locator ?? "")
+        );
+        if (hasCircaStartLocator) {
+          expect(reign.periods[0]?.start.precision, reign.id).toBe("circa");
+        }
+      }
+      for (let index = 1; index < polityReigns.length; index += 1) {
+        const prev = polityReigns[index - 1]!;
+        const curr = polityReigns[index]!;
+        const prevEnd = prev.periods[prev.periods.length - 1]!.end;
+        const currStart = curr.periods[0]!.start;
+        if (prevEnd.year === currStart.year) {
+          expect(currStart.precision, `${prev.id} → ${curr.id}`).toBe(prevEnd.precision);
+        }
+      }
+    }
+
+    const hanParthiaEmbassy = data.relationships.find(
+      ({ id }) => id === "relationship-western-han-parthia-embassy"
+    );
+    const shijiRef = hanParthiaEmbassy?.sourceRefs.find(
+      ({ sourceId }) => sourceId === "source-wikisource-shiji"
+    );
+    expect(shijiRef?.locator).not.toContain("（-115）");
+    expect(shijiRef?.locator).toContain("约前115—前105年");
+
+    const romanParthiaSilk = data.relationships.find(
+      ({ id }) => id === "relationship-roman-empire-parthia-silk-trade"
+    );
+    const houHanshuSilkRef = romanParthiaSilk?.sourceRefs.find(
+      ({ sourceId }) => sourceId === "source-wikisource-hou-hanshu"
+    );
+    expect(houHanshuSilkRef?.locator).not.toContain("大秦（97）");
+    expect(houHanshuSilkRef?.locator).toContain("延熹九年（166）");
+
+    const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+    expect(sourceById.get("source-met-seleucid")?.url).toBe(
+      "https://www.metmuseum.org/essays/the-seleucid-empire-323-64-b-c"
+    );
+    expect(sourceById.get("source-met-roman-republic")?.url).toBe(
+      "https://www.metmuseum.org/essays/the-roman-republic"
+    );
+    expect(sourceById.get("source-strabo-geography-book-15")?.url).toContain("15B*.html");
+    expect(sourceById.get("source-strabo-geography-book-17")?.url).toContain("17A3*.html");
+    expect(sourceById.get("source-herodotus-histories")?.url).toMatch(/^https:\/\//);
+    expect(data.sources.some(({ url }) => url === "https://whc.unesco.org/en/list/")).toBe(false);
   });
 
   it("为全部七十一个中国政权提供统治者详情", () => {

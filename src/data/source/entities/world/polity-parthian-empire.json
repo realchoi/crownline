@@ -1,0 +1,357 @@
+{
+  "order": 1050,
+  "entities": [
+    {
+      "id": "polity-parthian-empire",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "安息帝国",
+        "aliases": [
+          "帕提亚帝国",
+          "阿萨息斯王朝",
+          "安息",
+          "Parthian Empire",
+          "Arsacid Empire"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -247, "precision": "circa" },
+          "end": { "year": 224, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用安息纪年起点约前247年（阿萨息斯一世加冕纪元）至公元224年霍尔木兹甘战役阿尔达班四世败亡于萨珊阿尔达希尔一世的通行口径；帕尔尼部实际攻取塞琉古帕提亚行省约在前238年，另作替代口径披露。帝国存续跨越公元前与公元后（不含公元0年）。因阿萨息斯钱币长期沿用希腊语君主王号（Basileus Basileon Arsakes），缺少单一公认的同期本土领土国号，本地原名保持缺省并登记审查说明；统治者仅收录钱币与史料锚定的主要君主，内战并立诸王及缺载年份保持未知。",
+      "alternativeChronologies": [
+        {
+          "label": "约前238—224年（自帕尔尼部攻占帕提亚行省起算）",
+          "existencePeriods": [
+            {
+              "start": { "year": -238, "precision": "circa" },
+              "end": { "year": 224, "precision": "exact" }
+            }
+          ],
+          "note": "区分前247年安息纪年建元与约前238年阿萨息斯一世攻占帕提亚行省、确立领土国家的时间差。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-parthian",
+              "locator": "Origins：247 BCE Arsacid era vs. c. 238 BCE conquest of Parthia"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "由阿萨息斯王朝在伊朗高原与美索不达米亚建立的古代波斯帝国，中国史籍称「安息」。前3世纪中叶帕尔尼部首领阿萨息斯一世趁塞琉古内乱自立，米特拉达梯一世于前141年夺取巴比伦尼亚与塞琉西亚，帝国随后以底格里斯河畔泰西封为主要冬都，并保留尼萨、赫卡通皮洛斯与埃克巴坦那等王室中心。安息扼守汉朝与罗马世界之间的丝绸之路陆上要道，与罗马在幼发拉底河和亚美尼亚长期角逐并多次议和，公元224年为萨珊帝国取代。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-parthian",
+          "locator": "Overview & History：247 BCE–224 CE 阿萨息斯王朝兴起、两河扩张与萨珊取代"
+        },
+        {
+          "sourceId": "source-met-parthian",
+          "locator": "正文：The Parthian Empire (247 B.C.–224 A.D.) 东西商路与罗马角逐"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "早期纪年（前247与前238）及部分中后期并立君主在位年代仍依赖钱币学订正。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-parthian-arsaces-i",
+      "names": { "primary": "阿萨息斯一世", "aliases": ["Arsaces I", "Arshak I"] },
+      "description": "安息帝国（阿萨息斯王朝）缔造者，率帕尔尼部进据帕提亚行省并奠定王朝名号传统。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Arsaces I (c. 247–217 BCE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-mithridates-i",
+      "names": { "primary": "米特拉达梯一世", "aliases": ["Mithridates I", "Mithradates I"] },
+      "description": "将安息由地区王国扩建为大帝国的关键君主，攻占米底与巴比伦尼亚并于前141年入主塞琉西亚。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Mithridates I (c. 171–138/132 BCE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-phraates-ii",
+      "names": { "primary": "弗拉特斯二世", "aliases": ["Phraates II"] },
+      "description": "前129年击败并击杀塞琉古王安条克七世，永久终结塞琉古对伊朗与两河的反攻，后阵亡于东方游牧部族战事。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Phraates II (c. 132–127 BCE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-mithridates-ii",
+      "names": { "primary": "米特拉达梯二世", "aliases": ["Mithridates II", "Mithradates II"] },
+      "description": "自称「万王之王」，稳定东方边疆并西拓幼发拉底河边界，任内接见西汉汉武帝所遣使节并与罗马苏拉初通使。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Mithridates II (c. 124–91 BCE)" },
+        { "sourceId": "source-iranica-chinese-iranian-relations-i", "locator": "Parthian period：Mithridates II and Han embassy" }
+      ]
+    },
+    {
+      "id": "person-parthian-orodes-ii",
+      "names": { "primary": "奥罗德斯二世", "aliases": ["Orodes II"] },
+      "description": "安息全盛期君主之一，任内名将苏莱纳于前53年卡莱战役全歼罗马克拉苏军团，前40年遣子帕科鲁斯一度攻入叙利亚。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Orodes II (c. 57–37 BCE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-phraates-iv",
+      "names": { "primary": "弗拉特斯四世", "aliases": ["Phraates IV"] },
+      "description": "击退安东尼东征，并于前20年与罗马奥古斯都达成外交和解，归还卡莱战役缴获的罗马军团鹰旗。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Phraates IV (c. 37–2 BCE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-phraates-v",
+      "names": { "primary": "弗拉特斯五世", "aliases": ["Phraates V", "Phraataces"] },
+      "description": "弗拉特斯四世之子，与其母穆萨共治，在位横跨公元前与公元后之交并于公元1年与罗马盖乌斯·凯撒议定亚美尼亚边界。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Phraates V / Phraataces (2 BCE–4 CE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-artabanus-ii",
+      "names": { "primary": "阿尔达班二世", "aliases": ["Artabanus II"] },
+      "description": "推翻亲罗马君主沃诺涅斯一世，以伊朗贵族为根基巩固王权，公元37年与罗马提比略重议幼发拉底河边界。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Artabanus II (c. 10–38 CE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-vologases-i",
+      "names": { "primary": "沃洛吉斯一世", "aliases": ["Vologases I"] },
+      "description": "重振伊朗文化传统，公元63年与罗马尼禄缔结《拉恩德亚和约》，确立阿萨息斯支系执掌亚美尼亚的折中体制。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Vologases I (c. 51–78 CE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-pacorus-ii",
+      "names": { "primary": "帕科鲁斯二世", "aliases": ["Pacorus II", "满屈"] },
+      "description": "1世纪末至2世纪初安息君主；《后汉书·西域传》所记永元十三年（101）献师子与大鸟的安息王「满屈」通常比定为其人。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Pacorus II (c. 78–105/115 CE)" },
+        { "sourceId": "source-wikisource-hou-hanshu", "locator": "卷八十八 西域传：永元十三年（101）安息王满屈复献师子及条支大鸟" }
+      ]
+    },
+    {
+      "id": "person-parthian-osroes-i",
+      "names": { "primary": "奥斯罗埃斯一世", "aliases": ["Osroes I", "Khosrow I"] },
+      "description": "统治帝国西部并长期与沃洛吉斯三世分庭抗礼，公元114—117年间直面罗马皇帝图拉真东征与泰西封陷落。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Osroes I (c. 109–129 CE) and Trajan campaign" }
+      ]
+    },
+    {
+      "id": "person-parthian-vologases-iv",
+      "names": { "primary": "沃洛吉斯四世", "aliases": ["Vologases IV"] },
+      "description": "重归帝国一统，公元161—166年与罗马爆发帕提亚战争，任内泰西封遭罗马军劫掠。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Vologases IV (147–191 CE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-vologases-v",
+      "names": { "primary": "沃洛吉斯五世", "aliases": ["Vologases V"] },
+      "description": "公元197—198年面对罗马皇帝塞普蒂米乌斯·塞维鲁东征与泰西封再陷，帝国实力显著削弱。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Vologases V (191–208 CE)" }
+      ]
+    },
+    {
+      "id": "person-parthian-artabanus-iv",
+      "names": { "primary": "阿尔达班四世", "aliases": ["Artabanus IV", "Artabanus V"] },
+      "description": "安息帝国末代主要君主，曾于217年尼西比斯战役迫使罗马议和，公元224年战死于霍尔木兹甘，王朝遂亡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-parthian", "locator": "Artabanus IV (c. 213–224 CE) and defeat by Ardashir I" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-parthian-arsaces-i",
+      "personId": "person-parthian-arsaces-i",
+      "polityId": "polity-parthian-empire",
+      "titles": ["安息国王"],
+      "localTitles": ["Basileus Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -247, "precision": "circa" }, "end": { "year": -217, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "起点按安息纪年约前247年，终年约前217或前211年，学界对早期王系仍存分歧。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Arsaces I (c. 247–217 BCE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-mithridates-i",
+      "personId": "person-parthian-mithridates-i",
+      "polityId": "polity-parthian-empire",
+      "titles": ["安息国王", "大王"],
+      "localTitles": ["Basileus Megas Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -171, "precision": "circa" }, "end": { "year": -132, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "传统终年作前138年，近代钱币与巴比伦楔形文字研究多定为约前132年。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Mithridates I (c. 171–138/132 BCE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-phraates-ii",
+      "personId": "person-parthian-phraates-ii",
+      "polityId": "polity-parthian-empire",
+      "titles": ["安息国王"],
+      "localTitles": ["Basileus Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -132, "precision": "circa" }, "end": { "year": -127, "precision": "circa" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Phraates II (c. 132–127 BCE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-mithridates-ii",
+      "personId": "person-parthian-mithridates-ii",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -124, "precision": "circa" }, "end": { "year": -91, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "即位年代常见约前124/前123年口径，终年有约前91年与约前88年等钱币学分歧。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Mithridates II (c. 124–91 BCE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-orodes-ii",
+      "personId": "person-parthian-orodes-ii",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -57, "precision": "circa" }, "end": { "year": -37, "precision": "circa" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Orodes II (c. 57–37 BCE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-phraates-iv",
+      "personId": "person-parthian-phraates-iv",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -37, "precision": "circa" }, "end": { "year": -2, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Phraates IV (c. 37–2 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-parthian-phraates-v",
+      "personId": "person-parthian-phraates-v",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2, "precision": "exact" }, "end": { "year": 4, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "在位跨公元前2年至公元4年（跳过公元0年），期间与母后穆萨共治。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Phraates V / Phraataces (2 BCE–4 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-parthian-artabanus-ii",
+      "personId": "person-parthian-artabanus-ii",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 10, "precision": "circa" }, "end": { "year": 38, "precision": "circa" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Artabanus II (c. 10–38 CE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-vologases-i",
+      "personId": "person-parthian-vologases-i",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 51, "precision": "circa" }, "end": { "year": 78, "precision": "circa" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Vologases I (c. 51–78 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-parthian-pacorus-ii",
+      "personId": "person-parthian-pacorus-ii",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 78, "precision": "circa" }, "end": { "year": 105, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "终年有约105与约110/115年等不同钱币学口径，任内与多位竞争者并立。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Pacorus II (c. 78–105/115 CE)" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-osroes-i",
+      "personId": "person-parthian-osroes-i",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王（西部）"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 109, "precision": "circa" }, "end": { "year": 129, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "主要控制两河与西伊朗，同时期东部由沃洛吉斯三世统治。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Osroes I (c. 109–129 CE) and Trajan campaign" }],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-parthian-vologases-iv",
+      "personId": "person-parthian-vologases-iv",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 147, "precision": "exact" }, "end": { "year": 191, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Vologases IV (147–191 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-parthian-vologases-v",
+      "personId": "person-parthian-vologases-v",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 191, "precision": "exact" }, "end": { "year": 208, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Vologases V (191–208 CE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-parthian-artabanus-iv",
+      "personId": "person-parthian-artabanus-iv",
+      "polityId": "polity-parthian-empire",
+      "titles": ["万王之王"],
+      "localTitles": ["Basileus Basileon Arsakes"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": 213, "precision": "circa" }, "end": { "year": 224, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "在位后期与沃洛吉斯六世分立，224年败亡于霍尔木兹甘标志着阿萨息斯帝国主体终结。",
+      "sourceRefs": [{ "sourceId": "source-britannica-parthian", "locator": "Artabanus IV (c. 213–224 CE) and defeat by Ardashir I" }],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

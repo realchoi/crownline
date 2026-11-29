@@ -1,0 +1,60 @@
+[
+  {
+    "id": "geo-parthian-nisa",
+    "polityId": "polity-parthian-empire",
+    "periods": [
+      {
+        "start": { "year": -247, "precision": "circa" },
+        "end": { "year": -130, "precision": "circa" }
+      }
+    ],
+    "placeName": "Nisa",
+    "role": "political-center",
+    "coordinates": { "latitude": 37.9513, "longitude": 58.211 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认尼萨（老尼萨与新尼萨）为安息帝国最早的王室要塞与核心基地之一；早期安息亦并行使用赫卡通皮洛斯等中心，此点位采用老尼萨遗址登记坐标作早期东北伊朗—帕提亚区域锚点，不表示唯一都城或帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-nisa",
+        "locator": "Brief synthesis：Parthian Fortresses of Nisa 为前3世纪起安息帝国最早的王室要塞与早期都城中心（ID 1242）"
+      },
+      {
+        "sourceId": "source-unesco-nisa-maps",
+        "locator": "WHC ID 1242-002 Old Nisa：N37 57 4.53 / E58 12 39.57（37.9513, 58.2110）"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "早期尼萨与赫卡通皮洛斯的行政主次转换缺少精确单年记录，止年作约前130年。"
+  },
+  {
+    "id": "geo-parthian-ctesiphon",
+    "polityId": "polity-parthian-empire",
+    "periods": [
+      {
+        "start": { "year": -129, "precision": "circa" },
+        "end": { "year": 224, "precision": "exact" }
+      }
+    ],
+    "placeName": "Ctesiphon",
+    "role": "capital",
+    "coordinates": { "latitude": 33.0937384, "longitude": 44.5807874 },
+    "positionPrecision": "approximate",
+    "positionNote": "Encyclopaedia Iranica 与大都会博物馆资料确认安息帝国在征服两河流域后于前2世纪后期以泰西封为主要冬都与帝国政治中心，跨公元前后延续至224年萨珊取代安息；坐标复用塔克基斯拉遗址 OSM 节点作古城区域锚点，不表示政权疆域或全年唯一驻地。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-ctesiphon",
+        "locator": "Parthian period：前2世纪后期兴起为安息冬都与帝国政治中心，116/165/198年屡遭罗马攻占，224年归萨珊"
+      },
+      {
+        "sourceId": "source-p0-met-ctesiphon",
+        "locator": "Ctesiphon：安息（帕提亚）时期作为底格里斯河畔冬都与大都会中心"
+      },
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 13337155458（Taq Kasra）；33.0937384, 44.5807874；2026-09-15检索"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "泰西封从驻军营地升格为常驻冬都属渐进过程，起年采用安息稳固控制两河后的约前129年。"
+  }
+]

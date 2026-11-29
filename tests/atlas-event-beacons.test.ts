@@ -129,6 +129,86 @@ describe("历史事件时空信标领域逻辑", () => {
     expect(beacons1431[0]!.event.confidenceNote).toContain("争议");
   });
 
+  it("在公元前与古典时代年份（-146、-141、-30、101、116）构建已锚定事件信标，260年埃德萨战役不虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+
+    const classicalCases = [
+      {
+        year: -146,
+        expectedEventId: "event-destruction-of-carthage-146",
+        expectedSnapshotId: "geo-carthage-carthage",
+        prefetchIds: ["polity-carthage"],
+        detailIds: ["polity-carthage", "polity-roman-republic"]
+      },
+      {
+        year: -141,
+        expectedEventId: "event-parthian-capture-seleucia-141",
+        expectedSnapshotId: "geo-seleucid-seleucia",
+        prefetchIds: ["polity-seleucid-empire"],
+        detailIds: ["polity-seleucid-empire", "polity-parthian-empire"]
+      },
+      {
+        year: -30,
+        expectedEventId: "event-fall-of-alexandria-30",
+        expectedSnapshotId: "geo-ptolemaic-alexandria",
+        prefetchIds: ["polity-ptolemaic-kingdom"],
+        detailIds: ["polity-ptolemaic-kingdom", "polity-roman-republic"]
+      },
+      {
+        year: 101,
+        expectedEventId: "event-parthia-embassy-eastern-han-101",
+        expectedSnapshotId: "geo-eastern-han-luoyang",
+        prefetchIds: ["polity-cn-eastern-han"],
+        detailIds: ["polity-cn-eastern-han", "polity-parthian-empire"]
+      },
+      {
+        year: 116,
+        expectedEventId: "event-trajan-captures-ctesiphon-116",
+        expectedSnapshotId: "geo-parthian-ctesiphon",
+        prefetchIds: ["polity-parthian-empire"],
+        detailIds: ["polity-parthian-empire", "polity-roman-empire"]
+      }
+    ] as const;
+
+    for (const tc of classicalCases) {
+      const sel = selectMapSnapshots(polities, data.geographicSnapshots, tc.year);
+      expect(selectEventBeaconPrefetchEntityIds(sel.points, tc.year), String(tc.year)).toEqual(
+        tc.prefetchIds
+      );
+      const details = await loadDetailsMap(tc.detailIds);
+      const beacons = buildAtlasEventBeacons(
+        data.entities,
+        sel.points,
+        data.geographicSnapshots,
+        details,
+        [],
+        { timeRange: "year", currentYear: tc.year, relationMode: "off" }
+      );
+      expect(
+        beacons.map((b) => b.id),
+        String(tc.year)
+      ).toEqual([tc.expectedEventId]);
+      const snap = data.geographicSnapshots.find((s) => s.id === tc.expectedSnapshotId)!;
+      expect(beacons[0]!.coordinates).toEqual(snap.coordinates);
+      expect(beacons[0]!.sources.every((item) => item.locator !== "全文未分节")).toBe(true);
+      expect(beacons[0]!.epistemicNote).toBe(EVENT_BEACON_EPISTEMIC_NOTE);
+    }
+
+    // 260 年埃德萨战役发生于埃德萨周边而非罗马或泰西封都城，严格不虚构事件坐标信标。
+    const sel260 = selectMapSnapshots(polities, data.geographicSnapshots, 260);
+    expect(selectEventBeaconPrefetchEntityIds(sel260.points, 260)).toEqual([]);
+    const details260 = await loadDetailsMap(["polity-roman-empire", "polity-sasanian-empire"]);
+    const beacons260 = buildAtlasEventBeacons(
+      data.entities,
+      sel260.points,
+      data.geographicSnapshots,
+      details260,
+      [],
+      { timeRange: "year", currentYear: 260, relationMode: "off" }
+    );
+    expect(beacons260).toEqual([]);
+  });
+
   it("在关系弧线模式下随关系弧线呈现关联事件信标，并对输入顺序保持严格不变性", async () => {
     const polities = data.entities.filter((entity) => entity.entityKind === "polity");
     const sel1127 = selectMapSnapshots(polities, data.geographicSnapshots, 1127);

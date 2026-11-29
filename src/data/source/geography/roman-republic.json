@@ -1,0 +1,28 @@
+[
+  {
+    "id": "geo-roman-republic-rome",
+    "polityId": "polity-roman-republic",
+    "periods": [
+      {
+        "start": { "year": -509, "precision": "circa" },
+        "end": { "year": -27, "precision": "exact" }
+      }
+    ],
+    "placeName": "Rome",
+    "role": "capital",
+    "coordinates": { "latitude": 41.8902, "longitude": 12.4923 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认罗马历史中心在罗马共和国时期为元老院与公民大会所在首都；坐标采用 UNESCO 91 号遗产核心区登记点位作古城区域锚点，不表示历次扩张阶段的行省控制范围或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-rome",
+        "locator": "Brief synthesis：罗马历史中心作为罗马共和国的政治与制度首都（ID 91）"
+      },
+      {
+        "sourceId": "source-unesco-rome-maps",
+        "locator": "WHC ID 91quater-001 Historic Centre of Rome：N41 53 24.8 / E12 29 32.3（41.8902, 12.4923）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,331 @@
+{
+  "order": 1040,
+  "entities": [
+    {
+      "id": "polity-seleucid-empire",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "塞琉古帝国",
+        "aliases": ["塞琉古王国", "Seleucid Empire", "Seleucid Kingdom"],
+        "local": "Βασιλεία τῶν Σελευκιδῶν",
+        "localLanguageTag": "grc"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -312, "precision": "exact" },
+          "end": { "year": -63, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用前312年塞琉古一世复归巴比伦（塞琉古纪年起算年）至前63年庞培完成叙利亚行省设治、塞琉古王系终结的通行口径；大都会博物馆部分概述亦作前323—前64年（自亚历山大去世后继业者分治至前64年庞培废黜安条克十三世）。官方王诏使用君主个人王号而非固定国号，希腊语史料与铭文常称其为塞琉古王室统辖（Basileia ton Seleukidon）。统治者仅收录主要正式君主：前163年（安条克五世时期）、前149—前146年（亚历山大·巴拉斯时期）以及前124—前70年（内战争位诸王及亚美尼亚提格兰二世占领叙利亚时期）未逐一收录，前63年仅按争位者收录腓力二世，上述正式统治者缺口均保留为资料未校订。",
+      "alternativeChronologies": [
+        {
+          "label": "前305—前64年（自塞琉古一世正式称王至庞培废黜安条克十三世）",
+          "existencePeriods": [
+            {
+              "start": { "year": -305, "precision": "exact" },
+              "end": { "year": -64, "precision": "exact" }
+            }
+          ],
+          "note": "以塞琉古一世仿效安提柯与托勒密正式采用 Basileus 王号（前305）为起点，以前64年庞培宣布吞并叙利亚为终点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-seleucid",
+              "locator": "Overview：312 BCE Seleucid era / 305 BCE royal title / 64 BCE annexation by Pompey"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "亚历山大帝国解体后由部将塞琉古一世在西亚建立的希腊化帝国，鼎盛期囊括叙利亚、美索不达米亚、伊朗高原与小亚细亚大部。帝国在底格里斯河畔营建塞琉西亚、在奥龙特斯河畔兴建安条克作为东西两都，融合希腊城邦殖民与近东行省治理传统。塞琉古与印度孔雀帝国订立五百战象和约，与托勒密埃及反复争夺柯里叙利亚，前188年《阿帕米亚和约》后退出小亚细亚，前141—前129年间又丧失两河与伊朗高原予安息，最终于前64—前63年为罗马共和国兼并。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-seleucid",
+          "locator": "Overview & History：312–64/63 BCE 建国、扩张、阿帕米亚和约与并入罗马"
+        },
+        {
+          "sourceId": "source-met-seleucid",
+          "locator": "正文：The Seleucid Empire 希腊化治理、塞琉西亚与安条克都城"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-seleucid-seleucus-i",
+      "names": { "primary": "塞琉古一世", "aliases": ["Seleucus I Nicator", "尼卡托"] },
+      "description": "亚历山大部将与塞琉古王朝缔造者，前312年重返巴比伦，营建塞琉西亚与安条克，并与印度月护王订约。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Seleucus I Nicator (312–281 BCE)" },
+        { "sourceId": "source-iranica-seleucus", "locator": "Seleucus I：312 BCE return to Babylon & foundations" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-i",
+      "names": { "primary": "安条克一世", "aliases": ["Antiochus I Soter", "救世主安条克"] },
+      "description": "塞琉古一世之子，早年共治东部行省，即位后抵御加拉太人入侵并展开第一次叙利亚战争。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus I Soter (281–261 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-ii",
+      "names": { "primary": "安条克二世", "aliases": ["Antiochus II Theos"] },
+      "description": "在第二次叙利亚战争中与托勒密二世交锋，后期巴克特里亚与帕提亚等东部边省开始脱离中央。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus II Theos (261–246 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-seleucus-ii",
+      "names": { "primary": "塞琉古二世", "aliases": ["Seleucus II Callinicus"] },
+      "description": "在第三次叙利亚战争、兄弟内战与帕提亚独立的多重危机下勉力维系帝国核心。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Seleucus II Callinicus (246–225 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-seleucus-iii",
+      "names": { "primary": "塞琉古三世", "aliases": ["Seleucus III Ceraunus"] },
+      "description": "塞琉古二世长子，出兵小亚细亚收复失地期间在军中遇刺。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Seleucus III Ceraunus (225–223 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-iii",
+      "names": { "primary": "安条克三世", "aliases": ["Antiochus III the Great", "安条克大帝"] },
+      "description": "塞琉古帝国中兴君主，东征重建对伊朗与巴克特里亚名义宗主权，夺取柯里叙利亚，后于马格尼西亚战役败于罗马。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus III the Great (223–187 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-seleucus-iv",
+      "names": { "primary": "塞琉古四世", "aliases": ["Seleucus IV Philopator"] },
+      "description": "安条克三世之子，在《阿帕米亚和约》沉重赔款负担下维持叙利亚与两河统治。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Seleucus IV Philopator (187–175 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-iv",
+      "names": { "primary": "安条克四世", "aliases": ["Antiochus IV Epiphanes"] },
+      "description": "两度出兵埃及却因罗马使者干预退兵，在犹太推行希腊化政策引发马加比起义。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus IV Epiphanes (175–164 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-demetrius-i",
+      "names": { "primary": "德米特里一世", "aliases": ["Demetrius I Soter"] },
+      "description": "自罗马质子身份潜逃回国即位，一度稳定叙利亚，后败于竞争者亚历山大·巴拉斯。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Demetrius I Soter (162–150 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-demetrius-ii",
+      "names": { "primary": "德米特里二世", "aliases": ["Demetrius II Nicator"] },
+      "description": "两度在位的塞琉古国王，前138年东征安息被俘囚居近十年，前129年获释复立。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Demetrius II Nicator (145–138, 129–125 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-vii",
+      "names": { "primary": "安条克七世", "aliases": ["Antiochus VII Sidetes"] },
+      "description": "塞琉古最后一位具大规模反攻能力的君主，前130年一度收复巴比伦，前129年败死于安息王弗拉特斯二世之手。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus VII Sidetes (138–129 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-antiochus-xiii",
+      "names": { "primary": "安条克十三世", "aliases": ["Antiochus XIII Asiaticus"] },
+      "description": "罗马将领卢库鲁斯击败提格兰二世后扶立的末期塞琉古国王，前64年被庞培废黜。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Antiochus XIII Asiaticus (69–64 BCE)" }
+      ]
+    },
+    {
+      "id": "person-seleucid-philip-ii",
+      "names": { "primary": "腓力二世·菲洛罗马约斯", "aliases": ["Philip II Philoromaeus"] },
+      "description": "塞琉古末期在安条克与安条克十三世争位的亲罗马支系国王，前64—前63年随叙利亚并入罗马而失位。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-seleucid", "locator": "Final Seleucid claimants and annexation of Syria (64–63 BCE)" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-seleucid-seleucus-i",
+      "personId": "person-seleucid-seleucus-i",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -312, "precision": "exact" }, "end": { "year": -281, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前312年重返巴比伦开启塞琉古纪年，前305年正式称王。",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Seleucus I Nicator (312–281 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-i",
+      "personId": "person-seleucid-antiochus-i",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -281, "precision": "exact" }, "end": { "year": -261, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前292年起已任东部共治王，前281年正式单独即位。",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus I Soter (281–261 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-ii",
+      "personId": "person-seleucid-antiochus-ii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -261, "precision": "exact" }, "end": { "year": -246, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus II Theos (261–246 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-seleucus-ii",
+      "personId": "person-seleucid-seleucus-ii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -246, "precision": "exact" }, "end": { "year": -225, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Seleucus II Callinicus (246–225 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-seleucus-iii",
+      "personId": "person-seleucid-seleucus-iii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -225, "precision": "exact" }, "end": { "year": -223, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Seleucus III Ceraunus (225–223 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-iii",
+      "personId": "person-seleucid-antiochus-iii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王", "大王"],
+      "localTitles": ["Basileus Megas"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -223, "precision": "exact" }, "end": { "year": -187, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus III the Great (223–187 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-seleucus-iv",
+      "personId": "person-seleucid-seleucus-iv",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -187, "precision": "exact" }, "end": { "year": -175, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Seleucus IV Philopator (187–175 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-iv",
+      "personId": "person-seleucid-antiochus-iv",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -175, "precision": "exact" }, "end": { "year": -164, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus IV Epiphanes (175–164 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-demetrius-i",
+      "personId": "person-seleucid-demetrius-i",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -162, "precision": "exact" }, "end": { "year": -150, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Demetrius I Soter (162–150 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-demetrius-ii",
+      "personId": "person-seleucid-demetrius-ii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -145, "precision": "exact" }, "end": { "year": -138, "precision": "exact" } },
+        { "start": { "year": -129, "precision": "exact" }, "end": { "year": -125, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前138年东征安息被俘，其弟安条克七世继位；前129年获安息释归复立，分两段记录。",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Demetrius II Nicator (145–138, 129–125 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-vii",
+      "personId": "person-seleucid-antiochus-vii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -138, "precision": "exact" }, "end": { "year": -129, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus VII Sidetes (138–129 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-antiochus-xiii",
+      "personId": "person-seleucid-antiochus-xiii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -69, "precision": "exact" }, "end": { "year": -64, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Antiochus XIII Asiaticus (69–64 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-seleucid-philip-ii",
+      "personId": "person-seleucid-philip-ii",
+      "polityId": "polity-seleucid-empire",
+      "titles": ["塞琉古国王（争位）"],
+      "localTitles": ["Basileus"],
+      "role": "contender",
+      "periods": [{ "start": { "year": -65, "precision": "circa" }, "end": { "year": -63, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "前65—前63年间与安条克十三世争位，最终随罗马设立叙利亚行省而终止王统。",
+      "sourceRefs": [{ "sourceId": "source-britannica-seleucid", "locator": "Final Seleucid claimants and annexation of Syria (64–63 BCE)" }],
+      "confidence": "medium"
+    }
+  ],
+  "reignVacancies": []
+}

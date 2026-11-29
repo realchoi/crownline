@@ -15,13 +15,13 @@ describe("当前数据文档摘要", () => {
   it("README、数据契约、路线图和页面元数据与真实数据一致", async () => {
     expect(await checkDataDocs(process.cwd(), data)).toEqual([]);
     expect(buildCurrentDataStats(data)).toMatchObject({
-      entities: 137,
-      polities: 134,
+      entities: 144,
+      polities: 141,
       historicalPeriods: 3,
-      persons: 1385,
-      reigns: 1424,
-      geographicSnapshots: 195,
-      sources: 314,
+      persons: 1465,
+      reigns: 1504,
+      geographicSnapshots: 208,
+      sources: 357,
       boundarySnapshots: 0
     });
   });
@@ -40,10 +40,10 @@ describe("当前数据文档摘要", () => {
   });
 
   it.each([
-    ["entities", "137 个实体", "999 个实体"],
-    ["persons", "1385 位人物", "999 位人物"],
-    ["geographicSnapshots", "195 条地理快照", "999 条地理快照"],
-    ["sources", "314 项来源", "999 项来源"]
+    ["entities", "144 个实体", "999 个实体"],
+    ["persons", "1465 位人物", "999 位人物"],
+    ["geographicSnapshots", "208 条地理快照", "999 条地理快照"],
+    ["sources", "357 项来源", "999 项来源"]
   ])("摘要中的%s错误时失败并指出文件和字段", (field, expected, actual) => {
     const contents = renderCurrentDataStatsBlock(data).replace(expected, actual);
     const issues = checkDataDocument("README.md", contents, data);

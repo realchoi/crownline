@@ -1,0 +1,394 @@
+[
+  {
+    "id": "source-iranica-achaemenid-dynasty",
+    "title": "Achaemenid Dynasty",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Achaemenid Dynasty；用于核对阿契美尼德帝国前550—前330年建国、历代大王序列、古波斯铭文口径与帝国行政中心。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/achaemenid-dynasty",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-achaemenid",
+    "title": "The Achaemenid Persian Empire (550–330 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Achaemenid Persian Empire (550–330 B.C.)；用于核对帝国跨西亚与埃及的年代及主要都城。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-achaemenid-persian-empire-550-330-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-achaemenid",
+    "title": "Achaemenian Empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Achaemenian Empire；用于核对居鲁士二世至大流士三世的在位年代与高墨达/巴尔迪亚争议口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Achaemenian-Empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-pasargadae",
+    "title": "Pasargadae",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Pasargadae (ID 1106)；说明帕萨尔加德为居鲁士大帝于前6世纪建立的阿契美尼德王朝首座都城。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1106",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-pasargadae-maps",
+    "title": "Pasargadae - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Pasargadae (ID 1106) 官方遗产地图与登记坐标；提供帕萨尔加德遗址 WGS 84 登记经纬度作古城区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1106/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-persepolis",
+    "title": "Persepolis",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Persepolis (ID 114)；说明波斯波利斯由大流士一世于前518年营建，作为阿契美尼德帝国礼仪都城延续至前330年。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/114",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-persepolis-maps",
+    "title": "Persepolis - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Persepolis (ID 114) 官方遗产地图与登记坐标；提供波斯波利斯遗址 WGS 84 登记经纬度作古城区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/114/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-susa",
+    "title": "Susa",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Susa (ID 1455)；说明苏萨在大流士一世时期成为阿契美尼德帝国行政与冬宫都城。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1455",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-susa-maps",
+    "title": "Susa - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Susa (ID 1455) 官方遗产地图与登记坐标；提供 1455-001 苏萨考古遗址群 WGS 84 登记经纬度作古城区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1455/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-babylon",
+    "title": "Babylon",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Babylon (ID 278rev)；说明巴比伦作为两河流域古城及前539年并入阿契美尼德帝国后的重要政治中心。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/278",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-babylon-maps",
+    "title": "Babylon - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Babylon (ID 278rev) 官方遗产地图与登记坐标；提供巴比伦遗址 WGS 84 登记经纬度作古城区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/278/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-seleucid",
+    "title": "The Seleucid Empire (323–64 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Seleucid Empire (323–64 B.C.)；用于核对塞琉古帝国在西亚的兴衰与希腊化都城。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-seleucid-empire-323-64-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-seleucid",
+    "title": "Seleucid empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Seleucid empire；用于核对前312—前63年塞琉古纪年、君主序列、叙利亚战争及罗马—塞琉古战争口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Seleucid-empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-seleucus",
+    "title": "Seleucus",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Seleucus；用于核对塞琉古一世前312年复归巴比伦、营建底格里斯河塞琉西亚与前300年建安条克城。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/seleucus-kings/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-seleucia-tigris",
+    "title": "Pleiades: Seleucia on the Tigris (Place 894084)",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places: Seleucia on the Tigris (Place 894084)；提供底格里斯河塞琉西亚古城遗址 WGS 84 坐标锚点。",
+    "publisher": "Ancient World Mapping Center / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/894084",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-antakya",
+    "title": "GeoNames Feature 323779: Antakya",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 323779 (Antakya, Hatay, Turkey)；提供古代安条克（Antioch on the Orontes）对应现代城市级 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/323779/antakya.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-parthian",
+    "title": "The Parthian Empire (247 B.C.–224 A.D.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Parthian Empire (247 B.C.–224 A.D.)；用于核对安息帝国年代、与罗马关系及东西商路。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-parthian-empire-247-b-c-224-a-d",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-parthian",
+    "title": "Parthian Empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Parthian Empire；用于核对阿萨息斯一世至阿尔达班四世在位年代、卡莱战役、拉恩德亚和约及罗马—安息战争。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Parthian-Empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-ctesiphon",
+    "title": "Ctesiphon",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Ctesiphon；用于核对安息帝国前2世纪后期以泰西封为两河冬都、图拉真116年攻占及224年萨珊取代安息的口径。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/ctesiphon",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-nisa",
+    "title": "Parthian Fortresses of Nisa",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Parthian Fortresses of Nisa (ID 1242)；说明老尼萨与新尼萨为安息帝国最早的王室要塞与早期都城中心之一。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1242",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-nisa-maps",
+    "title": "Parthian Fortresses of Nisa - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Parthian Fortresses of Nisa (ID 1242) 官方遗产地图与登记坐标；提供 1242-002 老尼萨遗址 WGS 84 登记经纬度作早期区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1242/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-carthage",
+    "title": "Archaeological Site of Carthage",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Archaeological Site of Carthage (ID 37)；说明迦太基建于前9世纪、发展为西地中海海上贸易政权并于前146年为罗马所毁。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/37",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-carthage-maps",
+    "title": "Archaeological Site of Carthage - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Archaeological Site of Carthage (ID 37) 官方遗产地图与登记坐标；提供 37-001 迦太基核心丘陵区 WGS 84 登记经纬度作城邦锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/37/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-carthage",
+    "title": "Carthage",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Carthage；用于核对迦太基前814年传统建城口径、前6世纪马戈家族兴起、希梅拉战役、苏菲特共和宪制及西地中海海上扩张。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Carthage-ancient-city-Tunisia",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-hannibal",
+    "title": "Hannibal",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Hannibal；用于核对哈米尔卡·巴卡与汉尼拔·巴卡在伊比利亚、意大利的统帅任期及前196—前195年汉尼拔出任苏菲特推行宪制与财政改革。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Hannibal-Carthaginian-general-247-183-BCE",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-punic-wars",
+    "title": "Punic Wars",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Punic Wars；用于核对三次布匿战争（前264—前241、前218—前201、前149—前146）、哈斯德鲁巴守城及努米底亚参战口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/event/Punic-Wars",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-ptolemaic",
+    "title": "Egypt in the Ptolemaic Period",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Egypt in the Ptolemaic Period；用于核对托勒密王朝前305—前30年统治、亚历山大里亚都城及埃及—努比亚交流。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/egypt-in-the-ptolemaic-period",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ptolemaic",
+    "title": "Ptolemaic dynasty",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ptolemaic dynasty；用于核对托勒密一世至克娄巴特拉七世在位与复立分段、前323/前305起年争议及前30年亚历山大里亚陷落。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Ptolemaic-dynasty",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-alexandria",
+    "title": "GeoNames Feature 361058: Alexandria",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 361058 (Alexandria, Egypt)；提供托勒密埃及都城亚历山大里亚对应现代城市级 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/361058/alexandria.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-meroe",
+    "title": "Meroe",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Meroe；用于核对麦罗埃时期库施与托勒密埃及在下努比亚及伊西斯神庙的文化交流，以及前25—前20年佩特罗尼乌斯南征与奥古斯都边疆和解口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Meroe",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-roman-republic",
+    "title": "The Roman Republic",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Roman Republic；用于核对罗马共和国前509—前27年演进、政治危机与向元首制过渡口径。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-roman-republic",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-roman-republic",
+    "title": "Roman Republic",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Roman Republic；用于核对共和国起止年代争议、代表执政官/独裁官/三头同盟任期及布匿、朱古达、塞琉古与托勒密战事。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Roman-Republic",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-roman-empire",
+    "title": "The Roman Empire (27 B.C.–393 A.D.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Roman Empire (27 B.C.–393 A.D.)；用于核对元首制建立、奥古斯都至狄奥多西一世皇帝序列及晚古多中心行宫。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-roman-empire",
+    "title": "Roman Empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Roman Empire；用于核对前27年奥古斯都元首制、395年东西帝国分治与476年西罗马终结替代口径、梅迪奥拉努行宫及对外战和。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Roman-Empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-rome",
+    "title": "Historic Centre of Rome",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Historic Centre of Rome (ID 91)；说明罗马先后为罗马共和国与罗马帝国政治中心。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/91",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-rome-maps",
+    "title": "Historic Centre of Rome - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Historic Centre of Rome (ID 91) 官方遗产地图与登记坐标；提供 91quater-001 罗马历史中心核心区 WGS 84 登记经纬度作古城区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/91/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-milan",
+    "title": "GeoNames Feature 3173435: Milan",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 3173435 (Milan / ancient Mediolanum, Italy)；提供286—395年罗马西部帝国行宫梅迪奥拉努对应现代城市级 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/3173435/milan.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-strabo-geography-book-15",
+    "title": "Strabo: Geography, Book 15, Chapter 2",
+    "sourceType": "primary",
+    "citation": "Strabo, Geography, Book 15, Chapter 2 (LacusCurtius)；卷十五第二章第9节记塞琉古一世向月护王让予印度河以西边区、结通婚之好并获赠五百头战象。",
+    "authors": ["Strabo"],
+    "publisher": "University of Chicago (LacusCurtius)",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/15B*.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-strabo-geography-book-17",
+    "title": "Strabo: Geography, Book 17, Chapter 1",
+    "sourceType": "primary",
+    "citation": "Strabo, Geography, Book 17, Chapter 1, Sections 25–54 (LacusCurtius)；卷十七第一章第53—54节记佩特罗尼乌斯南征库施坎达克及库施使团赴萨摩斯岛面见奥古斯都获免贡议和。",
+    "authors": ["Strabo"],
+    "publisher": "University of Chicago (LacusCurtius)",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3*.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-herodotus-histories",
+    "title": "Herodotus: The Histories, Book 3, Chapter 97",
+    "sourceType": "primary",
+    "citation": "Herodotus, The Histories, Book 3, Chapter 97 (A. D. Godley, Perseus Digital Library)；记紧邻埃及的埃塞俄比亚（库施）人不纳常规行省赋税，而定期向波斯大王呈献黄金、乌木与象牙礼品。",
+    "authors": ["Herodotus"],
+    "publisher": "Perseus Digital Library",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=3:chapter=97",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-shiji",
+    "title": "史记",
+    "sourceType": "primary",
+    "citation": "司马迁《史记》（维基文库校录本）；卷一百二十三《大宛列传》记载汉武帝遣使安息及安息回遣使者献大鸟卵与黎轩善眩人。",
+    "authors": ["司马迁"],
+    "publisher": "维基文库",
+    "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-hou-hanshu",
+    "title": "后汉书",
+    "sourceType": "primary",
+    "citation": "范晔《后汉书》（维基文库校录本）；卷八十八《西域传》记载章和元年（87）、永元九年（97）甘英使大秦抵安息西界及永元十三年（101）安息王满屈遣使献师子与条支大鸟。",
+    "authors": ["范晔"],
+    "publisher": "维基文库",
+    "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-shapur-i",
+    "title": "Šāpur I: History",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Šāpur I: History；用于核对萨珊沙普尔一世对罗马三次战役、260年埃德萨战役俘获瓦勒里安及纳克什鲁斯塔姆三语铭文（ŠKZ）记载。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/shapur-i/",
+    "accessedAt": "2026-11-29"
+  }
+]

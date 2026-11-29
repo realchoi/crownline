@@ -1,0 +1,311 @@
+{
+  "order": 1080,
+  "entities": [
+    {
+      "id": "polity-roman-republic",
+      "entityKind": "polity",
+      "polityForms": ["state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "罗马共和国",
+        "aliases": ["罗马共和时代", "Roman Republic", "SPQR"],
+        "local": "Res Publica Romana",
+        "localLanguageTag": "la"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -509, "precision": "circa" },
+          "end": { "year": -27, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用传统约前509年驱逐王政、设立年选执政官至前27年元老院授予屋大维「奥古斯都」尊号（第一次宪制和解、元首制确立）的通行口径。早期前509年建元在现代考古与史料学中存约数十年争议；共和国向元首制转折亦常见前44年凯撒终身独裁与遇刺、前31年亚克兴战役等断点口径，且元首制初期仍保留执政官与元老院名义形式，均在替代口径中披露。共和国无世袭君主，由两名年选执政官、元老院与公民大会共治；统治者栏仅录入关键历史转折期的代表执政官、独裁官与三头同盟成员，未收录年份表示未逐年录入执政官年表，绝非空位。",
+      "alternativeChronologies": [
+        {
+          "label": "约前509—前31年（以亚克兴战役确立屋大维独揽大权为终）",
+          "existencePeriods": [
+            {
+              "start": { "year": -509, "precision": "circa" },
+              "end": { "year": -31, "precision": "exact" }
+            }
+          ],
+          "note": "部分史学分期以屋大维在前31年亚克兴海战击败安东尼与克娄巴特拉七世、终结共和内战作为共和国实质终结点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-roman-republic",
+              "locator": "End of the Republic：44 BCE Caesar / 31 BCE Actium / 27 BCE Principate settlement"
+            }
+          ]
+        },
+        {
+          "label": "约前509—前44年（以凯撒出任终身独裁官并遇刺为断点）",
+          "existencePeriods": [
+            {
+              "start": { "year": -509, "precision": "circa" },
+              "end": { "year": -44, "precision": "exact" }
+            }
+          ],
+          "note": "强调传统贵族共和宪制在前44年凯撒独裁与随之爆发的第二次三头内战中已难以恢复。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-roman-republic",
+              "locator": "End of the Republic：44 BCE Caesar / 31 BCE Actium / 27 BCE Principate settlement"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-europe", "region-north-africa", "region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古代地中海由罗马城邦发展而成的共和制强权，拉丁语自称 Res Publica Romana。共和国起源于意大利拉丁姆，以元老院、年选双执政官与公民大会构成混合宪制，前3世纪统一亚平宁半岛后，借三次布匿战争摧毁迦太基（前146）并设阿非利加行省，继而在东地中海击败马其顿与塞琉古帝国，先后兼并亚细亚（前133）、叙利亚（前64）、努米底亚（前46）与托勒密埃及（前30）。前1世纪持续的内战与军阀政治最终瓦解了传统共和秩序，于前27年过渡为奥古斯都元首制罗马帝国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-roman-republic",
+          "locator": "Overview & History：509–27 BCE 共和宪制、布匿与东地中海扩张及向元首制过渡"
+        },
+        {
+          "sourceId": "source-met-roman-republic",
+          "locator": "正文：The Roman Republic (509–27 B.C.) 共和体制、扩张、凯撒独裁与向元首制过渡"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "早期建元年代（约前509）属罗马传统纪年，且前44—前27年间共和宪制向元首制过渡存在多种学术断点口径。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-roman-republic-brutus",
+      "names": { "primary": "卢修斯·尤尼乌斯·布鲁图斯", "aliases": ["Lucius Junius Brutus"] },
+      "description": "罗马传统纪年中的共和国缔造者及首任执政官之一，传为领导驱逐末代国王塔克文的核心人物。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Founding of the Republic (509 BCE)：Lucius Junius Brutus" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-fabius-maximus",
+      "names": { "primary": "昆图斯·法比乌斯·马克西穆斯", "aliases": ["Quintus Fabius Maximus Verrucosus", "拖延者法比乌斯"] },
+      "description": "第二次布匿战争危机中出任独裁官，以避战消耗策略阻滞汉尼拔在意大利的攻势。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Second Punic War：Quintus Fabius Maximus dictator (217 BCE)" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-scipio-africanus",
+      "names": { "primary": "非洲征服者西庇阿", "aliases": ["Publius Cornelius Scipio Africanus", "大西庇阿"] },
+      "description": "第二次布匿战争中远征伊比利亚与北非并于前202年扎马战役击败汉尼拔的罗马名将与两任执政官。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Scipio Africanus：consul 205 & 194 BCE, Zama 202 BCE" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-scipio-aemilianus",
+      "names": { "primary": "小西庇阿", "aliases": ["Scipio Aemilianus", "Publius Cornelius Scipio Aemilianus"] },
+      "description": "两任执政官，前147—前146年统军围攻并彻底摧毁迦太基，结束第三次布匿战争。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Third Punic War：Scipio Aemilianus (147–146, 134 BCE)" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-marius",
+      "names": { "primary": "盖乌斯·马略", "aliases": ["Gaius Marius"] },
+      "description": "七任执政官与军事改革家，结束朱古达战争并击退辛布里与条顿人入侵，开启募兵制与军团效忠统帅的先河。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Gaius Marius：seven consulships (107, 104–100, 86 BCE)" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-sulla",
+      "names": { "primary": "卢修斯·科尔内利乌斯·苏拉", "aliases": ["Lucius Cornelius Sulla"] },
+      "description": "内战获胜后于前82—前79年出任旨在重订宪法的非常独裁官，强化元老院权力并随后主动辞职。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Sulla dictatorship (82–79 BCE)" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-pompey",
+      "names": { "primary": "格奈乌斯·庞培", "aliases": ["Pompey", "Gnaeus Pompeius Magnus", "大庞培"] },
+      "description": "三任执政官与东征统帅，前64—前63年终结塞琉古王朝并设立叙利亚行省，后在罗马内战中败于凯撒。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Pompey：consulships (70, 55, 52 BCE) and eastern settlement" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-caesar",
+      "names": { "primary": "盖乌斯·尤利乌斯·凯撒", "aliases": ["Julius Caesar", "Gaius Julius Caesar", "恺撒"] },
+      "description": "征服高卢并在内战击败庞培与努米底亚朱巴一世，前49—前44年屡任独裁官并改行儒略历，前44年遇刺身亡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Julius Caesar：consul 59 BCE, dictatorship 49–44 BCE" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-mark-antony",
+      "names": { "primary": "马尔库斯·安东尼", "aliases": ["Mark Antony", "Marcus Antonius"] },
+      "description": "后三头同盟核心成员，长期主政罗马东部行省并与克娄巴特拉七世结盟，前31年亚克兴海战败于屋大维。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Second Triumvirate (43–33 BCE)：Mark Antony" }
+      ]
+    },
+    {
+      "id": "person-roman-republic-octavian",
+      "names": { "primary": "盖乌斯·屋大维", "aliases": ["Octavian", "Gaius Octavius", "屋大维"] },
+      "description": "凯撒养子与后三头同盟成员，前30年攻占亚历山大里亚并吞托勒密埃及，前27年获「奥古斯都」尊号开启罗马帝国。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-roman-republic", "locator": "Octavian：Second Triumvirate (43–33 BCE) and consulships (31–27 BCE)" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-roman-republic-brutus",
+      "personId": "person-roman-republic-brutus",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官（代表）"],
+      "localTitles": ["Consul"],
+      "role": "co-ruler",
+      "periods": [{ "start": { "year": -509, "precision": "circa" }, "end": { "year": -509, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "罗马共和制每岁双执政官共任；传统执政官年表定为前509年，现代史学对其早期年代存争议。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Founding of the Republic (509 BCE)：Lucius Junius Brutus" }],
+      "confidence": "medium",
+      "confidenceNote": "早期共和执政官名录系后世罗马史家整理，存在年代与人物争议。"
+    },
+    {
+      "id": "reign-roman-republic-fabius-maximus",
+      "personId": "person-roman-republic-fabius-maximus",
+      "polityId": "polity-roman-republic",
+      "titles": ["独裁官"],
+      "localTitles": ["Dictator"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -217, "precision": "exact" }, "end": { "year": -217, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "特拉西美诺湖惨败后获任半年期非常独裁官，系共和法定紧急职权。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Second Punic War：Quintus Fabius Maximus dictator (217 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-scipio-africanus",
+      "personId": "person-roman-republic-scipio-africanus",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官（代表）"],
+      "localTitles": ["Consul"],
+      "role": "co-ruler",
+      "periods": [
+        { "start": { "year": -205, "precision": "exact" }, "end": { "year": -205, "precision": "exact" } },
+        { "start": { "year": -194, "precision": "exact" }, "end": { "year": -194, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "两任执政官；前204—前201年间以前执政官（Proconsul）身份率军远征北非并胜扎马战役。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Scipio Africanus：consul 205 & 194 BCE, Zama 202 BCE" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-scipio-aemilianus",
+      "personId": "person-roman-republic-scipio-aemilianus",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官与前执政官统帅"],
+      "localTitles": ["Consul", "Proconsul"],
+      "role": "co-ruler",
+      "periods": [
+        { "start": { "year": -147, "precision": "exact" }, "end": { "year": -146, "precision": "exact" } },
+        { "start": { "year": -134, "precision": "exact" }, "end": { "year": -134, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前147年任执政官、前146年任前执政官攻克迦太基；前134年再任执政官主攻努曼提亚。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Third Punic War：Scipio Aemilianus (147–146, 134 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-marius",
+      "personId": "person-roman-republic-marius",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官（代表）"],
+      "localTitles": ["Consul"],
+      "role": "co-ruler",
+      "periods": [
+        { "start": { "year": -107, "precision": "exact" }, "end": { "year": -107, "precision": "exact" } },
+        { "start": { "year": -104, "precision": "exact" }, "end": { "year": -100, "precision": "exact" } },
+        { "start": { "year": -86, "precision": "exact" }, "end": { "year": -86, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前后七任执政官，其中前104—前100年连续五任打破共和惯例。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Gaius Marius：seven consulships (107, 104–100, 86 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-sulla",
+      "personId": "person-roman-republic-sulla",
+      "polityId": "polity-roman-republic",
+      "titles": ["制宪独裁官"],
+      "localTitles": ["Dictator legibus faciendis et rei publicae constituendae"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -82, "precision": "exact" }, "end": { "year": -79, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前82年底获任制宪独裁官；传统纪年记其前79年辞职引退，现代学界亦有前81年辞独裁官、前80年转任执政官并于前79年退隐之口径差异。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Sulla dictatorship (82–79 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-pompey",
+      "personId": "person-roman-republic-pompey",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官（代表）"],
+      "localTitles": ["Consul"],
+      "role": "co-ruler",
+      "periods": [
+        { "start": { "year": -70, "precision": "exact" }, "end": { "year": -70, "precision": "exact" } },
+        { "start": { "year": -55, "precision": "exact" }, "end": { "year": -55, "precision": "exact" } },
+        { "start": { "year": -52, "precision": "exact" }, "end": { "year": -52, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前52年初曾短暂出任无同僚的唯一执政官。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Pompey：consulships (70, 55, 52 BCE) and eastern settlement" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-caesar",
+      "personId": "person-roman-republic-caesar",
+      "polityId": "polity-roman-republic",
+      "titles": ["执政官", "独裁官"],
+      "localTitles": ["Consul", "Dictator"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -59, "precision": "exact" }, "end": { "year": -59, "precision": "exact" } },
+        { "start": { "year": -49, "precision": "exact" }, "end": { "year": -44, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前59年任执政官；前49—前44年屡任独裁官与执政官，前44年初获终身独裁官（Dictator perpetuo）并于同年3月遇刺。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Julius Caesar：consul 59 BCE, dictatorship 49–44 BCE" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-mark-antony",
+      "personId": "person-roman-republic-mark-antony",
+      "polityId": "polity-roman-republic",
+      "titles": ["后三头同盟执政成员"],
+      "localTitles": ["Triumvir rei publicae constituendae"],
+      "role": "co-ruler",
+      "periods": [{ "start": { "year": -43, "precision": "exact" }, "end": { "year": -33, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "与屋大维、雷必达依法组成后三头同盟分治罗马领土。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Second Triumvirate (43–33 BCE)：Mark Antony" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-roman-republic-octavian",
+      "personId": "person-roman-republic-octavian",
+      "polityId": "polity-roman-republic",
+      "titles": ["后三头同盟执政成员", "执政官"],
+      "localTitles": ["Triumvir", "Consul"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -43, "precision": "exact" }, "end": { "year": -33, "precision": "exact" } },
+        { "start": { "year": -31, "precision": "exact" }, "end": { "year": -27, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前43—前33年与安东尼、雷必达共任后三头同盟成员；前32年无正式三头或执政官职衔故不入任期；前31—前27年连任执政官并在亚克兴战后独掌大权，前27年确立元首制转为奥古斯都。",
+      "sourceRefs": [{ "sourceId": "source-britannica-roman-republic", "locator": "Octavian：Second Triumvirate (43–33 BCE) and consulships (31–27 BCE)" }],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

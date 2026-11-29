@@ -44,6 +44,41 @@ export interface EventBeaconAnchorSpec {
 
 export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
   {
+    eventId: "event-destruction-of-carthage-146",
+    snapshotId: "geo-carthage-carthage",
+    anchorEntityId: "polity-carthage",
+    years: [-146],
+    anchorNote: "围攻与毁城发生于迦太基城本体，复用已校订迦太基考古遗址地理快照"
+  },
+  {
+    eventId: "event-parthian-capture-seleucia-141",
+    snapshotId: "geo-seleucid-seleucia",
+    anchorEntityId: "polity-seleucid-empire",
+    years: [-141],
+    anchorNote: "攻占发生于塞琉古东部都城底格里斯河塞琉西亚，复用已校订都城地理快照"
+  },
+  {
+    eventId: "event-fall-of-alexandria-30",
+    snapshotId: "geo-ptolemaic-alexandria",
+    anchorEntityId: "polity-ptolemaic-kingdom",
+    years: [-30],
+    anchorNote: "屋大维进驻与王朝终结发生于托勒密都城亚历山大里亚，复用已校订都城地理快照"
+  },
+  {
+    eventId: "event-parthia-embassy-eastern-han-101",
+    snapshotId: "geo-eastern-han-luoyang",
+    anchorEntityId: "polity-cn-eastern-han",
+    years: [101],
+    anchorNote: "安息使团抵东汉宫廷献礼，复用东汉都城洛阳地理快照"
+  },
+  {
+    eventId: "event-trajan-captures-ctesiphon-116",
+    snapshotId: "geo-parthian-ctesiphon",
+    anchorEntityId: "polity-parthian-empire",
+    years: [116],
+    anchorNote: "图拉真东征攻占安息冬都泰西封，复用已校订泰西封遗址地理快照"
+  },
+  {
     eventId: "event-teotihuacan-tikal-entrada-378",
     snapshotId: "geo-maya-tikal",
     anchorEntityId: "polity-maya-tikal",

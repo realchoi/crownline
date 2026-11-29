@@ -264,6 +264,86 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     expect(zeroYearSample.strata.every((item) => !item.isActiveInCurrentYear)).toBe(true);
   });
 
+  it("在真实两河流域与地中海跨公元前后钻芯中严格按历史序数排序并跳过公元 0 年", () => {
+    // 1. 两河流域预设（150 km）：巴比伦（阿契美尼德）→ 塞琉西亚（塞琉古）→ 泰西封（安息跨公元前后）→ 泰西封（萨珊）→ 巴格达/萨迈拉（阿拔斯）
+    const mesopotamia = CORE_SAMPLE_PRESETS.find((preset) => preset.id === "mesopotamia")!;
+    const mesoBce = buildGeoCoreSample(
+      mesopotamia.coordinates,
+      150,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: -1 }
+    );
+    const mesoCe = buildGeoCoreSample(
+      mesopotamia.coordinates,
+      150,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1 }
+    );
+    expect(mesoBce.polityCount).toBe(5);
+    expect(mesoBce.strata.map((item) => item.snapshot.id)).toEqual([
+      "geo-achaemenid-babylon",
+      "geo-seleucid-seleucia",
+      "geo-parthian-ctesiphon",
+      "geo-sasanian-ctesiphon",
+      "geo-abbasid-baghdad",
+      "geo-abbasid-samarra",
+      "geo-abbasid-baghdad"
+    ]);
+    for (let i = 1; i < mesoBce.strata.length; i += 1) {
+      expect(mesoBce.strata[i]!.startOrdinal).toBeGreaterThanOrEqual(
+        mesoBce.strata[i - 1]!.startOrdinal
+      );
+    }
+    // 安息泰西封（-129..224）跨公元前/后跳过公元 0 年：持续 129 + 224 = 353 年，且 -1 与 1 年均激活。
+    const parthianBce = mesoBce.strata.find((s) => s.snapshot.id === "geo-parthian-ctesiphon")!;
+    const parthianCe = mesoCe.strata.find((s) => s.snapshot.id === "geo-parthian-ctesiphon")!;
+    expect(parthianBce.durationYears).toBe(353);
+    expect(parthianBce.isActiveInCurrentYear).toBe(true);
+    expect(parthianCe.isActiveInCurrentYear).toBe(true);
+    // 所有地层与间隙端点永不产生公元 0 年。
+    expect(mesoBce.strata.every((s) => s.startYear !== 0 && s.endYear !== 0)).toBe(true);
+    expect(mesoBce.gaps.every((g) => g.startYear !== 0 && g.endYear !== 0)).toBe(true);
+
+    // 2. 西地中海（迦太基 400 km）：迦太基与努米底亚并存重叠（-202..-146），且跨公元前后未收录间隙 -45..908 严格为 45 + 908 = 953 年。
+    const westMed = buildGeoCoreSample(
+      { latitude: 36.85, longitude: 10.32 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: -146 }
+    );
+    expect(westMed.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-carthage-carthage",
+      "geo-numidia-cirta",
+      "geo-fatimid-mahdia",
+      "geo-fatimid-mansuriya"
+    ]);
+    const carthageStratum = westMed.strata.find((s) => s.snapshot.id === "geo-carthage-carthage")!;
+    expect(carthageStratum.isActiveInCurrentYear).toBe(true);
+    expect(carthageStratum.isOverlapping).toBe(true);
+    expect(carthageStratum.concurrentPolityNames).toContain("努米底亚王国");
+    expect(westMed.gaps).toEqual([
+      expect.objectContaining({ startYear: -45, endYear: 908, gapYears: 953 })
+    ]);
+
+    // 3. 东地中海尼罗河三角洲（亚历山大里亚 400 km）：托勒密亚历山大里亚 → 跨公元前后间隙 -29..972（1001 年）→ 法蒂玛开罗。
+    const eastMed = buildGeoCoreSample(
+      { latitude: 31.2, longitude: 29.92 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots
+    );
+    expect(eastMed.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-ptolemaic-alexandria",
+      "geo-fatimid-cairo"
+    ]);
+    expect(eastMed.gaps).toEqual([
+      expect.objectContaining({ startYear: -29, endYear: 972, gapYears: 1001 })
+    ]);
+  });
+
   it("unprojectPointForFallback 与 projectPointForFallback 在球面与平面模式下互为精确逆运算", () => {
     const viewport = { width: 1000, height: 700 };
     const target = { latitude: 34.26, longitude: 108.94 };

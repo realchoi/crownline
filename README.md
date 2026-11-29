@@ -120,7 +120,7 @@ npm run preview
 
 <!-- crownline-data-stats:start -->
 
-当前数据快照：137 个实体（134 个政权、3 个历史分期）、1385 位人物、1424 条任期、132 条结构化关系、34 个事件、195 条地理快照、0 条疆域快照、314 项来源。
+当前数据快照：144 个实体（141 个政权、3 个历史分期）、1465 位人物、1504 条任期、151 条结构化关系、40 个事件、208 条地理快照、0 条疆域快照、357 项来源。
 <!-- crownline-data-stats:end -->
 
 `src/data/source/coverage/coverage-review.json` 是工具侧人工审查目录，不进入浏览器运行时数据。覆盖报告 v4 对统治者详情、本地名称和地理维度分别给出 `available`、`reviewed-unavailable`、`not-applicable`、`pending-review` 四种状态；已有业务数据自动为 `available`，缺少记录且没有审查条目则为 `pending-review`。`reviewed-unavailable` 表示当前审查后无法可靠补充，不表示历史上不存在；`not-applicable` 不进入适用分母。关系只报告已收录案例的类型、可信度、参与政权和顶层地区分布，参与比例不是关系完成率。

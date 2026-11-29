@@ -1,0 +1,285 @@
+{
+  "order": 1070,
+  "entities": [
+    {
+      "id": "polity-ptolemaic-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "kingdom"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "托勒密王国",
+        "aliases": [
+          "托勒密埃及",
+          "托勒密王朝",
+          "Ptolemaic Kingdom",
+          "Ptolemaic Egypt",
+          "Ptolemaic Dynasty"
+        ],
+        "local": "Πτολεμαϊκὴ βασιλεία",
+        "localLanguageTag": "grc"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -305, "precision": "exact" },
+          "end": { "year": -30, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用前305年托勒密一世正式称王（Basileus）建国至前30年屋大维攻入亚历山大里亚、克娄巴特拉七世自尽并由罗马吞并埃及的通行口径；托勒密自前323年亚历山大去世起已以埃及总督身份实际统治，另列前323—前30年替代口径。官方希腊语诏书主要使用君主个人王号（Basileus Ptolemaios）而非固定领土国号，原名栏按通行古希腊语史学称谓（Ptolemaike basileia）收录。王朝晚期王位争夺与兄妹/母子共治频繁，本条目收录主要代表君主及重要复立分段：前106—前89年（托勒密十世执政期）与前57—前56年（贝勒尼基四世执政期）两段正式统治者缺口保持资料未校订，其余短命或名义共治者亦未逐一收录。",
+      "alternativeChronologies": [
+        {
+          "label": "前323—前30年（含托勒密一世任埃及总督时期）",
+          "existencePeriods": [
+            {
+              "start": { "year": -323, "precision": "exact" },
+              "end": { "year": -30, "precision": "exact" }
+            }
+          ],
+          "note": "自前323年巴比伦分封托勒密出任埃及总督算起，包含其正式称王前的十八年统治。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-ptolemaic",
+              "locator": "Ptolemy I Soter：323 BCE satrap of Egypt vs. 305 BCE assumption of royal title"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "亚历山大部将托勒密一世在埃及建立的希腊化王朝，以地中海良港亚历山大里亚为都，既沿袭埃及法老宗教正统与神庙体制，又推行希腊语宫廷行政与国家专卖经济。亚历山大里亚博学院与图书馆使王国成为地中海学术中心。托勒密王国在东地中海与塞琉古帝国历经六次叙利亚战争，在尼罗河上游与库施王国于下努比亚既有边界摩擦亦保持神庙营建与文化交流；前2世纪起内讧加剧并日渐依赖罗马斡旋，最终于前30年为屋大维兼并。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-ptolemaic",
+          "locator": "Overview & History：305–30 BCE 王朝建制、叙利亚战争与罗马并吞"
+        },
+        {
+          "sourceId": "source-met-ptolemaic",
+          "locator": "正文：Egypt in the Ptolemaic Period 亚历山大里亚都城与希腊—埃及融合体制"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-ptolemaic-ptolemy-i",
+      "names": { "primary": "托勒密一世", "aliases": ["Ptolemy I Soter", "救世主托勒密"] },
+      "description": "亚历山大部将，前323年任埃及总督，前305年正式称王建立托勒密王朝，定都亚历山大里亚并始建博学院。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy I Soter (satrap 323, king 305–283 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-ii",
+      "names": { "primary": "托勒密二世", "aliases": ["Ptolemy II Philadelphus"] },
+      "description": "前285年起与父共治，推动亚历山大里亚灯塔与图书馆极盛，并在红海、努比亚与爱琴海大幅扩展海上贸易。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy II Philadelphus (co-ruler 285, sole 283–246 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-iii",
+      "names": { "primary": "托勒密三世", "aliases": ["Ptolemy III Euergetes"] },
+      "description": "第三次叙利亚战争期间率军一度深入塞琉古叙利亚与巴比伦，任内托勒密海上霸权达到顶峰。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy III Euergetes (246–222 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-iv",
+      "names": { "primary": "托勒密四世", "aliases": ["Ptolemy IV Philopator"] },
+      "description": "前217年拉菲亚战役击败安条克三世保住柯里叙利亚，但后期上埃及爆发大规模本土起义。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy IV Philopator (222–204 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-v",
+      "names": { "primary": "托勒密五世", "aliases": ["Ptolemy V Epiphanes"] },
+      "description": "幼年即位，第五次叙利亚战争中失去巴勒斯坦与黎凡特大部，前196年颁布著名的罗塞塔石碑诏书。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy V Epiphanes (204–180 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-vi",
+      "names": { "primary": "托勒密六世", "aliases": ["Ptolemy VI Philometor"] },
+      "description": "在位期间历经第六次叙利亚战争安条克四世入侵及与弟托勒密八世反复争位，在罗马介入下重掌埃及。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy VI Philometor (180–145 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-viii",
+      "names": { "primary": "托勒密八世", "aliases": ["Ptolemy VIII Euergetes II", "Physcon"] },
+      "description": "前170—前163年一度共治埃及，其后分治昔兰尼加，前145年再返亚历山大里亚主政至前116年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy VIII Euergetes II / Physcon (170–163, 145–116 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-ix",
+      "names": { "primary": "托勒密九世", "aliases": ["Ptolemy IX Soter II", "Lathyros"] },
+      "description": "与母后克娄巴特拉三世冲突两度在位，前107年被逐往塞浦路斯，前88年重返埃及执政至前81年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy IX Soter II (116–107, 88–81 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-ptolemy-xii",
+      "names": { "primary": "托勒密十二世", "aliases": ["Ptolemy XII Auletes"] },
+      "description": "克娄巴特拉七世之父，前58年因财政与外交危机被亚历山大里亚市民驱逐，前55年在罗马军力护送下复位。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy XII Auletes (80–58, 55–51 BCE)" }
+      ]
+    },
+    {
+      "id": "person-ptolemaic-cleopatra-vii",
+      "names": { "primary": "克娄巴特拉七世", "aliases": ["Cleopatra VII Philopator", "埃及艳后"] },
+      "description": "托勒密王朝末代实际统治者，先后联合凯撒与安东尼力图维系王国独立，前30年亚历山大里亚陷落后自尽。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ptolemaic", "locator": "Cleopatra VII (51–30 BCE)" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-ptolemaic-ptolemy-i",
+      "personId": "person-ptolemaic-ptolemy-i",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -305, "precision": "exact" }, "end": { "year": -283, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前323年起为埃及总督，前305年正式称王；前285年起与托勒密二世共治。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy I Soter (satrap 323, king 305–283 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-ii",
+      "personId": "person-ptolemaic-ptolemy-ii",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -285, "precision": "exact" }, "end": { "year": -246, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前285—前283年与父共治，前283年后独掌大权。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy II Philadelphus (co-ruler 285, sole 283–246 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-iii",
+      "personId": "person-ptolemaic-ptolemy-iii",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -246, "precision": "exact" }, "end": { "year": -222, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy III Euergetes (246–222 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-iv",
+      "personId": "person-ptolemaic-ptolemy-iv",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -222, "precision": "exact" }, "end": { "year": -204, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy IV Philopator (222–204 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-v",
+      "personId": "person-ptolemaic-ptolemy-v",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -204, "precision": "exact" }, "end": { "year": -180, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy V Epiphanes (204–180 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-vi",
+      "personId": "person-ptolemaic-ptolemy-vi",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -180, "precision": "exact" }, "end": { "year": -145, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前164—前163年曾短暂遭托勒密八世驱逐，后经罗马斡旋复位。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy VI Philometor (180–145 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-viii",
+      "personId": "person-ptolemaic-ptolemy-viii",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -170, "precision": "exact" }, "end": { "year": -163, "precision": "exact" } },
+        { "start": { "year": -145, "precision": "exact" }, "end": { "year": -116, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前170—前163年与兄长共治/争位，前163—前145年退守昔兰尼加，前145年重掌埃及，分两段记录。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy VIII Euergetes II / Physcon (170–163, 145–116 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-ix",
+      "personId": "person-ptolemaic-ptolemy-ix",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -116, "precision": "exact" }, "end": { "year": -107, "precision": "exact" } },
+        { "start": { "year": -88, "precision": "exact" }, "end": { "year": -81, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前107—前88年间流亡塞浦路斯，埃及由其弟托勒密十世执政，前88年复位。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy IX Soter II (116–107, 88–81 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-ptolemy-xii",
+      "personId": "person-ptolemaic-ptolemy-xii",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密国王", "埃及法老"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        { "start": { "year": -80, "precision": "exact" }, "end": { "year": -58, "precision": "exact" } },
+        { "start": { "year": -55, "precision": "exact" }, "end": { "year": -51, "precision": "exact" } }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "前58—前55年流亡罗马期间由贝勒尼基四世主政，前55年在罗马叙利亚总督加比尼乌斯护送下复位。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Ptolemy XII Auletes (80–58, 55–51 BCE)" }],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ptolemaic-cleopatra-vii",
+      "personId": "person-ptolemaic-cleopatra-vii",
+      "polityId": "polity-ptolemaic-kingdom",
+      "titles": ["托勒密女王", "埃及法老"],
+      "localTitles": ["Basilissa"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -51, "precision": "exact" }, "end": { "year": -30, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "先后与托勒密十三世、十四世及子托勒密十五世（恺撒里昂）名义共治，为王朝实际最高统治者。",
+      "sourceRefs": [{ "sourceId": "source-britannica-ptolemaic", "locator": "Cleopatra VII (51–30 BCE)" }],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

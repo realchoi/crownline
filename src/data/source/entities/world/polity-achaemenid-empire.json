@@ -1,0 +1,354 @@
+{
+  "order": 1030,
+  "entities": [
+    {
+      "id": "polity-achaemenid-empire",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "阿契美尼德帝国",
+        "aliases": [
+          "阿契美尼德波斯",
+          "波斯第一帝国",
+          "Achaemenid Empire",
+          "Achaemenian Empire",
+          "First Persian Empire"
+        ],
+        "local": "Xšaça",
+        "localLanguageTag": "peo-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -550, "precision": "exact" },
+          "end": { "year": -330, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "chronologyNote": "采用前550年居鲁士二世击败米底阿斯提阿格斯建立跨区域帝国至前330年大流士三世遇弑、马其顿亚历山大征服的通行口径；居鲁士此前约前559年起已为安善国王，不计入帝国建元。古波斯贝希斯敦铭文以 Xšaça 称帝国统辖，以 Pārsa 称法尔斯本土；原名采用铭文转写。",
+      "historicalRegionIds": ["region-west-asia", "region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古代近东首个横跨伊朗高原、两河流域、安纳托利亚、黎凡特与埃及的波斯帝国，由居鲁士二世于前550年击败米底后奠基，冈比西斯二世于前525年并入埃及（前404—前343年间埃及曾一度独立，前343年由阿尔塔薛西斯三世复收）。大流士一世推行行省（萨特拉普）制度、御道驿传与统一币制，并营建苏萨与波斯波利斯等王室都城，与巴比伦、帕萨尔加德共同构成多中心帝国治理体系。前334—前330年帝国在亚历山大东征中解体。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-achaemenid-dynasty",
+          "locator": "Achaemenid Dynasty：550–330 BCE 建国、大王序列与帝国制度概述"
+        },
+        {
+          "sourceId": "source-met-achaemenid",
+          "locator": "正文：The Achaemenid Persian Empire (550–330 B.C.) 跨西亚与埃及疆域及多都城体制"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-achaemenid-cyrus-ii",
+      "names": { "primary": "居鲁士二世", "aliases": ["Cyrus II", "Cyrus the Great", "居鲁士大帝"] },
+      "description": "阿契美尼德帝国奠基者，前550年击败米底，前547年吞并吕底亚，前539年入主巴比伦并营建帕萨尔加德。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Cyrus II (550–530 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Cyrus II the Great" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-cambyses-ii",
+      "names": { "primary": "冈比西斯二世", "aliases": ["Cambyses II"] },
+      "description": "居鲁士二世之子，前525年征服埃及建立第二十七王朝，将阿契美尼德统治延伸至尼罗河流域。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Cambyses II (530–522 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Cambyses II" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-bardiya",
+      "names": { "primary": "巴尔迪亚", "aliases": ["Bardiya", "Smerdis", "Gaumata", "高墨达"] },
+      "description": "前522年短暂称王的阿契美尼德君主；大流士一世贝希斯敦铭文称其为冒充居鲁士之子的祆教僧侣高墨达，学界对其真实身份存在争议。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Bardiya / Gaumata (522 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Bardiya and Darius I accession" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-darius-i",
+      "names": { "primary": "大流士一世", "aliases": ["Darius I", "Darius the Great", "大流士大帝"] },
+      "description": "前522年平定各地叛乱即位，刊刻贝希斯敦铭文，确立行省赋税与御道体系，并兴建苏萨王宫与波斯波利斯。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius I (522–486 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Darius I" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-xerxes-i",
+      "names": { "primary": "薛西斯一世", "aliases": ["Xerxes I"] },
+      "description": "大流士一世之子，平定埃及与巴比伦反抗，前480年亲率大军远征希腊并扩建波斯波利斯万国门与宫殿。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Xerxes I (486–465 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Xerxes I" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-artaxerxes-i",
+      "names": { "primary": "阿尔塔薛西斯一世", "aliases": ["Artaxerxes I"] },
+      "description": "薛西斯一世之子，在位四十余年间平定埃及伊纳罗斯叛乱并在爱琴海与雅典方面达成相对均势。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes I (465–424 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Artaxerxes I" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-xerxes-ii",
+      "names": { "primary": "薛西斯二世", "aliases": ["Xerxes II"] },
+      "description": "阿尔塔薛西斯一世嫡子，前424年继位仅约一个半月即遭异母兄索格狄亚诺斯刺杀。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Xerxes II (424 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Succession of 424–423 BCE" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-sogdianus",
+      "names": { "primary": "索格狄亚诺斯", "aliases": ["Sogdianus", "Secydianus"] },
+      "description": "前424—前423年间短促争位的阿契美尼德王室成员，未获巴比伦及多数行省普遍承认，旋即败于大流士二世。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Sogdianus (424–423 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Succession of 424–423 BCE" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-darius-ii",
+      "names": { "primary": "大流士二世", "aliases": ["Darius II", "Ochus"] },
+      "description": "阿尔塔薛西斯一世庶子，在伯罗奔尼撒战争后期以财力支持斯巴达重获小亚细亚沿海控制权。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius II (423–404 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Darius II" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-artaxerxes-ii",
+      "names": { "primary": "阿尔塔薛西斯二世", "aliases": ["Artaxerxes II", "Mnemon"] },
+      "description": "在位四十六年的阿契美尼德大王，于库纳克萨击败小居鲁士叛乱并颁布《国王和约》，任内埃及保持独立。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes II (404–358 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Artaxerxes II" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-artaxerxes-iii",
+      "names": { "primary": "阿尔塔薛西斯三世", "aliases": ["Artaxerxes III", "Ochus"] },
+      "description": "以铁腕重建中央权威，平定腓尼基与小亚细亚总督叛乱，并于前343年重新征服埃及。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes III (358–338 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Artaxerxes III" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-artaxerxes-iv",
+      "names": { "primary": "阿尔塔薛西斯四世", "aliases": ["Artaxerxes IV", "Arses", "阿尔塞斯"] },
+      "description": "由权宦巴戈阿斯拥立的短命君主，因试图摆脱控制而于前336年遇害。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes IV / Arses (338–336 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Arses (Artaxerxes IV)" }
+      ]
+    },
+    {
+      "id": "person-achaemenid-darius-iii",
+      "names": { "primary": "大流士三世", "aliases": ["Darius III", "Codomannus"] },
+      "description": "阿契美尼德末代大王，在伊苏斯与高加米拉战役中败于马其顿亚历山大，前330年东撤途中遭巴克特里亚总督贝苏斯弑杀。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius III (336–330 BCE)" },
+        { "sourceId": "source-britannica-achaemenid", "locator": "Darius III" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-achaemenid-cyrus-ii",
+      "personId": "person-achaemenid-cyrus-ii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -550, "precision": "exact" }, "end": { "year": -530, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前550年击败米底为帝国建元起点；此前约前559—前550年为安善王。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Cyrus II (550–530 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-cambyses-ii",
+      "personId": "person-achaemenid-cambyses-ii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -530, "precision": "exact" }, "end": { "year": -522, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Cambyses II (530–522 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-bardiya",
+      "personId": "person-achaemenid-bardiya",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王"],
+      "localTitles": ["Khshayathiya"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -522, "precision": "exact" }, "end": { "year": -522, "precision": "exact" } }],
+      "chronologyStatus": "disputed",
+      "note": "贝希斯敦铭文记为篡位者高墨达，现代史学对其是否为居鲁士之子巴尔迪亚本人存在争议；前522年春至秋获巴比伦契约文献承认为王。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Bardiya / Gaumata (522 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "身份真伪系古波斯史核心争议，但前522年实际执掌王权有巴比伦泥板纪年佐证。"
+    },
+    {
+      "id": "reign-achaemenid-darius-i",
+      "personId": "person-achaemenid-darius-i",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -522, "precision": "exact" }, "end": { "year": -486, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius I (522–486 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-xerxes-i",
+      "personId": "person-achaemenid-xerxes-i",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -486, "precision": "exact" }, "end": { "year": -465, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Xerxes I (486–465 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-artaxerxes-i",
+      "personId": "person-achaemenid-artaxerxes-i",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -465, "precision": "exact" }, "end": { "year": -424, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes I (465–424 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-xerxes-ii",
+      "personId": "person-achaemenid-xerxes-ii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王"],
+      "localTitles": ["Khshayathiya"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -424, "precision": "exact" }, "end": { "year": -424, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Xerxes II (424 BCE)" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-achaemenid-sogdianus",
+      "personId": "person-achaemenid-sogdianus",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王（争位）"],
+      "localTitles": ["Khshayathiya"],
+      "role": "contender",
+      "periods": [{ "start": { "year": -424, "precision": "exact" }, "end": { "year": -423, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前424—前423年短暂争位，未见巴比伦官方纪年承认为全境大王，记作争位者。",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Sogdianus (424–423 BCE)" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-achaemenid-darius-ii",
+      "personId": "person-achaemenid-darius-ii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -423, "precision": "exact" }, "end": { "year": -404, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius II (423–404 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-artaxerxes-ii",
+      "personId": "person-achaemenid-artaxerxes-ii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -404, "precision": "exact" }, "end": { "year": -358, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes II (404–358 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-artaxerxes-iii",
+      "personId": "person-achaemenid-artaxerxes-iii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -358, "precision": "exact" }, "end": { "year": -338, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes III (358–338 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-artaxerxes-iv",
+      "personId": "person-achaemenid-artaxerxes-iv",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -338, "precision": "exact" }, "end": { "year": -336, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Artaxerxes IV / Arses (338–336 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-achaemenid-darius-iii",
+      "personId": "person-achaemenid-darius-iii",
+      "polityId": "polity-achaemenid-empire",
+      "titles": ["大王", "万王之王"],
+      "localTitles": ["Khshayathiya Khshayathiyanam"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -336, "precision": "exact" }, "end": { "year": -330, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-iranica-achaemenid-dynasty", "locator": "Darius III (336–330 BCE)" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}
