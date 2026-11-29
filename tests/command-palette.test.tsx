@@ -116,7 +116,7 @@ describe("CommandPalette", () => {
       name: "搜索政权、年份、历史切片或操作"
     });
     expect(input).toHaveFocus();
-    expect(within(dialog).getAllByRole("option").length).toBe(12);
+    expect(within(dialog).getAllByRole("option").length).toBe(13);
 
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("dialog", { name: "快捷跳转" })).not.toBeInTheDocument();
@@ -261,11 +261,17 @@ describe("AppHeader 快捷跳转入口", () => {
     expect(screen.queryByRole("button", { name: "快捷跳转（⌘K）" })).not.toBeInTheDocument();
 
     rerender(
-      <AppHeader polityCount={134} historicalPeriodCount={3} onOpenCommandPalette={onOpen} />
+      <AppHeader
+        polityCount={148}
+        historicalPeriodCount={3}
+        dateRangeLabel="约前2686—1922"
+        onOpenCommandPalette={onOpen}
+      />
     );
     const button = screen.getByRole("button", { name: "快捷跳转（⌘K）" });
     expect(button).toHaveTextContent("快捷跳转");
     expect(button.querySelector("kbd")).toHaveTextContent("⌘K");
+    expect(screen.getByText("约前2686—1922")).toBeInTheDocument();
 
     await user.click(button);
     expect(onOpen).toHaveBeenCalledTimes(1);
@@ -339,7 +345,7 @@ describe("TimeRangeControl 自定义滑杆与浮标", () => {
     const { container, rerender } = render(
       <TimeRangeControl
         value="year"
-        year={-2070}
+        year={-2686}
         yearBounds={yearBounds}
         onChange={vi.fn()}
         onYearChange={vi.fn()}
@@ -349,7 +355,7 @@ describe("TimeRangeControl 自定义滑杆与浮标", () => {
     const slider = screen.getByRole("slider", { name: "历史年份滑杆" });
     const callout = container.querySelector(".year-slider-callout")!;
     expect(callout).toHaveAttribute("aria-hidden", "true");
-    expect(callout).toHaveTextContent("前2070年");
+    expect(callout).toHaveTextContent("前2686年");
     expect(callout).not.toHaveClass("is-visible");
     expect(slider.style.getPropertyValue("--slider-progress")).toBe("0%");
 

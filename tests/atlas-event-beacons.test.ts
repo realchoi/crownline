@@ -209,6 +209,79 @@ describe("历史事件时空信标领域逻辑", () => {
     expect(beacons260).toEqual([]);
   });
 
+  it("在青铜与早期铁器时代年份（-1595、-1259、-612、-539）构建已锚定事件信标，前1274年卡迭石战役不虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+
+    const bronzeIronCases = [
+      {
+        year: -1595,
+        expectedEventId: "event-hittite-sack-of-babylon-1595",
+        expectedSnapshotId: "geo-old-babylonian-babylon",
+        prefetchIds: ["polity-old-babylonian-empire"],
+        detailIds: ["polity-old-babylonian-empire", "polity-hittite-empire"]
+      },
+      {
+        year: -1259,
+        expectedEventId: "event-egypt-hittite-silver-treaty-1259",
+        expectedSnapshotId: "geo-hittite-hattusa",
+        prefetchIds: ["polity-hittite-empire"],
+        detailIds: ["polity-hittite-empire", "polity-egypt-new-kingdom"]
+      },
+      {
+        year: -612,
+        expectedEventId: "event-fall-of-nineveh-612",
+        expectedSnapshotId: "geo-neo-assyrian-nineveh",
+        prefetchIds: ["polity-neo-assyrian-empire"],
+        detailIds: ["polity-neo-assyrian-empire", "polity-neo-babylonian-empire"]
+      },
+      {
+        year: -539,
+        expectedEventId: "event-cyrus-enters-babylon-539",
+        expectedSnapshotId: "geo-neo-babylonian-babylon",
+        prefetchIds: ["polity-neo-babylonian-empire"],
+        detailIds: ["polity-neo-babylonian-empire", "polity-achaemenid-empire"]
+      }
+    ] as const;
+
+    for (const tc of bronzeIronCases) {
+      const sel = selectMapSnapshots(polities, data.geographicSnapshots, tc.year);
+      expect(selectEventBeaconPrefetchEntityIds(sel.points, tc.year), String(tc.year)).toEqual(
+        tc.prefetchIds
+      );
+      const details = await loadDetailsMap(tc.detailIds);
+      const beacons = buildAtlasEventBeacons(
+        data.entities,
+        sel.points,
+        data.geographicSnapshots,
+        details,
+        [],
+        { timeRange: "year", currentYear: tc.year, relationMode: "off" }
+      );
+      expect(
+        beacons.map((b) => b.id),
+        String(tc.year)
+      ).toEqual([tc.expectedEventId]);
+      const snap = data.geographicSnapshots.find((s) => s.id === tc.expectedSnapshotId)!;
+      expect(beacons[0]!.coordinates).toEqual(snap.coordinates);
+      expect(beacons[0]!.sources.every((item) => item.locator !== "全文未分节")).toBe(true);
+      expect(beacons[0]!.epistemicNote).toBe(EVENT_BEACON_EPISTEMIC_NOTE);
+    }
+
+    // 前 1274 年卡迭石战役发生于叙利亚奥龙特斯河畔，不属于既有埃及或赫梯都城快照，严格不虚构事件坐标信标。
+    const sel1274 = selectMapSnapshots(polities, data.geographicSnapshots, -1274);
+    expect(selectEventBeaconPrefetchEntityIds(sel1274.points, -1274)).toEqual([]);
+    const details1274 = await loadDetailsMap(["polity-egypt-new-kingdom", "polity-hittite-empire"]);
+    const beacons1274 = buildAtlasEventBeacons(
+      data.entities,
+      sel1274.points,
+      data.geographicSnapshots,
+      details1274,
+      [],
+      { timeRange: "year", currentYear: -1274, relationMode: "off" }
+    );
+    expect(beacons1274).toEqual([]);
+  });
+
   it("在关系弧线模式下随关系弧线呈现关联事件信标，并对输入顺序保持严格不变性", async () => {
     const polities = data.entities.filter((entity) => entity.entityKind === "polity");
     const sel1127 = selectMapSnapshots(polities, data.geographicSnapshots, 1127);

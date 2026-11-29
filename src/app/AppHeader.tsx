@@ -1,6 +1,7 @@
 export interface AppHeaderProps {
   polityCount: number;
   historicalPeriodCount: number;
+  dateRangeLabel?: string;
   onOpenCommandPalette?: () => void;
 }
 
@@ -8,6 +9,7 @@ export interface AppHeaderProps {
 export function AppHeader({
   polityCount,
   historicalPeriodCount,
+  dateRangeLabel = "约前2686—1922",
   onOpenCommandPalette
 }: AppHeaderProps) {
   return (
@@ -22,7 +24,7 @@ export function AppHeader({
       </h1>
       <div className="hero-aside">
         <p className="hero-stats" aria-label="时间轴概览">
-          <span>约前2070—1922</span>
+          <span>{dateRangeLabel}</span>
           <span>{polityCount} 个政权</span>
           <span>{historicalPeriodCount} 个历史分期</span>
         </p>

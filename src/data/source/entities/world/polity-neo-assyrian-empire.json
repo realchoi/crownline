@@ -1,0 +1,337 @@
+{
+  "order": 1150,
+  "entities": [
+    {
+      "id": "polity-neo-assyrian-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire", "kingdom"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "新亚述帝国",
+        "aliases": ["亚述帝国", "新亚述", "Neo-Assyrian Empire", "Assyrian Empire"],
+        "local": "Māt Aššur",
+        "localLanguageTag": "akk-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -911, "precision": "exact" },
+          "end": { "year": -609, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用通行近东史口径：前911年阿达德-尼拉里二世即位启动帝国复兴至前609年末王亚述乌巴利特二世于哈兰覆亡；亚述名年官（Limmu）序列借助前763年日食记录得以精确锚定公元年。部分学者将前934年亚述丹二世即位作为新亚述起点，亦有简史以前612年尼尼微陷落为终结，均于替代口径披露。原名 Māt Aššur（「亚述之地」）见于同期阿卡德语王室编年与条约铭文；页面收录核心扩张期与萨尔贡王朝主要国王，中间若干诸王保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "亚述丹二世起年口径（前934—前609年）",
+          "existencePeriods": [
+            {
+              "start": { "year": -934, "precision": "exact" },
+              "end": { "year": -609, "precision": "exact" }
+            }
+          ],
+          "note": "部分亚述学著述将阿达德-尼拉里二世之父亚述丹二世即位（前934年）划为新亚述时期起点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-assyria",
+              "locator": "Neo-Assyrian period：934/911–609 BCE chronological conventions"
+            }
+          ]
+        },
+        {
+          "label": "尼尼微陷落终年口径（前911—前612年）",
+          "existencePeriods": [
+            {
+              "start": { "year": -911, "precision": "exact" },
+              "end": { "year": -612, "precision": "exact" }
+            }
+          ],
+          "note": "以巴比伦—米底联军攻毁尼尼微（前612年）作为帝国主体终结，不单计前612—前609年哈兰残余抵抗。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-assyria",
+              "locator": "正文：612 BCE destruction of Nineveh and final collapse in 609 BCE"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "早期铁器时代以底格里斯河上游为核心建立的古代近东首个跨区域军事—行政帝国。前911年阿达德-尼拉里二世重振国势，亚述纳西尔帕二世与沙尔马那塞尔三世将都城迁至卡拉赫（尼姆鲁德）并向外扩张。前745年提格拉特帕拉沙尔三世推行直辖行省制、常备铁器步骑军与强制迁徙政策，萨尔贡二世与辛那赫里布将帝国中心移至尼尼微。前7世纪阿萨尔哈东与亚述巴尼拔一度南征埃及、击败兼领埃及第二十五王朝的库施法老塔哈尔卡并在尼尼微建成宏大的楔形文字王室图书馆。前626年起新巴比伦联手米底反攻，前612年尼尼微陷落，前609年哈兰失守，帝国覆亡。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-met-assyria",
+          "locator": "正文：Neo-Assyrian expansion, capitals at Ashur, Kalhu, and Nineveh, and collapse in 612–609 B.C."
+        },
+        {
+          "sourceId": "source-britannica-assyria",
+          "locator": "Neo-Assyrian Empire：911–609 BCE administration, military campaigns, and fall"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-neo-assyrian-adad-nirari-ii",
+      "names": { "primary": "阿达德-尼拉里二世", "aliases": ["Adad-nirari II"] },
+      "description": "新亚述帝国复兴奠基者，收复上美索不达米亚失地并与巴比伦划定边界，其名年官记录开启精确亚述年表。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-assyria", "locator": "Neo-Assyrian Empire：Adad-nirari II (911–891 BCE)" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-ashurnasirpal-ii",
+      "names": { "primary": "亚述纳西尔帕二世", "aliases": ["Ashurnasirpal II"] },
+      "description": "新亚述强盛期国王，前879年迁都卡拉赫（尼姆鲁德）并修建以大型雪花石膏浮雕著称的西北王宫。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ashurnasirpal-ii", "locator": "正文：Ashurnasirpal II (883–859 BCE) and founding of Kalhu (Nimrud)" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-shalmaneser-iii",
+      "names": { "primary": "沙尔马那塞尔三世", "aliases": ["Shalmaneser III"] },
+      "description": "亚述纳西尔帕二世之子，三十余年连年远征叙利亚与安纳托利亚，留下记述夸尔夸战役与列国纳贡的《黑方尖碑》。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-shalmaneser-iii", "locator": "正文：Shalmaneser III (858–824 BCE) and the Black Obelisk" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-tiglath-pileser-iii",
+      "names": { "primary": "提格拉特帕拉沙尔三世", "aliases": ["Tiglath-Pileser III", "Tiglath-pileser III"] },
+      "description": "前745年即位推行深刻军政改革，变松散藩属为直辖行省与常备军体制，并兼任巴比伦国王，奠定新亚述帝国鼎盛基础。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-tiglath-pileser-iii", "locator": "正文：Tiglath-pileser III (745–727 BCE) provincial reforms and conquests" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-shalmaneser-v",
+      "names": { "primary": "沙尔马那塞尔五世", "aliases": ["Shalmaneser V"] },
+      "description": "提格拉特帕拉沙尔三世之子，在位期间围攻北以色列王国都城撒马利亚，前722年卒于宫廷变局。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-tiglath-pileser-iii", "locator": "Succession：Shalmaneser V (727–722 BCE)" },
+        { "sourceId": "source-britannica-sargon-ii", "locator": "Accession：722 BCE succession from Shalmaneser V" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-sargon-ii",
+      "names": { "primary": "萨尔贡二世", "aliases": ["Sargon II"] },
+      "description": "新亚述萨尔贡王朝开创者，平定巴比伦与乌拉尔图，营建新都杜尔—沙鲁金（豪尔萨巴德），前705年阵亡于安纳托利亚战事。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-sargon-ii", "locator": "正文：Sargon II (721–705 BCE；前722年末即位), Dur-Sharrukin, and death in battle" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-sennacherib",
+      "names": { "primary": "辛那赫里布", "aliases": ["Sennacherib"] },
+      "description": "萨尔贡二世之子，放弃杜尔—沙鲁金并大规模扩建尼尼微为帝国新都，远征黎凡特并于前689年夷平叛乱的巴比伦城。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-sennacherib", "locator": "正文：Sennacherib (705/704–681 BCE), Nineveh capital, and Babylon campaign" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-esarhaddon",
+      "names": { "primary": "阿萨尔哈东", "aliases": ["Esarhaddon"] },
+      "description": "辛那赫里布之子，主持重建巴比伦，并于前671年率军攻入下埃及占领孟菲斯，重创兼领埃及的库施国王塔哈尔卡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-esarhaddon", "locator": "正文：Esarhaddon (680–669 BCE；前681年末即位), rebuilding of Babylon, and 671 BCE conquest of Memphis" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-ashurbanipal",
+      "names": { "primary": "亚述巴尼拔", "aliases": ["Ashurbanipal"] },
+      "description": "新亚述最后一位强盛大王，前667与前663年两度重创库施军并攻掠底比斯、荡平埃兰苏萨，在尼尼微建成传世楔形文字王室图书馆。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ashurbanipal", "locator": "正文：Ashurbanipal (668–c. 627 BCE), Egypt campaigns, Elam, and Nineveh library" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-sin-shar-ishkun",
+      "names": { "primary": "辛沙里什昆", "aliases": ["Sin-shar-ishkun", "Sinsharishkun"] },
+      "description": "亚述巴尼拔之子，在位期间帝国陷入内乱与巴比伦—米底联军夹击，前612年尼尼微城破身亡。",
+      "sourceRefs": [
+        { "sourceId": "source-bm-fall-of-nineveh-chronicle", "locator": "BM 21901 (ABC 3)：612 BCE siege of Nineveh and death of Sin-shar-ishkun" },
+        { "sourceId": "source-britannica-assyria", "locator": "Fall of Assyria：Sin-shar-ishkun (c. 627–612 BCE)" }
+      ]
+    },
+    {
+      "id": "person-neo-assyrian-ashur-uballit-ii",
+      "names": { "primary": "亚述乌巴利特二世", "aliases": ["Ashur-uballit II"] },
+      "description": "新亚述末代君主，前612年尼尼微陷落后退据叙利亚北部哈兰称王抗衡巴比伦与米底，前609年兵败失踪。",
+      "sourceRefs": [
+        { "sourceId": "source-bm-fall-of-nineveh-chronicle", "locator": "BM 21901 (ABC 3)：612–609 BCE Ashur-uballit II at Harran" },
+        { "sourceId": "source-britannica-assyria", "locator": "Fall of Assyria：Ashur-uballit II (611–609 BCE；前612年尼尼微陷落后于哈兰即位)" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-neo-assyrian-adad-nirari-ii",
+      "personId": "person-neo-assyrian-adad-nirari-ii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -911, "precision": "exact" }, "end": { "year": -891, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "其子图库尔蒂-尼努尔塔二世（前890—前884年）未单列，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-assyria", "locator": "Neo-Assyrian Empire：Adad-nirari II (911–891 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-ashurnasirpal-ii",
+      "personId": "person-neo-assyrian-ashurnasirpal-ii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -883, "precision": "exact" }, "end": { "year": -859, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ashurnasirpal-ii", "locator": "正文：Ashurnasirpal II (883–859 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-shalmaneser-iii",
+      "personId": "person-neo-assyrian-shalmaneser-iii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -858, "precision": "exact" }, "end": { "year": -824, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "此后前823—前746年间五位过渡期国王未逐一单列，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-shalmaneser-iii", "locator": "正文：Shalmaneser III (858–824 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-tiglath-pileser-iii",
+      "personId": "person-neo-assyrian-tiglath-pileser-iii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "巴比伦国王", "四方之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -745, "precision": "exact" }, "end": { "year": -727, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-tiglath-pileser-iii", "locator": "正文：Tiglath-pileser III (745–727 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-shalmaneser-v",
+      "personId": "person-neo-assyrian-shalmaneser-v",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "巴比伦国王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -727, "precision": "exact" }, "end": { "year": -722, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-tiglath-pileser-iii", "locator": "Succession：Shalmaneser V (727–722 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-sargon-ii",
+      "personId": "person-neo-assyrian-sargon-ii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -722, "precision": "exact" }, "end": { "year": -705, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前722年末即位，美索不达米亚后纪年体制下首个完整在位年为前721年（大都会博物馆与不列颠百科主条记721—705 BCE）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-sargon-ii", "locator": "正文：Sargon II (721–705 BCE；accession late 722 BCE)" },
+        { "sourceId": "source-met-assyria", "locator": "正文：Sargon II (r. 721–705 B.C.)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-sennacherib",
+      "personId": "person-neo-assyrian-sennacherib",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -705, "precision": "exact" }, "end": { "year": -681, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前705年夏即位，首个完整在位年为前704年（大都会博物馆记704—681 B.C.）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-sennacherib", "locator": "正文：Sennacherib (705/704–681 BCE)" },
+        { "sourceId": "source-met-assyria", "locator": "正文：Sennacherib (r. 704–681 B.C.)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-esarhaddon",
+      "personId": "person-neo-assyrian-esarhaddon",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "巴比伦国王", "上下埃及之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -681, "precision": "exact" }, "end": { "year": -669, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前681年末平定弑父之乱即位，首个完整在位年为前680年（大都会博物馆与不列颠百科主条记680—669 BCE）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-esarhaddon", "locator": "正文：Esarhaddon (680–669 BCE；accession late 681 BCE)" },
+        { "sourceId": "source-met-assyria", "locator": "正文：Esarhaddon (r. 680–669 B.C.)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-assyrian-ashurbanipal",
+      "personId": "person-neo-assyrian-ashurbanipal",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王", "世界之王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -668, "precision": "exact" }, "end": { "year": -627, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "前668年即位确凿，晚年卒年与在位下限在前631年与前627年间存在学界争议，通行作约前627年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ashurbanipal", "locator": "正文：Ashurbanipal (668–c. 627 BCE; 631 BCE scholarly alternative)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "晚年王室档案稀缺，卒年在前631与前627年间尚有争议。"
+    },
+    {
+      "id": "reign-neo-assyrian-sin-shar-ishkun",
+      "personId": "person-neo-assyrian-sin-shar-ishkun",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -627, "precision": "circa" }, "end": { "year": -612, "precision": "exact" } }],
+      "chronologyStatus": "disputed",
+      "note": "即位年随亚述巴尼拔卒年及长兄亚述-埃提尔-伊拉尼争位而作约年；前612年夏死于尼尼微城破由巴比伦编年史确载。",
+      "sourceRefs": [
+        { "sourceId": "source-bm-fall-of-nineveh-chronicle", "locator": "BM 21901 (ABC 3)：612 BCE fall of Nineveh and death of Sin-shar-ishkun" },
+        { "sourceId": "source-britannica-assyria", "locator": "Fall of Assyria：Sin-shar-ishkun (c. 627–612 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "起年约前627年存在王位内战争议，前612年终年精确。"
+    },
+    {
+      "id": "reign-neo-assyrian-ashur-uballit-ii",
+      "personId": "person-neo-assyrian-ashur-uballit-ii",
+      "polityId": "polity-neo-assyrian-empire",
+      "titles": ["亚述国王"],
+      "localTitles": ["Šar māt Aššur"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -612, "precision": "exact" }, "end": { "year": -609, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-bm-fall-of-nineveh-chronicle", "locator": "BM 21901 (ABC 3)：612–609 BCE reign of Ashur-uballit II at Harran" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

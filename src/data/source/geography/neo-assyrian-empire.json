@@ -1,0 +1,114 @@
+[
+  {
+    "id": "geo-neo-assyrian-ashur",
+    "polityId": "polity-neo-assyrian-empire",
+    "periods": [
+      {
+        "start": { "year": -911, "precision": "exact" },
+        "end": { "year": -879, "precision": "exact" }
+      }
+    ],
+    "placeName": "Ashur",
+    "role": "capital",
+    "coordinates": { "latitude": 35.4567, "longitude": 43.2611 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认亚述古城（今伊拉克盖拉特舍尔加特）为亚述帝国最初都城与国家主神亚述宗教圣地；前879年亚述纳西尔帕二世迁政治都城至卡拉赫后，亚述城仍长期保留王室加冕与葬礼中心地位。坐标取 UNESCO ID 1130 登记点位作古城区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-ashur",
+        "locator": "Brief synthesis：亚述古城作为亚述帝国早期都城与宗教核心（ID 1130）"
+      },
+      {
+        "sourceId": "source-unesco-ashur-maps",
+        "locator": "WHC ID 1130 Ashur (Qal'at Sherqat)：N35 27 24 / E43 15 40（35.4567, 43.2611）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-neo-assyrian-nimrud",
+    "polityId": "polity-neo-assyrian-empire",
+    "periods": [
+      {
+        "start": { "year": -879, "precision": "exact" },
+        "end": { "year": -706, "precision": "exact" }
+      }
+    ],
+    "placeName": "Kalhu (Nimrud)",
+    "role": "capital",
+    "coordinates": { "latitude": 36.1, "longitude": 43.3315 },
+    "positionPrecision": "approximate",
+    "positionNote": "前879年亚述纳西尔帕二世迁都卡拉赫（今尼姆鲁德）并兴建西北王宫，该城作为新亚述帝国行政与军事都城延续逾一百七十年，直至萨尔贡二世前706年短暂启用杜尔—沙鲁金及辛那赫里布迁都尼尼微；坐标取 Pleiades Place 894019 遗址锚点，不表示帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-ashurnasirpal-ii",
+        "locator": "正文：879 BCE relocation of Assyrian royal capital to Kalhu (Nimrud)"
+      },
+      {
+        "sourceId": "source-met-assyria",
+        "locator": "正文：Nimrud (Kalhu) as Neo-Assyrian imperial capital until Sargon II"
+      },
+      {
+        "sourceId": "source-pleiades-nimrud",
+        "locator": "Pleiades Place 894019 (Nimrud) reprPoint：36.099975, 43.331535（经纬 43.331535, 36.099975）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-neo-assyrian-nineveh",
+    "polityId": "polity-neo-assyrian-empire",
+    "periods": [
+      {
+        "start": { "year": -705, "precision": "exact" },
+        "end": { "year": -612, "precision": "exact" }
+      }
+    ],
+    "placeName": "Nineveh",
+    "role": "capital",
+    "coordinates": { "latitude": 36.3608, "longitude": 43.1599 },
+    "positionPrecision": "approximate",
+    "positionNote": "萨尔贡二世短暂启用杜尔—沙鲁金（前706—前705年）战殁后，其子辛那赫里布于前705年定都尼尼微并大加扩建，经阿萨尔哈东、亚述巴尼拔直至前612年夏遭巴比伦—米底联军攻毁；坐标取 Pleiades Place 874621 库云吉克遗址点位作古城区域锚点，不表示帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-nineveh",
+        "locator": "正文：705 BCE establishment as Assyrian capital by Sennacherib to 612 BCE destruction"
+      },
+      {
+        "sourceId": "source-pleiades-nineveh",
+        "locator": "Pleiades Place 874621 (Nineveh/Ninos) reprPoint：36.360762, 43.159937（经纬 43.159937, 36.360762）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-neo-assyrian-harran",
+    "polityId": "polity-neo-assyrian-empire",
+    "periods": [
+      {
+        "start": { "year": -612, "precision": "exact" },
+        "end": { "year": -609, "precision": "exact" }
+      }
+    ],
+    "placeName": "Harran",
+    "role": "political-center",
+    "coordinates": { "latitude": 36.8710059, "longitude": 39.0251364 },
+    "positionPrecision": "approximate",
+    "positionNote": "巴比伦编年史（BM 21901）确认前612年尼尼微陷落后，新亚述末王亚述乌巴利特二世退据西部重镇哈兰维持王廷直至前609年覆亡；坐标复用已核实的哈兰现代城镇 OSM 关系中心作区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-bm-fall-of-nineveh-chronicle",
+        "locator": "BM 21901 (ABC 3)：612–609 BCE seat of Ashur-uballit II at Harran"
+      },
+      {
+        "sourceId": "source-britannica-assyria",
+        "locator": "Fall of Assyria：Ashur-uballit II final stand at Harran (612–609 BCE)"
+      },
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 1747581（Harran）；36.8710059, 39.0251364；2026-09-15检索"
+      }
+    ],
+    "confidence": "high"
+  }
+]

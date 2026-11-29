@@ -32,12 +32,24 @@ function createBrowseState(overrides: Partial<BrowseState> = {}): BrowseState {
 }
 
 describe("curatedMoments", () => {
-  it("提供 6 个有效非零历史年份的精选切片，且均落在真实数据集年份边界内", () => {
+  it("提供 7 个有效非零历史年份的精选切片，且均落在真实数据集年份边界内", () => {
     const dataBounds = getHistoricalYearBounds(sourceData);
-    expect(CURATED_MOMENTS).toHaveLength(6);
+    expect(CURATED_MOMENTS).toHaveLength(7);
 
     const ids = new Set(CURATED_MOMENTS.map((moment) => moment.id));
     expect(ids.size).toBe(CURATED_MOMENTS.length);
+
+    const bronzeMoment = CURATED_MOMENTS.find((moment) => moment.id === "moment-late-bronze-age");
+    expect(bronzeMoment).toBeDefined();
+    expect(bronzeMoment?.year).toBe(-1250);
+    expect(bronzeMoment?.viewMode).toBe("map");
+    expect(bronzeMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toEqual(
+      expect.arrayContaining([
+        "polity-cn-shang",
+        "polity-egypt-new-kingdom",
+        "polity-hittite-empire"
+      ])
+    );
 
     for (const moment of CURATED_MOMENTS) {
       expect(Number.isInteger(moment.year)).toBe(true);
@@ -146,7 +158,7 @@ describe("curatedMoments", () => {
     ).toBe(false);
   });
 
-  it("全部 6 个精选切片均编排 2–4 个文明图谱镜头剧场机位，且全部高亮政权在对应年份真实存续", () => {
+  it("全部 7 个精选切片均编排 2–4 个文明图谱镜头剧场机位，且全部高亮政权在对应年份真实存续", () => {
     const entityById = new Map(sourceData.entities.map((entity) => [entity.id, entity]));
 
     for (const moment of CURATED_MOMENTS) {

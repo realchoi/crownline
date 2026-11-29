@@ -289,7 +289,9 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     expect(atlas).toHaveTextContent("公元前 1 年");
 
     const corePanel = await screen.findByRole("complementary", { name: "此地历代政权地层剖面" });
-    expect(corePanel).toHaveTextContent("5 个政权");
+    expect(corePanel).toHaveTextContent("7 个政权");
+    expect(corePanel).toHaveTextContent("古巴比伦第一王朝");
+    expect(corePanel).toHaveTextContent("新巴比伦帝国");
     expect(corePanel).toHaveTextContent("阿契美尼德帝国");
     expect(corePanel).toHaveTextContent("塞琉古帝国");
     expect(corePanel).toHaveTextContent("安息帝国");
@@ -304,5 +306,32 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       expect(new URLSearchParams(window.location.search).get("year")).toBe("1");
     });
     expect(corePanel).toHaveTextContent("安息帝国");
+  });
+
+  it("在公元前 1259 年展示青铜时代外交事件信标「《埃及—赫梯永恒和约》（银板和约）缔结」并支持双政权对比", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=-1259");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元前 1259 年");
+
+    const treatyBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：《埃及—赫梯永恒和约》（银板和约）缔结/
+    });
+    await user.click(treatyBeacon);
+
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：《埃及—赫梯永恒和约》（银板和约）缔结"
+    });
+    expect(panel).toHaveTextContent("Hattusa");
+    expect(panel).toHaveTextContent("古埃及新王国");
+    expect(panel).toHaveTextContent("赫梯帝国");
+
+    await user.click(within(panel).getByRole("button", { name: "对比参与政权" }));
+    const dialog = await screen.findByRole("dialog", { name: /对比/ });
+    expect(dialog).toHaveTextContent("古埃及新王国");
+    expect(dialog).toHaveTextContent("赫梯帝国");
   });
 });

@@ -42,8 +42,56 @@ export interface CuratedMoment {
   voyage?: CuratedMomentVoyage;
 }
 
-/** 覆盖古代至近代关键历史节点的 6 个精选切片及其文明图谱镜头剧场编排。 */
+/** 覆盖青铜时代晚期至近代关键历史节点的 7 个精选切片及其文明图谱镜头剧场编排。 */
 export const CURATED_MOMENTS: readonly CuratedMoment[] = [
+  {
+    id: "moment-late-bronze-age",
+    year: -1250,
+    title: "青铜晚期三邦",
+    subtitle: "商王武丁殷墟鼎盛，同期并立新王国埃及与赫梯帝国（埃赫和约时代）",
+    regionScope: { mode: "global" },
+    viewMode: "map",
+    voyage: {
+      kicker: "公元前 1250 年 · 青铜时代晚期跨洲共时切片",
+      summary:
+        "从安阳殷墟西望尼罗河与安纳托利亚，观照东亚商朝与近东埃及—赫梯《永恒和约》时期的跨洲共时格局。",
+      waypoints: [
+        {
+          id: "bronze-shang-yinxu",
+          title: "安阳殷墟 · 商王武丁盛期",
+          caption: "约公元前 1250 年，商朝定都殷墟，商王武丁时期甲骨卜辞与青铜礼器体系步入鼎盛。",
+          highlightEntityIds: ["polity-cn-shang"],
+          camera: { longitude: 114.4, latitude: 36.1, zoom: 4.1, pitch: 22, bearing: -4 },
+          showRelationships: false,
+          dwellMs: 5200
+        },
+        {
+          id: "bronze-egypt-hatti",
+          title: "尼罗河至哈图沙 · 埃及与赫梯和约时代",
+          caption:
+            "古埃及新王国拉美西斯二世与赫梯大王哈图西里三世于约前 1259 年缔结《永恒和约》后维持半世纪和平；东亚商朝与近东仅系共时并立，无直接政治往来记载。",
+          highlightEntityIds: ["polity-egypt-new-kingdom", "polity-hittite-empire"],
+          camera: { longitude: 33.2, latitude: 33.4, zoom: 3.35, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "bronze-eurasia-horizon",
+          title: "前十三世纪中叶 · 跨洲青铜共时全览",
+          caption:
+            "放大至欧亚非尺度可见黄河中下游、尼罗河流域与安纳托利亚三大青铜文明在公元前 1250 年同期演进；未点亮区域不代表历史上无政权。",
+          highlightEntityIds: [
+            "polity-cn-shang",
+            "polity-egypt-new-kingdom",
+            "polity-hittite-empire"
+          ],
+          camera: { longitude: 74, latitude: 33, zoom: 2.0, pitch: 10, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        }
+      ]
+    }
+  },
   {
     id: "moment-qin-unification",
     year: -221,

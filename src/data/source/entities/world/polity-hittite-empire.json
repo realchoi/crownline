@@ -1,0 +1,316 @@
+{
+  "order": 1140,
+  "entities": [
+    {
+      "id": "polity-hittite-empire",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "赫梯帝国",
+        "aliases": [
+          "赫梯王国",
+          "哈提王国",
+          "Hittite Empire",
+          "Hittite Kingdom",
+          "Kingdom of Hatti",
+          "Hatti"
+        ],
+        "local": "Hatti",
+        "localLanguageTag": "hit-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -1650, "precision": "circa" },
+          "end": { "year": -1180, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用安纳托利亚史通行连续口径，将哈图西里一世定都哈图沙建立的古王国与苏庇路里乌玛一世以降的新王国（帝国期）作为同一王统政权收录（约前1650—前1180年）；大都会艺术博物馆常用约前1650—前1200年，不列颠百科全书另有约前1700—前1200年涵盖早期库萨拉王统的宽口径。约前1180年前后哈图沙在青铜时代晚期崩溃中废弃，叙利亚与安纳托利亚南部残存的新赫梯诸邦不并入本条。原名 Hatti 为哈图沙楔形文字王室档案及《埃及—赫梯和约》中的官方自称（LUGAL.GAL KUR Hatti）；页面仅收录档案确证的代表大王，其余年份保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "大都会艺术博物馆口径（约前1650—前1200年）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1650, "precision": "circa" },
+              "end": { "year": -1200, "precision": "circa" }
+            }
+          ],
+          "note": "以约前1200年青铜时代晚期剧变节点作为赫梯帝国下限。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-hittites",
+              "locator": "正文：Hittite rule in Anatolia (ca. 1650–1200 B.C.)"
+            }
+          ]
+        },
+        {
+          "label": "不列颠百科全书宽口径（含早期库萨拉王统）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1700, "precision": "circa" },
+              "end": { "year": -1200, "precision": "circa" }
+            }
+          ],
+          "note": "将早于哈图西里一世迁都哈图沙的早期王统纳入整体赫梯王国起年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-hittite",
+              "locator": "History：Old Kingdom origins (c. 1700 BCE) through collapse (c. 1200 BCE)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "青铜时代中晚期兴起于安纳托利亚高原中部的印欧语大国，以石构要塞都城哈图沙为核心。古王国时期哈图西里一世与穆尔西里一世越过托罗斯山脉攻克阿勒颇，并于约前1595年（中年代学）长途奔袭巴比伦终结古巴比伦第一王朝；铁列平则颁布敕令整顿王位继承。前14世纪苏庇路里乌玛一世征服米坦尼，建立横跨安纳托利亚与叙利亚北部的赫梯帝国，与新王国埃及、巴比伦、亚述并称青铜时代晚期近东列强。前13世纪穆瓦塔里二世于卡迭石与埃及拉美西斯二世对决，哈图西里三世随后缔结《埃及—赫梯永恒和约》。约前1180年前后，在内外动荡、饥荒与海上民族冲击交织的青铜时代晚期崩溃中，哈图沙废弃、帝国解体。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-bryce-kingdom-hittites",
+          "locator": "List of Hittite Kings, p. xv & Ch. 13：Old Kingdom and Empire (c. 1650–1180 BCE)"
+        },
+        {
+          "sourceId": "source-met-hittites",
+          "locator": "正文：Old Kingdom and Empire, Hattusha capital, raid on Babylon, and relations with Egypt"
+        },
+        {
+          "sourceId": "source-britannica-hittite",
+          "locator": "History：Old Kingdom, Empire under Suppiluliumas I to Suppiluliumas II, and Late Bronze Age collapse"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "古王国绝对年代受巴比伦中/短年代学牵动，帝国期借埃及与亚述同期通信校准至约前14—前12世纪，端点均作约年。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-hittite-hattusili-i",
+      "names": { "primary": "哈图西里一世", "aliases": ["Hattusili I", "Hattusilis I"] },
+      "description": "赫梯古王国奠基性君主，将王室都城确立于哈图沙并屡次南征叙利亚北部，留下早期阿卡德语与赫梯语双语编年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hittite", "locator": "Old Kingdom：Hattusilis I (c. 1650–1620 BCE) and capital at Hattusa" },
+        { "sourceId": "source-met-hittites", "locator": "正文：establishment of Hattusha as Hittite capital" }
+      ]
+    },
+    {
+      "id": "person-hittite-mursili-i",
+      "names": { "primary": "穆尔西里一世", "aliases": ["Mursili I", "Mursilis I"] },
+      "description": "哈图西里一世继子兼继承人，攻灭阿勒颇并于约前1595年（中年代学）远征攻陷巴比伦，归国后遇弑。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Mursili I (c. 1620–1590 BCE)" },
+        { "sourceId": "source-britannica-mursilis-i", "locator": "正文：Mursilis I (fl. c. 1590 BCE), Aleppo, and sack of Babylon" }
+      ]
+    },
+    {
+      "id": "person-hittite-telepinu",
+      "names": { "primary": "铁列平", "aliases": ["Telepinu", "Telipinu"] },
+      "description": "古王国晚期国王，颁布《铁列平敕令》以成文制度规范王位嫡系继承与贵族会议（潘库斯）职能，并概述古王国早期史事。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hittite", "locator": "Old Kingdom：Telipinu and the Edict of Telipinu" }
+      ]
+    },
+    {
+      "id": "person-hittite-suppiluliuma-i",
+      "names": { "primary": "苏庇路里乌玛一世", "aliases": ["Suppiluliuma I", "Suppiluliumas I"] },
+      "description": "赫梯帝国全盛期奠基者，击溃米坦尼王国并在卡尔凯美什与阿勒颇设立总督王国，将叙利亚北部纳入赫梯霸权。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-suppiluliumas-i", "locator": "正文：Suppiluliumas I, conquest of Mitanni and Syrian empire" }
+      ]
+    },
+    {
+      "id": "person-hittite-mursili-ii",
+      "names": { "primary": "穆尔西里二世", "aliases": ["Mursili II", "Mursilis II"] },
+      "description": "苏庇路里乌玛一世幼子，在位期间平定阿尔扎瓦与各地反叛，撰写详尽的十年编年与著名《瘟疫祷词》。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hittite", "locator": "Hittite Empire：Mursilis II annals and consolidation" }
+      ]
+    },
+    {
+      "id": "person-hittite-muwatalli-ii",
+      "names": { "primary": "穆瓦塔里二世", "aliases": ["Muwatalli II", "Muwatallis"] },
+      "description": "赫梯帝国大王，约前1274年在奥龙特斯河畔卡迭石迎战埃及法老拉美西斯二世，成功保住赫梯在叙利亚中部的战略界线。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-battle-of-kadesh", "locator": "正文：Muwatallis II confronting Ramses II at Kadesh" },
+        { "sourceId": "source-britannica-hittite", "locator": "Hittite Empire：Muwatallis" }
+      ]
+    },
+    {
+      "id": "person-hittite-hattusili-iii",
+      "names": { "primary": "哈图西里三世", "aliases": ["Hattusili III", "Hattusilis III"] },
+      "description": "赫梯大王，面对新兴中亚述压力与埃及法老拉美西斯二世于约前1259年缔结著名的《永恒和约》（银板和约）并促成王室联姻。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hattusilis-iii", "locator": "正文：Hattusilis III and peace treaty with Ramses II" }
+      ]
+    },
+    {
+      "id": "person-hittite-tudhaliya-iv",
+      "names": { "primary": "图特哈里四世", "aliases": ["Tudhaliya IV", "Tudhaliyas IV"] },
+      "description": "哈图西里三世之子，大规模扩建哈图沙上城神庙群与雅兹勒卡亚岩雕圣地，并应对亚述扩张与安纳托利亚西部动荡。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hittite", "locator": "Late Empire：Tudhaliyas IV and Yazilikaya" },
+        { "sourceId": "source-unesco-hattusha", "locator": "Brief synthesis：13th-century BCE expansion of Hattusha Upper City and Yazilikaya" }
+      ]
+    },
+    {
+      "id": "person-hittite-suppiluliuma-ii",
+      "names": { "primary": "苏庇路里乌玛二世", "aliases": ["Suppiluliuma II", "Suppiluliumas II"] },
+      "description": "哈图沙档案确证的最后一位赫梯大王，在位末期面对阿拉西亚海战、饥荒与周边崩溃，此后哈图沙王廷终结。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hittite", "locator": "End of the Empire：Suppiluliumas II and collapse of Hattusa" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-hittite-hattusili-i",
+      "personId": "person-hittite-hattusili-i",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1650, "precision": "circa" }, "end": { "year": -1620, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Hattusili I (c. 1650–1620 BCE)" },
+        { "sourceId": "source-britannica-hittite", "locator": "Old Kingdom：Hattusilis I (c. 1650–c. 1620 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "赫梯古王国绝对年份随古巴比伦中/短年代学浮动，采用中年代学通行约年。"
+    },
+    {
+      "id": "reign-hittite-mursili-i",
+      "personId": "person-hittite-mursili-i",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1620, "precision": "circa" }, "end": { "year": -1590, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "中年代学口径下于约前1595年奔袭巴比伦；其后至铁列平之间的政变混乱期保留「资料尚未校订」。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Mursili I (c. 1620–1590 BCE)" },
+        { "sourceId": "source-britannica-mursilis-i", "locator": "正文：Mursilis I (fl. c. 1590 BCE) and sack of Babylon" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "绝对公元年取决于巴比伦中年代学锚点（约前1595年）。"
+    },
+    {
+      "id": "reign-hittite-telepinu",
+      "personId": "person-hittite-telepinu",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1525, "precision": "circa" }, "end": { "year": -1500, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "铁列平之后至前14世纪中叶所谓「中王国」诸王年代分歧较大，本条不倒推补全。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Telipinu (c. 1525–1500 BCE)" },
+        { "sourceId": "source-britannica-hittite", "locator": "Old Kingdom：Telipinu (c. 1525–c. 1500 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "早期赫梯王表缺少连续名年官记录，端点属约年。"
+    },
+    {
+      "id": "reign-hittite-suppiluliuma-i",
+      "personId": "person-hittite-suppiluliuma-i",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1344, "precision": "circa" }, "end": { "year": -1322, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "本表采用布莱斯现代短年表（约前1344—前1322年）；不列颠百科沿用较早高年表作约前1380—前1346年。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Suppiluliuma I (c. 1344–1322 BCE)" },
+        { "sourceId": "source-britannica-suppiluliumas-i", "locator": "正文：Suppiluliumas I (c. 1380–c. 1346 BCE older high chronology), conquest of Mitanni" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "借埃及阿马尔奈书简与图坦卡蒙遗孀求婚事件锚定于前14世纪中后期，新旧年表方案相差约二三十年。"
+    },
+    {
+      "id": "reign-hittite-mursili-ii",
+      "personId": "person-hittite-mursili-ii",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1321, "precision": "circa" }, "end": { "year": -1295, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Mursili II (c. 1321–1295 BCE)" },
+        { "sourceId": "source-britannica-hittite", "locator": "Hittite Empire：Mursilis II (c. 1346–c. 1320 BCE older high chronology) annals" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "在位第十年太阳异象多比定为前1312年日食，但即位与终年在不同年表体系间仍有差异。"
+    },
+    {
+      "id": "reign-hittite-muwatalli-ii",
+      "personId": "person-hittite-muwatalli-ii",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1295, "precision": "circa" }, "end": { "year": -1272, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "其子穆尔西里三世（乌尔希—特舒布）短促在位约前1272—前1267年未单列，后被叔父哈图西里三世废黜。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Muwattalli II (c. 1295–1272 BCE)" },
+        { "sourceId": "source-britannica-battle-of-kadesh", "locator": "正文：Muwatallis II confronting Ramses II at Battle of Kadesh" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "与拉美西斯二世第五年卡迭石会战同步，端点作约年。"
+    },
+    {
+      "id": "reign-hittite-hattusili-iii",
+      "personId": "person-hittite-hattusili-iii",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1267, "precision": "circa" }, "end": { "year": -1237, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "本表采用布莱斯年表约前1267—前1237年（不列颠百科作约前1275—前1250年），与拉美西斯二世前1259年《永恒和约》同步。",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Hattusili III (c. 1267–1237 BCE) and Egyptian-Hittite treaty" },
+        { "sourceId": "source-britannica-hattusilis-iii", "locator": "正文：Hattusilis III (c. 1275–c. 1250 BCE) and Eternal Peace Treaty with Ramses II" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "与拉美西斯二世在位第二十一年（约前1259年）缔结和约的同步点稳固，起止作约年。"
+    },
+    {
+      "id": "reign-hittite-tudhaliya-iv",
+      "personId": "person-hittite-tudhaliya-iv",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1237, "precision": "circa" }, "end": { "year": -1209, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv：Tudhaliya IV (c. 1237–1209 BCE)" },
+        { "sourceId": "source-britannica-hittite", "locator": "Late Empire：Tudhaliyas IV (c. 1240–c. 1210 BCE) and Yazilikaya" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "在位期与中亚述图库尔蒂-尼努尔塔一世及埃及麦伦普塔同期，端点作约年。"
+    },
+    {
+      "id": "reign-hittite-suppiluliuma-ii",
+      "personId": "person-hittite-suppiluliuma-ii",
+      "polityId": "polity-hittite-empire",
+      "titles": ["赫梯大王"],
+      "localTitles": ["Tabarna", "LUGAL.GAL"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1207, "precision": "circa" }, "end": { "year": -1180, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-bryce-kingdom-hittites", "locator": "List of Hittite Kings, p. xv & Ch. 13：Suppiluliuma II (c. 1207–c. 1180 BCE collapse)" },
+        { "sourceId": "source-britannica-hittite", "locator": "End of the Empire：Suppiluliumas II and collapse of Hattusa" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "哈图沙确切废弃单年无同期纪年碑载，学界多置于约前1190—前1180年间。"
+    }
+  ],
+  "reignVacancies": []
+}

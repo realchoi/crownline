@@ -1,0 +1,215 @@
+{
+  "order": 1160,
+  "entities": [
+    {
+      "id": "polity-neo-babylonian-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire", "dynasty", "kingdom"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "新巴比伦帝国",
+        "aliases": [
+          "迦勒底帝国",
+          "迦勒底巴比伦",
+          "巴比伦第十一王朝",
+          "Neo-Babylonian Empire",
+          "Chaldean Empire"
+        ],
+        "local": "Bābili",
+        "localLanguageTag": "akk-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -626, "precision": "exact" },
+          "end": { "year": -539, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "chronologyNote": "采用巴比伦楔形文字编年史确载的精确纪年：前626年11月那波波拉沙尔在巴比伦登基起兵反抗新亚述，至前539年10月阿契美尼德居鲁士二世入主巴比伦终结。原名 Bābili 为新巴比伦阿卡德语王室铭文与泥板编年史自称（王衔称 šar Bābili），「新巴比伦帝国」与「迦勒底帝国」系现代史学称谓。",
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元前7至前6世纪雄踞美索不达米亚与黎凡特的古代近东最后一大本土两河帝国。前626年那波波拉沙尔在巴比伦建国并结盟米底，于前612年摧毁尼尼微、前609年攻克哈兰而彻底终结新亚述帝国。其子尼布甲尼撒二世在前605年卡尔凯美什战役击退埃及军后控制叙利亚—巴勒斯坦，大兴巴比伦城建，修筑釉面砖伊什塔尔门、游行大道与埃萨吉拉神庙区，同时在天文学与数学记录方面达到高峰。末代国王那波尼德长驻阿拉伯绿洲泰马期间由王储伯沙撒摄政；前539年秋波斯阿契美尼德大王居鲁士二世在奥皮斯击败巴比伦军并和平进驻巴比伦城，帝国就此并入波斯。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-neo-babylonian",
+          "locator": "正文：Neo-Babylonian empire (626–539 BCE) rise, Nebuchadnezzar II, and Persian conquest"
+        },
+        {
+          "sourceId": "source-met-babylon",
+          "locator": "正文：Neo-Babylonian dynasty (626–539 B.C.), Ishtar Gate, and fall to Cyrus II"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-neo-babylonian-nabopolassar",
+      "names": { "primary": "那波波拉沙尔", "aliases": ["Nabopolassar", "Nabu-apla-usur"] },
+      "description": "新巴比伦帝国开创者，前626年登基脱离亚述控制，联手米底国王基亚克萨雷斯攻灭尼尼微（前612）与哈兰（前609）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabopolassar", "locator": "正文：Nabopolassar (626–605 BCE) and alliance with the Medes" },
+        { "sourceId": "source-bm-fall-of-nineveh-chronicle", "locator": "BM 21901 (ABC 3)：Nabopolassar campaigns of 616–609 BCE" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-nebuchadnezzar-ii",
+      "names": { "primary": "尼布甲尼撒二世", "aliases": ["Nebuchadnezzar II", "Nabu-kudurri-usur II"] },
+      "description": "那波波拉沙尔之子，前605年率军取得卡尔凯美什大捷并继位，大规模重修巴比伦双层城墙、伊什塔尔门与马尔杜克神庙，在位四十三年。",
+      "sourceRefs": [
+        { "sourceId": "source-met-babylon", "locator": "正文：Nebuchadnezzar II (r. 604–562 BCE；前605年即位) and rebuilding of Babylon" },
+        { "sourceId": "source-britannica-nebuchadnezzar-ii", "locator": "正文：Nebuchadnezzar II，Carchemish campaign and rebuilding of Babylon（不列颠百科旧传作约前605—前561年）" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-amel-marduk",
+      "names": { "primary": "阿梅尔-马尔杜克", "aliases": ["Amel-Marduk", "Awel-Marduk", "Evil-Merodach"] },
+      "description": "尼布甲尼撒二世之子，在位两年即在宫廷政变中被妹夫涅里格利沙尔推翻。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Amel-Marduk (562–560 BCE)" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-neriglissar",
+      "names": { "primary": "涅里格利沙尔", "aliases": ["Neriglissar", "Nergal-sharra-usur"] },
+      "description": "原任巴比伦重臣兼尼布甲尼撒二世女婿，前560年夺位称王并远征奇里乞亚西境。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Neriglissar (560–556 BCE)" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-labashi-marduk",
+      "names": { "primary": "拉巴希-马尔杜克", "aliases": ["Labashi-Marduk"] },
+      "description": "涅里格利沙尔年幼之子，前556年在位仅数月即在宫廷政变中遇害。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Labashi-Marduk (556 BCE)" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-nabonidus",
+      "names": { "primary": "那波尼德", "aliases": ["Nabonidus", "Nabu-na'id"] },
+      "description": "新巴比伦末代国王，尊崇哈兰月神欣并长驻阿拉伯西北绿洲泰马约十年，前539年败于阿契美尼德居鲁士二世。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabonidus", "locator": "正文：Nabonidus (556–539 BCE), Tayma sojourn, and fall to Cyrus II" },
+        { "sourceId": "source-bm-nabonidus-chronicle", "locator": "BM 35382 (ABC 7)：Nabonidus Chronicle years 1–17" }
+      ]
+    },
+    {
+      "id": "person-neo-babylonian-belshazzar",
+      "names": { "primary": "伯沙撒", "aliases": ["Belshazzar", "Bel-shar-usur"] },
+      "description": "那波尼德长子，父王远驻泰马期间留守巴比伦摄行王政，巴比伦楔形文字泥板始终称其为王储（Mār šarri）而非正式国王。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabonidus", "locator": "Tayma residence：regency of crown prince Belshazzar in Babylon" },
+        { "sourceId": "source-bm-nabonidus-chronicle", "locator": "BM 35382 (ABC 7)：crown prince stationed in Babylonia during Nabonidus stay at Tayma" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-neo-babylonian-nabopolassar",
+      "personId": "person-neo-babylonian-nabopolassar",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -626, "precision": "exact" }, "end": { "year": -605, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabopolassar", "locator": "导言与正文：Nabopolassar (626–605 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-nebuchadnezzar-ii",
+      "personId": "person-neo-babylonian-nebuchadnezzar-ii",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -605, "precision": "exact" }, "end": { "year": -562, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "note": "前605年秋即位、前604年为首个完整在位年，前562年秋去世由阿梅尔-马尔杜克继位（不列颠百科人物条偶作约前605—前561年）。",
+      "sourceRefs": [
+        { "sourceId": "source-met-babylon", "locator": "正文：Nebuchadnezzar II (r. 604–562 BCE；即位年605 BCE)" },
+        { "sourceId": "source-britannica-nebuchadnezzar-ii", "locator": "导言与正文：Nebuchadnezzar II（不列颠百科人物条作约前605—前561年，契约与编年史卒年为前562年）" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-amel-marduk",
+      "personId": "person-neo-babylonian-amel-marduk",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -562, "precision": "exact" }, "end": { "year": -560, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Amel-Marduk (562–560 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-neriglissar",
+      "personId": "person-neo-babylonian-neriglissar",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -560, "precision": "exact" }, "end": { "year": -556, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Neriglissar (560–556 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-labashi-marduk",
+      "personId": "person-neo-babylonian-labashi-marduk",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -556, "precision": "exact" }, "end": { "year": -556, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-neo-babylonian", "locator": "Successors of Nebuchadnezzar II：Labashi-Marduk (556 BCE)" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-nabonidus",
+      "personId": "person-neo-babylonian-nabonidus",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābili"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -556, "precision": "exact" }, "end": { "year": -539, "precision": "exact" } }],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabonidus", "locator": "正文：Nabonidus (556–539 BCE)" },
+        { "sourceId": "source-bm-nabonidus-chronicle", "locator": "BM 35382 (ABC 7)：accession 556 BCE to conquest of Babylon 539 BCE" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-neo-babylonian-belshazzar",
+      "personId": "person-neo-babylonian-belshazzar",
+      "polityId": "polity-neo-babylonian-empire",
+      "titles": ["王储", "摄政"],
+      "localTitles": ["Mār šarri"],
+      "role": "regent",
+      "periods": [{ "start": { "year": -553, "precision": "circa" }, "end": { "year": -543, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "那波尼德驻留阿拉伯泰马约十年期间受委摄行巴比伦政务，巴比伦编年史与行政泥板始终记其为王储而非国王；起止年按驻留十年推作约年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-nabonidus", "locator": "Tayma residence：c. 553–543 BCE regency of Belshazzar" },
+        { "sourceId": "source-bm-nabonidus-chronicle", "locator": "BM 35382 (ABC 7)：crown prince in Akkad during years 7–11 of Nabonidus" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "那波尼德离开与返回巴比伦的确切单年在编年史残损处略有争议，摄政起止标作约年。"
+    }
+  ],
+  "reignVacancies": []
+}

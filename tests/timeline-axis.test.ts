@@ -43,6 +43,17 @@ describe("时间轴刻度", () => {
     expect(axis.ticks.at(-1)).toEqual({ year: 1000, position: 100 });
   });
 
+  it("深古全球全览（前2686—1922）自动升档至每 1000 年一格并跳过公元 0 年", () => {
+    const axis = buildTimelineAxis({ startYear: -2686, endYear: 1922 });
+
+    expect(axis.step).toBe(1000);
+    expect(axis.ticks.map(({ year }) => year)).toEqual([-2000, -1000, 1, 1000]);
+    expect(axis.ticks.every(({ year }) => year !== 0)).toBe(true);
+    for (let index = 1; index < axis.ticks.length; index += 1) {
+      expect(axis.ticks[index]!.position).toBeGreaterThan(axis.ticks[index - 1]!.position);
+    }
+  });
+
   it("单年区间不生成刻度", () => {
     expect(buildTimelineAxis({ startYear: 221, endYear: 221 }).ticks).toEqual([]);
   });

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "geo-old-kingdom-memphis",
+    "polityId": "polity-egypt-old-kingdom",
+    "periods": [
+      {
+        "start": { "year": -2686, "precision": "circa" },
+        "end": { "year": -2181, "precision": "circa" }
+      }
+    ],
+    "placeName": "Memphis",
+    "role": "capital",
+    "coordinates": { "latitude": 29.8555, "longitude": 31.2611 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认孟菲斯为古埃及古王国都城及普塔神宗教中心，周边涵盖萨卡拉、代赫舒尔与吉萨王室金字塔墓群；坐标取 UNESCO ID 86 孟菲斯遗址登记点位作古城区域锚点，不表示城址边界或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-memphis",
+        "locator": "Brief synthesis：孟菲斯作为古王国都城与吉萨至代赫舒尔金字塔群（ID 86）"
+      },
+      {
+        "sourceId": "source-unesco-memphis-maps",
+        "locator": "WHC ID 86 Site of Memphis：N29 51 19.8 / E31 15 39.8（29.8555, 31.2611）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

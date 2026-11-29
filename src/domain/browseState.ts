@@ -1,5 +1,12 @@
+import { formatHistoricalYear, toOrdinal } from "./chronology";
 import type { RegionScope } from "./regionScope";
-import type { BrowseData, DisplayCategory, HistoricalEntity, Region } from "./types";
+import type {
+  BrowseData,
+  DisplayCategory,
+  HistoricalDate,
+  HistoricalEntity,
+  Region
+} from "./types";
 import type { CategoryFilter } from "./selectors";
 import { sanitizeTimeWindow, type TimeWindow } from "./timeWindow";
 
@@ -174,6 +181,47 @@ export function getHistoricalYearBounds(data: Pick<BrowseData, "entities">): His
   });
   if (years.length === 0) throw new Error("历史数据中没有可用的存在区间");
   return { min: Math.min(...years), max: Math.max(...years) };
+}
+
+const DATE_PRECISION_PRIORITY: Record<HistoricalDate["precision"], number> = {
+  exact: 0,
+  circa: 1,
+  decade: 2,
+  century: 3,
+  unknown: 4
+};
+
+/** 推导数据集起止跨度文案（如“约前2686—1922”），同年份端点按精度优先级确定性消歧，不依赖输入顺序。 */
+export function formatHistoricalBoundsLabel(
+  data: Pick<BrowseData, "entities">
+): string | undefined {
+  let earliest: HistoricalDate | null = null;
+  let latest: HistoricalDate | null = null;
+  for (const entity of data.entities) {
+    for (const period of entity.existencePeriods) {
+      const startOrd = toOrdinal(period.start.year);
+      if (
+        !earliest ||
+        startOrd < toOrdinal(earliest.year) ||
+        (startOrd === toOrdinal(earliest.year) &&
+          DATE_PRECISION_PRIORITY[period.start.precision] <
+            DATE_PRECISION_PRIORITY[earliest.precision])
+      ) {
+        earliest = period.start;
+      }
+      const endOrd = toOrdinal(period.end.year);
+      if (
+        !latest ||
+        endOrd > toOrdinal(latest.year) ||
+        (endOrd === toOrdinal(latest.year) &&
+          DATE_PRECISION_PRIORITY[period.end.precision] < DATE_PRECISION_PRIORITY[latest.precision])
+      ) {
+        latest = period.end;
+      }
+    }
+  }
+  if (!earliest || !latest) return undefined;
+  return `${formatHistoricalYear(earliest)}—${formatHistoricalYear(latest)}`;
 }
 
 /** 从 URL 读取并清洗共享浏览状态；疆域不可用时旧图层链接降级为点位。 */

@@ -142,7 +142,7 @@ function mappedTopLevelRegionIds(): Set<string> {
 describe("生产历史数据", () => {
   it("保留中国七个阶段和七十三个时间轴实体，并扩展全球总实体数量", () => {
     expect(data.timelineSections).toHaveLength(7);
-    expect(data.entities).toHaveLength(144);
+    expect(data.entities).toHaveLength(151);
     expect(data.timelineSections.flatMap((section) => section.entityIds)).toHaveLength(73);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([
@@ -158,7 +158,7 @@ describe("生产历史数据", () => {
   });
 
   it("收录全球均衡样本政权并为每条政权接入任期", () => {
-    expect(data.entities).toHaveLength(144);
+    expect(data.entities).toHaveLength(151);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([...GLOBAL_SAMPLE_POLITY_IDS])
     );
@@ -175,14 +175,14 @@ describe("生产历史数据", () => {
       return entityKind === "polity" && !historicalRegionIds.includes("region-china");
     });
 
-    expect(worldPolities).toHaveLength(70);
+    expect(worldPolities).toHaveLength(77);
     expect(worldPolities.every(({ displayCategory }) => displayCategory === "regional")).toBe(true);
   });
 
   it("有本地名称的实体均携带有效语言标签", () => {
     const localizedEntities = data.entities.filter(({ names }) => names.local !== undefined);
 
-    expect(localizedEntities).toHaveLength(54);
+    expect(localizedEntities).toHaveLength(60);
     for (const entity of localizedEntities) {
       expect(entity.names.localLanguageTag, entity.id).toBeTruthy();
       expect(
@@ -192,12 +192,12 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为七十个世界样本政权提供一百零九条可追溯地理快照", () => {
+  it("为七十七个世界样本政权提供一百二十三条可追溯地理快照", () => {
     const worldSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return WORLD_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(worldSnapshots).toHaveLength(109);
+    expect(worldSnapshots).toHaveLength(123);
     expect(worldSnapshots.every(({ sourceRefs }) => sourceRefs.length > 0)).toBe(true);
     for (const polityId of WORLD_MAP_POLITY_IDS) {
       expect(
@@ -213,7 +213,7 @@ describe("生产历史数据", () => {
     });
 
     expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(208);
+    expect(data.geographicSnapshots).toHaveLength(222);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -436,16 +436,16 @@ describe("生产历史数据", () => {
 
   it("通过结构和跨记录校验", () => {
     expect(validateCrownlineData(data)).toEqual({ valid: true, issues: [] });
-    expect(data.entities).toHaveLength(144);
+    expect(data.entities).toHaveLength(151);
   });
 
   it("结构化关系覆盖七种类型并保持事件与来源闭合", () => {
     expect(new Set(data.relationships.map(({ type }) => type))).toEqual(
       new Set(RELATIONSHIP_TYPES)
     );
-    expect(data.relationships).toHaveLength(151);
-    expect(data.events).toHaveLength(40);
-    expect(data.sources).toHaveLength(357);
+    expect(data.relationships).toHaveLength(157);
+    expect(data.events).toHaveLength(45);
+    expect(data.sources).toHaveLength(416);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -1580,6 +1580,246 @@ describe("生产历史数据", () => {
     expect(sourceById.get("source-strabo-geography-book-17")?.url).toContain("17A3*.html");
     expect(sourceById.get("source-herodotus-histories")?.url).toMatch(/^https:\/\//);
     expect(data.sources.some(({ url }) => url === "https://whc.unesco.org/en/list/")).toBe(false);
+  });
+
+  it("固定阶段 6 青铜与早期铁器时代七个古代近东/古埃及政权、代表君主、地理快照与关系事件边界", async () => {
+    const bronzeIronPolityIds = [
+      "polity-egypt-old-kingdom",
+      "polity-egypt-middle-kingdom",
+      "polity-egypt-new-kingdom",
+      "polity-old-babylonian-empire",
+      "polity-hittite-empire",
+      "polity-neo-assyrian-empire",
+      "polity-neo-babylonian-empire"
+    ] as const;
+
+    for (const polityId of bronzeIronPolityIds) {
+      expectWorldPolityDetails(polityId, 5);
+    }
+
+    // 古埃及严格拆分为古/中/新三个独立王国，第一、第二中间期（如前2100、前1600）不合并为连续存在。
+    const oldKingdom = data.entities.find(({ id }) => id === "polity-egypt-old-kingdom")!;
+    const middleKingdom = data.entities.find(({ id }) => id === "polity-egypt-middle-kingdom")!;
+    const newKingdom = data.entities.find(({ id }) => id === "polity-egypt-new-kingdom")!;
+    expect(isYearInPeriods(-2550, oldKingdom.existencePeriods)).toBe(true);
+    expect(isYearInPeriods(-2100, oldKingdom.existencePeriods)).toBe(false);
+    expect(isYearInPeriods(-2100, middleKingdom.existencePeriods)).toBe(false);
+    expect(isYearInPeriods(-1600, middleKingdom.existencePeriods)).toBe(false);
+    expect(isYearInPeriods(-1600, newKingdom.existencePeriods)).toBe(false);
+    expect(isYearInPeriods(-1250, newKingdom.existencePeriods)).toBe(true);
+
+    // 原名与语言标签核查：古王国因无可靠同期统一国号而缺省并登记 reviewed-unavailable；其余六政权携带规范 BCP 47 标签。
+    expect(oldKingdom.names.local).toBeUndefined();
+    expect(oldKingdom.names.localLanguageTag).toBeUndefined();
+    const { loadCoverageReviewData } = await import("../scripts/coverage-review");
+    const review = await loadCoverageReviewData(undefined, data);
+    expect(review.entries).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          entityId: "polity-egypt-old-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        })
+      ])
+    );
+    expect(middleKingdom.names).toMatchObject({ local: "Kemet", localLanguageTag: "egy-Latn" });
+    expect(newKingdom.names).toMatchObject({ local: "Kemet", localLanguageTag: "egy-Latn" });
+    expect(
+      data.entities.find(({ id }) => id === "polity-old-babylonian-empire")?.names
+    ).toMatchObject({ local: "Bābilum", localLanguageTag: "akk-Latn" });
+    expect(data.entities.find(({ id }) => id === "polity-hittite-empire")?.names).toMatchObject({
+      local: "Hatti",
+      localLanguageTag: "hit-Latn"
+    });
+    expect(
+      data.entities.find(({ id }) => id === "polity-neo-assyrian-empire")?.names
+    ).toMatchObject({ local: "Māt Aššur", localLanguageTag: "akk-Latn" });
+    expect(
+      data.entities.find(({ id }) => id === "polity-neo-babylonian-empire")?.names
+    ).toMatchObject({ local: "Bābili", localLanguageTag: "akk-Latn" });
+
+    // 年代争议与替代年表口径：古巴比伦（中/短/高年表）、古埃及三王国（牛津/大都会/不列颠百科低年表）、赫梯与新亚述显式披露争议与替代口径。
+    const oldBabylonian = data.entities.find(({ id }) => id === "polity-old-babylonian-empire")!;
+    const hittite = data.entities.find(({ id }) => id === "polity-hittite-empire")!;
+    const neoAssyrian = data.entities.find(({ id }) => id === "polity-neo-assyrian-empire")!;
+    expect(oldKingdom.chronologyStatus).toBe("disputed");
+    expect(oldKingdom.alternativeChronologies?.length).toBeGreaterThanOrEqual(2);
+    expect(middleKingdom.alternativeChronologies).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          existencePeriods: [
+            {
+              start: { year: -1980, precision: "circa" },
+              end: { year: -1760, precision: "circa" }
+            }
+          ]
+        })
+      ])
+    );
+    expect(newKingdom.alternativeChronologies?.length).toBeGreaterThanOrEqual(2);
+    expect(newKingdom.alternativeChronologies).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          existencePeriods: [
+            {
+              start: { year: -1539, precision: "circa" },
+              end: { year: -1077, precision: "circa" }
+            }
+          ]
+        })
+      ])
+    );
+    expect(oldBabylonian.chronologyStatus).toBe("disputed");
+    expect(oldBabylonian.alternativeChronologies?.length).toBeGreaterThanOrEqual(2);
+    expect(hittite.chronologyStatus).toBe("disputed");
+    expect(hittite.alternativeChronologies?.length).toBeGreaterThanOrEqual(2);
+    expect(neoAssyrian.chronologyStatus).toBe("disputed");
+    expect(
+      data.reigns.find(({ id }) => id === "reign-old-kingdom-khufu")?.confidenceNote
+    ).not.toContain("泥板纸草");
+
+    // 代表君主、共治与摄政角色以及诚实的未校订缺口（不虚构完整王表）。
+    expect(
+      rulerSnapshot("polity-egypt-old-kingdom", -2580).entries.map((e) => e.person.id)
+    ).toEqual(["person-old-kingdom-khufu"]);
+    expect(rulerSnapshot("polity-egypt-old-kingdom", -2450).status).toBe("unrecorded");
+    expect(
+      rulerSnapshot("polity-egypt-middle-kingdom", -1850).entries.map((e) => e.person.id)
+    ).toEqual(["person-middle-kingdom-senusret-iii"]);
+    const nk1465 = rulerSnapshot("polity-egypt-new-kingdom", -1465);
+    expect(nk1465.entries.map(({ person, reign }) => [person.id, reign.role])).toEqual([
+      ["person-new-kingdom-thutmose-iii", "ruler"],
+      ["person-new-kingdom-hatshepsut", "co-ruler"]
+    ]);
+    expect(
+      rulerSnapshot("polity-egypt-new-kingdom", -1250).entries.map((e) => e.person.id)
+    ).toEqual(["person-new-kingdom-ramesses-ii"]);
+    expect(
+      rulerSnapshot("polity-old-babylonian-empire", -1760).entries.map((e) => e.person.id)
+    ).toEqual(["person-old-babylonian-hammurabi"]);
+    expect(rulerSnapshot("polity-hittite-empire", -1250).entries.map((e) => e.person.id)).toEqual([
+      "person-hittite-hattusili-iii"
+    ]);
+    expect(
+      rulerSnapshot("polity-neo-assyrian-empire", -660).entries.map((e) => e.person.id)
+    ).toEqual(["person-neo-assyrian-ashurbanipal"]);
+    const nb548 = rulerSnapshot("polity-neo-babylonian-empire", -548);
+    expect(nb548.entries.map(({ person, reign }) => [person.id, reign.role])).toEqual([
+      ["person-neo-babylonian-nabonidus", "ruler"],
+      ["person-neo-babylonian-belshazzar", "regent"]
+    ]);
+
+    // 多段迁都快照：中王国（底比斯→伊特塔维）、新王国（阿肯那顿迁都前仍驻底比斯，阿玛尔纳时期底比斯断开）、新亚述（阿舒尔→卡尔胡→尼尼微→哈兰）。
+    expect(activePlaces("polity-egypt-middle-kingdom", -2000)).toEqual(["Thebes"]);
+    expect(activePlaces("polity-egypt-middle-kingdom", -1900)).toEqual(["Itjtawy (Al Lisht)"]);
+    expect(activePlaces("polity-egypt-new-kingdom", -1350)).toEqual(["Thebes", "Memphis"]);
+    expect(activePlaces("polity-egypt-new-kingdom", -1340)).toEqual([
+      "Memphis",
+      "Akhetaten (Amarna)"
+    ]);
+    expect(activePlaces("polity-egypt-new-kingdom", -1250)).toEqual([
+      "Thebes",
+      "Memphis",
+      "Pi-Ramesses"
+    ]);
+    expect(activePlaces("polity-neo-assyrian-empire", -900)).toEqual(["Ashur"]);
+    expect(activePlaces("polity-neo-assyrian-empire", -800)).toEqual(["Kalhu (Nimrud)"]);
+    expect(activePlaces("polity-neo-assyrian-empire", -650)).toEqual(["Nineveh"]);
+    expect(activePlaces("polity-neo-assyrian-empire", -610)).toEqual(["Harran"]);
+
+    // 校验 3 处 Pleiades 考古遗址锚点与实时 Pleiades reprPoint JSON 经纬度一致。
+    const geoById = new Map(data.geographicSnapshots.map((snapshot) => [snapshot.id, snapshot]));
+    expect(geoById.get("geo-new-kingdom-amarna")?.coordinates).toEqual({
+      latitude: 27.6441,
+      longitude: 30.8982
+    });
+    expect(geoById.get("geo-neo-assyrian-nimrud")?.coordinates).toEqual({
+      latitude: 36.1,
+      longitude: 43.3315
+    });
+    expect(geoById.get("geo-neo-assyrian-nineveh")?.coordinates).toEqual({
+      latitude: 36.3608,
+      longitude: 43.1599
+    });
+
+    // 全部青铜与早期铁器时代任期：凡引用 c. 约年的起点不得标 exact，相邻交接年精度须一致。
+    for (const polityId of bronzeIronPolityIds) {
+      const polityReigns = data.reigns.filter((reign) => reign.polityId === polityId);
+      for (const reign of polityReigns) {
+        const hasCircaStartLocator = reign.sourceRefs.some(({ locator }) =>
+          /\(c\.\s*\d/.test(locator ?? "")
+        );
+        if (hasCircaStartLocator) {
+          expect(reign.periods[0]?.start.precision, reign.id).toBe("circa");
+        }
+      }
+      for (let index = 1; index < polityReigns.length; index += 1) {
+        const prev = polityReigns[index - 1]!;
+        const curr = polityReigns[index]!;
+        const prevEnd = prev.periods[prev.periods.length - 1]!.end;
+        const currStart = curr.periods[0]!.start;
+        if (prevEnd.year === currStart.year) {
+          expect(currStart.precision, `${prev.id} → ${curr.id}`).toBe(prevEnd.precision);
+        }
+      }
+    }
+
+    // 全部 6 条关系、5 条事件及规范 HTTPS 链接均存在且不含 /toah/hd/ 旧重定向或无效占位 URL。
+    const bronzeRelationshipIds = [
+      "relationship-hittite-old-babylonian-raid-1595",
+      "relationship-egypt-hittite-levant-wars",
+      "relationship-egypt-hittite-eternal-treaty",
+      "relationship-neo-assyrian-kush-egypt-war",
+      "relationship-neo-babylonian-neo-assyrian-war",
+      "relationship-achaemenid-neo-babylonian-conquest"
+    ];
+    const bronzeEventIds = [
+      "event-hittite-sack-of-babylon-1595",
+      "event-battle-of-kadesh-1274",
+      "event-egypt-hittite-silver-treaty-1259",
+      "event-fall-of-nineveh-612",
+      "event-cyrus-enters-babylon-539"
+    ];
+    expect(data.relationships.map(({ id }) => id)).toEqual(
+      expect.arrayContaining(bronzeRelationshipIds)
+    );
+    expect(data.events.map(({ id }) => id)).toEqual(expect.arrayContaining(bronzeEventIds));
+
+    const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+    expect(sourceById.get("source-shaw-oxford-egypt")?.url).toBe(
+      "https://doi.org/10.1093/oso/9780198150343.001.0001"
+    );
+    expect(sourceById.get("source-bryce-kingdom-hittites")?.url).toBe(
+      "https://doi.org/10.1093/acprof:oso/9780199281329.001.0001"
+    );
+    expect(sourceById.get("source-met-egypt-old-kingdom")?.url).toBe(
+      "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
+    );
+    expect(sourceById.get("source-met-egypt-middle-kingdom")?.url).toBe(
+      "https://www.metmuseum.org/essays/egypt-in-the-middle-kingdom-2030-1640-b-c"
+    );
+    expect(sourceById.get("source-met-egypt-new-kingdom")?.url).toBe(
+      "https://www.metmuseum.org/essays/egypt-in-the-new-kingdom-ca-1550-1070-b-c"
+    );
+    expect(sourceById.get("source-met-old-babylonian")?.url).toBe(
+      "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c"
+    );
+    expect(sourceById.get("source-britannica-old-kingdom")?.url).toBe(
+      "https://www.britannica.com/topic/Old-Kingdom-Egyptian-history"
+    );
+    expect(sourceById.get("source-britannica-middle-kingdom")?.url).toBe(
+      "https://www.britannica.com/topic/Middle-Kingdom-ancient-Egyptian-history"
+    );
+    expect(sourceById.get("source-britannica-new-kingdom")?.url).toBe(
+      "https://www.britannica.com/topic/New-Kingdom-Egyptian-history"
+    );
+    expect(sourceById.get("source-britannica-neo-babylonian")?.url).toBe(
+      "https://www.britannica.com/place/Neo-Babylonian-Empire"
+    );
+    expect(sourceById.get("source-bm-fall-of-nineveh-chronicle")?.url).toContain("W_1896-0409-6");
+    expect(sourceById.get("source-bm-nabonidus-chronicle")?.url).toContain("W_Sp-II-964");
+    expect(sourceById.get("source-bm-cyrus-cylinder")?.url).toContain("W_1880-0617-1941");
+    expect(data.sources.some(({ url }) => url?.includes("/toah/hd/"))).toBe(false);
   });
 
   it("为全部七十一个中国政权提供统治者详情", () => {

@@ -31,8 +31,8 @@ export const EVENT_BEACON_EPISTEMIC_NOTE =
 
 /**
  * 已校订事件的既有地理快照锚点映射（只复用源数据既有坐标，绝不虚构事件坐标）：
- * - 无明确既有地理快照承载点的事件（如曼齐克特战役、黑石号沉船、澶渊之盟、维也纳之战、
- *   第一次帕尼帕特战役、阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
+ * - 无明确既有地理快照承载点的事件（如卡迭石战役、埃德萨战役、曼齐克特战役、黑石号沉船、澶渊之盟、
+ *   维也纳之战、第一次帕尼帕特战役、阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
  */
 export interface EventBeaconAnchorSpec {
   readonly eventId: string;
@@ -43,6 +43,36 @@ export interface EventBeaconAnchorSpec {
 }
 
 export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
+  {
+    eventId: "event-hittite-sack-of-babylon-1595",
+    snapshotId: "geo-old-babylonian-babylon",
+    anchorEntityId: "polity-old-babylonian-empire",
+    years: [-1595],
+    anchorNote:
+      "赫梯穆尔西里一世长途奔袭攻陷巴比伦城本体，复用已校订巴比伦古城地理快照（中年代学约年）"
+  },
+  {
+    eventId: "event-egypt-hittite-silver-treaty-1259",
+    snapshotId: "geo-hittite-hattusa",
+    anchorEntityId: "polity-hittite-empire",
+    years: [-1259],
+    anchorNote:
+      "复用保存阿卡德语楔形文字和约泥板副本的赫梯都城哈图沙遗址快照（埃及象形文字文本亦铭刻于底比斯卡尔纳克神庙，原银板由使节互递双方宫廷）"
+  },
+  {
+    eventId: "event-fall-of-nineveh-612",
+    snapshotId: "geo-neo-assyrian-nineveh",
+    anchorEntityId: "polity-neo-assyrian-empire",
+    years: [-612],
+    anchorNote: "巴比伦—米底联军围攻并攻毁新亚述都城尼尼微本体，复用已校订尼尼微遗址地理快照"
+  },
+  {
+    eventId: "event-cyrus-enters-babylon-539",
+    snapshotId: "geo-neo-babylonian-babylon",
+    anchorEntityId: "polity-neo-babylonian-empire",
+    years: [-539],
+    anchorNote: "居鲁士二世入主并接管新巴比伦都城巴比伦，复用已校订巴比伦古城地理快照"
+  },
   {
     eventId: "event-destruction-of-carthage-146",
     snapshotId: "geo-carthage-carthage",

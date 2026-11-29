@@ -788,10 +788,10 @@ test.describe("Crownline 浏览器冒烟", () => {
     await page.goto("/?keep=1");
     await waitForAppReady(page);
 
-    await page.getByRole("button", { name: "放大到 500—1000" }).click();
-    await expect.poll(() => new URL(page.url()).searchParams.get("from")).toBe("500");
+    await page.getByRole("button", { name: "放大到 1—1000" }).click();
+    await expect.poll(() => new URL(page.url()).searchParams.get("from")).toBe("1");
     expect(new URL(page.url()).searchParams.get("keep")).toBe("1");
-    const windowAxis = page.getByRole("group", { name: /^时间窗口刻度：500—1000/ });
+    const windowAxis = page.getByRole("group", { name: /^时间窗口刻度：1—1000/ });
     await expect(windowAxis).toBeVisible();
 
     await page.reload();

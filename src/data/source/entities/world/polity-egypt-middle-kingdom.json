@@ -1,0 +1,239 @@
+{
+  "order": 1110,
+  "entities": [
+    {
+      "id": "polity-egypt-middle-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "dynasty"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "古埃及中王国",
+        "aliases": ["中王国时期", "埃及中王国", "Middle Kingdom of Egypt", "Middle Kingdom"],
+        "local": "Kemet",
+        "localLanguageTag": "egy-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -2055, "precision": "circa" },
+          "end": { "year": -1650, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用牛津古埃及史体系关于第十一王朝门图霍特普二世重新统一埃及至第十三王朝末期（约前2055—前1650年）的通行宽口径；大都会艺术博物馆采用约前2030—前1650年，不列颠百科全书狭义口径则仅计第十一至第十二王朝（约前1980—前1760年）。中王国前隔第一中间期、后隔喜克索斯人入主三角洲的第二中间期，均不强行并接为单一连续政权。原名 Kemet（km.t，意为「黑土」）自中王国起在《辛努赫故事》等文献中广泛用作埃及本土自称，「中王国」系现代埃及学分期；第十三王朝大量短命王统保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "大都会艺术博物馆口径（第十一至第十三王朝）",
+          "existencePeriods": [
+            {
+              "start": { "year": -2030, "precision": "circa" },
+              "end": { "year": -1650, "precision": "circa" }
+            }
+          ],
+          "note": "大都会艺术博物馆以约前2030年门图霍特普二世完成统一为起点、约前1650年第十三王朝终结为下限。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-egypt-middle-kingdom",
+              "locator": "标题与导言：Egypt in the Middle Kingdom (ca. 2030–1650 B.C.)"
+            }
+          ]
+        },
+        {
+          "label": "狭义第十一至第十二王朝口径（不列颠百科全书）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1980, "precision": "circa" },
+              "end": { "year": -1760, "precision": "circa" }
+            }
+          ],
+          "note": "不列颠百科全书采用低年表并将第十二王朝终结作为狭义中王国下限，把第十三王朝划入向第二中间期过渡阶段。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-middle-kingdom",
+              "locator": "导言：Middle Kingdom (c. 1980–c. 1760 BCE)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古埃及跨越第一中间期分裂后的古典复兴时期，涵盖第十一王朝中后期至第十三王朝。底比斯统治者门图霍特普二世击败赫拉克利奥波利斯政权重新统一上下埃及；第十二王朝开创者阿蒙涅姆赫特一世将行政都城北迁至上下埃及交界的新城伊蒂塔维（今利什特附近），并借助父子共治制度稳固继承。辛努塞尔特三世与阿蒙涅姆赫特三世大规模开发法尤姆绿洲水利并在努比亚尼罗河第二瀑布修筑堡垒链，古典中古埃及语文学与写实王室雕像达到高峰。第十三王朝后期王位频更，下埃及逐步落入喜克索斯人统治而转入第二中间期。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shaw-oxford-egypt",
+          "locator": "Chronology, p. 480：Middle Kingdom (c. 2055–1650 BCE)"
+        },
+        {
+          "sourceId": "source-met-egypt-middle-kingdom",
+          "locator": "正文：reunification under Mentuhotep II, capital at Itjtawy, Dynasties 11–13"
+        },
+        {
+          "sourceId": "source-britannica-middle-kingdom",
+          "locator": "Dynasties XI–XIII：Faiyum reclamation, Nubian fortresses, and transition to Second Intermediate Period"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "中王国绝对年代受第十二王朝天狼星偕日升观测点假设及是否纳入第十三王朝的口径差异影响，全部采用约年。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-middle-kingdom-mentuhotep-ii",
+      "names": { "primary": "门图霍特普二世", "aliases": ["Mentuhotep II", "Nebhepetre Mentuhotep"] },
+      "description": "第十一王朝底比斯国王，结束第一中间期南北分裂并重新统一埃及，在代尔拜赫里兴建阶台式祭庙。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-mentuhotep-ii", "locator": "正文：Mentuhotep II, reunification of Egypt and Deir el-Bahari mortuary temple" },
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 11：Nebhepetre Mentuhotep II" }
+      ]
+    },
+    {
+      "id": "person-middle-kingdom-amenemhat-i",
+      "names": { "primary": "阿蒙涅姆赫特一世", "aliases": ["Amenemhat I", "Amenemhet I"] },
+      "description": "第十二王朝开创者，在孟菲斯以南营建新都伊蒂塔维（「双土征服者」）并首创父子共治机制以防宫廷政变。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 12：Amenemhat I and founding of Itjtawy near Lisht" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Amenemhet I" }
+      ]
+    },
+    {
+      "id": "person-middle-kingdom-senusret-i",
+      "names": { "primary": "辛努塞尔特一世", "aliases": ["Senusret I", "Sesostris I"] },
+      "description": "第十二王朝国王，先与父王阿蒙涅姆赫特一世共治后独立执政，向努比亚南部推进并在卡尔纳克兴建白亭神庙。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 12：Senwosret I building programs and Nubian expansion" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Sesostris I" }
+      ]
+    },
+    {
+      "id": "person-middle-kingdom-senusret-iii",
+      "names": { "primary": "辛努塞尔特三世", "aliases": ["Senusret III", "Sesostris III"] },
+      "description": "第十二王朝最具影响力的君主之一，削弱地方州长世袭势力、重整中央行政，并在尼罗河第二瀑布建立坚固的努比亚边境要塞体系。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 12：Senwosret III administrative reforms and Nubian fortresses" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Sesostris III" }
+      ]
+    },
+    {
+      "id": "person-middle-kingdom-amenemhat-iii",
+      "names": { "primary": "阿蒙涅姆赫特三世", "aliases": ["Amenemhat III", "Amenemhet III"] },
+      "description": "第十二王朝盛期国王，大力兴修法尤姆盆地灌溉工程并在达赫舒尔与哈瓦拉营建金字塔与神庙群。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 12：Amenemhat III and Faiyum development" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Amenemhet III" }
+      ]
+    },
+    {
+      "id": "person-middle-kingdom-sobekneferu",
+      "names": { "primary": "索贝克涅弗鲁", "aliases": ["Sobekneferu", "Neferusobek"] },
+      "description": "第十二王朝末代统治者，也是古埃及首位有完整铭文王衔佐证、以正式上下埃及国王身份独立临朝的女王。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "End of Dynasty 12：Sobekneferu" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "End of the Twelfth Dynasty：Sobekneferu" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-middle-kingdom-mentuhotep-ii",
+      "personId": "person-middle-kingdom-mentuhotep-ii",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2055, "precision": "circa" }, "end": { "year": -2004, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "门图霍特普二世早年仅统治上埃及底比斯，约在位第14—39年间完成全国统一；本条采用牛津古埃及史口径约前2055—前2004年（不列颠百科低年表作约前2009—前1959年）。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Mentuhotep II (c. 2055–2004 BCE)" },
+        { "sourceId": "source-britannica-mentuhotep-ii", "locator": "正文：Mentuhotep II reunification of Egypt" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第十一王朝完成统一的确切单年存在约20—45年学界差异。"
+    },
+    {
+      "id": "reign-middle-kingdom-amenemhat-i",
+      "personId": "person-middle-kingdom-amenemhat-i",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1985, "precision": "circa" }, "end": { "year": -1956, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "门图霍特普三世与四世的过渡段未单列，保留资料空档；采用牛津古埃及史约年（不列颠百科低年表作约前1939—前1910年）。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Amenemhat I (c. 1985–1956 BCE)" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Amenemhet I founding of 12th Dynasty" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第十二王朝绝对年表依天狼星观测点假设在高低年表间相差数十年。"
+    },
+    {
+      "id": "reign-middle-kingdom-senusret-i",
+      "personId": "person-middle-kingdom-senusret-i",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1956, "precision": "circa" }, "end": { "year": -1911, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "据铭文曾于阿蒙涅姆赫特一世晚年共治约十年；此处沿用牛津古埃及史体系约年。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Senusret I (c. 1956–1911 BCE)" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Sesostris I building programs and Nubian expansion" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "父子共治起始年及第十二王朝整体绝对年表存在学界差异。"
+    },
+    {
+      "id": "reign-middle-kingdom-senusret-iii",
+      "personId": "person-middle-kingdom-senusret-iii",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1870, "precision": "circa" }, "end": { "year": -1831, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "阿蒙涅姆赫特二世与辛努塞尔特二世未单列，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Senusret III (c. 1870–1831 BCE)" },
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "Dynasty 12：Senwosret III administrative reforms and Nubian fortresses" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "辛努塞尔特三世在位19年或39年的考证影响具体止年，标作约年。"
+    },
+    {
+      "id": "reign-middle-kingdom-amenemhat-iii",
+      "personId": "person-middle-kingdom-amenemhat-iii",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1831, "precision": "circa" }, "end": { "year": -1786, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Amenemhat III (c. 1831–1786 BCE)" },
+        { "sourceId": "source-britannica-middle-kingdom", "locator": "Twelfth Dynasty：Amenemhet III Faiyum reclamation" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "绝对公元年随第十二王朝高低年表方案浮动。"
+    },
+    {
+      "id": "reign-middle-kingdom-sobekneferu",
+      "personId": "person-middle-kingdom-sobekneferu",
+      "polityId": "polity-egypt-middle-kingdom",
+      "titles": ["上下埃及国王", "女王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1777, "precision": "circa" }, "end": { "year": -1773, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "此后第十三王朝（约前1772—前1650年）诸短命国王多仅存碎片铭文与王表残名，保持「资料尚未校订」。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Sobekneferu (c. 1777–1773 BCE)" },
+        { "sourceId": "source-met-egypt-middle-kingdom", "locator": "End of Dynasty 12：Sobekneferu" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "都灵王表记其在位3年10个月24日，绝对公元年属约年。"
+    }
+  ],
+  "reignVacancies": []
+}

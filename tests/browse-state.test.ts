@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   clearAdditionalFilters,
+  formatHistoricalBoundsLabel,
   getHistoricalYearBounds,
   readBrowseState,
   selectBrowseYear,
@@ -51,8 +52,42 @@ describe("浏览状态", () => {
     );
   });
 
-  it("从已加载实体的存在区间推导年份范围", () => {
-    expect(bounds).toEqual({ min: -2070, max: 1922 });
+  it("从已加载实体的存在区间推导年份范围与输入顺序无关的跨度文案", () => {
+    expect(bounds).toEqual({ min: -2686, max: 1922 });
+    expect(formatHistoricalBoundsLabel(data)).toBe("约前2686—1922");
+    expect(formatHistoricalBoundsLabel({ entities: [...data.entities].reverse() })).toBe(
+      "约前2686—1922"
+    );
+    expect(formatHistoricalBoundsLabel({ entities: [] })).toBeUndefined();
+
+    // 同一起止年存在不同精度时，无论实体顺序如何均按精度优先级确定性消歧。
+    const baseEntity = data.entities[0]!;
+    const circaEntity = {
+      ...baseEntity,
+      id: "entity-circa",
+      existencePeriods: [
+        {
+          start: { year: -1000, precision: "circa" as const },
+          end: { year: 500, precision: "circa" as const }
+        }
+      ]
+    };
+    const exactEntity = {
+      ...baseEntity,
+      id: "entity-exact",
+      existencePeriods: [
+        {
+          start: { year: -1000, precision: "exact" as const },
+          end: { year: 500, precision: "exact" as const }
+        }
+      ]
+    };
+    expect(formatHistoricalBoundsLabel({ entities: [circaEntity, exactEntity] })).toBe(
+      "前1000—500"
+    );
+    expect(formatHistoricalBoundsLabel({ entities: [exactEntity, circaEntity] })).toBe(
+      "前1000—500"
+    );
   });
 
   it("从 URL 恢复时间点、年份、搜索和兼容类别", () => {
@@ -85,7 +120,7 @@ describe("浏览状态", () => {
       detailEntityId: null,
       timeWindow: null
     });
-    expect(readBrowseState("?mode=point&year=-9999", bounds).year).toBe(-2070);
+    expect(readBrowseState("?mode=point&year=-9999", bounds).year).toBe(-2686);
     expect(readBrowseState("?mode=point&year=9999", bounds).year).toBe(1922);
   });
 
@@ -402,14 +437,14 @@ describe("浏览状态", () => {
   it("恢复并清洗时间窗口参数", () => {
     const read = (search: string) => readBrowseState(search, bounds).timeWindow;
     expect(read("?from=500&to=1000")).toEqual({ startYear: 500, endYear: 1000 });
-    expect(read("?from=-3000&to=-1000")).toEqual({ startYear: -2070, endYear: -1000 });
+    expect(read("?from=-3000&to=-1000")).toEqual({ startYear: -2686, endYear: -1000 });
     expect(read("")).toBeNull();
     expect(read("?from=500")).toBeNull();
     expect(read("?from=1000&to=500")).toBeNull();
     expect(read("?from=0&to=500")).toBeNull();
     expect(read("?from=abc&to=500")).toBeNull();
     expect(read("?from=500&to=505")).toBeNull();
-    expect(read("?from=-2070&to=1922")).toBeNull();
+    expect(read("?from=-2686&to=1922")).toBeNull();
   });
 
   it("只在全时期时间轴写入生效的时间窗口", () => {

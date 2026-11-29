@@ -12,14 +12,14 @@ describe("全览时间窗口", () => {
     const user = setupUser();
     renderApp();
 
-    await user.click(screen.getByRole("button", { name: "放大到 500—1000" }));
+    await user.click(screen.getByRole("button", { name: "放大到 1—1000" }));
 
-    expect(searchParams().get("from")).toBe("500");
+    expect(searchParams().get("from")).toBe("1");
     expect(searchParams().get("to")).toBe("1000");
     expect(
-      screen.getByRole("group", { name: "时间窗口刻度：500—1000，每100年一格" })
+      screen.getByRole("group", { name: "时间窗口刻度：1—1000，每200年一格" })
     ).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("500—1000");
+    expect(screen.getByRole("status")).toHaveTextContent("1—1000");
     expect(screen.getByRole("button", { name: "查看唐详情" })).toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "查看夏详情" })).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "查看清详情" })).not.toBeInTheDocument();
@@ -44,9 +44,9 @@ describe("全览时间窗口", () => {
 
     await user.click(screen.getByRole("button", { name: "恢复全时期" }));
     expect(searchParams().has("from")).toBe(false);
-    expect(screen.getByRole("status")).toHaveTextContent("显示 144 / 144 个条目");
+    expect(screen.getByRole("status")).toHaveTextContent("显示 151 / 151 个条目");
     expect(
-      screen.getByRole("group", { name: "统一时间刻度：前2070—1922，每500年一格" })
+      screen.getByRole("group", { name: "统一时间刻度：前2686—1922，每1000年一格" })
     ).toBeInTheDocument();
   });
 

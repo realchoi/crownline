@@ -23,6 +23,12 @@
       "dimension": "localNames",
       "status": "reviewed-unavailable",
       "note": "2026-11-29正式审查：安息（帕提亚）阿萨息斯王朝钱币与王室文献主要沿用希腊语个人王号（Basileus Basileon Arsakes），中伊朗语帕提亚文铭文多见地区名或王族称谓而非统一的同期官方领土国号；按数据契约不以现代波斯语后世王朝名（Ashkaniyan）或推测转写回填，保持原名缺省。依据 source-britannica-parthian、source-met-parthian。"
+    },
+    {
+      "entityId": "polity-egypt-old-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「古王国」系现代埃及学分期称谓；古王国同期王室铭文主要以「上下埃及双土」（Tawy）与王室地产体系表达统一王权，而「黑土」（Kmt / Kemet）作为通指埃及全国的自称自第一中间期后期至中王国方广泛入文；按数据契约不将后世通用地名或现代分期名回填为同期专属国号，保持原名缺省。依据 source-met-egypt-old-kingdom、source-britannica-old-kingdom。"
     }
   ]
 }

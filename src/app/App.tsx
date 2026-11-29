@@ -7,6 +7,7 @@ import { useDialogReturnFocus } from "./useDialogReturnFocus";
 import { ComparisonTray } from "../components/ComparisonTray";
 import {
   clearAdditionalFilters,
+  formatHistoricalBoundsLabel,
   getEffectiveTimeWindow,
   getHistoricalYearBounds,
   selectBrowseYear,
@@ -88,6 +89,7 @@ function computeEntityFocusWindow(
 /** 组合筛选状态、时间轴、详情弹窗和 URL 同步的应用根组件。 */
 export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProps) {
   const yearBounds = useMemo(() => getHistoricalYearBounds(data), [data]);
+  const headerDateRangeLabel = useMemo(() => formatHistoricalBoundsLabel(data), [data]);
   const { browseState, setBrowseState } = useBrowseUrlState({
     yearBounds,
     regions: data.regions,
@@ -590,6 +592,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           historicalPeriodCount={
             data.entities.filter(({ entityKind }) => entityKind === "historical-period").length
           }
+          {...(headerDateRangeLabel ? { dateRangeLabel: headerDateRangeLabel } : {})}
           onOpenCommandPalette={openCommandPalette}
         />
       )}

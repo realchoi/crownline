@@ -18,7 +18,7 @@ describe("全球覆盖规划", () => {
 
   it("矩阵数字漂移时失败", async () => {
     const contents = await readFile("docs/global-coverage-plan.md", "utf8");
-    const broken = contents.replace("| 西亚 | 0 | 5 |", "| 西亚 | 9 | 5 |");
+    const broken = contents.replace("| 西亚 | 2 | 7 |", "| 西亚 | 9 | 7 |");
     expect(checkGlobalCoveragePlan(broken, report)).toEqual(["全球覆盖规划矩阵与当前源数据不一致"]);
   });
 });

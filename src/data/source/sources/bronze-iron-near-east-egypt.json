@@ -1,0 +1,535 @@
+[
+  {
+    "id": "source-shaw-oxford-egypt",
+    "title": "The Oxford History of Ancient Egypt",
+    "sourceType": "secondary",
+    "citation": "Ian Shaw (ed.), The Oxford History of Ancient Egypt (Oxford University Press, 2000), Chronology, pp. 479–483；用于核对古埃及古王国（第三至第六王朝约前2686—前2181年）、中王国（约前2055—前1650年）、新王国（约前1550—前1069年）及代表法老的通行牛津断代体系。",
+    "authors": ["Ian Shaw (ed.)"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oso/9780198150343.001.0001",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-bryce-kingdom-hittites",
+    "title": "The Kingdom of the Hittites",
+    "sourceType": "secondary",
+    "citation": "Trevor Bryce, The Kingdom of the Hittites (New Edition, Oxford University Press, 2005), List of Hittite Kings, p. xv；用于核对赫梯古王国至帝国期（约前1650—前1180年）及哈图西里一世至苏庇路里乌玛二世的通行现代断代体系。",
+    "authors": ["Trevor Bryce"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199281329.001.0001",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-egypt-old-kingdom",
+    "title": "Egypt in the Old Kingdom (ca. 2649–2130 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Egypt in the Old Kingdom (ca. 2649–2130 B.C.)；用于核对古埃及古王国金字塔时代、孟菲斯中央体制与替代年表口径。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-old-kingdom",
+    "title": "Old Kingdom",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Old Kingdom；用于核对古埃及第三至第六王朝分期、低年表口径（约前2543—前2120年）、代表法老及第一中间期分离口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Old-Kingdom-Egyptian-history",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-khufu",
+    "title": "Khufu",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Khufu；用于核对第四王朝斯尼夫鲁、胡夫、哈夫拉、孟卡拉父子世系及吉萨大金字塔营建年代口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Khufu",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-memphis",
+    "title": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur (ID 86)；说明孟菲斯为古王国都城及新王国重要行政中心。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/86",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-memphis-maps",
+    "title": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Memphis and its Necropolis (ID 86) 官方遗产地图与登记坐标；提供孟菲斯古城遗址 WGS 84 登记经纬度作区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/86/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-egypt-middle-kingdom",
+    "title": "Egypt in the Middle Kingdom (ca. 2030–1650 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Egypt in the Middle Kingdom (ca. 2030–1650 B.C.)；用于核对第十一至第十三王朝统一、伊蒂塔维（利什特）迁都及代表君主年代。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/egypt-in-the-middle-kingdom-2030-1640-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-middle-kingdom",
+    "title": "Middle Kingdom",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Middle Kingdom；用于核对古埃及中王国狭义口径（约前1980—前1760年）、阿蒙涅姆赫特一世至索贝克涅弗鲁第十二王朝统治与第二中间期界限。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Middle-Kingdom-ancient-Egyptian-history",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-mentuhotep-ii",
+    "title": "Mentuhotep II",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Mentuhotep II；用于核对第十一王朝门图霍特普二世以底比斯为基地重新统一埃及并开启中王国的年代口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Mentuhotep-II",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-thebes",
+    "title": "Ancient Thebes with its Necropolis",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Ancient Thebes with its Necropolis (ID 87)；说明底比斯先后为中王国早期及新王国核心都城与阿蒙神宗教中心。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/87",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-thebes-maps",
+    "title": "Ancient Thebes with its Necropolis - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Ancient Thebes with its Necropolis (ID 87) 官方遗产地图与登记坐标；提供卡尔纳克神庙与底比斯核心区 WGS 84 登记经纬度。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/87/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-al-lisht",
+    "title": "GeoNames Feature 360848: Al Lisht",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 360848 (Al Lisht, Giza Governorate, Egypt)；提供中王国第十二王朝王室金字塔墓群利什特遗址 WGS 84 坐标，作为相邻古都伊蒂塔维的近似区域锚点。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/360848/al-lisht.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-egypt-new-kingdom",
+    "title": "Egypt in the New Kingdom (ca. 1550–1070 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Egypt in the New Kingdom (ca. 1550–1070 B.C.)；用于核对第十八至第二十王朝帝国兴盛、阿马尔奈时期与主要法老年代。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/egypt-in-the-new-kingdom-ca-1550-1070-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-new-kingdom",
+    "title": "New Kingdom",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: New Kingdom；用于核对新王国低年表口径（约前1539—前1077年）、雅赫摩斯一世至拉美西斯十一世王统及黎凡特—努比亚扩张。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/New-Kingdom-Egyptian-history",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-hatshepsut",
+    "title": "Hatshepsut",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Hatshepsut；用于核对第十八王朝哈特谢普苏特作为共治法老与图特摩斯三世并行统治及蓬特远航口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Hatshepsut",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-thutmose-iii",
+    "title": "Thutmose III",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Thutmose III；用于核对图特摩斯三世在位年代、米吉多战役与新王国黎凡特霸权确立。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Thutmose-III",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-akhenaten",
+    "title": "Akhenaten",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Akhenaten；用于核对阿肯那顿阿顿宗教改革及迁都阿赫塔顿（阿马尔奈）年代口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Akhenaten",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-tutankhamun",
+    "title": "Tutankhamun",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Tutankhamun；用于核对图坦卡蒙在位年代、废弃阿马尔奈并恢复底比斯与孟菲斯传统体制。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Tutankhamun",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ramses-ii",
+    "title": "Ramses II",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ramses II；用于核对拉美西斯二世约前1279—前1213年在位、培尔—拉美西斯新都营建、卡迭石战役及与赫梯《永恒和约》。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Ramses-II-king-of-Egypt",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ramses-iii",
+    "title": "Ramses III",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ramses III；用于核对第二十王朝拉美西斯三世（不列颠百科作约前1187—前1157年）击退海上民族入寇与宫廷阴谋口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Ramses-III",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-amarna",
+    "title": "Pleiades: Amarna / Akhetaten (Place 149576487)",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places: Amarna / Akhetaten (Place 149576487)；提供新王国阿马尔奈时期都城阿赫塔顿遗址 WGS 84 坐标锚点。",
+    "publisher": "Ancient World Mapping Center / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/149576487",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-qantir",
+    "title": "GeoNames Feature 350767: Qantir",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 350767 (Qantir, Sharqia Governorate, Egypt)；提供考古确认的第十九至第二十王朝三角洲都城培尔—拉美西斯对应现代坎蒂尔遗址 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/350767/qantir.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-old-babylonian",
+    "title": "The Isin-Larsa and Old Babylonian Periods (2004–1595 B.C.)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Isin-Larsa and Old Babylonian Periods (2004–1595 B.C.)；用于核对古巴比伦第一王朝中年代学口径、汉谟拉比统一两河及前1595年赫梯攻陷巴比伦。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-babylon",
+    "title": "Babylon",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Babylon；用于核对巴比伦城自古巴比伦第一王朝至新巴比伦及阿契美尼德时期的连续政治与建筑演变。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/babylon",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-babylonia",
+    "title": "Babylonia",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Babylonia；用于核对古巴比伦第一王朝苏穆阿布姆至萨姆苏迪塔纳世系、中/短/高年代学争议及金星泥板断代。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Babylonia",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-hammurabi",
+    "title": "Hammurabi",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Hammurabi；用于核对汉谟拉比中年代学约前1792—前1750年在位、吞并拉尔萨与马里及《汉谟拉比法典》铭文。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Hammurabi",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-hittites",
+    "title": "The Hittites",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Hittites；用于核对赫梯王国与帝国在安纳托利亚的兴衰（约前1650—前1200年）、都城哈图沙及穆尔西里一世奔袭巴比伦。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-hittites",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-hittite",
+    "title": "Hittite",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Hittite；用于核对赫梯古王国至帝国期历代大王序列、哈图沙王室档案及青铜时代晚期崩溃口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Hittite",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-mursilis-i",
+    "title": "Mursilis I",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Mursilis I；用于核对穆尔西里一世约前1620—前1590年在位、攻克阿勒颇及约前1595年长途奔袭终结古巴比伦第一王朝。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Mursilis-I",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-suppiluliumas-i",
+    "title": "Suppiluliumas I",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Suppiluliumas I；用于核对苏庇路里乌玛一世征服米坦尼并确立赫梯叙利亚—安纳托利亚大帝国地位。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Suppiluliumas-I",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-hattusilis-iii",
+    "title": "Hattusilis III",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Hattusilis III；用于核对赫梯大王哈图西里三世在位年代及与埃及拉美西斯二世缔结《永恒和约》。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Hattusilis-III",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-battle-of-kadesh",
+    "title": "Battle of Kadesh",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Battle of Kadesh；用于核对约前1274/前1275年拉美西斯二世与赫梯穆瓦塔里二世奥龙特斯河卡迭石会战及其后约前1259/前1258年《银板和约》。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/event/Battle-of-Kadesh",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-hattusha",
+    "title": "Hattusha: the Hittite Capital",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Hattusha: the Hittite Capital (ID 377)；说明哈图沙为赫梯帝国都城及王室楔形文字泥板档案（含埃赫和约泥板副本）出土地。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/377",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-hattusha-maps",
+    "title": "Hattusha: the Hittite Capital - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Hattusha: the Hittite Capital (ID 377) 官方遗产地图与登记坐标；提供哈图沙古城核心遗址 WGS 84 登记经纬度。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/377/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-assyria",
+    "title": "Assyria, 1365–609 B.C.",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Assyria, 1365–609 B.C.；用于核对新亚述帝国兴起、亚述—卡拉赫—尼尼微迁都序列与前612—前609年覆亡。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/assyria-1365-609-b-c",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-assyria",
+    "title": "Assyria",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Assyria；用于核对新亚述前934/前911—前609年分期口径、名年官精确纪年、诸王世系及哈兰末代抵抗。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Assyria",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ashurnasirpal-ii",
+    "title": "Ashurnasirpal II",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ashurnasirpal II；用于核对亚述纳西尔帕二世前883—前859年在位及前879年营建卡拉赫（尼姆鲁德）为帝国新都。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Ashurnasirpal-II",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-shalmaneser-iii",
+    "title": "Shalmaneser III",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Shalmaneser III；用于核对沙尔马那塞尔三世前858—前824年在位、夸尔夸战役与黑方尖碑铭文。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Shalmaneser-III",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-tiglath-pileser-iii",
+    "title": "Tiglath-pileser III",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Tiglath-pileser III；用于核对提格拉特帕拉沙尔三世前745—前727年在位、行省改革及沙尔马那塞尔五世继位口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Tiglath-pileser-III",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-sargon-ii",
+    "title": "Sargon II",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Sargon II；用于核对萨尔贡二世（首全在位年前721—前705年，前722年末即位）、萨尔贡王朝奠基与杜尔—沙鲁金短暂迁都。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Sargon-II",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-sennacherib",
+    "title": "Sennacherib",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Sennacherib；用于核对辛那赫里布前705/前704—前681年在位及定都尼尼微。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Sennacherib",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-esarhaddon",
+    "title": "Esarhaddon",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Esarhaddon；用于核对阿萨尔哈东（首全在位年前680—前669年，前681年末即位）、重建巴比伦及前671年攻克孟菲斯击败库施法老塔哈尔卡。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Esarhaddon",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ashurbanipal",
+    "title": "Ashurbanipal",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ashurbanipal；用于核对亚述巴尼拔前668—约前627年在位、前667年与前663年对库施埃及战事及尼尼微王室泥板图书馆。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Ashurbanipal",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-taharqa",
+    "title": "Taharqa",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Taharqa；用于核对库施国王兼埃及第二十五王朝法老塔哈尔卡在前671—前664年间与新亚述帝国围绕下埃及与孟菲斯的军事争夺。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Taharqa",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-nineveh",
+    "title": "Nineveh",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Nineveh；用于核对尼尼微自辛那赫里布起为新亚述都城及前612年遭巴比伦—米底联军攻毁。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Nineveh-ancient-city-Iraq",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-ashur",
+    "title": "Ashur (Qal'at Sherqat)",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre: Ashur (Qal'at Sherqat) (ID 1130)；说明亚述古城为亚述帝国最初都城与国家宗教核心。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1130",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-ashur-maps",
+    "title": "Ashur (Qal'at Sherqat) - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre: Ashur (Qal'at Sherqat) (ID 1130) 官方遗产地图与登记坐标；提供亚述古城遗址 WGS 84 登记经纬度。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1130/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-nimrud",
+    "title": "Pleiades: Kalhu / Nimrud (Place 894019)",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places: Kalhu / Nimrud (Place 894019)；提供新亚述都城卡拉赫（尼姆鲁德）遗址 WGS 84 坐标锚点。",
+    "publisher": "Ancient World Mapping Center / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/894019",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-nineveh",
+    "title": "Pleiades: Nineveh (Place 874621)",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places: Nineveh (Place 874621)；提供新亚述晚期都城尼尼微（库云吉克遗址）WGS 84 坐标锚点。",
+    "publisher": "Ancient World Mapping Center / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/874621",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-neo-babylonian",
+    "title": "Neo-Babylonian empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Neo-Babylonian empire；用于核对前626—前539年新巴比伦帝国兴衰、巴比伦都城营建与历代国王世系。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Neo-Babylonian-Empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-nabopolassar",
+    "title": "Nabopolassar",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Nabopolassar；用于核对那波波拉沙尔前626—前605年在位、联合米底摧毁尼尼微（前612年）及攻克哈兰（前609年）。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Nabopolassar",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-nebuchadnezzar-ii",
+    "title": "Nebuchadnezzar II",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Nebuchadnezzar II；用于核对尼布甲尼撒二世（不列颠百科作约前605—前561年；巴比伦编年史与大都会博物馆作前605/前604—前562年）、卡尔凯美什战役及巴比伦伊什塔尔门营建。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Nebuchadnezzar-II",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-nabonidus",
+    "title": "Nabonidus",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Nabonidus；用于核对阿梅尔-马尔杜克至那波尼德晚期王统、那波尼德驻留泰马期间由王储伯沙撒摄政及前539年波斯入主巴比伦。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Nabonidus",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-babylonian-chronicles",
+    "title": "Babylonian Chronicles",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Babylonian Chronicles；用于核对巴比伦楔形文字编年史关于前612年尼尼微陷落、前609年哈兰战事及前539年居鲁士攻入巴比伦的纪年框架。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/babylonian-chronicles/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-cyrus-cylinder",
+    "title": "Cyrus iv. The Cyrus Cylinder",
+    "sourceType": "secondary",
+    "citation": "Encyclopaedia Iranica: Cyrus iv. The Cyrus Cylinder；用于核对居鲁士二世前539年进驻巴比伦、安抚马尔杜克神庙与接管两河王权的史料解读。",
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/cyrus-iv/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-bm-fall-of-nineveh-chronicle",
+    "title": "The Fall of Nineveh Chronicle (BM 21901 / 1896,0409.6)",
+    "sourceType": "primary",
+    "citation": "The British Museum Collection Online: Cuneiform tablet BM 21901 (ABC 3, Fall of Nineveh Chronicle)；阿卡德语巴比伦编年史原件，逐年记载前616—前609年巴比伦—米底联军攻陷亚述城、尼尼微（前612年）与哈兰（前609年）。",
+    "publisher": "The British Museum",
+    "url": "https://www.britishmuseum.org/collection/object/W_1896-0409-6",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-bm-nabonidus-chronicle",
+    "title": "The Nabonidus Chronicle (BM 35382 / Sp. II.964)",
+    "sourceType": "primary",
+    "citation": "The British Museum Collection Online: Cuneiform tablet BM 35382 (ABC 7, Nabonidus Chronicle)；巴比伦编年史原件，逐年记载那波尼德驻留泰马、伯沙撒摄政及前539年奥皮斯之战与居鲁士进驻巴比伦。",
+    "publisher": "The British Museum",
+    "url": "https://www.britishmuseum.org/collection/object/W_Sp-II-964",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-bm-cyrus-cylinder",
+    "title": "The Cyrus Cylinder (BM 90920 / 1880,0617.1941)",
+    "sourceType": "primary",
+    "citation": "The British Museum Collection Online: Clay cylinder BM 90920 (Cyrus Cylinder)；出土于巴比伦的阿卡德语楔形文字泥筒原件，记居鲁士二世前539年入主巴比伦并修缮神庙。",
+    "publisher": "The British Museum",
+    "url": "https://www.britishmuseum.org/collection/object/W_1880-0617-1941",
+    "accessedAt": "2026-11-29"
+  }
+]

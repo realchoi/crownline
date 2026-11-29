@@ -1,0 +1,261 @@
+{
+  "order": 1100,
+  "entities": [
+    {
+      "id": "polity-egypt-old-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "dynasty"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "古埃及古王国",
+        "aliases": ["古王国时期", "埃及古王国", "Old Kingdom of Egypt", "Old Kingdom"]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -2686, "precision": "circa" },
+          "end": { "year": -2181, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用通行埃及学关于第三至第六王朝（约前2686—前2181年）的口径；大都会艺术博物馆将第七、八王朝并入古王国并采用约前2649—前2130年，不列颠百科全书另有约前2543—前2120年等低年表方案。古王国解体后埃及进入地方割据的第一中间期（约前2181—前2055年），不与中王国强行合并为连续政权。同期王室铭文以「上下埃及双土」（Tawy）称统一王权，「古王国」系现代埃及学分期；页面仅收录有金字塔与铭文直接支撑的代表法老，其余年份保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "大都会艺术博物馆口径（第三至第八王朝）",
+          "existencePeriods": [
+            {
+              "start": { "year": -2649, "precision": "circa" },
+              "end": { "year": -2130, "precision": "circa" }
+            }
+          ],
+          "note": "大都会艺术博物馆采用略晚的第三王朝起年，并将第七、八王朝计入古王国下限。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-egypt-old-kingdom",
+              "locator": "标题与导言：Egypt in the Old Kingdom (ca. 2649–2130 B.C.)"
+            }
+          ]
+        },
+        {
+          "label": "不列颠百科全书低年表口径",
+          "existencePeriods": [
+            {
+              "start": { "year": -2543, "precision": "circa" },
+              "end": { "year": -2120, "precision": "circa" }
+            }
+          ],
+          "note": "不列颠百科全书综合碳十四测年与王表修订方案给出较晚的第三至第八王朝区间。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-old-kingdom",
+              "locator": "导言与年表：Old Kingdom (c. 2543–2120 BCE)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古埃及尼罗河流域首个高度中央集权的「金字塔时代」王权时期，涵盖第三至第六王朝，以尼罗河三角洲顶端的孟菲斯为王室都城与行政核心。自第三王朝左塞尔在萨卡拉营建阶梯金字塔起，至第四王朝斯尼夫鲁、胡夫、哈夫拉与孟卡拉在代赫舒尔与吉萨兴建大型石构金字塔群，古王国建立起由宰相（维齐尔）统领全国赋税、水利与大型劳役的官僚体系，并在第五王朝乌纳斯陵墓留下最早的《金字塔铭文》。第六王朝佩皮二世晚年王权渐弱，州长世袭与尼罗河低水期共同引发第一中间期分裂。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shaw-oxford-egypt",
+          "locator": "Chronology, p. 480：Old Kingdom Dynasties 3–6 (c. 2686–2181 BCE)"
+        },
+        {
+          "sourceId": "source-met-egypt-old-kingdom",
+          "locator": "正文：Old Kingdom centralized administration at Memphis, pyramid complexes, and collapse"
+        },
+        {
+          "sourceId": "source-britannica-old-kingdom",
+          "locator": "Dynasties III–VI：centralized monarchy, vizier administration, and decentralization"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "古王国绝对公元年依赖都灵王表残片、巴勒莫石碑与碳十四校准，各学派高低年表存在数十年至百余年差异，所有起止均标作约年。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-old-kingdom-djoser",
+      "names": { "primary": "左塞尔", "aliases": ["Djoser", "Netjerikhet", "Zoser"] },
+      "description": "古埃及第三王朝代表国王，任用宰相兼建筑师伊姆霍特普在萨卡拉建成埃及首座大型石构阶梯金字塔复合体。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 3：Djoser and the Step Pyramid at Saqqara" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Third Dynasty：Djoser (Netjerikhet)" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-sneferu",
+      "names": { "primary": "斯尼夫鲁", "aliases": ["Sneferu", "Snefru"] },
+      "description": "第四王朝开创者，先后在美杜姆与代赫舒尔营建弯曲金字塔与红金字塔，完成从阶梯式向真角锥金字塔的建筑演进，并派遣船队赴黎巴嫩采运雪松。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 4：Sneferu pyramid complexes at Meidum and Dahshur" },
+        { "sourceId": "source-britannica-khufu", "locator": "Background：Sneferu, founder of the 4th Dynasty" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-khufu",
+      "names": { "primary": "胡夫", "aliases": ["Khufu", "Cheops", "基奥普斯"] },
+      "description": "第四王朝斯尼夫鲁之子，在吉萨高原兴建现存规模最宏大的胡夫大金字塔，展现古王国高度集中的物资调配与石工组织能力。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-khufu", "locator": "正文：Khufu (4th Dynasty) and the Great Pyramid at Giza" },
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 4：Khufu and Giza pyramid complex" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-khafre",
+      "names": { "primary": "哈夫拉", "aliases": ["Khafre", "Chephren", "卡夫拉"] },
+      "description": "第四王朝胡夫之子，在吉萨兴建第二座大金字塔、河谷神庙及大狮身人面像，奠定古王国理想化王室石雕范式。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-khufu", "locator": "Successors：Khafre at Giza" },
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 4：Khafre and the Great Sphinx" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-menkaure",
+      "names": { "primary": "孟卡拉", "aliases": ["Menkaure", "Mycerinus"] },
+      "description": "第四王朝国王，在吉萨建成第三座大型王室金字塔并留下精美的三联雕像群。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 4：Menkaure at Giza" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Fourth Dynasty：Menkaure" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-unas",
+      "names": { "primary": "乌纳斯", "aliases": ["Unas", "Wenis"] },
+      "description": "第五王朝末代国王，其萨卡拉金字塔墓室壁面刻有已知最早的古埃及《金字塔铭文》。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 5：Unas and the earliest Pyramid Texts at Saqqara" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Fifth Dynasty：Unas and Pyramid Texts" }
+      ]
+    },
+    {
+      "id": "person-old-kingdom-pepi-ii",
+      "names": { "primary": "佩皮二世", "aliases": ["Pepi II", "Neferkare"] },
+      "description": "第六王朝代表国王，幼年即位且在位漫长，晚期中央财政与王权明显削弱，各州州长坐大，此后古王国步入瓦解。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 6：Pepi II and late Old Kingdom decentralization" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Sixth Dynasty：long reign of Pepi II and end of the Old Kingdom" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-old-kingdom-djoser",
+      "personId": "person-old-kingdom-djoser",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2667, "precision": "circa" }, "end": { "year": -2648, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "同期王衔称上下埃及国王（Nesu-bity），「法老」为后世通称；本表采用牛津古埃及史体系约年（不列颠百科低年表作约前2592—前2566年）。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Djoser (c. 2667–2648 BCE)" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Third Dynasty：Djoser (Netjerikhet) and Step Pyramid at Saqqara" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第三王朝绝对年代在不同年表间相差约数十年至百余年，仅作代表性约年。"
+    },
+    {
+      "id": "reign-old-kingdom-sneferu",
+      "personId": "person-old-kingdom-sneferu",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2613, "precision": "circa" }, "end": { "year": -2589, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "左塞尔至斯尼夫鲁之间的第三王朝诸王保留「资料尚未校订」，不倒推完整王表。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Sneferu (c. 2613–2589 BCE)" },
+        { "sourceId": "source-britannica-khufu", "locator": "Background：Sneferu, founder of the 4th Dynasty" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "牛畜普查纪年与在位总年数存在学界讨论，端点标作约年。"
+    },
+    {
+      "id": "reign-old-kingdom-khufu",
+      "personId": "person-old-kingdom-khufu",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2589, "precision": "circa" }, "end": { "year": -2566, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Khufu (c. 2589–2566 BCE)" },
+        { "sourceId": "source-britannica-khufu", "locator": "导言与正文：Khufu (4th Dynasty) and the Great Pyramid at Giza" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "绝对公元年随古王国高/低年表浮动，红海沿岸瓦迪·杰尔夫出土的梅雷尔莎草纸日志（记运石赴吉萨工地）佐证其在位达第27年前后。"
+    },
+    {
+      "id": "reign-old-kingdom-khafre",
+      "personId": "person-old-kingdom-khafre",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2558, "precision": "circa" }, "end": { "year": -2532, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "胡夫与哈夫拉之间的雷吉德夫（Djedefre）短任期未单列，保留自然空档。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Khafre (c. 2558–2532 BCE)" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Fourth Dynasty：Khafre at Giza" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "都灵王表残损导致第四王朝中后期绝对年需作约年处理。"
+    },
+    {
+      "id": "reign-old-kingdom-menkaure",
+      "personId": "person-old-kingdom-menkaure",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2532, "precision": "circa" }, "end": { "year": -2503, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Menkaure (c. 2532–2503 BCE)" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Fourth Dynasty：Menkaure at Giza" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "在位时长学界存在约18至28年不等的估算，端点为约年。"
+    },
+    {
+      "id": "reign-old-kingdom-unas",
+      "personId": "person-old-kingdom-unas",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2375, "precision": "circa" }, "end": { "year": -2345, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Unas (c. 2375–2345 BCE)" },
+        { "sourceId": "source-met-egypt-old-kingdom", "locator": "Dynasty 5：Unas and the earliest Pyramid Texts at Saqqara" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第五王朝诸王绝对年份存在不同重建方案，中间未逐一补造完整序列。"
+    },
+    {
+      "id": "reign-old-kingdom-pepi-ii",
+      "personId": "person-old-kingdom-pepi-ii",
+      "polityId": "polity-egypt-old-kingdom",
+      "titles": ["上下埃及国王", "法老"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -2278, "precision": "circa" }, "end": { "year": -2184, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "都灵王表记其在位逾九十年，部分现代学者据牛畜普查年推测实际约六十余年，此处沿用牛津古埃及史传统长任约年并披露争议。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 480：Pepy II (c. 2278–2184 BCE)" },
+        { "sourceId": "source-britannica-old-kingdom", "locator": "Sixth Dynasty：long reign of Pepi II and decentralization" }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "佩皮二世具体在位时长（约64年或94年）及绝对公元年均系埃及学经典争议。"
+    }
+  ],
+  "reignVacancies": []
+}

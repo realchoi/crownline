@@ -247,14 +247,16 @@ describe("时间海拔地层（atlasStrata）纯函数", () => {
       prevRomeSlice = val;
     }
 
-    // 2. 两河古都年轮柱：汇聚阿契美尼德巴比伦、塞琉古塞琉西亚、安息泰西封、萨珊泰西封与阿拔斯巴格达，跨公元前后严格升序。
+    // 2. 两河古都年轮柱：汇聚古巴比伦、新巴比伦、阿契美尼德巴比伦、塞琉古塞琉西亚、安息泰西封、萨珊泰西封与阿拔斯巴格达，跨公元前后严格升序。
     const mesoCol = modelBce1.columns.find((col) =>
       col.rings.some((ring) => ring.snapshot.id === "geo-parthian-ctesiphon")
     );
     expect(mesoCol).toBeDefined();
-    expect(mesoCol!.polityCount).toBeGreaterThanOrEqual(5);
+    expect(mesoCol!.polityCount).toBe(7);
     expect(mesoCol!.rings.map((r) => r.entity.id)).toEqual(
       expect.arrayContaining([
+        "polity-old-babylonian-empire",
+        "polity-neo-babylonian-empire",
         "polity-achaemenid-empire",
         "polity-seleucid-empire",
         "polity-parthian-empire",
@@ -283,5 +285,60 @@ describe("时间海拔地层（atlasStrata）纯函数", () => {
       "geo-achaemenid-pasargadae",
       "geo-achaemenid-persepolis"
     ]);
+  });
+
+  it("深古尼罗河、巴比伦与亚述古都年轮柱跨前2686—1922严格单调升序且跳过公元 0 年", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    expect(bounds).toEqual({ min: -2686, max: 1922 });
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    const model1250 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: -1250 });
+
+    // 孟菲斯/下埃及柱汇聚古王国孟菲斯、中王国伊特塔维、新王国孟菲斯与培尔-拉美西斯以及法蒂玛开罗，前 1250 年精准激活新王国两环。
+    const memphisCol = model1250.columns.find((col) =>
+      col.rings.some((ring) => ring.snapshot.id === "geo-old-kingdom-memphis")
+    );
+    expect(memphisCol).toBeDefined();
+    expect(memphisCol!.polityCount).toBe(4);
+    expect(memphisCol!.rings.map((ring) => ring.snapshot.id)).toEqual([
+      "geo-old-kingdom-memphis",
+      "geo-middle-kingdom-itjtawy",
+      "geo-new-kingdom-memphis",
+      "geo-new-kingdom-pi-ramesses",
+      "geo-fatimid-cairo"
+    ]);
+    expect(
+      memphisCol!.rings.filter((ring) => ring.isActiveAtSliceYear).map((ring) => ring.snapshot.id)
+    ).toEqual(["geo-new-kingdom-memphis", "geo-new-kingdom-pi-ramesses"]);
+
+    // 底比斯柱包含中王国底比斯及新王国阿玛尔纳前/后两段，不合并阿玛尔纳迁都中断。
+    const thebesCol = model1250.columns.find((col) =>
+      col.rings.some((ring) => ring.snapshot.id === "geo-middle-kingdom-thebes")
+    );
+    expect(thebesCol).toBeDefined();
+    expect(
+      thebesCol!.rings.map((ring) => [ring.snapshot.id, ring.startYear, ring.endYear])
+    ).toEqual([
+      ["geo-middle-kingdom-thebes", -2055, -1985],
+      ["geo-new-kingdom-thebes", -1550, -1348],
+      ["geo-new-kingdom-thebes", -1333, -1069]
+    ]);
+
+    // 跨越深古至现代扫描巴比伦年轮柱，切片海拔严格单调非降且永不产生公元 0 年。
+    const towerH = 112;
+    let prevBabylonSlice = Number.NEGATIVE_INFINITY;
+    for (const year of [
+      -2686, -1894, -1595, -1250, -626, -539, -305, -1, 1, 226, 762, 1258, 1922
+    ]) {
+      const m = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: year });
+      const col = m.columns.find((item) =>
+        item.rings.some((ring) => ring.snapshot.id === "geo-old-babylonian-babylon")
+      )!;
+      const elevs = computeStrataRingElevations(col.rings, towerH, 9);
+      const val = computeStrataSliceElevation(col, elevs, m.sliceYear, m.sliceAltitude, towerH)!;
+      expect(val).toBeGreaterThanOrEqual(prevBabylonSlice);
+      prevBabylonSlice = val;
+    }
   });
 });

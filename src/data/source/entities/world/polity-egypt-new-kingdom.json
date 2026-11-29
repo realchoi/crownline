@@ -1,0 +1,336 @@
+{
+  "order": 1120,
+  "entities": [
+    {
+      "id": "polity-egypt-new-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "empire", "dynasty"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "古埃及新王国",
+        "aliases": ["新王国时期", "埃及新王国", "埃及帝国", "New Kingdom of Egypt", "New Kingdom"],
+        "local": "Kemet",
+        "localLanguageTag": "egy-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -1550, "precision": "circa" },
+          "end": { "year": -1069, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用牛津古埃及史体系关于第十八王朝雅赫摩斯一世驱逐喜克索斯人重建统一王权至第二十王朝拉美西斯十一世去世（约前1550—前1069年）的通行口径；大都会艺术博物馆采用约前1550—前1070年，不列颠百科全书低年表则作约前1539—前1077年。新王国前隔第二中间期、后入分裂的第三中间期（此后至前8世纪由库施建立第二十五王朝），均不强行合并。原名 Kemet（km.t，「黑土」）为同期埃及文献本土自称，「新王国」系现代埃及学分期；页面仅收录主要代表法老，其余年份保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "大都会艺术博物馆口径（第十八至第二十王朝）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1550, "precision": "circa" },
+              "end": { "year": -1070, "precision": "circa" }
+            }
+          ],
+          "note": "大都会艺术博物馆将新王国三王朝整体断代记作约前1550—前1070年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-egypt-new-kingdom",
+              "locator": "标题与导言：Egypt in the New Kingdom (ca. 1550–1070 B.C.)"
+            }
+          ]
+        },
+        {
+          "label": "不列颠百科全书低年表口径",
+          "existencePeriods": [
+            {
+              "start": { "year": -1539, "precision": "circa" },
+              "end": { "year": -1077, "precision": "circa" }
+            }
+          ],
+          "note": "不列颠百科全书采用较晚的第十八王朝低年表起点（约前1539年）与第二十王朝下限（约前1077年）。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-new-kingdom",
+              "locator": "导言：New Kingdom (c. 1539–1077 BCE)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "古埃及历史上的帝国鼎盛时期，涵盖第十八、第十九与第二十王朝。第十八王朝雅赫摩斯一世驱逐喜克索斯统治者后，哈特谢普苏特、图特摩斯三世与阿蒙霍特普三世将埃及势力推至努比亚第四瀑布以南与叙利亚—迦南，并通过阿马尔奈外交泥板与巴比伦、米坦尼、赫梯并列青铜时代晚期近东大国俱乐部。阿肯那顿一度推行阿顿崇拜并迁都阿赫塔顿（阿马尔奈），旋即于图坦卡蒙时期复归旧制。第十九王朝拉美西斯二世营建尼罗河三角洲新都培尔—拉美西斯，与赫梯在卡迭石会战后缔结《永恒和约》；第二十王朝拉美西斯三世虽击退海上民族入寇，但此后国势渐衰，终在约前1069年转入第三中间期。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shaw-oxford-egypt",
+          "locator": "Chronology, pp. 481–482：New Kingdom (c. 1550–1069 BCE)"
+        },
+        {
+          "sourceId": "source-met-egypt-new-kingdom",
+          "locator": "正文：Dynasties 18–20 imperial era, Thebes/Karnak, Amarna interlude, and Ramesside period"
+        },
+        {
+          "sourceId": "source-britannica-new-kingdom",
+          "locator": "正文：expansion in Nubia and Levant, Amarna interlude, and transition to Third Intermediate Period"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "新王国借助阿马尔奈书简与赫梯同步记录确立了紧密的相对王序，但绝对公元年仍因高低年表方案相差约十余年，全部标作约年。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-new-kingdom-ahmose-i",
+      "names": { "primary": "雅赫摩斯一世", "aliases": ["Ahmose I", "Amosis I"] },
+      "description": "第十八王朝及新王国开创者，攻克阿瓦里斯驱逐喜克索斯人，重新统一上下埃及并恢复对努比亚的经略。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 18：Ahmose I and expulsion of the Hyksos" },
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Eighteenth Dynasty：Ahmose I" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-thutmose-iii",
+      "names": { "primary": "图特摩斯三世", "aliases": ["Thutmose III", "Tuthmosis III"] },
+      "description": "第十八王朝核心军事君主，早年与继母哈特谢普苏特并行在位，独政后经米吉多之战等十余次远征将新王国势力推至幼发拉底河畔。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-thutmose-iii", "locator": "正文：Thutmose III reign, Battle of Megiddo, and Levantine campaigns" },
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 18：Thutmose III" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-hatshepsut",
+      "names": { "primary": "哈特谢普苏特", "aliases": ["Hatshepsut"] },
+      "description": "第十八王朝女性法老，初为年幼的图特摩斯三世摄政，旋即以完整法老王衔并行执政，以蓬特红海贸易远航及代尔拜赫里祭庙著称。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hatshepsut", "locator": "正文：Hatshepsut co-regency with Thutmose III, Punt expedition, and Deir el-Bahari" },
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 18：Hatshepsut" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-amenhotep-iii",
+      "names": { "primary": "阿蒙霍特普三世", "aliases": ["Amenhotep III", "Amenophis III"] },
+      "description": "第十八王朝鼎盛时期法老，以大规模神庙营造与阿马尔奈书简外交网络维系埃及在东地中海与近东的富裕和平。",
+      "sourceRefs": [
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 18：Amenhotep III diplomatic prosperity and monumental building" },
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Eighteenth Dynasty：Amenhotep III" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-akhenaten",
+      "names": { "primary": "阿肯那顿", "aliases": ["Akhenaten", "Amenhotep IV", "阿蒙霍特普四世"] },
+      "description": "原名阿蒙霍特普四世，在位期间推行独尊太阳盘神阿顿的宗教改革，并在中埃及兴建新都阿赫塔顿（今阿马尔奈）。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-akhenaten", "locator": "正文：Akhenaten religious revolution and founding of Akhetaten (Amarna)" },
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Amarna Period：Akhenaten" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-tutankhamun",
+      "names": { "primary": "图坦卡蒙", "aliases": ["Tutankhamun", "Tutankhamen"] },
+      "description": "第十八王朝末期少年法老，在位期间放弃阿赫塔顿、恢复阿蒙神信仰与传统都城体制，以帝王谷保存几乎完好的陵墓闻名于世。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-tutankhamun", "locator": "正文：Tutankhamun restoration of traditional religion and return from Amarna" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-seti-i",
+      "names": { "primary": "塞提一世", "aliases": ["Seti I", "Sethos I"] },
+      "description": "第十九王朝代表法老，重启黎凡特与卡迭石军事行动以抗衡赫梯扩张，并在阿拜多斯与卡尔纳克兴建宏伟神庙。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Nineteenth Dynasty：Seti I campaigns in Syria-Palestine" },
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 19：Seti I" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-ramesses-ii",
+      "names": { "primary": "拉美西斯二世", "aliases": ["Ramesses II", "Ramses II", "拉美西斯大帝"] },
+      "description": "第十九王朝在位六十余年的著名法老，营建尼罗河三角洲新都培尔—拉美西斯与阿布辛贝神庙，于卡迭石与赫梯穆瓦塔里二世激战后，与哈图西里三世缔结《永恒和约》。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-ramses-ii", "locator": "正文：Ramses II (c. 1279–1213 BCE), Pi-Ramesses, Battle of Kadesh, and treaty with Hattusilis III" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-merneptah",
+      "names": { "primary": "麦伦普塔", "aliases": ["Merneptah", "Merenptah"] },
+      "description": "拉美西斯二世之子，击退利比亚人与早期海上民族联军，并在卡尔纳克铭文中记载向饥荒中的赫梯运送救灾粮食。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Nineteenth Dynasty：Merneptah defense against Libyans/Sea Peoples and grain aid to Hatti" }
+      ]
+    },
+    {
+      "id": "person-new-kingdom-ramesses-iii",
+      "names": { "primary": "拉美西斯三世", "aliases": ["Ramesses III", "Ramses III"] },
+      "description": "第二十王朝最后一位强盛法老，在陆海战役中成功击退青铜时代晚期「海上民族」对埃及的大规模入侵，后遇宫廷阴谋身亡。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Ramesses III (c. 1184–1153 BCE)" },
+        { "sourceId": "source-britannica-ramses-iii", "locator": "正文：Ramses III (c. 1187–1157 BCE), victory over the Sea Peoples, and harem conspiracy" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-new-kingdom-ahmose-i",
+      "personId": "person-new-kingdom-ahmose-i",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1550, "precision": "circa" }, "end": { "year": -1525, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Ahmose (c. 1550–1525 BCE)" },
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Eighteenth Dynasty：Ahmose I (c. 1539–1514 BCE low chronology) and expulsion of Hyksos" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第十八王朝起点在约前1550与前1539年间存在高低年表差异。"
+    },
+    {
+      "id": "reign-new-kingdom-thutmose-iii",
+      "personId": "person-new-kingdom-thutmose-iii",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1479, "precision": "circa" }, "end": { "year": -1425, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "前22年左右与哈特谢普苏特并行在位；自图特摩斯三世起「大屋」（Per-aa，即法老）始用作对国王本人的直接敬称。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Thutmose III (c. 1479–1425 BCE)" },
+        { "sourceId": "source-britannica-thutmose-iii", "locator": "正文：Thutmose III (c. 1479–1425 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "新王国高/低年表对其即位年有约前1504与前1479年两种主要推算，本表采用通行低年表约前1479年。"
+    },
+    {
+      "id": "reign-new-kingdom-hatshepsut",
+      "personId": "person-new-kingdom-hatshepsut",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["女性法老", "共治国王"],
+      "localTitles": ["Nesu-bity"],
+      "role": "co-ruler",
+      "periods": [{ "start": { "year": -1473, "precision": "circa" }, "end": { "year": -1458, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "先以摄政身份理政，约在图特摩斯三世在位第七年加冕为完整王衔的共治法老，实际主持国政直至去世。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Hatshepsut (c. 1473–1458 BCE)" },
+        { "sourceId": "source-britannica-hatshepsut", "locator": "正文：Hatshepsut (c. 1473–1458 BCE co-regency)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "即位共治与去世的具体年数随图特摩斯三世年表同步浮动。"
+    },
+    {
+      "id": "reign-new-kingdom-amenhotep-iii",
+      "personId": "person-new-kingdom-amenhotep-iii",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1390, "precision": "circa" }, "end": { "year": -1352, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Amenhotep III (c. 1390–1352 BCE)" },
+        { "sourceId": "source-met-egypt-new-kingdom", "locator": "Dynasty 18：Amenhotep III diplomatic prosperity and monumental building" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "与阿肯那顿是否存在长期父子共治在埃及学中仍有争议，端点标作约年。"
+    },
+    {
+      "id": "reign-new-kingdom-akhenaten",
+      "personId": "person-new-kingdom-akhenaten",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1352, "precision": "circa" }, "end": { "year": -1336, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Akhenaten (c. 1352–1336 BCE)" },
+        { "sourceId": "source-britannica-akhenaten", "locator": "正文：Akhenaten (c. 1353–1336 BCE) and Amarna religious reform" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "阿马尔奈时期诸王绝对年代存在约数年浮动，标作约年。"
+    },
+    {
+      "id": "reign-new-kingdom-tutankhamun",
+      "personId": "person-new-kingdom-tutankhamun",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1336, "precision": "circa" }, "end": { "year": -1327, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Tutankhamun (c. 1336–1327 BCE)" },
+        { "sourceId": "source-britannica-tutankhamun", "locator": "正文：Tutankhamun (c. 1333–1324 BCE) and return from Amarna" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "学界在约前1336—前1327与前1333—前1324年间略有微调，标作约年。"
+    },
+    {
+      "id": "reign-new-kingdom-seti-i",
+      "personId": "person-new-kingdom-seti-i",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1294, "precision": "circa" }, "end": { "year": -1279, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "图坦卡蒙至塞提一世之间的阿伊、霍伦海布与拉美西斯一世未逐一录入，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Sety I (c. 1294–1279 BCE)" },
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Nineteenth Dynasty：Seti I (c. 1290–1279 BCE) Syrian campaigns" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "塞提一世在位约11至15年，绝对起年存在约数年差异。"
+    },
+    {
+      "id": "reign-new-kingdom-ramesses-ii",
+      "personId": "person-new-kingdom-ramesses-ii",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1279, "precision": "circa" }, "end": { "year": -1213, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "在位66年零2个月，前1279年系现代埃及学最通行即位年（旧著偶作前1290或前1304年）。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Ramesses II (c. 1279–1213 BCE)" },
+        { "sourceId": "source-britannica-ramses-ii", "locator": "导言与正文：Ramses II (c. 1279–1213 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "拉美西斯二世66年总任期有铭文确证，但绝对起年在不同天文历法推算下仍有微差，故标作约年。"
+    },
+    {
+      "id": "reign-new-kingdom-merneptah",
+      "personId": "person-new-kingdom-merneptah",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1213, "precision": "circa" }, "end": { "year": -1203, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Merenptah (c. 1213–1203 BCE)" },
+        { "sourceId": "source-britannica-new-kingdom", "locator": "Nineteenth Dynasty：Merneptah (c. 1213–1203 BCE)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "依拉美西斯二世通行年表顺延约10年任期。"
+    },
+    {
+      "id": "reign-new-kingdom-ramesses-iii",
+      "personId": "person-new-kingdom-ramesses-iii",
+      "polityId": "polity-egypt-new-kingdom",
+      "titles": ["法老", "上下埃及国王"],
+      "localTitles": ["Per-aa", "Nesu-bity"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1184, "precision": "circa" }, "end": { "year": -1153, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "此后拉美西斯四世至十一世（约前1152—前1069年）保留代表序列空档，不补造完整王表。",
+      "sourceRefs": [
+        { "sourceId": "source-shaw-oxford-egypt", "locator": "Chronology, p. 481：Ramesses III (c. 1184–1153 BCE)" },
+        { "sourceId": "source-britannica-ramses-iii", "locator": "正文：Ramses III (c. 1187–1157 BCE) and defense against Sea Peoples" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "第二十王朝年表在约前1187—前1157与前1184—前1153年间相差约三年。"
+    }
+  ],
+  "reignVacancies": []
+}

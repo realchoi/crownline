@@ -93,6 +93,23 @@ describe("按刻度放大的分段", () => {
     );
     expect(tiny[0]).toMatchObject({ startYear: 1000 });
   });
+
+  it("深古全球全览（前2686—1922）按千年刻度切分且跨越公元前后不产生公元 0 年", () => {
+    const range = { startYear: -2686, endYear: 1922 };
+    const segments = listZoomSegments(range, buildTimelineAxis(range));
+
+    expect(segments.map(({ startYear, endYear }) => [startYear, endYear])).toEqual([
+      [-2686, -2000],
+      [-2000, -1000],
+      [-1000, 1],
+      [1, 1000],
+      [1000, 1922]
+    ]);
+    expect(segments.every(({ startYear, endYear }) => startYear !== 0 && endYear !== 0)).toBe(true);
+    expect(segments[0]?.left).toBe(0);
+    const last = segments.at(-1)!;
+    expect(last.left + last.width).toBeCloseTo(100, 6);
+  });
 });
 
 describe("缩小时间窗口", () => {

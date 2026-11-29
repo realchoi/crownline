@@ -1,0 +1,209 @@
+{
+  "order": 1130,
+  "entities": [
+    {
+      "id": "polity-old-babylonian-empire",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "kingdom", "empire"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "古巴比伦第一王朝",
+        "aliases": [
+          "古巴比伦",
+          "古巴比伦王国",
+          "巴比伦第一王朝",
+          "Old Babylonian Empire",
+          "First Dynasty of Babylon",
+          "Old Babylonian Kingdom"
+        ],
+        "local": "Bābilum",
+        "localLanguageTag": "akk-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -1894, "precision": "circa" },
+          "end": { "year": -1595, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用近东史学最通行的中年代学（Middle Chronology）口径：约前1894年阿摩利人苏穆阿布姆建国至约前1595年赫梯王穆尔西里一世奔袭巴比伦灭亡，汉谟拉比在位约前1792—前1750年。古近东绝对纪年依赖阿米萨杜卡金星泥板周期，学界另有短年代学（约前1830—前1531年，整体晚约64年）与高年代学（约前1950—前1651年，整体早约56年）等替代方案。原名 Bābilum 为古巴比伦阿卡德语铭文主格自称（《汉谟拉比法典》等王衔作属格 šar Bābilim），「古巴比伦第一王朝」系现代史学分期；页面仅收录主要代表君主，其余年份保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "短年代学口径（Short Chronology）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1830, "precision": "circa" },
+              "end": { "year": -1531, "precision": "circa" }
+            }
+          ],
+          "note": "按金星观测周期下一组天文解推算，整体较中年代学晚约64年，汉谟拉比在位相应为约前1728—前1686年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-babylonia",
+              "locator": "First Dynasty of Babylon：Middle vs. Short Chronology dating debate"
+            }
+          ]
+        },
+        {
+          "label": "高年代学口径（High Chronology）",
+          "existencePeriods": [
+            {
+              "start": { "year": -1950, "precision": "circa" },
+              "end": { "year": -1651, "precision": "circa" }
+            }
+          ],
+          "note": "按金星观测周期更早一组解推算，整体较中年代学早约56年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-babylonia",
+              "locator": "Chronology of the First Dynasty of Babylon：High Chronology option"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "由阿摩利人苏穆阿布姆在两河流域中南部巴比伦建立的青铜时代王朝，亦称巴比伦第一王朝。第六代国王汉谟拉比先后击败拉尔萨、埃什努纳与马里，统一苏美尔与阿卡德故地，以阿卡德语楔形文字颁布《汉谟拉比法典》石碑，使巴比伦跃升为两河流域的政治、法律与宗教中心。汉谟拉比去世后，其子萨姆苏伊卢纳在位期间南部「海地王朝」独立，加喜特人亦屡次南下；约前1595年（中年代学）赫梯国王穆尔西里一世沿幼发拉底河长途奔袭攻陷巴比伦，第一王朝就此覆亡。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-met-old-babylonian",
+          "locator": "正文：Old Babylonian Period (ca. 1894–1595 B.C.), Hammurabi unification, and 1595 B.C. Hittite sack"
+        },
+        {
+          "sourceId": "source-britannica-babylonia",
+          "locator": "First Dynasty of Babylon：Amorite foundation, Hammurabi empire, and fall in c. 1595 BCE"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "十一王相对年名与在位年数由巴比伦王表B与海量商业契约泥板交叉印证，但绝对公元年受金星泥板周期多解影响，全部标作约年。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-old-babylonian-sumu-abum",
+      "names": { "primary": "苏穆阿布姆", "aliases": ["Sumu-abum", "Sumuabum"] },
+      "description": "阿摩利人首领，巴比伦第一王朝开国君主，兴筑巴比伦城墙并为该城确立独立城邦地位。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Sumu-abum (c. 1894–1881 BCE)" },
+        { "sourceId": "source-met-old-babylonian", "locator": "正文：Amorite founding of the First Dynasty of Babylon" }
+      ]
+    },
+    {
+      "id": "person-old-babylonian-hammurabi",
+      "names": { "primary": "汉谟拉比", "aliases": ["Hammurabi", "Hammurapi"] },
+      "description": "古巴比伦第一王朝第六代国王，吞并拉尔萨、马里与两河中南部诸邦并刊刻《汉谟拉比法典》玄武岩石碑，奠定巴比伦在美索不达米亚的千年声望。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hammurabi", "locator": "导言与正文：Hammurabi (c. 1792–1750 BCE Middle Chronology), conquests and law code" },
+        { "sourceId": "source-met-old-babylonian", "locator": "正文：Hammurabi unification of southern Mesopotamia" }
+      ]
+    },
+    {
+      "id": "person-old-babylonian-samsu-iluna",
+      "names": { "primary": "萨姆苏伊卢纳", "aliases": ["Samsu-iluna", "Samsuiluna"] },
+      "description": "汉谟拉比之子，在位期间镇压南方诸城叛乱、抵御加喜特人早期侵袭，并面对南方海地政权分离。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Samsuiluna (c. 1749–1712 BCE)" },
+        { "sourceId": "source-met-old-babylonian", "locator": "正文：decline after Hammurabi under Samsuiluna" }
+      ]
+    },
+    {
+      "id": "person-old-babylonian-ammisaduqa",
+      "names": { "primary": "阿米萨杜卡", "aliases": ["Ammisaduqa", "Ammi-saduqa"] },
+      "description": "古巴比伦第十代国王，其统治期内记录的金星升落观测泥板成为推算青铜时代近东绝对年表的核心天文锚点。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Ammisaduqa and the Venus Tablet chronological anchor" }
+      ]
+    },
+    {
+      "id": "person-old-babylonian-samsu-ditana",
+      "names": { "primary": "萨姆苏迪塔纳", "aliases": ["Samsu-ditana", "Samsuditana"] },
+      "description": "古巴比伦第一王朝末代国王，约前1595年（中年代学）巴比伦遭赫梯穆尔西里一世奔袭攻陷，王朝终结。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Samsuditana and the c. 1595 BCE Hittite sack" },
+        { "sourceId": "source-britannica-mursilis-i", "locator": "正文：raid on Babylon ending the Amorite dynasty" }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-old-babylonian-sumu-abum",
+      "personId": "person-old-babylonian-sumu-abum",
+      "polityId": "polity-old-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābilim"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1894, "precision": "circa" }, "end": { "year": -1881, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "中年代学口径约前1894—前1881年；苏穆阿布姆至汉谟拉比间的四位早期阿摩利王未逐一单列，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Sumu-abum (c. 1894–1881 BCE Middle Chronology)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "绝对年份随中年代学与短年代学相差约64年。"
+    },
+    {
+      "id": "reign-old-babylonian-hammurabi",
+      "personId": "person-old-babylonian-hammurabi",
+      "polityId": "polity-old-babylonian-empire",
+      "titles": ["巴比伦国王", "苏美尔与阿卡德之王"],
+      "localTitles": ["Šar Bābilim", "Šar māt Šumerim u Akkadim"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1792, "precision": "circa" }, "end": { "year": -1750, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "在位43个年名有完整楔形文字档案佐证；中年代学作约前1792—前1750年，短年代学作约前1728—前1686年。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-hammurabi", "locator": "导言与正文：Hammurabi (c. 1792–1750 BCE Middle Chronology)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "43年相对任期确凿，绝对公元年随中/短/高年代学整体平移。"
+    },
+    {
+      "id": "reign-old-babylonian-samsu-iluna",
+      "personId": "person-old-babylonian-samsu-iluna",
+      "polityId": "polity-old-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābilim"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1749, "precision": "circa" }, "end": { "year": -1712, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "note": "此后阿比-埃舒与阿米-迪塔纳两朝未单列，保留代表序列空档。",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Samsuiluna (c. 1749–1712 BCE Middle Chronology)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "绝对公元年随中年代学体系推算。"
+    },
+    {
+      "id": "reign-old-babylonian-ammisaduqa",
+      "personId": "person-old-babylonian-ammisaduqa",
+      "polityId": "polity-old-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābilim"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1646, "precision": "circa" }, "end": { "year": -1626, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Ammisaduqa (c. 1646–1626 BCE Middle Chronology)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "金星泥板周期可给出多组间隔56/64年的天文解，本条采用中年代学约年。"
+    },
+    {
+      "id": "reign-old-babylonian-samsu-ditana",
+      "personId": "person-old-babylonian-samsu-ditana",
+      "polityId": "polity-old-babylonian-empire",
+      "titles": ["巴比伦国王"],
+      "localTitles": ["Šar Bābilim"],
+      "role": "ruler",
+      "periods": [{ "start": { "year": -1625, "precision": "circa" }, "end": { "year": -1595, "precision": "circa" } }],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        { "sourceId": "source-britannica-babylonia", "locator": "First Dynasty of Babylon：Samsuditana (c. 1625–1595 BCE Middle Chronology)" }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "终年即赫梯王穆尔西里一世攻陷巴比伦之年，中年代学定约前1595年，短年代学定约前1531年。"
+    }
+  ],
+  "reignVacancies": []
+}

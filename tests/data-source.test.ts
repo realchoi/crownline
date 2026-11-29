@@ -131,8 +131,8 @@ describe("源数据分片", () => {
     const summary = await generateData({ sourceRoot, toolOutputRoot, publicOutputRoot });
 
     expect(summary).toMatchObject({
-      entities: 144,
-      details: 144,
+      entities: 151,
+      details: 151,
       geographicSnapshots: data.geographicSnapshots.length,
       boundarySnapshots: data.boundarySnapshots.length
     });
@@ -142,7 +142,7 @@ describe("源数据分片", () => {
     expect(await readJson(join(toolOutputRoot, "coverage-report.json"))).toMatchObject({
       reportVersion: 4,
       dataSchemaVersion: 5,
-      totals: { entities: 144, polities: 141 },
+      totals: { entities: 151, polities: 148 },
       topLevelRegions: expect.arrayContaining([
         expect.objectContaining({ regionId: "region-central-asia", directPolityCount: 5 })
       ])

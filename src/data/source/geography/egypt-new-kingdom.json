@@ -1,0 +1,118 @@
+[
+  {
+    "id": "geo-new-kingdom-thebes",
+    "polityId": "polity-egypt-new-kingdom",
+    "periods": [
+      {
+        "start": { "year": -1550, "precision": "circa" },
+        "end": { "year": -1348, "precision": "circa" }
+      },
+      {
+        "start": { "year": -1333, "precision": "circa" },
+        "end": { "year": -1069, "precision": "circa" }
+      }
+    ],
+    "placeName": "Thebes",
+    "role": "capital",
+    "coordinates": { "latitude": 25.7189, "longitude": 32.6573 },
+    "positionPrecision": "approximate",
+    "positionNote": "底比斯为新王国第十八王朝核心都城与整个新王国时期的阿蒙神宗教都城及王室陵区所在地；阿马尔奈时期（约前1348—前1333年）王廷一度迁往阿赫塔顿，图坦卡蒙继位后复归传统体制。坐标取 UNESCO ID 87 卡尔纳克神庙登记点位作古城区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-thebes",
+        "locator": "Brief synthesis：底比斯作为新王国都城、卡尔纳克/卢克索神庙与帝王谷（ID 87）"
+      },
+      {
+        "sourceId": "source-met-egypt-new-kingdom",
+        "locator": "正文：Thebes as New Kingdom capital and ceremonial center interrupted by Amarna period"
+      },
+      {
+        "sourceId": "source-unesco-thebes-maps",
+        "locator": "WHC ID 87 Temple of Karnak / Ancient Thebes：N25 43 08 / E32 39 26.1（25.7189, 32.6573）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-new-kingdom-memphis",
+    "polityId": "polity-egypt-new-kingdom",
+    "periods": [
+      {
+        "start": { "year": -1550, "precision": "circa" },
+        "end": { "year": -1069, "precision": "circa" }
+      }
+    ],
+    "placeName": "Memphis",
+    "role": "political-center",
+    "coordinates": { "latitude": 29.8555, "longitude": 31.2611 },
+    "positionPrecision": "approximate",
+    "positionNote": "新王国实行南北多中心治理，孟菲斯长期承担北方行政、军港与王室行宫重镇职能；坐标取 UNESCO ID 86 孟菲斯遗址登记点位作区域锚点，不表示全年唯一首都或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-new-kingdom",
+        "locator": "Administration：Memphis as northern administrative center alongside Thebes"
+      },
+      {
+        "sourceId": "source-unesco-memphis",
+        "locator": "Brief synthesis：孟菲斯延续至新王国时期的王室与宗教中心（ID 86）"
+      },
+      {
+        "sourceId": "source-unesco-memphis-maps",
+        "locator": "WHC ID 86 Site of Memphis：N29 51 19.8 / E31 15 39.8（29.8555, 31.2611）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-new-kingdom-amarna",
+    "polityId": "polity-egypt-new-kingdom",
+    "periods": [
+      {
+        "start": { "year": -1348, "precision": "circa" },
+        "end": { "year": -1333, "precision": "circa" }
+      }
+    ],
+    "placeName": "Akhetaten (Amarna)",
+    "role": "capital",
+    "coordinates": { "latitude": 27.6441, "longitude": 30.8982 },
+    "positionPrecision": "approximate",
+    "positionNote": "阿肯那顿约在位第五年（约前1348年）于中埃及平地兴建新都阿赫塔顿（今阿马尔奈），发掘出著名的阿马尔奈外交楔形文字书简档案；约前1333年图坦卡蒙幼年迁离后迅速废弃。坐标取 Pleiades Place 149576487 遗址锚点，不表示疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-akhenaten",
+        "locator": "正文：founding of Akhetaten (Amarna) in Year 5 and abandonment under Tutankhamun"
+      },
+      {
+        "sourceId": "source-pleiades-amarna",
+        "locator": "Pleiades Place 149576487 (Amarna) reprPoint：27.644100, 30.898182（经纬 30.898182, 27.644100）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-new-kingdom-pi-ramesses",
+    "polityId": "polity-egypt-new-kingdom",
+    "periods": [
+      {
+        "start": { "year": -1279, "precision": "circa" },
+        "end": { "year": -1069, "precision": "circa" }
+      }
+    ],
+    "placeName": "Pi-Ramesses",
+    "role": "capital",
+    "coordinates": { "latitude": 30.8027, "longitude": 31.839 },
+    "positionPrecision": "approximate",
+    "positionNote": "第十九王朝拉美西斯二世在东尼罗河三角洲兴建新都培尔—拉美西斯（今坎蒂尔遗址）以就近经营黎凡特战线与对外通商，作为第十九至第二十王朝王室都城延续至新王国末期；坐标取 GeoNames ID 350767 坎蒂尔点位作遗址区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-ramses-ii",
+        "locator": "正文：Pi-Ramesses (modern Qantir) founded as Delta royal capital by Ramses II"
+      },
+      {
+        "sourceId": "source-geonames-qantir",
+        "locator": "GeoNames ID 350767 (Qantir / ancient Pi-Ramesses)：30.80267, 31.83896"
+      }
+    ],
+    "confidence": "high"
+  }
+]

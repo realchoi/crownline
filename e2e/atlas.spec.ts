@@ -2524,7 +2524,9 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toContainText("公元前 1 年");
     const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
     await expect(corePanel).toBeVisible();
-    await expect(corePanel).toContainText("5 个政权");
+    await expect(corePanel).toContainText("7 个政权");
+    await expect(corePanel).toContainText("古巴比伦第一王朝");
+    await expect(corePanel).toContainText("新巴比伦帝国");
     await expect(corePanel).toContainText("阿契美尼德帝国");
     await expect(corePanel).toContainText("塞琉古帝国");
     await expect(corePanel).toContainText("安息帝国");
@@ -2554,6 +2556,92 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         timeout: 5000
       });
     }
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("阶段 6 · 青铜与早期铁器时代：前1259《银板和约》信标、前1250跨洲青铜剧场、前2686深古边界与巴比伦/孟菲斯地层", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=-1259");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元前 1259 年");
+
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: /西亚/ })
+        .click();
+    }
+
+    const treatyBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：《埃及—赫梯永恒和约》（银板和约）缔结/
+    });
+    await expect(treatyBeacon).toBeVisible({ timeout: 5000 });
+    await treatyBeacon.click();
+
+    const eventPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：《埃及—赫梯永恒和约》（银板和约）缔结"
+    });
+    await expect(eventPanel).toBeVisible();
+    await expect(eventPanel).toContainText("Hattusa");
+    await expect(eventPanel).toContainText("古埃及新王国");
+    await expect(eventPanel).toContainText("赫梯帝国");
+    await expectNoSeriousA11yViolations(page);
+
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(eventPanel).toHaveCount(0);
+    }
+
+    // 启动「青铜晚期三邦」历史剧场，验证前 1250 年跨洲青铜共时切片（商朝、古埃及新王国、赫梯帝国）。
+    await atlas.getByRole("button", { name: "历史剧场" }).click();
+    const voyageMenu = page.getByRole("region", { name: "史诗历史切片镜头剧场列表" });
+    await voyageMenu.getByRole("button", { name: /青铜晚期三邦/ }).click();
+    const voyageCard = page.getByRole("complementary", { name: "历史切片剧场：青铜晚期三邦" });
+    await expect(voyageCard).toBeVisible();
+    await expect(atlas).toContainText("公元前 1250 年");
+    await expect(voyageCard).toContainText("第 1 / 3 站");
+    await voyageCard.getByRole("button", { name: "退出剧场" }).click();
+    await expect(voyageCard).toHaveCount(0);
+
+    // 桌面端验证前 1250 年 2.5D 古都年轮柱包含巴比伦（7 政权超长地层）与孟菲斯（古/中/新王国+法蒂玛）。
+    if (!isMobile) {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+      await page.goto("/?view=atlas&mode=point&year=-1250&strata=1");
+      await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: /西亚/ })
+        .click();
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Babylon"]')).toBeVisible(
+        { timeout: 5000 }
+      );
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Memphis"]')).toBeVisible(
+        { timeout: 5000 }
+      );
+    }
+
+    // 验证时间轴深古下界（公元前 2686 年）及动态概览跨度与无横向溢出。
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?mode=point&year=-2686");
+    await expect(page.getByLabel("时间轴概览")).toContainText("约前2686—1922");
+    await expect(page.getByRole("region", { name: "当时存在的政权" })).toContainText(
+      "古埃及古王国"
+    );
+    await expectNoSeriousA11yViolations(page);
 
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1

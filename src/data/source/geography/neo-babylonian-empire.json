@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-neo-babylonian-babylon",
+    "polityId": "polity-neo-babylonian-empire",
+    "periods": [
+      {
+        "start": { "year": -626, "precision": "exact" },
+        "end": { "year": -539, "precision": "exact" }
+      }
+    ],
+    "placeName": "Babylon",
+    "role": "capital",
+    "coordinates": { "latitude": 32.542, "longitude": 44.4208 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 与不列颠百科全书确认巴比伦为新巴比伦帝国（前626—前539年）核心都城，尼布甲尼撒二世在此大规模兴建伊什塔尔门与宫殿神庙区，前539年由阿契美尼德居鲁士二世和平接管；坐标取 UNESCO ID 278rev 巴比伦古城登记点位作区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-neo-babylonian",
+        "locator": "正文：Babylon as imperial capital from Nabopolassar (626 BCE) to Cyrus conquest (539 BCE)"
+      },
+      {
+        "sourceId": "source-unesco-babylon",
+        "locator": "Brief synthesis：巴比伦作为新巴比伦帝国都城与伊什塔尔门遗址（ID 278rev）"
+      },
+      {
+        "sourceId": "source-unesco-babylon-maps",
+        "locator": "WHC ID 278rev Babylon：N32 32 31.09 / E44 25 15（32.5420, 44.4208）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

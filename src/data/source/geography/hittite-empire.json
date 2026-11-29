@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-hittite-hattusa",
+    "polityId": "polity-hittite-empire",
+    "periods": [
+      {
+        "start": { "year": -1650, "precision": "circa" },
+        "end": { "year": -1180, "precision": "circa" }
+      }
+    ],
+    "placeName": "Hattusa",
+    "role": "capital",
+    "coordinates": { "latitude": 40.0139, "longitude": 34.6206 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 确认哈图沙（今土耳其博阿兹卡莱）自约前1650年起为赫梯王国与帝国核心都城直至约前1180年前后废弃（穆瓦塔里二世在位期间曾短暂南迁塔尔洪塔萨，其准确城址迄今未获考古最终定址，故不虚构坐标）；坐标取 UNESCO ID 377 哈图沙遗址登记点位作古城区域锚点，不表示帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-hattusha",
+        "locator": "Brief synthesis：哈图沙为公元前二千纪赫梯帝国都城与王室档案所在地（ID 377）"
+      },
+      {
+        "sourceId": "source-met-hittites",
+        "locator": "正文：Hattusha fortified capital of the Hittite Empire"
+      },
+      {
+        "sourceId": "source-unesco-hattusha-maps",
+        "locator": "WHC ID 377 Hattousa：N40 00 50 / E34 37 14（40.0139, 34.6206）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

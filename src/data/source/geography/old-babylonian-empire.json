@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-old-babylonian-babylon",
+    "polityId": "polity-old-babylonian-empire",
+    "periods": [
+      {
+        "start": { "year": -1894, "precision": "circa" },
+        "end": { "year": -1595, "precision": "circa" }
+      }
+    ],
+    "placeName": "Babylon",
+    "role": "capital",
+    "coordinates": { "latitude": 32.542, "longitude": 44.4208 },
+    "positionPrecision": "approximate",
+    "positionNote": "UNESCO 与大都会艺术博物馆资料确认巴比伦为古巴比伦第一王朝（苏穆阿布姆至萨姆苏迪塔纳）及汉谟拉比帝国的都城；高水位使古巴比伦底层遗址多位于新巴比伦层之下，坐标取 UNESCO ID 278rev 巴比伦古城登记点位作区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-old-babylonian",
+        "locator": "正文：Babylon as capital of the Old Babylonian kingdom under Hammurabi until 1595 B.C."
+      },
+      {
+        "sourceId": "source-unesco-babylon",
+        "locator": "Brief synthesis：巴比伦作为汉谟拉比与两河流域古代都城遗址（ID 278rev）"
+      },
+      {
+        "sourceId": "source-unesco-babylon-maps",
+        "locator": "WHC ID 278rev Babylon：N32 32 31.09 / E44 25 15（32.5420, 44.4208）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

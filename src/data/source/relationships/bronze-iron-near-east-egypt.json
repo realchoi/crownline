@@ -1,0 +1,183 @@
+[
+  {
+    "id": "relationship-hittite-old-babylonian-raid-1595",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-hittite-empire", "role": "进攻方" },
+      { "entityId": "polity-old-babylonian-empire", "role": "防守方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -1595, "precision": "circa" },
+        "end": { "year": -1595, "precision": "circa" }
+      }
+    ],
+    "summary": "约前1595年（中年代学口径），赫梯国王穆尔西里一世在攻灭阿勒颇后沿幼发拉底河长途奔袭巴比伦城，劫掠城邑与马尔杜克神像，直接终结古巴比伦第一王朝末王萨姆苏迪塔纳的统治。赫梯军无力长期占领两河南部而迅速撤返安纳托利亚，巴比伦随后进入加喜特人统治期。",
+    "eventIds": ["event-hittite-sack-of-babylon-1595"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-mursilis-i",
+        "locator": "正文：c. 1595 BCE raid down the Euphrates to sack Babylon"
+      },
+      {
+        "sourceId": "source-met-hittites",
+        "locator": "正文：Murshili I raid on Babylon ending the Old Babylonian dynasty"
+      },
+      {
+        "sourceId": "source-met-old-babylonian",
+        "locator": "正文：1595 B.C. Hittite sack of Babylon"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "战事本身由赫梯《铁列平敕令》与巴比伦编年史双向印证，绝对公元年随中年代学（约前1595年）与短年代学（约前1531年）相差约64年。"
+  },
+  {
+    "id": "relationship-egypt-hittite-levant-wars",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-egypt-new-kingdom", "role": "交战方" },
+      { "entityId": "polity-hittite-empire", "role": "交战方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -1290, "precision": "circa" },
+        "end": { "year": -1274, "precision": "circa" }
+      }
+    ],
+    "summary": "苏庇路里乌玛一世吞并米坦尼并将赫梯势力推入叙利亚后，古埃及新王国第十九王朝法老塞提一世与拉美西斯二世为争夺阿穆鲁与卡迭石等叙利亚战略走廊与赫梯帝国连番交战，并于约前1274年（拉美西斯二世第五年）在奥龙特斯河畔爆发著名的卡迭石战车大会战。双方战成僵持，为十余年后的全面议和埋下伏笔。",
+    "eventIds": ["event-battle-of-kadesh-1274"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-battle-of-kadesh",
+        "locator": "正文：Seti I and Ramses II Syrian campaigns culminating in c. 1274/1275 BCE Battle of Kadesh"
+      },
+      {
+        "sourceId": "source-britannica-hittite",
+        "locator": "Hittite Empire：conflict with Nineteenth Dynasty Egypt over Syria and Kadesh"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "卡迭石战役及前期叙利亚战事有埃及神庙铭文与赫梯档案双向确证，绝对公元年随第十九王朝年表作约年。"
+  },
+  {
+    "id": "relationship-egypt-hittite-eternal-treaty",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-egypt-new-kingdom", "role": "缔约方" },
+      { "entityId": "polity-hittite-empire", "role": "缔约方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -1259, "precision": "circa" },
+        "end": { "year": -1205, "precision": "circa" }
+      }
+    ],
+    "summary": "约前1259年（拉美西斯二世第二十一年），埃及法老拉美西斯二世与赫梯大王哈图西里三世以银板铭刻缔结《永恒和约》，确立互不侵犯、共同防卫、疆界承认与政治犯引渡条款；其后双方保持密切王室书信往来与王室联姻（拉美西斯二世迎娶赫梯公主），至麦伦普塔时期埃及仍向遭遇饥荒的赫梯运送粮食救济，维系了青铜时代晚期逾半世纪的稳定和平。",
+    "eventIds": ["event-egypt-hittite-silver-treaty-1259"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-hattusilis-iii",
+        "locator": "正文：c. 1259/1258 BCE Eternal Peace Treaty, royal marriage, and Egyptian-Hittite entente"
+      },
+      {
+        "sourceId": "source-britannica-ramses-ii",
+        "locator": "Peace with the Hittites：treaty of Year 21 and diplomatic marriage"
+      },
+      {
+        "sourceId": "source-britannica-new-kingdom",
+        "locator": "Nineteenth Dynasty：Merneptah grain shipments sustaining Hatti under the treaty"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "和约文本、联姻碑刻与麦伦普塔运粮铭文均有出土实证，起止按拉美西斯二世第二十一年至麦伦普塔末期记作约年。"
+  },
+  {
+    "id": "relationship-neo-assyrian-kush-egypt-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-neo-assyrian-empire", "role": "交战与进攻方" },
+      { "entityId": "polity-kingdom-of-kush", "role": "交战与防守方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -671, "precision": "exact" },
+        "end": { "year": -663, "precision": "exact" }
+      }
+    ],
+    "summary": "库施王国兼领埃及第二十五王朝期间屡次支持黎凡特反亚述城邦，引发新亚述帝国全面南征埃及：前671年阿萨尔哈东攻克孟菲斯并击退库施法老塔哈尔卡；塔哈尔卡随后反攻复占下埃及，亚述巴尼拔乃于前667年再克孟菲斯，并于前663年（一说前664年）挥师南下攻掠底比斯击败坦塔马尼，迫使库施王室永久退出埃及、退守尼罗河中游纳帕塔。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-esarhaddon",
+        "locator": "正文：671 BCE conquest of Memphis against Kushite pharaoh Taharqa"
+      },
+      {
+        "sourceId": "source-britannica-ashurbanipal",
+        "locator": "正文：667 BCE and 663 BCE campaigns driving Kushite rulers out of Memphis and Thebes"
+      },
+      {
+        "sourceId": "source-britannica-taharqa",
+        "locator": "正文：671–664 BCE wars with Esarhaddon and Ashurbanipal over Egypt"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-neo-babylonian-neo-assyrian-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-neo-babylonian-empire", "role": "进攻与反攻方" },
+      { "entityId": "polity-neo-assyrian-empire", "role": "防守方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -626, "precision": "exact" },
+        "end": { "year": -609, "precision": "exact" }
+      }
+    ],
+    "summary": "前626年那波波拉沙尔在巴比伦即位举兵脱离新亚述统治，双方在两河流域展开持续十七年的决战。前616年起巴比伦转入战略进攻并与米底结盟，前614年攻克亚述古城，前612年夏围破焚毁新亚述都城尼尼微（辛沙里什昆阵亡），前609年再克哈兰终结亚述乌巴利特二世的最后抵抗，新亚述帝国就此覆灭。",
+    "eventIds": ["event-fall-of-nineveh-612"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-bm-fall-of-nineveh-chronicle",
+        "locator": "BM 21901 (ABC 3)：616–609 BCE Babylonian-Median campaigns, sack of Nineveh (612), and fall of Harran (609)"
+      },
+      {
+        "sourceId": "source-britannica-nabopolassar",
+        "locator": "正文：626–609 BCE war of independence and overthrow of the Neo-Assyrian Empire"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-achaemenid-neo-babylonian-conquest",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-achaemenid-empire", "role": "进攻与兼并方" },
+      { "entityId": "polity-neo-babylonian-empire", "role": "防守方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -539, "precision": "exact" },
+        "end": { "year": -539, "precision": "exact" }
+      }
+    ],
+    "summary": "前539年秋，阿契美尼德大王居鲁士二世率军西进巴比伦尼亚，在底格里斯河奥皮斯战役击溃新巴比伦军并攻克西帕尔，随后波斯部将乌格巴鲁进驻巴比伦城，十月底居鲁士入城接管王权并发布《居鲁士圆柱》安抚当地神庙与臣民，新巴比伦帝国终结并转入阿契美尼德波斯统治。",
+    "eventIds": ["event-cyrus-enters-babylon-539"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-bm-nabonidus-chronicle",
+        "locator": "BM 35382 (ABC 7)：Year 17 (539 BCE) Opis defeat and fall of Babylon to Cyrus II"
+      },
+      {
+        "sourceId": "source-bm-cyrus-cylinder",
+        "locator": "BM 90920 (Cyrus Cylinder)：539 BCE entry into Babylon"
+      },
+      {
+        "sourceId": "source-iranica-achaemenid-dynasty",
+        "locator": "Cyrus II：539 BCE conquest of the Neo-Babylonian Empire"
+      }
+    ],
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "geo-middle-kingdom-thebes",
+    "polityId": "polity-egypt-middle-kingdom",
+    "periods": [
+      {
+        "start": { "year": -2055, "precision": "circa" },
+        "end": { "year": -1985, "precision": "circa" }
+      }
+    ],
+    "placeName": "Thebes",
+    "role": "capital",
+    "coordinates": { "latitude": 25.7189, "longitude": 32.6573 },
+    "positionPrecision": "approximate",
+    "positionNote": "第十一王朝门图霍特普二世以底比斯为王室基地重新统一上下埃及，直至第十二王朝初年北迁伊蒂塔维；坐标取 UNESCO ID 87 底比斯卡尔纳克神庙登记点位作古城区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-thebes",
+        "locator": "Brief synthesis：底比斯作为中王国早期与新王国都城及阿蒙神中心（ID 87）"
+      },
+      {
+        "sourceId": "source-britannica-mentuhotep-ii",
+        "locator": "正文：Theban dynasty reunification under Mentuhotep II"
+      },
+      {
+        "sourceId": "source-unesco-thebes-maps",
+        "locator": "WHC ID 87 Temple of Karnak / Ancient Thebes：N25 43 08 / E32 39 26.1（25.7189, 32.6573）"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-middle-kingdom-itjtawy",
+    "polityId": "polity-egypt-middle-kingdom",
+    "periods": [
+      {
+        "start": { "year": -1985, "precision": "circa" },
+        "end": { "year": -1650, "precision": "circa" }
+      }
+    ],
+    "placeName": "Itjtawy (Al Lisht)",
+    "role": "capital",
+    "coordinates": { "latitude": 29.575, "longitude": 31.2256 },
+    "positionPrecision": "approximate",
+    "positionNote": "第十二王朝开创者阿蒙涅姆赫特一世迁都伊蒂塔维（Itjtawy，意为「双土征服者」），作为第十二至第十三王朝王室行政中心延续至中王国末期；古城本体位于尼罗河冲积层下尚未完全定址，坐标采用相邻王室金字塔墓群利什特（Al Lisht）GeoNames 考古遗址点位作近似区域锚点，不表示精确城垣或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-egypt-middle-kingdom",
+        "locator": "Dynasty 12：Amenemhat I relocated capital to Itjtawy near modern Lisht"
+      },
+      {
+        "sourceId": "source-geonames-al-lisht",
+        "locator": "GeoNames ID 360848 (Al Lisht archaeological site)：29.57498, 31.22563"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "利什特金字塔群坐标确凿，但伊蒂塔维古城居住区准确位置仍待进一步考古发掘，标作近似区域锚点。"
+  }
+]

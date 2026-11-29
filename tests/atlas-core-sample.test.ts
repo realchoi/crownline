@@ -265,7 +265,7 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
   });
 
   it("在真实两河流域与地中海跨公元前后钻芯中严格按历史序数排序并跳过公元 0 年", () => {
-    // 1. 两河流域预设（150 km）：巴比伦（阿契美尼德）→ 塞琉西亚（塞琉古）→ 泰西封（安息跨公元前后）→ 泰西封（萨珊）→ 巴格达/萨迈拉（阿拔斯）
+    // 1. 两河流域预设（150 km）：巴比伦（古巴比伦→新巴比伦→阿契美尼德）→ 塞琉西亚（塞琉古）→ 泰西封（安息跨公元前后）→ 泰西封（萨珊）→ 巴格达/萨迈拉（阿拔斯）
     const mesopotamia = CORE_SAMPLE_PRESETS.find((preset) => preset.id === "mesopotamia")!;
     const mesoBce = buildGeoCoreSample(
       mesopotamia.coordinates,
@@ -281,8 +281,10 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
       artifacts.geography.geographicSnapshots,
       { currentYear: 1 }
     );
-    expect(mesoBce.polityCount).toBe(5);
+    expect(mesoBce.polityCount).toBe(7);
     expect(mesoBce.strata.map((item) => item.snapshot.id)).toEqual([
+      "geo-old-babylonian-babylon",
+      "geo-neo-babylonian-babylon",
       "geo-achaemenid-babylon",
       "geo-seleucid-seleucia",
       "geo-parthian-ctesiphon",
@@ -296,6 +298,12 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
         mesoBce.strata[i - 1]!.startOrdinal
       );
     }
+    // 古巴比伦（-1894..-1595）至新巴比伦（-626..-539）之间诚实保留 968 年未收录间隙，绝不虚构连续统治。
+    expect(mesoBce.gaps).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ startYear: -1594, endYear: -627, gapYears: 968 })
+      ])
+    );
     // 安息泰西封（-129..224）跨公元前/后跳过公元 0 年：持续 129 + 224 = 353 年，且 -1 与 1 年均激活。
     const parthianBce = mesoBce.strata.find((s) => s.snapshot.id === "geo-parthian-ctesiphon")!;
     const parthianCe = mesoCe.strata.find((s) => s.snapshot.id === "geo-parthian-ctesiphon")!;
@@ -328,18 +336,26 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
       expect.objectContaining({ startYear: -45, endYear: 908, gapYears: 953 })
     ]);
 
-    // 3. 东地中海尼罗河三角洲（亚历山大里亚 400 km）：托勒密亚历山大里亚 → 跨公元前后间隙 -29..972（1001 年）→ 法蒂玛开罗。
+    // 3. 东地中海尼罗河三角洲（亚历山大里亚 400 km）：古王国孟菲斯 → 中王国伊特塔维 → 新王国孟菲斯/培尔-拉美西斯 → 托勒密亚历山大里亚 → 跨公元前后间隙 -29..972（1001 年）→ 法蒂玛开罗。
     const eastMed = buildGeoCoreSample(
       { latitude: 31.2, longitude: 29.92 },
       400,
       artifacts.index.entities,
       artifacts.geography.geographicSnapshots
     );
+    expect(eastMed.polityCount).toBe(5);
     expect(eastMed.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-old-kingdom-memphis",
+      "geo-middle-kingdom-itjtawy",
+      "geo-new-kingdom-memphis",
+      "geo-new-kingdom-pi-ramesses",
       "geo-ptolemaic-alexandria",
       "geo-fatimid-cairo"
     ]);
     expect(eastMed.gaps).toEqual([
+      expect.objectContaining({ startYear: -2180, endYear: -1986, gapYears: 195 }),
+      expect.objectContaining({ startYear: -1649, endYear: -1551, gapYears: 99 }),
+      expect.objectContaining({ startYear: -1068, endYear: -306, gapYears: 763 }),
       expect.objectContaining({ startYear: -29, endYear: 972, gapYears: 1001 })
     ]);
   });

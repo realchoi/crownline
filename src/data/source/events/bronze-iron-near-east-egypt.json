@@ -1,0 +1,138 @@
+[
+  {
+    "id": "event-hittite-sack-of-babylon-1595",
+    "type": "dissolution",
+    "title": "赫梯穆尔西里一世奔袭巴比伦与古巴比伦第一王朝终结",
+    "periods": [
+      {
+        "start": { "year": -1595, "precision": "circa" },
+        "end": { "year": -1595, "precision": "circa" }
+      }
+    ],
+    "participantEntityIds": ["polity-hittite-empire", "polity-old-babylonian-empire"],
+    "regionIds": ["region-west-asia"],
+    "summary": "约前1595年（中年代学口径），赫梯国王穆尔西里一世在攻克阿勒颇后沿幼发拉底河长途奔袭攻陷巴比伦城，掠走马尔杜克神像并终结古巴比伦第一王朝（阿摩利王朝）萨姆苏迪塔纳的统治；赫梯军队旋即北撤安纳托利亚，两河南部随后转入加喜特王朝时期。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-mursilis-i",
+        "locator": "正文：c. 1595 BCE (Middle Chronology) raid on Babylon ending the Amorite First Dynasty"
+      },
+      {
+        "sourceId": "source-met-old-babylonian",
+        "locator": "正文：1595 B.C. Hittite sack of Babylon marking end of the Old Babylonian period"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "赫梯攻陷巴比伦由《铁列平敕令》与巴比伦编年史交叉印证，具体绝对公元年在中年代学（约前1595年）与短年代学（约前1531年）间相差约64年。"
+  },
+  {
+    "id": "event-battle-of-kadesh-1274",
+    "type": "battle",
+    "title": "卡迭石战役（埃及新王国与赫梯帝国叙利亚会战）",
+    "periods": [
+      {
+        "start": { "year": -1274, "precision": "circa" },
+        "end": { "year": -1274, "precision": "circa" }
+      }
+    ],
+    "participantEntityIds": ["polity-egypt-new-kingdom", "polity-hittite-empire"],
+    "regionIds": ["region-north-africa", "region-west-asia"],
+    "summary": "拉美西斯二世即位第五年（约前1274年，一说前1275年），古埃及新王国与赫梯大王穆瓦塔里二世在叙利亚奥龙特斯河畔卡迭石展开大规模战车会战。双方虽各宣战功，但埃及未能夺取卡迭石与阿穆鲁，赫梯继续控扼叙利亚中部，促成此后长期战略均势。战役发生于卡迭石战地而非双方都城，故地图不虚构事件坐标锚点。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-battle-of-kadesh",
+        "locator": "正文：c. 1274/1275 BCE chariot battle on the Orontes between Ramses II and Muwatallis II"
+      },
+      {
+        "sourceId": "source-britannica-ramses-ii",
+        "locator": "Battle of Kadesh：Year 5 campaign against the Hittites and tactical stalemate"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "战役经过见于埃及神庙铭文与赫梯泥板档案双向印证，绝对公元年随拉美西斯二世即位年表多定于约前1274或前1275年。"
+  },
+  {
+    "id": "event-egypt-hittite-silver-treaty-1259",
+    "type": "treaty",
+    "title": "《埃及—赫梯永恒和约》（银板和约）缔结",
+    "periods": [
+      {
+        "start": { "year": -1259, "precision": "circa" },
+        "end": { "year": -1259, "precision": "circa" }
+      }
+    ],
+    "participantEntityIds": ["polity-egypt-new-kingdom", "polity-hittite-empire"],
+    "regionIds": ["region-north-africa", "region-west-asia"],
+    "summary": "拉美西斯二世在位第二十一年（约前1259年，一说前1258年），古埃及新王国法老拉美西斯二世与赫梯大王哈图西里三世以银板铭刻缔结《永恒和约》，约定互不侵犯、边界和平、共同御敌及引渡政治逃亡者。该约同时保存哈图沙王室档案阿卡德语楔形文字泥板副本与底比斯卡尔纳克神庙埃及象形文字译本，是现存最早的国际成文和平条约之一。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-hattusilis-iii",
+        "locator": "正文：c. 1259/1258 BCE Eternal Peace Treaty between Hattusilis III and Ramses II"
+      },
+      {
+        "sourceId": "source-unesco-hattusha",
+        "locator": "Brief synthesis：哈图沙王室泥板档案保存埃赫和约阿卡德语楔形文字文本（ID 377）"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "条约全文有埃及与赫梯双语实证，绝对年份随拉美西斯二世第二十一年通行年表定为约前1259年（或前1258年）。"
+  },
+  {
+    "id": "event-fall-of-nineveh-612",
+    "type": "battle",
+    "title": "尼尼微陷落（巴比伦—米底联军攻毁新亚述都城）",
+    "periods": [
+      {
+        "start": { "year": -612, "precision": "exact" },
+        "end": { "year": -612, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-neo-babylonian-empire", "polity-neo-assyrian-empire"],
+    "regionIds": ["region-west-asia"],
+    "summary": "前612年夏，新巴比伦国王那波波拉沙尔与米底国王基亚克萨雷斯率联军围攻底格里斯河东岸的新亚述都城尼尼微三个月后破城焚毁，亚述国王辛沙里什昆死于城中。亚述残余势力退守哈兰直至前609年彻底覆亡，美索不达米亚主导权转归新巴比伦帝国。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-bm-fall-of-nineveh-chronicle",
+        "locator": "BM 21901 (ABC 3)：Year 14 of Nabopolassar (612 BCE) siege and sack of Nineveh"
+      },
+      {
+        "sourceId": "source-britannica-nineveh",
+        "locator": "正文：612 BCE destruction of Nineveh by Babylonian-Median coalition"
+      },
+      {
+        "sourceId": "source-iranica-babylonian-chronicles",
+        "locator": "Fall of Assyria：612 BCE capture of Nineveh in Babylonian Chronicle ABC 3"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-cyrus-enters-babylon-539",
+    "type": "dissolution",
+    "title": "居鲁士二世入主巴比伦与新巴比伦帝国终结",
+    "periods": [
+      {
+        "start": { "year": -539, "precision": "exact" },
+        "end": { "year": -539, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-achaemenid-empire", "polity-neo-babylonian-empire"],
+    "regionIds": ["region-west-asia"],
+    "summary": "前539年10月，阿契美尼德大王居鲁士二世在底格里斯河奥皮斯击溃新巴比伦军队后，部将乌格巴鲁未遇激战即进驻巴比伦城，随后居鲁士本人入城接管王权并颁布《居鲁士圆柱》修缮马尔杜克等神庙，新巴比伦末王那波尼德被俘，新巴比伦帝国终结并入阿契美尼德波斯帝国。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-bm-nabonidus-chronicle",
+        "locator": "BM 35382 (ABC 7)：Year 17 of Nabonidus (October 539 BCE) Battle of Opis and Cyrus entry into Babylon"
+      },
+      {
+        "sourceId": "source-bm-cyrus-cylinder",
+        "locator": "BM 90920 (Cyrus Cylinder)：539 BCE peaceful entry of Cyrus II into Babylon and temple restoration"
+      },
+      {
+        "sourceId": "source-iranica-cyrus-cylinder",
+        "locator": "正文：October 539 BCE Achaemenid conquest of Babylon"
+      }
+    ],
+    "confidence": "high"
+  }
+]
