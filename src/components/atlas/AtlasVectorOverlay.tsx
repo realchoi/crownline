@@ -1,12 +1,27 @@
-import { useEffect, useMemo, useState, type CSSProperties, type Ref } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+  type KeyboardEvent,
+  type PointerEvent,
+  type Ref
+} from "react";
 
-import type { AtlasCameraState, AtlasViewportSize } from "../../domain/atlasCamera";
+import {
+  normalizeLongitude,
+  type AtlasCameraState,
+  type AtlasViewportSize
+} from "../../domain/atlasCamera";
 import {
   projectGreatCircleArcToScreen,
   type AtlasPolylineProjector,
   type AtlasRelationshipArc,
   type ProjectedArcGeometry
 } from "../../domain/atlasArcs";
+import { sampleGeodesicCircle, type CoreSampleRadiusKm } from "../../domain/atlasCoreSample";
+import { layoutCoverageBadges, type RegionCoverageEntry } from "../../domain/atlasCoverage";
 import type { ScreenRect } from "../../domain/atlasLabels";
 import {
   layoutMigrationOverlayBadges,
@@ -18,6 +33,13 @@ import {
 } from "../../domain/atlasMigration";
 import type { AtlasProjection } from "../../domain/browseState";
 import { formatHistoricalYear, formatPeriods } from "../../domain/chronology";
+import type { GeographicCoordinates } from "../../domain/types";
+
+export interface CoreSampleVisualState {
+  center: GeographicCoordinates;
+  radiusKm: CoreSampleRadiusKm;
+  polityCount: number;
+}
 
 export interface HoveredArcTooltipData {
   arc: AtlasRelationshipArc;
@@ -44,9 +66,19 @@ export interface AtlasVectorOverlayProps {
   emphasizedEntityIds?: ReadonlySet<string>;
   exclusionRects?: readonly ScreenRect[];
   occupiedRects?: readonly ScreenRect[];
+  occupiedLabelRects?: readonly ScreenRect[];
+  occupiedPointRects?: readonly ScreenRect[];
+  isMobile?: boolean;
+  coreSample?: CoreSampleVisualState | null;
+  coverageRegions?: readonly RegionCoverageEntry[];
+  activeCoverageRegionId?: string | null;
+  unprojectPoint?: (x: number, y: number, clampToSurface?: boolean) => GeographicCoordinates | null;
   vectorWrapRef?: Ref<HTMLDivElement>;
   onHoveredArcChange?: (data: HoveredArcTooltipData | null) => void;
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
+  onMoveCoreSample?: (center: GeographicCoordinates) => void;
+  onStepCoreRadius?: (direction: 1 | -1) => void;
+  onFocusCoverageRegion?: (entry: RegionCoverageEntry) => void;
 }
 
 interface ProjectedRelationshipArc {
@@ -151,11 +183,27 @@ export function AtlasVectorOverlay({
   emphasizedEntityIds,
   exclusionRects = [],
   occupiedRects = [],
+  occupiedLabelRects,
+  occupiedPointRects,
+  isMobile,
+  coreSample = null,
+  coverageRegions = [],
+  activeCoverageRegionId = null,
+  unprojectPoint,
   vectorWrapRef,
   onHoveredArcChange,
-  onComparePair
+  onComparePair,
+  onMoveCoreSample,
+  onStepCoreRadius,
+  onFocusCoverageRegion
 }: AtlasVectorOverlayProps) {
   const [hoveredArcId, setHoveredArcId] = useState<string | null>(null);
+  const [isDraggingProbe, setIsDraggingProbe] = useState(false);
+  const probeDragRef = useRef<{
+    pointerId: number;
+    grabOffsetX: number;
+    grabOffsetY: number;
+  } | null>(null);
 
   const projectedArcs = useMemo<ProjectedRelationshipArc[]>(() => {
     if (relationshipArcs.length === 0) return [];
@@ -216,7 +264,7 @@ export function AtlasVectorOverlay({
 
     const entries = [...groupedBySnapshot.values()];
     const coords = entries.map((group) => group[0]!.snapshot.coordinates);
-    const projected = projectPolyline(coords, { hemisphereMargin: 0 });
+    const projected = projectPolyline(coords, { hemisphereMargin: 0, independentPoints: true });
     const badgeInputs: MigrationBadgeInput[] = [];
 
     entries.forEach((group, index) => {
@@ -323,12 +371,256 @@ export function AtlasVectorOverlay({
     };
   }, [onHoveredArcChange]);
 
+  const projectedCoreLens = useMemo(() => {
+    if (!coreSample || viewport.width <= 0 || viewport.height <= 0) return null;
+    const centerProjected = projectPolyline([coreSample.center], { hemisphereMargin: 0 })[0];
+    if (
+      !centerProjected ||
+      !centerProjected.visible ||
+      !Number.isFinite(centerProjected.x) ||
+      !Number.isFinite(centerProjected.y)
+    ) {
+      return null;
+    }
+
+    const ringCoords = sampleGeodesicCircle(coreSample.center, coreSample.radiusKm, 64);
+    const projectedRing = projectPolyline(ringCoords, {
+      hemisphereMargin: projection === "globe" ? -0.02 : 0
+    });
+    const jumpThreshold = Math.max(viewport.width, viewport.height) * 0.35;
+    const subPaths: Array<Array<{ x: number; y: number }>> = [];
+    let currentSub: Array<{ x: number; y: number }> = [];
+    let hadBreak = false;
+
+    for (let index = 0; index < projectedRing.length; index += 1) {
+      const pt = projectedRing[index]!;
+      const currCoord = ringCoords[index];
+      const prevCoord = index > 0 ? ringCoords[index - 1] : undefined;
+      if (!pt.visible || !Number.isFinite(pt.x) || !Number.isFinite(pt.y)) {
+        if (currentSub.length >= 2) subPaths.push(currentSub);
+        if (currentSub.length > 0) hadBreak = true;
+        currentSub = [];
+        continue;
+      }
+      const prev = currentSub.at(-1);
+      const angularJump =
+        projection === "mercator" &&
+        currCoord !== undefined &&
+        prevCoord !== undefined &&
+        Math.abs(normalizeLongitude(currCoord.longitude - prevCoord.longitude)) > 90;
+      if (prev && (angularJump || Math.hypot(pt.x - prev.x, pt.y - prev.y) > jumpThreshold)) {
+        if (currentSub.length >= 2) subPaths.push(currentSub);
+        hadBreak = true;
+        currentSub = [];
+      }
+      currentSub.push({
+        x: Math.round(pt.x * 10) / 10,
+        y: Math.round(pt.y * 10) / 10
+      });
+    }
+    if (currentSub.length >= 2) subPaths.push(currentSub);
+
+    let ringPath = "";
+    let closedLoop = false;
+    if (subPaths.length === 1) {
+      const only = subPaths[0]!;
+      const first = only[0]!;
+      const last = only[only.length - 1]!;
+      closedLoop =
+        !hadBreak && only.length >= 4 && Math.hypot(first.x - last.x, first.y - last.y) < 30;
+      ringPath =
+        only.map((pt, idx) => `${idx === 0 ? "M" : "L"}${pt.x} ${pt.y}`).join(" ") +
+        (closedLoop ? " Z" : "");
+    } else if (subPaths.length > 1) {
+      ringPath = subPaths
+        .map((sub) => sub.map((pt, idx) => `${idx === 0 ? "M" : "L"}${pt.x} ${pt.y}`).join(" "))
+        .join(" ");
+    }
+
+    // 测地圆在极低缩放时至少展示可见半径指示环，避免 150km 在全球视角缩成不可见点。
+    let maxScreenRadius = 0;
+    for (const sub of subPaths) {
+      for (const pt of sub) {
+        maxScreenRadius = Math.max(
+          maxScreenRadius,
+          Math.hypot(pt.x - centerProjected.x, pt.y - centerProjected.y)
+        );
+      }
+    }
+
+    return {
+      centerX: Math.round(centerProjected.x * 10) / 10,
+      centerY: Math.round(centerProjected.y * 10) / 10,
+      ringPath,
+      closedLoop,
+      fallbackCircleRadius: maxScreenRadius < 18 ? 22 : 0
+    };
+  }, [coreSample, projectPolyline, projection, viewport.height, viewport.width]);
+
+  const projectedCoverageBadges = useMemo(() => {
+    if (coverageRegions.length === 0 || viewport.width <= 0 || viewport.height <= 0) return [];
+    const coords = coverageRegions.map((entry) => entry.anchor);
+    const projected = projectPolyline(coords, { hemisphereMargin: 0, independentPoints: true });
+    const candidates = coverageRegions.flatMap((entry, index) => {
+      const pos = projected[index];
+      if (!pos) return [];
+      return [{ entry, x: pos.x, y: pos.y, visible: pos.visible }];
+    });
+    const effectiveLabelRects =
+      occupiedLabelRects !== undefined
+        ? occupiedLabelRects
+        : occupiedPointRects === undefined
+          ? occupiedRects
+          : [];
+    return layoutCoverageBadges(candidates, viewport, {
+      activeRegionId: activeCoverageRegionId,
+      exclusionRects,
+      occupiedLabelRects: effectiveLabelRects,
+      occupiedPointRects: occupiedPointRects ?? [],
+      ...(projection === "globe" && unprojectPoint
+        ? {
+            isPositionAllowed: (x: number, y: number) => unprojectPoint(x, y, false) !== null
+          }
+        : {}),
+      ...(isMobile !== undefined ? { isMobile } : {})
+    });
+  }, [
+    activeCoverageRegionId,
+    coverageRegions,
+    exclusionRects,
+    isMobile,
+    occupiedLabelRects,
+    occupiedPointRects,
+    occupiedRects,
+    projectPolyline,
+    projection,
+    unprojectPoint,
+    viewport
+  ]);
+
+  const handleProbePointerDown = (event: PointerEvent<HTMLButtonElement>) => {
+    if (event.button !== 0 || !projectedCoreLens || !unprojectPoint || !onMoveCoreSample) return;
+    event.stopPropagation();
+    const stageEl = event.currentTarget.closest<HTMLElement>(".atlas-stage");
+    const rect = stageEl?.getBoundingClientRect();
+    const pointerX = rect ? event.clientX - rect.left : event.clientX;
+    const pointerY = rect ? event.clientY - rect.top : event.clientY;
+    probeDragRef.current = {
+      pointerId: event.pointerId,
+      grabOffsetX: pointerX - projectedCoreLens.centerX,
+      grabOffsetY: pointerY - projectedCoreLens.centerY
+    };
+    setIsDraggingProbe(true);
+    if (typeof event.currentTarget.setPointerCapture === "function") {
+      try {
+        event.currentTarget.setPointerCapture(event.pointerId);
+      } catch {
+        // 忽略测试环境合成 pointerId 捕获异常。
+      }
+    }
+  };
+
+  const handleProbePointerMove = (event: PointerEvent<HTMLButtonElement>) => {
+    const session = probeDragRef.current;
+    if (!session || session.pointerId !== event.pointerId || !unprojectPoint || !onMoveCoreSample) {
+      return;
+    }
+    event.stopPropagation();
+    const stageEl = event.currentTarget.closest<HTMLElement>(".atlas-stage");
+    const rect = stageEl?.getBoundingClientRect();
+    const pointerX = rect ? event.clientX - rect.left : event.clientX;
+    const pointerY = rect ? event.clientY - rect.top : event.clientY;
+    const nextCoords = unprojectPoint(
+      pointerX - session.grabOffsetX,
+      pointerY - session.grabOffsetY,
+      true
+    );
+    if (nextCoords) {
+      onMoveCoreSample(nextCoords);
+    }
+  };
+
+  const handleProbePointerEnd = (event: PointerEvent<HTMLButtonElement>) => {
+    const session = probeDragRef.current;
+    if (!session || session.pointerId !== event.pointerId) return;
+    probeDragRef.current = null;
+    setIsDraggingProbe(false);
+    if (
+      typeof event.currentTarget.hasPointerCapture === "function" &&
+      event.currentTarget.hasPointerCapture(event.pointerId) &&
+      typeof event.currentTarget.releasePointerCapture === "function"
+    ) {
+      try {
+        event.currentTarget.releasePointerCapture(event.pointerId);
+      } catch {
+        // 忽略释放非活动指针捕获的异常。
+      }
+    }
+  };
+
+  const handleProbeKeyDown = (event: KeyboardEvent<HTMLButtonElement>) => {
+    if (!coreSample) return;
+    if (event.key === "+" || event.key === "=") {
+      event.preventDefault();
+      event.stopPropagation();
+      onStepCoreRadius?.(1);
+      return;
+    }
+    if (event.key === "-" || event.key === "_") {
+      event.preventDefault();
+      event.stopPropagation();
+      onStepCoreRadius?.(-1);
+      return;
+    }
+    if (!onMoveCoreSample) return;
+    const stepDeg = event.shiftKey ? 4 : Math.max(0.5, Math.min(3, 6 / Math.max(1, camera.zoom)));
+    let dLat = 0;
+    let dLng = 0;
+    if (event.key === "ArrowUp") dLat = stepDeg;
+    else if (event.key === "ArrowDown") dLat = -stepDeg;
+    else if (event.key === "ArrowRight") dLng = stepDeg;
+    else if (event.key === "ArrowLeft") dLng = -stepDeg;
+    else return;
+    event.preventDefault();
+    event.stopPropagation();
+    onMoveCoreSample({
+      latitude: Math.max(-80, Math.min(80, coreSample.center.latitude + dLat)),
+      longitude: normalizeLongitude(coreSample.center.longitude + dLng)
+    });
+  };
+
+  const alignCorePillLeft = useMemo(() => {
+    if (!projectedCoreLens) return false;
+    const pillExtent = isMobile ? 168 : 162;
+    let rightBound = viewport.width - 8;
+    let leftBound = 8;
+    for (const rect of exclusionRects) {
+      if (
+        rect.top > projectedCoreLens.centerY + 18 ||
+        rect.bottom < projectedCoreLens.centerY - 18
+      ) {
+        continue;
+      }
+      if (rect.right - rect.left >= viewport.width * 0.75) continue;
+      if (rect.right >= viewport.width - 12 && rect.left > viewport.width * 0.35) {
+        rightBound = Math.min(rightBound, rect.left - 6);
+      } else if (rect.left <= 12 && rect.right < viewport.width * 0.65) {
+        leftBound = Math.max(leftBound, rect.right + 6);
+      }
+    }
+    const rightOverflow = projectedCoreLens.centerX + pillExtent - rightBound;
+    if (rightOverflow <= 0) return false;
+    const leftOverflow = leftBound - (projectedCoreLens.centerX - pillExtent);
+    return leftOverflow < rightOverflow;
+  }, [exclusionRects, isMobile, projectedCoreLens, viewport.width]);
+
   const hasAnyVectors =
     projectedArcs.length > 0 ||
     projectedMigrationSegments.length > 0 ||
     migrationLayout.badges.length > 0 ||
     migrationLayout.interruptionTags.length > 0 ||
-    projectedPulses.length > 0;
+    projectedPulses.length > 0 ||
+    projectedCoreLens !== null;
 
   return (
     <>
@@ -499,9 +791,118 @@ export function AtlasVectorOverlay({
                 ))}
               </g>
             )}
+
+            {/* 4. 地理历史钻芯真实球面测地圆环与十字准星 */}
+            {projectedCoreLens && coreSample && (
+              <g className="atlas-core-lens-svg" aria-hidden="true">
+                {projectedCoreLens.ringPath && (
+                  <>
+                    {projectedCoreLens.closedLoop && (
+                      <path className="atlas-core-lens-fill" d={projectedCoreLens.ringPath} />
+                    )}
+                    <path
+                      className="atlas-core-lens-glow"
+                      d={projectedCoreLens.ringPath}
+                      fill="none"
+                    />
+                    <path
+                      className="atlas-core-lens-ring"
+                      d={projectedCoreLens.ringPath}
+                      fill="none"
+                    />
+                  </>
+                )}
+                {projectedCoreLens.fallbackCircleRadius > 0 && (
+                  <circle
+                    className="atlas-core-lens-ring is-compact-ring"
+                    cx={projectedCoreLens.centerX}
+                    cy={projectedCoreLens.centerY}
+                    r={projectedCoreLens.fallbackCircleRadius}
+                  />
+                )}
+                <line
+                  className="atlas-core-reticle"
+                  x1={projectedCoreLens.centerX - 11}
+                  y1={projectedCoreLens.centerY}
+                  x2={projectedCoreLens.centerX + 11}
+                  y2={projectedCoreLens.centerY}
+                />
+                <line
+                  className="atlas-core-reticle"
+                  x1={projectedCoreLens.centerX}
+                  y1={projectedCoreLens.centerY - 11}
+                  x2={projectedCoreLens.centerX}
+                  y2={projectedCoreLens.centerY + 11}
+                />
+              </g>
+            )}
           </svg>
         )}
       </div>
+
+      {/* 1:1 跟手拖拽时空探针玻璃透镜中心把柄（同时支持键盘方向键微移与 +/- 调节半径） */}
+      {projectedCoreLens && coreSample && (
+        <div
+          className="atlas-core-handle-wrap"
+          style={{
+            transform: `translate3d(${Math.round(projectedCoreLens.centerX)}px, ${Math.round(projectedCoreLens.centerY)}px, 0)`
+          }}
+        >
+          <button
+            type="button"
+            className={`atlas-core-handle${isDraggingProbe ? " is-dragging" : ""}`}
+            aria-label={`拖动地理历史钻芯探针（半径 ${coreSample.radiusKm} 千米，命中 ${coreSample.polityCount} 个政权；可用方向键微移或按加减号调半径）`}
+            onPointerDown={handleProbePointerDown}
+            onPointerMove={handleProbePointerMove}
+            onPointerUp={handleProbePointerEnd}
+            onPointerCancel={handleProbePointerEnd}
+            onKeyDown={handleProbeKeyDown}
+          >
+            <span className="atlas-core-handle-core" aria-hidden="true" />
+          </button>
+          <span
+            className={`atlas-core-handle-pill${alignCorePillLeft ? " is-align-left" : ""}`}
+            aria-hidden="true"
+          >
+            {coreSample.radiusKm} km · {coreSample.polityCount} 政权
+          </span>
+        </div>
+      )}
+
+      {/* 数据覆盖诚实度透镜：大区级制图学覆盖口径标记 */}
+      {projectedCoverageBadges.length > 0 && (
+        <div
+          className="atlas-coverage-overlay"
+          role="group"
+          aria-label="顶层历史地区覆盖诚实度标记"
+        >
+          {projectedCoverageBadges.map(({ entry, x, y }) => {
+            const isActive = activeCoverageRegionId === entry.region.id;
+            return (
+              <div
+                key={entry.region.id}
+                className="atlas-coverage-anchor"
+                style={{ transform: `translate3d(${x}px, ${y}px, 0)` }}
+              >
+                <button
+                  type="button"
+                  className={`atlas-coverage-badge is-status-${entry.status}${isActive ? " is-active" : ""}`}
+                  aria-pressed={isActive}
+                  aria-label={`${entry.region.names.primary}：${entry.statusLabel}，已收录 ${entry.polityCount} 个政权`}
+                  onClick={(event) => {
+                    event.stopPropagation();
+                    onFocusCoverageRegion?.(entry);
+                  }}
+                >
+                  <span className="atlas-coverage-badge-swatch" aria-hidden="true" />
+                  <strong>{entry.region.names.primary}</strong>
+                  <small>{entry.statusLabel}</small>
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      )}
 
       {/* 位于标点之上的防碰撞迁都徽标、中断期提示与动态脉冲标签层 */}
       {(migrationLayout.badges.length > 0 ||

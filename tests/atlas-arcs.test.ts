@@ -295,6 +295,22 @@ describe("atlasArcs 3D/2D 大圆政权关系弧线", () => {
       expect(Math.abs(projectedCalls[index]![0] - projectedCalls[index - 1]![0])).toBeLessThan(30);
     }
 
+    // 独立点位模式（用于 2.5D 地层柱群、覆盖度大区标记等非连线坐标）：每个点各自就近环绕至视口中心副本，绝不因交替跨洲累积 ±360° 漂移。
+    projectedCalls.length = 0;
+    const scatteredPoints = [
+      { latitude: 34.26, longitude: 108.94 }, // 长安
+      { latitude: -11.9, longitude: -73.8 }, // 安第斯
+      { latitude: 34.62, longitude: 112.45 }, // 洛阳
+      { latitude: 19.4, longitude: -99.1 }, // 特诺奇蒂特兰
+      { latitude: 34.26, longitude: 108.94 } // 再次回到长安
+    ];
+    const scatteredOut = engine.projectPolyline!(scatteredPoints, { independentPoints: true });
+    expect(scatteredOut).toHaveLength(scatteredPoints.length);
+    for (const [lng] of projectedCalls) {
+      expect(Math.abs(lng - 175)).toBeLessThanOrEqual(180);
+    }
+    expect(projectedCalls[0]![0]).toBeCloseTo(projectedCalls[4]![0], 6);
+
     // 切换 3D 球面后，对跖侧点位（如 0°, 0°）被背面剔除。
     engine.setProjection("globe");
     const globeOut = engine.projectPolyline!([

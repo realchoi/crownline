@@ -200,6 +200,174 @@ export function adaptCameraForProjection(
   });
 }
 
+export interface AtlasVisibleBandFramingOptions {
+  viewport: AtlasViewportSize;
+  topInsetPx: number;
+  bottomInsetPx: number;
+  rendererMode?: "webgl" | "fallback";
+}
+
+/** 估算移动端底部抽屉展开后的最大高度，与 `atlas.css` 中的响应式高度上限保持一致。 */
+export function estimateMobileDrawerHeight(viewportHeight: number, topInsetPx: number): number {
+  if (!Number.isFinite(viewportHeight) || viewportHeight <= 0) return 0;
+  const safeTop = Number.isFinite(topInsetPx) ? Math.max(0, topInsetPx) : 200;
+  if (viewportHeight <= 460) {
+    const maxByHud = Math.max(120, Math.round(viewportHeight - safeTop - 108));
+    return Math.min(Math.round(viewportHeight * 0.48), 220, maxByHud);
+  }
+  const maxByHud = Math.max(180, Math.round(viewportHeight - safeTop - 110));
+  return Math.min(Math.round(viewportHeight * 0.56), 460, maxByHud);
+}
+
+/**
+ * 在顶部 HUD 与底部抽屉压缩竖向可视区时（例如移动端时空探针或覆盖度抽屉展开），
+ * 平移镜头中心使目标坐标落在无遮挡可视带的竖向中轴上，避免探针把柄与核心焦点落入抽屉背后。
+ */
+export function shiftAtlasCameraForVisibleBand(
+  camera: AtlasCameraState,
+  projection: AtlasProjection,
+  options: AtlasVisibleBandFramingOptions
+): AtlasCameraState {
+  const safeCamera = clampAtlasCamera(camera);
+  const { viewport, topInsetPx, bottomInsetPx, rendererMode = "webgl" } = options;
+  if (viewport.width <= 0 || viewport.height <= 0) return safeCamera;
+
+  const safeTop = Math.max(0, Math.min(viewport.height, topInsetPx));
+  const safeBottom = Math.max(0, Math.min(viewport.height, bottomInsetPx));
+  const visibleBottom = viewport.height - safeBottom;
+  if (visibleBottom <= safeTop + 20) return safeCamera;
+
+  const targetScreenY = (safeTop + visibleBottom) / 2;
+  const shiftUpPx = viewport.height / 2 - targetScreenY;
+  if (Math.abs(shiftUpPx) < 4) return safeCamera;
+
+  if (rendererMode === "fallback") {
+    if (projection === "globe") {
+      const radius = getFallbackGlobeRadius(safeCamera, viewport);
+      if (radius <= 0) return safeCamera;
+      const ratio = Math.max(-0.85, Math.min(0.85, shiftUpPx / radius));
+      const deltaLatDeg = Math.asin(ratio) * RAD_TO_DEG;
+      return clampAtlasCamera({
+        ...safeCamera,
+        latitude: safeCamera.latitude - deltaLatDeg
+      });
+    }
+    const worldWidth =
+      Math.max(viewport.width, viewport.height * 1.45) * Math.pow(2, safeCamera.zoom - 1.35);
+    const nextMercY =
+      latToMercatorY(safeCamera.latitude) - (shiftUpPx / worldWidth) * (2 * Math.PI);
+    return clampAtlasCamera({
+      ...safeCamera,
+      latitude: mercatorYToLat(nextMercY)
+    });
+  }
+
+  // WebGL (MapLibre GL JS v5)：512px 基准瓦片尺度，结合俯仰角透视压缩与朝向旋转。
+  const worldSize = 512 * Math.pow(2, safeCamera.zoom);
+  const pitchRad = safeCamera.pitch * DEG_TO_RAD;
+  const cosPitch = Math.max(0.45, Math.cos(pitchRad));
+  const sinPitch = Math.sin(pitchRad);
+  const cameraDist = Math.max(viewport.height * 1.5, 400);
+  const denom = Math.max(cameraDist * 0.35, cameraDist * cosPitch - shiftUpPx * sinPitch);
+  const effectiveShiftPx = (shiftUpPx * cameraDist) / denom;
+
+  const bearingRad = safeCamera.bearing * DEG_TO_RAD;
+  const dMercY = -((effectiveShiftPx * Math.cos(bearingRad)) / worldSize) * (2 * Math.PI);
+  const dLngDeg = -((effectiveShiftPx * Math.sin(bearingRad)) / worldSize) * 360;
+
+  return clampAtlasCamera({
+    ...safeCamera,
+    latitude: mercatorYToLat(latToMercatorY(safeCamera.latitude) + dMercY),
+    longitude: safeCamera.longitude + dLngDeg
+  });
+}
+
+/**
+ * 在移动端抽屉展开时同时框选两个关联坐标（例如钻芯跳转的政权驻点与可拖拽探针中心），
+ * 自动取跨反经线最短中点并按无遮挡可视带收敛缩放，确保两点均落在顶部 HUD 与底部抽屉之间。
+ */
+export function frameCameraForPointPairInVisibleBand(
+  primary: GeographicCoordinates,
+  secondary: GeographicCoordinates,
+  projection: AtlasProjection,
+  baseCamera: Pick<AtlasCameraState, "zoom" | "pitch" | "bearing">,
+  options: AtlasVisibleBandFramingOptions
+): AtlasCameraState {
+  const { viewport, topInsetPx, bottomInsetPx, rendererMode = "webgl" } = options;
+  const dLng = normalizeLongitude(secondary.longitude - primary.longitude);
+  const dLatDeg = Math.abs(secondary.latitude - primary.latitude);
+  const dLngDeg = Math.abs(dLng);
+
+  if (viewport.width <= 0 || viewport.height <= 0 || (dLatDeg < 0.05 && dLngDeg < 0.05)) {
+    return shiftAtlasCameraForVisibleBand(
+      clampAtlasCamera({
+        longitude: primary.longitude,
+        latitude: primary.latitude,
+        zoom: baseCamera.zoom,
+        pitch: baseCamera.pitch,
+        bearing: baseCamera.bearing
+      }),
+      projection,
+      options
+    );
+  }
+
+  const safeTop = Math.max(0, Math.min(viewport.height, topInsetPx));
+  const safeBottom = Math.max(0, Math.min(viewport.height, bottomInsetPx));
+  const bandHeight = viewport.height - safeTop - safeBottom;
+  const usableBandH = Math.max(36, bandHeight - 76);
+  const usableBandW = Math.max(80, viewport.width - 104);
+
+  const midLng = normalizeLongitude(primary.longitude + dLng / 2);
+  const midLat = (primary.latitude + secondary.latitude) / 2;
+  const dMercY = Math.abs(latToMercatorY(secondary.latitude) - latToMercatorY(primary.latitude));
+
+  let fitZoom = baseCamera.zoom;
+  if (rendererMode === "fallback") {
+    if (projection === "globe") {
+      const baseRadius = Math.min(viewport.width, viewport.height) * 0.4;
+      const dLatRad = dLatDeg * DEG_TO_RAD;
+      const dLngRad = dLngDeg * DEG_TO_RAD * Math.max(0.25, Math.cos(midLat * DEG_TO_RAD));
+      const maxRadiusY = dLatRad > 1e-4 ? usableBandH / dLatRad : Number.POSITIVE_INFINITY;
+      const maxRadiusX = dLngRad > 1e-4 ? usableBandW / dLngRad : Number.POSITIVE_INFINITY;
+      const maxRadius = Math.min(maxRadiusX, maxRadiusY);
+      if (Number.isFinite(maxRadius) && maxRadius > 0 && baseRadius > 0) {
+        fitZoom = Math.log2(maxRadius / baseRadius) + 1.55;
+      }
+    } else {
+      const baseWidth = Math.max(viewport.width, viewport.height * 1.45);
+      const maxWorldY =
+        dMercY > 1e-5 ? (usableBandH * 2 * Math.PI) / dMercY : Number.POSITIVE_INFINITY;
+      const maxWorldX = dLngDeg > 1e-4 ? (usableBandW * 360) / dLngDeg : Number.POSITIVE_INFINITY;
+      const maxWorld = Math.min(maxWorldX, maxWorldY);
+      if (Number.isFinite(maxWorld) && maxWorld > 0 && baseWidth > 0) {
+        fitZoom = Math.log2(maxWorld / baseWidth) + 1.35;
+      }
+    }
+  } else {
+    const maxWorldY =
+      dMercY > 1e-5 ? (usableBandH * 2 * Math.PI) / dMercY : Number.POSITIVE_INFINITY;
+    const maxWorldX = dLngDeg > 1e-4 ? (usableBandW * 360) / dLngDeg : Number.POSITIVE_INFINITY;
+    const maxWorld = Math.min(maxWorldX, maxWorldY);
+    if (Number.isFinite(maxWorld) && maxWorld > 0) {
+      fitZoom = Math.log2(maxWorld / 512);
+    }
+  }
+
+  const nextZoom = Math.max(MIN_ATLAS_ZOOM, Math.min(baseCamera.zoom, fitZoom));
+  return shiftAtlasCameraForVisibleBand(
+    clampAtlasCamera({
+      longitude: midLng,
+      latitude: midLat,
+      zoom: nextZoom,
+      pitch: baseCamera.pitch,
+      bearing: baseCamera.bearing
+    }),
+    projection,
+    options
+  );
+}
+
 /**
  * 球面可见半球判定：计算目标点与镜头中心的球面夹角余弦，
  * 过滤处于 3D 地球仪背面的点位，防止背面标牌穿透前半球。
@@ -285,6 +453,79 @@ export function projectPointForFallback(
   const inBounds =
     x >= -margin && x <= viewport.width + margin && y >= -margin && y <= viewport.height + margin;
   return { x, y, visible: inBounds };
+}
+
+/**
+ * 无 WebGL 降级画布的屏幕坐标反投影（`projectPointForFallback` 的精确数学逆运算）：
+ * - `globe` 在正射球盘外返回 `null`（拖拽时可通过 `clampToSurface` 软夹紧至球缘）；
+ * - `mercator` 将画布像素准确反演为标准 WGS 84 经纬度。
+ */
+export function unprojectPointForFallback(
+  screenX: number,
+  screenY: number,
+  camera: AtlasCameraState,
+  projection: AtlasProjection,
+  viewport: AtlasViewportSize,
+  options: { clampToSurface?: boolean } = {}
+): GeographicCoordinates | null {
+  if (
+    viewport.width <= 0 ||
+    viewport.height <= 0 ||
+    !Number.isFinite(screenX) ||
+    !Number.isFinite(screenY)
+  ) {
+    return null;
+  }
+  const cx = viewport.width / 2;
+  const cy = viewport.height / 2;
+
+  if (projection === "globe") {
+    const radius = getFallbackGlobeRadius(camera, viewport);
+    if (radius <= 0) return null;
+    let dx = (screenX - cx) / radius;
+    let dy = (cy - screenY) / radius;
+    let rho = Math.hypot(dx, dy);
+    if (rho > 0.995) {
+      if (!options.clampToSurface) return null;
+      const scale = 0.995 / rho;
+      dx *= scale;
+      dy *= scale;
+      rho = 0.995;
+    }
+    if (rho < 1e-9) {
+      return {
+        latitude: Object.is(camera.latitude, -0) ? 0 : camera.latitude,
+        longitude: normalizeLongitude(camera.longitude)
+      };
+    }
+    const c = Math.asin(Math.min(1, rho));
+    const sinC = Math.sin(c);
+    const cosC = Math.cos(c);
+    const lat0 = camera.latitude * DEG_TO_RAD;
+    const sinLat = Math.max(
+      -1,
+      Math.min(1, cosC * Math.sin(lat0) + (dy * sinC * Math.cos(lat0)) / rho)
+    );
+    const lat = Math.asin(sinLat) * RAD_TO_DEG;
+    const lngRad =
+      camera.longitude * DEG_TO_RAD +
+      Math.atan2(dx * sinC, rho * Math.cos(lat0) * cosC - dy * Math.sin(lat0) * sinC);
+    const clampedLat = Math.max(-MAX_MERCATOR_LAT, Math.min(MAX_MERCATOR_LAT, lat));
+    return {
+      latitude: Object.is(clampedLat, -0) ? 0 : clampedLat,
+      longitude: normalizeLongitude(lngRad * RAD_TO_DEG)
+    };
+  }
+
+  const worldWidth =
+    Math.max(viewport.width, viewport.height * 1.45) * Math.pow(2, camera.zoom - 1.35);
+  const longitude = normalizeLongitude(camera.longitude + ((screenX - cx) / worldWidth) * 360);
+  const mercY = latToMercatorY(camera.latitude) - ((screenY - cy) / worldWidth) * (2 * Math.PI);
+  const latitude = mercatorYToLat(mercY);
+  return {
+    latitude: Object.is(latitude, -0) ? 0 : latitude,
+    longitude
+  };
 }
 
 /** 将降级画布上的拖拽位移转换为更新后的镜头中心。 */

@@ -48,6 +48,10 @@ function createMockMapLibre() {
       x: 400 + (lng - center.lng) * 5,
       y: 300 - (lat - center.lat) * 5
     })),
+    unproject: vi.fn(([x, y]) => ({
+      lng: center.lng + (x - 400) / 5,
+      lat: center.lat - (y - 300) / 5
+    })),
     flyTo: vi.fn((opts) => {
       const nextCenter = opts.center as [number, number];
       center = { lng: nextCenter[0], lat: nextCenter[1] };
@@ -385,6 +389,50 @@ describe("文明图谱底图样式与 MapLibre 适配器", () => {
     expect(mercLine).toHaveLength(2);
     expect(mercLine?.every((pt) => pt.visible)).toBe(true);
     expect(map.project).toHaveBeenLastCalledWith([190, 15]);
+
+    // 4b. unprojectPoint 正确反投影屏幕像素、剔除 3D 球外太空/2D 极外钳位点击并安全拦截越界/异常值。
+    const unprojected = engine.unprojectPoint?.(400, 300);
+    expect(unprojected).toEqual({ latitude: 20, longitude: 175 });
+    expect(engine.unprojectPoint?.(Number.NaN, 300)).toBeNull();
+    // 2D 墨卡托下极区外重投影 Y 偏移超过 16px 应返回 null；允许 clampToSurface 时返回钳位坐标。
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => ({
+      lng: 175,
+      lat: 85
+    }));
+    expect(engine.unprojectPoint?.(400, 10)).toBeNull();
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => ({
+      lng: 175,
+      lat: 85
+    }));
+    expect(engine.unprojectPoint?.(400, 10, { clampToSurface: true })).toEqual({
+      latitude: 85,
+      longitude: 175
+    });
+    // 3D 地球仪下点击球体外的黑色太空（被 MapLibre 钳位至球缘导致重投影偏离 >16px）应返回 null。
+    engine.setProjection("globe");
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => ({
+      lng: 175,
+      lat: 20
+    }));
+    expect(engine.unprojectPoint?.(40, 220)).toBeNull();
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => ({
+      lng: 175,
+      lat: 20
+    }));
+    expect(engine.unprojectPoint?.(40, 220, { clampToSurface: true })).toEqual({
+      latitude: 20,
+      longitude: 175
+    });
+    engine.setProjection("mercator");
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => ({
+      lng: 100,
+      lat: 91
+    }));
+    expect(engine.unprojectPoint?.(400, 300)).toBeNull();
+    (map.unproject as ReturnType<typeof vi.fn>).mockImplementationOnce(() => {
+      throw new Error("outside globe");
+    });
+    expect(engine.unprojectPoint?.(400, 300)).toBeNull();
 
     // 5. 销毁前抓取已注册的 dragstart 监听，验证销毁注销监听且内部 destroyed 守卫拦截迟到事件。
     const dragListener = (map.on as ReturnType<typeof vi.fn>).mock.calls.find(

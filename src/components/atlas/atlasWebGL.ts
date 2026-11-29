@@ -24,11 +24,17 @@ export interface AtlasEngineHandle {
   stopAnimation: () => void;
   setBoundaries: (boundaries: readonly BoundaryMapShape[]) => void;
   projectPoints: (points: readonly MapPoint[]) => AtlasProjectedPoint[];
-  /** 将大圆采样折线投影到当前屏幕坐标；2D 墨卡托自动按中心副本展开以连续跨越 ±180° 经线。 */
+  /** 将大圆采样折线或独立地理点投影到当前屏幕坐标；2D 墨卡托下折线按中心副本连续展开，独立点各自就近环绕至当前视口副本。 */
   projectPolyline?: (
     coordinates: readonly GeographicCoordinates[],
-    options?: { hemisphereMargin?: number }
+    options?: { hemisphereMargin?: number; independentPoints?: boolean }
   ) => AtlasScreenPosition[];
+  /** 将画布屏幕坐标反投影为 WGS 84 经纬度（非拖拽模式下球面外区域返回 null）。 */
+  unprojectPoint?: (
+    x: number,
+    y: number,
+    options?: { clampToSurface?: boolean }
+  ) => GeographicCoordinates | null;
   getCamera: () => AtlasCameraState;
   resize: () => void;
   destroy: () => void;

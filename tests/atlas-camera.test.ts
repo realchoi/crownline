@@ -6,6 +6,8 @@ import {
   MIN_ATLAS_ZOOM,
   adaptCameraForProjection,
   clampAtlasCamera,
+  estimateMobileDrawerHeight,
+  frameCameraForPointPairInVisibleBand,
   getAtlasCameraForPoint,
   getAtlasPresetCamera,
   getFallbackGlobeRadius,
@@ -15,6 +17,7 @@ import {
   panFallbackCamera,
   projectGeoRingToFallbackPath,
   projectPointForFallback,
+  shiftAtlasCameraForVisibleBand,
   wrapLongitudeNear,
   zoomAtlasCamera
 } from "../src/domain/atlasCamera";
@@ -202,5 +205,162 @@ describe("atlasCamera", () => {
     );
     expect(typeof brokenPath).toBe("string");
     expect(projectGeoRingToFallbackPath([[10, 10]], globeCam, "globe", viewport)).toBe("");
+  });
+
+  it("移动端底部抽屉展开时将目标点精确抬升至无遮挡可视带中轴（支持 WebGL 与降级画布、球面与平面）", () => {
+    // Pixel 7 (915px)、较小手机 (667px) 与矮横屏移动端 (375px) 抽屉高度估算
+    expect(estimateMobileDrawerHeight(915, 236)).toBe(460);
+    expect(estimateMobileDrawerHeight(667, 236)).toBe(321);
+    expect(estimateMobileDrawerHeight(375, 126)).toBe(141);
+    expect(estimateMobileDrawerHeight(375, 180)).toBe(120);
+    expect(estimateMobileDrawerHeight(0, 200)).toBe(0);
+
+    const mobileViewport = { width: 412, height: 915 };
+    const topInsetPx = 236;
+    const bottomInsetPx = estimateMobileDrawerHeight(mobileViewport.height, topInsetPx);
+    const expectedCenterY = (topInsetPx + (mobileViewport.height - bottomInsetPx)) / 2;
+
+    const changAn = { latitude: 34.26, longitude: 108.94 };
+    const baseGlobe = getAtlasCameraForPoint(changAn, "globe", 4.5);
+    const baseMerc = getAtlasCameraForPoint(changAn, "mercator", 4.5);
+
+    // 降级画布（globe & mercator）：平移后重新投影目标点应精确落在可视带竖向中轴。
+    const shiftedFallbackGlobe = shiftAtlasCameraForVisibleBand(baseGlobe, "globe", {
+      viewport: mobileViewport,
+      topInsetPx,
+      bottomInsetPx,
+      rendererMode: "fallback"
+    });
+    expect(shiftedFallbackGlobe.latitude).toBeLessThan(baseGlobe.latitude);
+    const projFallbackGlobe = projectPointForFallback(
+      changAn,
+      shiftedFallbackGlobe,
+      "globe",
+      mobileViewport
+    );
+    expect(projFallbackGlobe.visible).toBe(true);
+    expect(projFallbackGlobe.y).toBeCloseTo(expectedCenterY, 0);
+
+    const shiftedFallbackMerc = shiftAtlasCameraForVisibleBand(baseMerc, "mercator", {
+      viewport: mobileViewport,
+      topInsetPx,
+      bottomInsetPx,
+      rendererMode: "fallback"
+    });
+    expect(shiftedFallbackMerc.latitude).toBeLessThan(baseMerc.latitude);
+    const projFallbackMerc = projectPointForFallback(
+      changAn,
+      shiftedFallbackMerc,
+      "mercator",
+      mobileViewport
+    );
+    expect(projFallbackMerc.visible).toBe(true);
+    expect(projFallbackMerc.y).toBeCloseTo(expectedCenterY, 0);
+
+    // WebGL 球面与平面：镜头南移抬升目标点，高俯仰角考虑透视压缩；带朝向旋转时沿屏幕竖轴平移。
+    const shiftedWebGLGlobe = shiftAtlasCameraForVisibleBand(baseGlobe, "globe", {
+      viewport: mobileViewport,
+      topInsetPx,
+      bottomInsetPx,
+      rendererMode: "webgl"
+    });
+    const shiftedWebGLFlat = shiftAtlasCameraForVisibleBand(
+      { ...baseGlobe, pitch: 0 },
+      "mercator",
+      {
+        viewport: mobileViewport,
+        topInsetPx,
+        bottomInsetPx,
+        rendererMode: "webgl"
+      }
+    );
+    expect(shiftedWebGLGlobe.latitude).toBeLessThan(shiftedWebGLFlat.latitude);
+    expect(shiftedWebGLGlobe.longitude).toBeCloseTo(baseGlobe.longitude, 5);
+
+    const rotated = shiftAtlasCameraForVisibleBand({ ...baseGlobe, bearing: 90 }, "globe", {
+      viewport: mobileViewport,
+      topInsetPx,
+      bottomInsetPx,
+      rendererMode: "webgl"
+    });
+    expect(rotated.longitude).toBeLessThan(baseGlobe.longitude);
+
+    // 边界场景：零视口、上下遮挡过满或已基本居中时保持原镜头不抖动。
+    expect(
+      shiftAtlasCameraForVisibleBand(baseGlobe, "globe", {
+        viewport: { width: 0, height: 0 },
+        topInsetPx,
+        bottomInsetPx
+      })
+    ).toEqual(baseGlobe);
+    expect(
+      shiftAtlasCameraForVisibleBand(baseGlobe, "globe", {
+        viewport: mobileViewport,
+        topInsetPx: 500,
+        bottomInsetPx: 450
+      })
+    ).toEqual(baseGlobe);
+    expect(
+      shiftAtlasCameraForVisibleBand(baseGlobe, "globe", {
+        viewport: mobileViewport,
+        topInsetPx: 200,
+        bottomInsetPx: 202
+      })
+    ).toEqual(baseGlobe);
+
+    // 大半径偏心双点框选（安第斯钻芯中心 -11.9°S, -73.8°W 与 800 km 内奇穆帝国 -8.11°S, -79.07°W）：
+    // 在降级画布（球面/平面）与 WebGL 下均收敛缩放，保证两点同时落在顶部 HUD 与底部抽屉之间。
+    const andesCenter = { latitude: -11.9, longitude: -73.8 };
+    const chimuCoords = { latitude: -8.11, longitude: -79.07 };
+    const pixel7 = { width: 412, height: 839 };
+    const p7Top = 228;
+    const p7Bottom = estimateMobileDrawerHeight(pixel7.height, p7Top);
+    const p7DrawerTop = pixel7.height - p7Bottom;
+
+    for (const proj of ["globe", "mercator"] as const) {
+      const pairFallback = frameCameraForPointPairInVisibleBand(
+        chimuCoords,
+        andesCenter,
+        proj,
+        { zoom: 4.5, pitch: proj === "globe" ? 20 : 0, bearing: 0 },
+        { viewport: pixel7, topInsetPx: p7Top, bottomInsetPx: p7Bottom, rendererMode: "fallback" }
+      );
+      expect(pairFallback.zoom).toBeLessThan(4.5);
+      const chimuProj = projectPointForFallback(chimuCoords, pairFallback, proj, pixel7);
+      const handleProj = projectPointForFallback(andesCenter, pairFallback, proj, pixel7);
+      expect(chimuProj.visible).toBe(true);
+      expect(handleProj.visible).toBe(true);
+      expect(chimuProj.y).toBeGreaterThanOrEqual(p7Top);
+      expect(handleProj.y + 22).toBeLessThanOrEqual(p7DrawerTop);
+    }
+
+    const pairWebGL = frameCameraForPointPairInVisibleBand(
+      chimuCoords,
+      andesCenter,
+      "globe",
+      { zoom: 4.5, pitch: 20, bearing: 0 },
+      { viewport: pixel7, topInsetPx: p7Top, bottomInsetPx: p7Bottom, rendererMode: "webgl" }
+    );
+    expect(pairWebGL.zoom).toBeLessThan(4.2);
+
+    // 跨 ±180° 反经线双点应走最短太平洋中点（约 ±180°），而非误取本初子午线 0°。
+    const pacificPair = frameCameraForPointPairInVisibleBand(
+      { latitude: 10, longitude: 178 },
+      { latitude: 12, longitude: -178 },
+      "mercator",
+      { zoom: 4.5, pitch: 0, bearing: 0 },
+      { viewport: pixel7, topInsetPx: p7Top, bottomInsetPx: p7Bottom, rendererMode: "webgl" }
+    );
+    expect(Math.abs(pacificPair.longitude)).toBeGreaterThan(175);
+
+    // 近邻两点（< 0.05°，如关中与长安）保持原有缩放不拉远。
+    const nearPair = frameCameraForPointPairInVisibleBand(
+      changAn,
+      { latitude: 34.27, longitude: 108.95 },
+      "globe",
+      { zoom: 4.5, pitch: 20, bearing: 0 },
+      { viewport: pixel7, topInsetPx: p7Top, bottomInsetPx: p7Bottom, rendererMode: "webgl" }
+    );
+    expect(nearPair.zoom).toBe(4.5);
   });
 });

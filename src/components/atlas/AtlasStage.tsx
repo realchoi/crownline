@@ -5,19 +5,24 @@ import {
   useMemo,
   useRef,
   useState,
-  type CSSProperties
+  type CSSProperties,
+  type MouseEvent as ReactMouseEvent,
+  type PointerEvent as ReactPointerEvent
 } from "react";
 
 import {
   MAX_ATLAS_ZOOM,
   MIN_ATLAS_ZOOM,
+  estimateMobileDrawerHeight,
   isPointOnVisibleHemisphere,
   projectPointForFallback,
+  unprojectPointForFallback,
   zoomAtlasCamera,
   type AtlasCameraState,
   type AtlasViewportSize
 } from "../../domain/atlasCamera";
 import type { AtlasPolylineProjector, AtlasRelationshipArc } from "../../domain/atlasArcs";
+import type { RegionCoverageEntry } from "../../domain/atlasCoverage";
 import {
   layoutAtlasLabels,
   type AtlasOverlayItem,
@@ -27,14 +32,26 @@ import {
 } from "../../domain/atlasLabels";
 import type { PolityLifecycleState } from "../../domain/atlasLifecycle";
 import type { MigrationPulse, PolityMigrationTrajectory } from "../../domain/atlasMigration";
+import type {
+  AtlasStrataModel,
+  StrataColumn,
+  StrataRenderMode,
+  StrataRing
+} from "../../domain/atlasStrata";
 import type { BoundaryMapShape } from "../../domain/boundarySnapshots";
 import type { AtlasProjection } from "../../domain/browseState";
 import { GEOGRAPHIC_ROLE_NAMES, type MapPoint } from "../../domain/mapSnapshots";
 import { formatEntityNameWithLocal } from "../../domain/entityNames";
+import type { GeographicCoordinates } from "../../domain/types";
 import { EntityLocalName } from "../EntityLocalName";
 import { AtlasFallbackCanvas } from "./AtlasFallbackCanvas";
 import type { AtlasTheme } from "./atlasMapStyle";
-import { AtlasVectorOverlay, type HoveredArcTooltipData } from "./AtlasVectorOverlay";
+import { AtlasStrataOverlay } from "./AtlasStrataOverlay";
+import {
+  AtlasVectorOverlay,
+  type CoreSampleVisualState,
+  type HoveredArcTooltipData
+} from "./AtlasVectorOverlay";
 import {
   detectWebGLSupport,
   loadMapLibreAtlasEngine,
@@ -75,14 +92,32 @@ export interface AtlasStageProps {
   voyageCardVisible?: boolean;
   hudBottomOffset?: number | null;
   voyageCardHeight?: number | null;
+  watermarkTop?: number | null;
+  mobileDrawerTop?: number | null;
+  coreSample?: CoreSampleVisualState | null;
+  strataRenderMode?: StrataRenderMode;
+  strataModel?: AtlasStrataModel | null;
+  selectedStrataColumnId?: string | null;
+  coverageRegions?: readonly RegionCoverageEntry[];
+  activeCoverageRegionId?: string | null;
   /** 允许测试注入 mock 引擎或强制降级渲染。 */
   webglSupported?: boolean;
   engineFactory?: AtlasEngineFactory;
+  onRendererModeChange?: (mode: "webgl" | "fallback") => void;
   onCameraChange?: (camera: AtlasCameraState) => void;
   onUserCameraInteract?: () => void;
   onVisibleEntitiesChange?: (entityIds: ReadonlySet<string>) => void;
   onHoveredArcChange?: (data: HoveredArcTooltipData | null) => void;
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
+  onTriggerCoreSampleAt?: (coordinates: GeographicCoordinates) => void;
+  onMoveCoreSample?: (coordinates: GeographicCoordinates) => void;
+  onStepCoreRadius?: (direction: 1 | -1) => void;
+  onSelectStrataRing?: (ring: StrataRing, column: StrataColumn) => void;
+  onSelectStrataColumn?: (column: StrataColumn) => void;
+  onStrataSliceYearChange?: (year: number) => void;
+  onClearStrataSlice?: () => void;
+  onOpenStrataList?: () => void;
+  onFocusCoverageRegion?: (entry: RegionCoverageEntry) => void;
   onInspectEntity: (entityId: string, snapshotId?: string) => void;
 }
 
@@ -103,7 +138,10 @@ function computeHudExclusions(
   hasRulerMarquee: boolean,
   voyageCardVisible: boolean,
   hudBottomOffset: number | null,
-  voyageCardHeight: number | null
+  voyageCardHeight: number | null,
+  watermarkTop: number | null,
+  mobileDrawerTop: number | null,
+  strataGaugeVisible: boolean
 ): ScreenRect[] {
   const mobileVoyageActive = isMobile && voyageCardVisible && !listOpen && !inspectorOpen;
   const topBottom =
@@ -133,15 +171,40 @@ function computeHudExclusions(
           : 152;
   const rects: ScreenRect[] = [
     // 顶部退隐导航条 + 探索工具条/大区飞镜预设条（移动端剧场态自动收束为仅主导航条）
-    { left: 0, top: 0, right: viewport.width, bottom: topBottom },
+    { left: 0, top: 0, right: viewport.width, bottom: topBottom }
+  ];
+  if (isMobile && inspectorOpen) {
+    // 移动端底部抽屉展开时，底部操控坞、水印与对比快捷栏均已隐退，仅采用实测抽屉上沿（未测量时回退估算高度）并留出 6px 呼吸间距。
+    const fallbackDrawerTop =
+      viewport.height - estimateMobileDrawerHeight(viewport.height, topBottom);
+    const resolvedDrawerTop =
+      mobileDrawerTop !== null && mobileDrawerTop > topBottom && mobileDrawerTop < viewport.height
+        ? mobileDrawerTop
+        : fallbackDrawerTop;
+    rects.push({
+      left: 0,
+      top: Math.max(topBottom, resolvedDrawerTop - 6),
+      right: viewport.width,
+      bottom: viewport.height
+    });
+  } else {
     // 底部时空操控坞、对比快捷栏、左下年代水印或移动端底部剧场导读卡区域
-    {
+    rects.push({
       left: 0,
       top: Math.max(0, viewport.height - bottomReserved),
       right: viewport.width,
       bottom: viewport.height
-    }
-  ];
+    });
+  }
+  if (!isMobile && watermarkTop !== null && watermarkTop > topBottom) {
+    // 精确避让左下年代水印及双行共时在位君主字幕条，防止倾斜 3D 地层浮标或覆盖度标记被压盖。
+    rects.push({
+      left: 0,
+      top: Math.max(topBottom, watermarkTop - 10),
+      right: Math.min(620, Math.round(viewport.width * 0.56)),
+      bottom: viewport.height
+    });
+  }
   if (mobileVoyageActive) {
     // 移动端剧场态右上角横向缩放按钮组（约 98×52px）避让区
     rects.push({
@@ -157,6 +220,15 @@ function computeHudExclusions(
       top: topBottom,
       right: viewport.width,
       bottom: viewport.height
+    });
+  }
+  if (!isMobile && strataGaugeVisible) {
+    // 桌面 2.5D 时空地层右侧「年代切片标高」玻璃标尺避让区。
+    rects.push({
+      left: Math.max(0, viewport.width - 184),
+      top: topBottom,
+      right: viewport.width,
+      bottom: Math.min(viewport.height - bottomReserved, topBottom + 320)
     });
   }
   if (!isMobile && listOpen) {
@@ -215,13 +287,31 @@ export function AtlasStage({
   voyageCardVisible = false,
   hudBottomOffset = null,
   voyageCardHeight = null,
+  watermarkTop = null,
+  mobileDrawerTop = null,
+  coreSample = null,
+  strataRenderMode = "off",
+  strataModel = null,
+  selectedStrataColumnId = null,
+  coverageRegions = [],
+  activeCoverageRegionId = null,
   webglSupported,
   engineFactory = loadMapLibreAtlasEngine,
+  onRendererModeChange,
   onCameraChange,
   onUserCameraInteract,
   onVisibleEntitiesChange,
   onHoveredArcChange,
   onComparePair,
+  onTriggerCoreSampleAt,
+  onMoveCoreSample,
+  onStepCoreRadius,
+  onSelectStrataRing,
+  onSelectStrataColumn,
+  onStrataSliceYearChange,
+  onClearStrataSlice,
+  onOpenStrataList,
+  onFocusCoverageRegion,
   onInspectEntity
 }: AtlasStageProps) {
   const stageRef = useRef<HTMLDivElement>(null);
@@ -253,6 +343,50 @@ export function AtlasStage({
   const boundariesRef = useRef(boundaries);
   const onCameraChangeRef = useRef(onCameraChange);
   const onUserCameraInteractRef = useRef(onUserCameraInteract);
+  const onRendererModeChangeRef = useRef(onRendererModeChange);
+  const rightDownRef = useRef<{ x: number; y: number } | null>(null);
+  const longPressTimerRef = useRef<number | null>(null);
+  const longPressOriginRef = useRef<{ pointerId: number; x: number; y: number } | null>(null);
+  const activePointersRef = useRef<Set<number>>(new Set());
+  const longPressFiredAtRef = useRef<number>(0);
+
+  const cancelLongPress = useCallback(() => {
+    if (longPressTimerRef.current !== null) {
+      window.clearTimeout(longPressTimerRef.current);
+      longPressTimerRef.current = null;
+    }
+    longPressOriginRef.current = null;
+  }, []);
+
+  useEffect(() => {
+    onRendererModeChangeRef.current = onRendererModeChange;
+  }, [onRendererModeChange]);
+
+  useEffect(() => {
+    onRendererModeChangeRef.current?.(rendererMode);
+  }, [rendererMode]);
+
+  useEffect(() => {
+    const clearStalePointer = (event: PointerEvent) => {
+      activePointersRef.current.delete(event.pointerId);
+      if (longPressOriginRef.current?.pointerId === event.pointerId) {
+        cancelLongPress();
+      }
+    };
+    const clearAllPointers = () => {
+      activePointersRef.current.clear();
+      cancelLongPress();
+    };
+    window.addEventListener("pointerup", clearStalePointer);
+    window.addEventListener("pointercancel", clearStalePointer);
+    window.addEventListener("blur", clearAllPointers);
+    return () => {
+      window.removeEventListener("pointerup", clearStalePointer);
+      window.removeEventListener("pointercancel", clearStalePointer);
+      window.removeEventListener("blur", clearAllPointers);
+      cancelLongPress();
+    };
+  }, [cancelLongPress]);
 
   useEffect(() => {
     projectionRef.current = projection;
@@ -295,19 +429,40 @@ export function AtlasStage({
     return () => observer.disconnect();
   }, []);
 
-  // 在标点、聚合徽章或关系弧线上触发任意按下、触控或滚轮时，首帧立即停止程序飞镜并交还控制权；
-  // 滚轮事件同时透传至底图画布，确保悬停标点/弧线上方仍可顺滑缩放。
+  // 在标点、聚合徽章、关系弧线、2.5D 地层柱、探针把柄或覆盖度标记上触发按下、触控或滚轮时，
+  // 统一于稳定挂载的 stage 根节点拦截，避免切换 3D 地层卸载重挂载 overlay 导致滚轮监听丢失；
+  // 滚轮同时透传至底图画布，确保光标悬停任意浮标上方均可顺滑缩放。
   useEffect(() => {
-    const overlay = overlayRef.current;
-    const vectorWrap = vectorWrapRef.current;
-    if (!overlay && !vectorWrap) return;
+    const stage = stageRef.current;
+    if (!stage) return;
 
-    const handleOverlayPointerOrTouch = () => {
+    const isInteractiveOverlayTarget = (target: EventTarget | null): boolean => {
+      if (!(target instanceof Element)) return false;
+      return Boolean(
+        target.closest(
+          ".atlas-label-overlay, .atlas-vector-wrap, .atlas-strata-layer, .atlas-core-handle-wrap, .atlas-coverage-overlay"
+        )
+      );
+    };
+
+    const handleStageOverlayPointerOrTouch = (event: Event) => {
+      if (!isInteractiveOverlayTarget(event.target)) return;
       engineRef.current?.stopAnimation();
       onUserCameraInteractRef.current?.();
     };
 
-    const handleOverlayWheel = (event: WheelEvent) => {
+    const handleStageOverlayWheel = (event: WheelEvent) => {
+      cancelLongPress();
+      const target = event.target instanceof Element ? event.target : null;
+      if (
+        !target ||
+        target.closest(
+          ".atlas-maplibre-host, .atlas-fallback-canvas, .atlas-cluster-popover, .atlas-strata-gauge"
+        )
+      ) {
+        return;
+      }
+      if (!isInteractiveOverlayTarget(target)) return;
       engineRef.current?.stopAnimation();
       onUserCameraInteractRef.current?.();
       const targetCanvas =
@@ -334,37 +489,21 @@ export function AtlasStage({
       );
     };
 
-    overlay?.addEventListener("pointerdown", handleOverlayPointerOrTouch, {
+    stage.addEventListener("pointerdown", handleStageOverlayPointerOrTouch, {
       capture: true,
       passive: true
     });
-    overlay?.addEventListener("touchstart", handleOverlayPointerOrTouch, {
+    stage.addEventListener("touchstart", handleStageOverlayPointerOrTouch, {
       capture: true,
       passive: true
     });
-    vectorWrap?.addEventListener("pointerdown", handleOverlayPointerOrTouch, {
-      capture: true,
-      passive: true
-    });
-    vectorWrap?.addEventListener("touchstart", handleOverlayPointerOrTouch, {
-      capture: true,
-      passive: true
-    });
-    overlay?.addEventListener("wheel", handleOverlayWheel, { passive: false });
-    vectorWrap?.addEventListener("wheel", handleOverlayWheel, { passive: false });
+    stage.addEventListener("wheel", handleStageOverlayWheel, { passive: false });
     return () => {
-      overlay?.removeEventListener("pointerdown", handleOverlayPointerOrTouch, { capture: true });
-      overlay?.removeEventListener("touchstart", handleOverlayPointerOrTouch, { capture: true });
-      vectorWrap?.removeEventListener("pointerdown", handleOverlayPointerOrTouch, {
-        capture: true
-      });
-      vectorWrap?.removeEventListener("touchstart", handleOverlayPointerOrTouch, {
-        capture: true
-      });
-      overlay?.removeEventListener("wheel", handleOverlayWheel);
-      vectorWrap?.removeEventListener("wheel", handleOverlayWheel);
+      stage.removeEventListener("pointerdown", handleStageOverlayPointerOrTouch, { capture: true });
+      stage.removeEventListener("touchstart", handleStageOverlayPointerOrTouch, { capture: true });
+      stage.removeEventListener("wheel", handleStageOverlayWheel);
     };
-  }, [rendererMode]);
+  }, [cancelLongPress, rendererMode]);
 
   // 按需懒加载 MapLibre WebGL 引擎；任何初始化异常都平滑降级为 SVG 画布，绝不白屏。
   useEffect(() => {
@@ -525,6 +664,117 @@ export function AtlasStage({
     [camera, engine, projection, renderTick, rendererMode, viewport]
   );
 
+  const unprojectPoint = useCallback(
+    (x: number, y: number, clampToSurface = false): GeographicCoordinates | null => {
+      if (rendererMode === "webgl" && engine?.unprojectPoint) {
+        return engine.unprojectPoint(x, y, { clampToSurface });
+      }
+      return unprojectPointForFallback(x, y, camera, projection, viewport, { clampToSurface });
+    },
+    [camera, engine, projection, rendererMode, viewport]
+  );
+
+  const isStageBackgroundTarget = (target: EventTarget | null): boolean => {
+    if (!(target instanceof Element)) return true;
+    return !target.closest(
+      "button, a, input, [role='slider'], .atlas-zoom-stack, .atlas-cluster-popover, .atlas-core-handle-wrap, .atlas-strata-gauge, .atlas-coverage-overlay"
+    );
+  };
+
+  const handleStagePointerDown = useCallback(
+    (event: ReactPointerEvent<HTMLDivElement>) => {
+      if (event.button === 2) {
+        rightDownRef.current = { x: event.clientX, y: event.clientY };
+        cancelLongPress();
+        return;
+      }
+      if (event.button !== 0) {
+        cancelLongPress();
+        return;
+      }
+      if (event.pointerType === "mouse") {
+        activePointersRef.current.clear();
+      }
+      activePointersRef.current.add(event.pointerId);
+      // 双指捏合缩放或非主指针立即取消长按，绝不在多指手势期间误触时空探针。
+      if (activePointersRef.current.size > 1 || event.isPrimary === false) {
+        cancelLongPress();
+        return;
+      }
+      if (!onTriggerCoreSampleAt || !isStageBackgroundTarget(event.target)) {
+        cancelLongPress();
+        return;
+      }
+      cancelLongPress();
+      const stageNode = stageRef.current;
+      if (!stageNode) return;
+      const clientX = event.clientX;
+      const clientY = event.clientY;
+      longPressOriginRef.current = { pointerId: event.pointerId, x: clientX, y: clientY };
+      longPressTimerRef.current = window.setTimeout(() => {
+        longPressTimerRef.current = null;
+        longPressOriginRef.current = null;
+        if (activePointersRef.current.size > 1) return;
+        const rect = stageNode.getBoundingClientRect();
+        const coords = unprojectPoint(clientX - rect.left, clientY - rect.top, false);
+        if (coords) {
+          longPressFiredAtRef.current = Date.now();
+          onUserCameraInteractRef.current?.();
+          onTriggerCoreSampleAt(coords);
+        }
+      }, 480);
+    },
+    [cancelLongPress, onTriggerCoreSampleAt, unprojectPoint]
+  );
+
+  const handleStagePointerMove = useCallback(
+    (event: ReactPointerEvent<HTMLDivElement>) => {
+      const origin = longPressOriginRef.current;
+      if (!origin || origin.pointerId !== event.pointerId) return;
+      if (Math.hypot(event.clientX - origin.x, event.clientY - origin.y) > 8) {
+        cancelLongPress();
+      }
+    },
+    [cancelLongPress]
+  );
+
+  const handleStagePointerEnd = useCallback(
+    (event: ReactPointerEvent<HTMLDivElement>) => {
+      activePointersRef.current.delete(event.pointerId);
+      cancelLongPress();
+    },
+    [cancelLongPress]
+  );
+
+  const handleStageContextMenu = useCallback(
+    (event: ReactMouseEvent<HTMLDivElement>) => {
+      if (!onTriggerCoreSampleAt || !isStageBackgroundTarget(event.target)) return;
+      // 移动端长按刚触发探针后，拦截系统紧随而来的原生 contextmenu，避免重复触发与弹出系统菜单。
+      if (Date.now() - longPressFiredAtRef.current < 900) {
+        event.preventDefault();
+        return;
+      }
+      const down = rightDownRef.current;
+      rightDownRef.current = null;
+      // 区分右键单击与 MapLibre 右键拖拽旋转（移动超过 6px 保留为视角旋转，不误触探针）。
+      if (down && Math.hypot(event.clientX - down.x, event.clientY - down.y) > 6) {
+        return;
+      }
+      const rect = stageRef.current?.getBoundingClientRect();
+      if (!rect) return;
+      const coords = unprojectPoint(event.clientX - rect.left, event.clientY - rect.top, false);
+      if (!coords) return;
+      event.preventDefault();
+      cancelLongPress();
+      onUserCameraInteractRef.current?.();
+      onTriggerCoreSampleAt(coords);
+    },
+    [cancelLongPress, onTriggerCoreSampleAt, unprojectPoint]
+  );
+
+  const show3DStrata = strataRenderMode === "3d-columns" && strataModel !== null;
+  const strataGaugeVisible = show3DStrata && !isMobile && !inspectorOpen && !voyageCardVisible;
+
   const exclusionRects = useMemo(
     () =>
       computeHudExclusions(
@@ -536,7 +786,10 @@ export function AtlasStage({
         hasRulerMarquee,
         voyageCardVisible,
         hudBottomOffset,
-        voyageCardHeight
+        voyageCardHeight,
+        watermarkTop,
+        mobileDrawerTop,
+        strataGaugeVisible
       ),
     [
       comparisonTrayVisible,
@@ -545,9 +798,12 @@ export function AtlasStage({
       inspectorOpen,
       isMobile,
       listOpen,
+      mobileDrawerTop,
+      strataGaugeVisible,
       viewport,
       voyageCardHeight,
-      voyageCardVisible
+      voyageCardVisible,
+      watermarkTop
     ]
   );
 
@@ -575,22 +831,38 @@ export function AtlasStage({
     ]
   );
 
-  const occupiedPinRects = useMemo<ScreenRect[]>(() => {
-    const rects: ScreenRect[] = [];
+  const { occupiedPinRects, occupiedLabelRects, occupiedPointRects } = useMemo(() => {
+    if (show3DStrata) {
+      return {
+        occupiedPinRects: [] as ScreenRect[],
+        occupiedLabelRects: [] as ScreenRect[],
+        occupiedPointRects: [] as ScreenRect[]
+      };
+    }
+    const allRects: ScreenRect[] = [];
+    const labelRects: ScreenRect[] = [];
+    const pointRects: ScreenRect[] = [];
     for (const item of layout.items) {
       const r = item.kind === "cluster" ? 16 : 11;
-      rects.push({
+      const pointRect: ScreenRect = {
         left: item.x - r,
         top: item.y - r,
         right: item.x + r,
         bottom: item.y + r
-      });
+      };
+      allRects.push(pointRect);
+      pointRects.push(pointRect);
       if (item.labelVisible && item.labelRect) {
-        rects.push(item.labelRect);
+        allRects.push(item.labelRect);
+        labelRects.push(item.labelRect);
       }
     }
-    return rects;
-  }, [layout.items]);
+    return {
+      occupiedPinRects: allRects,
+      occupiedLabelRects: labelRects,
+      occupiedPointRects: pointRects
+    };
+  }, [layout.items, show3DStrata]);
 
   const expandedCluster = useMemo<AtlasScreenCluster | null>(() => {
     if (!expandedClusterId) return null;
@@ -760,9 +1032,15 @@ export function AtlasStage({
   return (
     <div
       ref={stageRef}
-      className="atlas-stage"
+      className={`atlas-stage${show3DStrata ? " is-strata-3d" : ""}`}
       data-atlas-renderer={rendererMode}
       data-atlas-projection={projection}
+      data-strata-mode={strataRenderMode}
+      onPointerDown={handleStagePointerDown}
+      onPointerMove={handleStagePointerMove}
+      onPointerUp={handleStagePointerEnd}
+      onPointerCancel={handleStagePointerEnd}
+      onContextMenu={handleStageContextMenu}
     >
       {rendererMode === "webgl" ? (
         <div ref={mapHostRef} className="atlas-maplibre-host" aria-hidden="true" />
@@ -789,15 +1067,55 @@ export function AtlasStage({
         migrationPulses={migrationPulses}
         exclusionRects={exclusionRects}
         occupiedRects={occupiedPinRects}
+        occupiedLabelRects={occupiedLabelRects}
+        occupiedPointRects={occupiedPointRects}
+        isMobile={isMobile}
+        coreSample={coreSample}
+        coverageRegions={coverageRegions}
+        activeCoverageRegionId={activeCoverageRegionId}
+        unprojectPoint={unprojectPoint}
         vectorWrapRef={vectorWrapRef}
         {...(emphasizedEntityIds ? { emphasizedEntityIds } : {})}
         {...(onHoveredArcChange ? { onHoveredArcChange } : {})}
         {...(onComparePair ? { onComparePair } : {})}
+        {...(onMoveCoreSample ? { onMoveCoreSample } : {})}
+        {...(onStepCoreRadius ? { onStepCoreRadius } : {})}
+        {...(onFocusCoverageRegion ? { onFocusCoverageRegion } : {})}
       />
 
-      <div ref={overlayRef} className="atlas-label-overlay" role="group" aria-label="图谱政权标点">
-        {layout.items.map(renderOverlayItem)}
-      </div>
+      {show3DStrata &&
+        onSelectStrataRing &&
+        onSelectStrataColumn &&
+        onStrataSliceYearChange &&
+        onClearStrataSlice &&
+        onOpenStrataList && (
+          <AtlasStrataOverlay
+            model={strataModel}
+            camera={camera}
+            viewport={viewport}
+            projectPolyline={projectPolyline}
+            selectedColumnId={selectedStrataColumnId}
+            inspectorOpen={inspectorOpen}
+            voyageOpen={voyageCardVisible}
+            exclusionRects={exclusionRects}
+            onSelectRing={onSelectStrataRing}
+            onSelectColumn={onSelectStrataColumn}
+            onSliceYearChange={onStrataSliceYearChange}
+            onClearSlice={onClearStrataSlice}
+            onOpenStrataList={onOpenStrataList}
+          />
+        )}
+
+      {!show3DStrata && (
+        <div
+          ref={overlayRef}
+          className="atlas-label-overlay"
+          role="group"
+          aria-label="图谱政权标点"
+        >
+          {layout.items.map(renderOverlayItem)}
+        </div>
+      )}
 
       {expandedCluster && (
         <section

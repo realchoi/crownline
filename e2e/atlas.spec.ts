@@ -1496,4 +1496,764 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     expect(pageErrors).toEqual([]);
   });
+
+  test("第三阶段：地理历史钻芯以空间反查时间、2.5D 时空地层年轮柱与玻璃切片、覆盖诚实度透镜及移动端/减少动态降级", async ({
+    page,
+    isMobile
+  }, testInfo) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+    await page.goto("/?view=atlas");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+
+    // 1. 开启「时空探针」地理历史钻芯，校验玻璃透镜、半径切换、文化圈快捷钻芯与点击政权跳年闭环。
+    const probeBtn = atlas.getByRole("button", { name: "时空探针", exact: true });
+    await probeBtn.click();
+    const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel).toContainText("未收录时段或空白区域不代表历史上无人居住或无政权");
+    await expect(atlas.locator(".atlas-core-handle")).toBeVisible();
+
+    const presetGroup = corePanel.getByRole("group", { name: "经典文化核心区快捷钻芯" });
+    const radiusGroup = corePanel.getByRole("group", { name: "钻芯采样半径" });
+
+    await presetGroup.getByRole("button", { name: "安第斯" }).click();
+    await expect(corePanel).toContainText("印加帝国");
+    await radiusGroup.getByRole("button", { name: "800 km" }).click();
+    await expect(corePanel).toContainText("奇穆帝国");
+
+    await presetGroup.getByRole("button", { name: "关中" }).click();
+    await radiusGroup.getByRole("button", { name: "150 km" }).click();
+    await expect(corePanel).toContainText("唐");
+
+    if (!isMobile) {
+      // 桌面端验证 1:1 拖拽钻芯玻璃把柄实时改变坐标，再回到关中点击唐地层跳转至公元 618 年。
+      await page.waitForTimeout(350);
+      const coordBefore = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const handleBox = await atlas.locator(".atlas-core-handle").boundingBox();
+      expect(handleBox).not.toBeNull();
+      const hx = handleBox!.x + handleBox!.width / 2;
+      const hy = handleBox!.y + handleBox!.height / 2;
+      await page.mouse.move(hx, hy);
+      await page.mouse.down();
+      await page.mouse.move(hx + 70, hy - 35, { steps: 6 });
+      await page.mouse.up();
+      const coordAfter = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      expect(coordAfter).not.toBe(coordBefore);
+
+      // 回到关中点选唐（618—690）跳转世界时间至 618 年。
+      await presetGroup.getByRole("button", { name: "关中" }).click();
+    } else {
+      // 移动端校验第三阶段工具栏与钻芯抽屉按钮均满足 >= 44px 触控目标。
+      const p3MobileTargets = await page.evaluate(() => {
+        const selectors = [
+          ".atlas-explore-toggle",
+          ".atlas-drawer-fold-btn",
+          ".atlas-core-radius-group button",
+          ".atlas-core-preset-chip",
+          ".atlas-core-mini-btn"
+        ];
+        const issues: string[] = [];
+        for (const selector of selectors) {
+          for (const el of document.querySelectorAll<HTMLElement>(selector)) {
+            const rect = el.getBoundingClientRect();
+            if (rect.width < 43.5 || rect.height < 43.5) {
+              issues.push(
+                `${selector} (${el.textContent?.trim()}): ${Math.round(rect.width)}x${Math.round(rect.height)}`
+              );
+            }
+          }
+        }
+        return issues;
+      });
+      expect(p3MobileTargets).toEqual([]);
+    }
+
+    await corePanel.getByRole("button", { name: /跳转至唐（618—690/ }).click();
+    await expect(atlas).toContainText("公元 618 年");
+    expect(new URL(page.url()).searchParams.get("year")).toBe("618");
+
+    if (isMobile) {
+      // 移动端跳年聚焦后，时空探针玻璃把柄必须完整位于顶部 HUD 与底部抽屉之间，绝不被抽屉遮挡。
+      await expect
+        .poll(
+          async () =>
+            page.evaluate(() => {
+              const handle = document
+                .querySelector<HTMLElement>(".atlas-core-handle")
+                ?.getBoundingClientRect();
+              const drawer = document
+                .querySelector<HTMLElement>("#atlas-core-sample-panel")
+                ?.getBoundingClientRect();
+              const hud = document
+                .querySelector<HTMLElement>(".atlas-top-hud")
+                ?.getBoundingClientRect();
+              if (!handle || !drawer || !hud) return false;
+              return handle.bottom <= drawer.top && handle.top >= hud.bottom - 2;
+            }),
+          { timeout: 5000 }
+        )
+        .toBe(true);
+    } else {
+      await page.waitForTimeout(350);
+    }
+
+    await expectNoSeriousA11yViolations(page);
+    await page.screenshot({
+      path: testInfo.outputPath(isMobile ? "atlas-p3-mobile-core.png" : "atlas-p3-desktop-core.png")
+    });
+
+    // 关闭探针并验证桌面端右键单击地球表面可快速触发钻芯，而右键点击球外黑色太空不误触探针。
+    await corePanel.getByRole("button", { name: "关闭时空探针" }).click();
+    await expect(corePanel).toHaveCount(0);
+    const strataBtn = atlas.getByRole("button", { name: "时空地层", exact: true });
+    if (!isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "全球" })
+        .click();
+      // 等待镜头从局部特写完整拉远至全球球体视角，使画布左上角 (40, 220) 真正落于地球仪外太空。
+      await expect
+        .poll(
+          async () =>
+            page.evaluate(() => {
+              const tang = document
+                .querySelector<HTMLElement>(
+                  '.atlas-pin-button[aria-label^="唐，"], .atlas-cluster-button[aria-label*="含唐"]'
+                )
+                ?.getBoundingClientRect();
+              const byz = document
+                .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="拜占庭帝国"]')
+                ?.getBoundingClientRect();
+              if (!tang || !byz) return 9999;
+              return Math.hypot(tang.x - byz.x, tang.y - byz.y);
+            }),
+          { timeout: 5000 }
+        )
+        .toBeLessThan(420);
+      await page.waitForTimeout(300);
+      await page.mouse.click(40, 220, { button: "right" });
+      await page.waitForTimeout(150);
+      await expect(corePanel).toHaveCount(0);
+
+      await page.mouse.click(560, 360, { button: "right" });
+      await expect(corePanel).toBeVisible();
+
+      // 回归验证：右侧钻芯面板打开期间直接切入「时空地层」，必须自动关闭钻芯面板并露出 2.5D 年代切片标尺。
+      const backOverviewBtn = atlas.getByRole("button", { name: "返回总览" });
+      if ((await backOverviewBtn.count()) > 0) {
+        await backOverviewBtn.click();
+      }
+      await strataBtn.click();
+      await expect(corePanel).toHaveCount(0);
+    } else {
+      // 2. 切回全时期总览并开启「时空地层（Strata）」视角：手机端回退紧凑 2D。
+      const backOverviewBtn = atlas.getByRole("button", { name: "返回总览" });
+      if ((await backOverviewBtn.count()) > 0) {
+        await backOverviewBtn.click();
+      }
+      await strataBtn.click();
+    }
+
+    if (!isMobile) {
+      await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
+      await expect(atlas.locator(".atlas-strata-column").first()).toBeVisible({ timeout: 5000 });
+      const gauge = atlas.getByRole("slider", { name: "拖动 2.5D 年代切片标高" });
+      await expect(gauge).toBeVisible();
+
+      // 连续拖动右侧 2.5D 年代切片玻璃标尺，校验年份实时变动且永不出现公元 0 年。
+      const railBox = await gauge.boundingBox();
+      expect(railBox).not.toBeNull();
+      const rx = railBox!.x + railBox!.width / 2;
+      await page.mouse.move(rx, railBox!.y + railBox!.height * 0.3);
+      await page.mouse.down();
+      await page.mouse.move(rx, railBox!.y + railBox!.height * 0.65, { steps: 8 });
+      await page.mouse.up();
+      const draggedYear = new URL(page.url()).searchParams.get("year");
+      expect(draggedYear).not.toBeNull();
+      expect(draggedYear).not.toBe("0");
+
+      // 切换至东亚视角并点击底部 751 年菱标：不劫持进入历史剧场、保持 2.5D 标尺可见、长安底座按钮可达且切片环精准穿过唐环。
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "东亚" })
+        .click();
+      await page.waitForTimeout(350);
+      await atlas.getByRole("button", { name: /跳转至 751年：盛唐与阿拔斯/ }).click();
+      await expect(atlas.locator(".atlas-voyage-card")).toHaveCount(0);
+      await expect(gauge).toBeVisible();
+      await expect(
+        atlas.locator('.atlas-strata-ring[data-strata-active="true"]').first()
+      ).toBeVisible({ timeout: 5000 });
+      expect(await atlas.locator(".atlas-strata-ring.is-slice-dimmed").count()).toBeGreaterThan(0);
+      await expect(atlas.getByRole("button", { name: /^查看长安地层柱/ })).toBeVisible();
+
+      // 验证长安柱上激活环「唐」与玻璃切片截面环高度对齐，且所有地层浮标均不与左下年代水印重叠。
+      await page.waitForTimeout(350);
+      const strataGeometry = await page.evaluate(() => {
+        const changan = document.querySelector<SVGGElement>(
+          '.atlas-strata-column[data-strata-column="长安"]'
+        );
+        const activeDisc = changan?.querySelector<SVGEllipseElement>(
+          '.atlas-strata-ring[data-strata-active="true"] .atlas-strata-ring-disc'
+        );
+        const sliceRing = changan?.querySelector<SVGEllipseElement>(".atlas-strata-slice-ring");
+        const wmRect = document
+          .querySelector<HTMLElement>(".atlas-watermark")
+          ?.getBoundingClientRect();
+        const calloutOverlapsWm: string[] = [];
+        if (wmRect) {
+          for (const el of document.querySelectorAll<HTMLElement>(".atlas-strata-callout")) {
+            const r = el.getBoundingClientRect();
+            const hits = !(
+              r.right <= wmRect.left + 1 ||
+              wmRect.right <= r.left + 1 ||
+              r.bottom <= wmRect.top + 1 ||
+              wmRect.bottom <= r.top + 1
+            );
+            if (hits) calloutOverlapsWm.push(el.textContent?.trim() ?? "");
+          }
+        }
+        return {
+          sliceDeltaPx:
+            activeDisc && sliceRing
+              ? Math.abs(
+                  Number(activeDisc.getAttribute("cy")) - Number(sliceRing.getAttribute("cy"))
+                )
+              : null,
+          calloutOverlapsWm
+        };
+      });
+      expect(strataGeometry.sliceDeltaPx).not.toBeNull();
+      expect(strataGeometry.sliceDeltaPx!).toBeLessThanOrEqual(1);
+      expect(strataGeometry.calloutOverlapsWm).toEqual([]);
+
+      // 校验紧凑桌面视口下 2.5D 标尺与全局关系图例、缩放按钮组及底部操控坞零碰撞。
+      await atlas.getByRole("button", { name: "全局关系网" }).click();
+      await page.waitForTimeout(150);
+      for (const [w, h] of [
+        [960, 620],
+        [840, 600]
+      ] as const) {
+        await page.setViewportSize({ width: w, height: h });
+        await page.waitForTimeout(200);
+        const gaugeCollisions = await page.evaluate(() => {
+          const g = document
+            .querySelector<HTMLElement>(".atlas-strata-gauge")
+            ?.getBoundingClientRect();
+          const z = document
+            .querySelector<HTMLElement>(".atlas-zoom-stack")
+            ?.getBoundingClientRect();
+          const l = document
+            .querySelector<HTMLElement>(".atlas-arc-legend")
+            ?.getBoundingClientRect();
+          const d = document
+            .querySelector<HTMLElement>(".atlas-chrono-dock")
+            ?.getBoundingClientRect();
+          const hit = (a?: DOMRect, b?: DOMRect) =>
+            Boolean(
+              a &&
+              b &&
+              !(
+                a.right <= b.left + 1 ||
+                b.right <= a.left + 1 ||
+                a.bottom <= b.top + 1 ||
+                b.bottom <= a.top + 1
+              )
+            );
+          return {
+            zoom: hit(g, z),
+            legend: hit(g, l),
+            dock: hit(g, d)
+          };
+        });
+        expect(gaugeCollisions).toEqual({ zoom: false, legend: false, dock: false });
+      }
+      await page.setViewportSize({ width: 1280, height: 720 });
+      await atlas.getByRole("button", { name: "关闭关系弧线" }).click();
+      await page.waitForTimeout(150);
+
+      // 切暗木主题检验 2.5D 时空地层视觉层次与 WCAG AA 无障碍（待主题色彩过渡完成后再校验对比度与截图）。
+      await atlas
+        .getByRole("group", { name: "图册视觉主题" })
+        .getByRole("button", { name: "暗木" })
+        .click();
+      await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
+      await expect(atlas.locator(".atlas-explore-toggle.is-active")).toHaveCSS(
+        "color",
+        "rgb(24, 19, 16)"
+      );
+      await expect(atlas.locator(".atlas-explore-toggle.is-active")).toHaveCSS(
+        "background-color",
+        "rgb(224, 125, 117)"
+      );
+      await page.waitForTimeout(200);
+      await expectNoSeriousA11yViolations(page);
+      await page.screenshot({
+        path: testInfo.outputPath("atlas-p3-desktop-strata-3d-dark.png")
+      });
+
+      // 切换系统为 prefers-reduced-motion: reduce，验证平滑自动回退为紧凑 2D + 侧边地层列表。
+      await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+      await expect(atlas).toHaveAttribute("data-strata-mode", "compact-2d");
+      await expect(page.getByRole("complementary", { name: "时空地层列表" })).toBeVisible();
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+    } else {
+      await expect(atlas).toHaveAttribute("data-strata-mode", "compact-2d");
+      const strataPanel = page.getByRole("complementary", { name: "时空地层列表" });
+      await expect(strataPanel).toBeVisible();
+      await expectNoSeriousA11yViolations(page);
+      await page.screenshot({ path: testInfo.outputPath("atlas-p3-mobile-strata-2d.png") });
+    }
+
+    // 退出时空地层模式，并确认重新挂载的政权标点上滚轮缩放仍正常工作（精准度量唐与吐蕃屏幕间距）。
+    await strataBtn.click();
+    await expect(atlas).toHaveAttribute("data-strata-mode", "off");
+    if (!isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "东亚" })
+        .click();
+      await page.waitForTimeout(400);
+      const getTangTibetDist = () =>
+        page.evaluate(() => {
+          const a = document
+            .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="唐，"]')
+            ?.getBoundingClientRect();
+          const b = document
+            .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="吐蕃，"]')
+            ?.getBoundingClientRect();
+          if (!a || !b) return null;
+          return Math.hypot(a.x - b.x, a.y - b.y);
+        });
+      const tangPinBox = await atlas.locator('.atlas-pin-button[aria-label^="唐，"]').boundingBox();
+      const spanBefore = await getTangTibetDist();
+      expect(tangPinBox).not.toBeNull();
+      expect(spanBefore).not.toBeNull();
+      await page.mouse.move(
+        tangPinBox!.x + tangPinBox!.width / 2,
+        tangPinBox!.y + tangPinBox!.height / 2
+      );
+      for (let i = 0; i < 4; i += 1) {
+        await page.mouse.wheel(0, -220);
+        await page.waitForTimeout(80);
+      }
+      await page.waitForTimeout(400);
+      const spanAfter = await getTangTibetDist();
+      expect(spanAfter).not.toBeNull();
+      expect(spanAfter!).toBeGreaterThan(spanBefore! + 25);
+    }
+
+    // 3. 开启「覆盖口径」数据覆盖诚实度透镜，校验大区覆盖分级、来源定位统计、地图大区标记及零压盖水印/侧栏。
+    const coverageBtn = atlas.getByRole("button", { name: "覆盖口径", exact: true });
+    await coverageBtn.click();
+    const coveragePanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
+    await expect(coveragePanel).toBeVisible();
+    await expect(coveragePanel).toContainText("阶段性覆盖");
+    await expect(coveragePanel).toContainText("代表性样本");
+    await expect(coveragePanel).toContainText("全部引用定位");
+    await expect(atlas.locator(".atlas-coverage-badge").first()).toBeVisible();
+
+    await coveragePanel.getByRole("button", { name: /^东亚/ }).click();
+    await expect(coveragePanel.getByRole("button", { name: /^东亚/ })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await expect
+      .poll(
+        async () =>
+          page.evaluate((mobile) => {
+            const panel = document
+              .querySelector<HTMLElement>("#atlas-coverage-panel")
+              ?.getBoundingClientRect();
+            const wm = document
+              .querySelector<HTMLElement>(".atlas-watermark")
+              ?.getBoundingClientRect();
+            const hud = document
+              .querySelector<HTMLElement>(".atlas-top-hud")
+              ?.getBoundingClientRect();
+            const pinLabels = [...document.querySelectorAll<HTMLElement>(".atlas-pin-label")].map(
+              (el) => ({
+                text: el.textContent?.trim() ?? "",
+                rect: el.getBoundingClientRect()
+              })
+            );
+            const hit = (a: DOMRect, b?: DOMRect) =>
+              Boolean(
+                b &&
+                b.width > 0 &&
+                b.height > 0 &&
+                !(
+                  a.right <= b.left + 1 ||
+                  b.right <= a.left + 1 ||
+                  a.bottom <= b.top + 1 ||
+                  b.bottom <= a.top + 1
+                )
+              );
+            const badges = [...document.querySelectorAll<HTMLElement>(".atlas-coverage-badge")];
+            if (badges.length === 0) return ["no-badges"];
+            const issues: string[] = [];
+            for (const el of badges) {
+              const r = el.getBoundingClientRect();
+              const label = el.textContent?.trim() ?? "";
+              if (hit(r, panel)) issues.push(`${label}:panel`);
+              if (!mobile && hit(r, wm)) issues.push(`${label}:watermark`);
+              if (hit(r, hud)) issues.push(`${label}:hud`);
+              for (const pin of pinLabels) {
+                if (hit(r, pin.rect)) issues.push(`${label}:pin(${pin.text})`);
+              }
+            }
+            return issues;
+          }, isMobile),
+        { timeout: 5000 }
+      )
+      .toEqual([]);
+    await page.waitForTimeout(250);
+    await expectNoSeriousA11yViolations(page);
+    await page.screenshot({
+      path: testInfo.outputPath(
+        isMobile ? "atlas-p3-mobile-coverage.png" : "atlas-p3-desktop-coverage.png"
+      )
+    });
+
+    await page.keyboard.press("Escape");
+    await expect(coveragePanel).toHaveCount(0);
+    await expect(coverageBtn).toBeFocused();
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("第三阶段深度回归：桌面剧场切地层/真 popstate 保持 50°/2D 墨卡托长安柱与探针右栏翻折，移动端触摸拖拽/800km 偏心跳转/矮横屏与南亚零压字", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+
+    if (!isMobile) {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+      await page.goto("/?view=atlas&mode=point&year=751");
+      await page.evaluate(() => document.fonts.ready);
+      await expect(atlas.locator(".atlas-pin-button").first()).toBeVisible();
+
+      // 1. 历史剧场开启状态下直接切入「时空地层」：自动收起剧场卡并露出 2.5D 年代切片标尺。
+      await atlas.getByRole("button", { name: "历史剧场" }).click();
+      await page.locator(".atlas-voyage-option").first().click();
+      await expect(page.locator(".atlas-voyage-card")).toBeVisible();
+      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+      await expect(page.locator(".atlas-voyage-card")).toHaveCount(0);
+      await expect(atlas.getByRole("slider", { name: "拖动 2.5D 年代切片标高" })).toBeVisible();
+
+      // 2. 真实浏览器历史 popstate（globe ↔ mercator）：保持 50° 俯仰角且 2D 墨卡托下长安与洛阳柱群完整呈现。
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "东亚" })
+        .click();
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="长安"]')).toBeVisible({
+        timeout: 5000
+      });
+
+      const readStrataTiltAndCols = () =>
+        page.evaluate(() => {
+          const ground = document.querySelector<SVGEllipseElement>(
+            ".atlas-strata-column.is-multi .atlas-strata-ground"
+          );
+          const cols = [...document.querySelectorAll<SVGGElement>(".atlas-strata-column")].map(
+            (el) => el.getAttribute("data-strata-column")
+          );
+          return {
+            proj: document.querySelector(".atlas-stage")?.getAttribute("data-atlas-projection"),
+            ratio: ground
+              ? Number(
+                  (Number(ground.getAttribute("ry")) / Number(ground.getAttribute("rx"))).toFixed(3)
+                )
+              : null,
+            hasChangan: cols.includes("长安"),
+            hasLuoyang: cols.includes("洛阳")
+          };
+        });
+
+      await page.evaluate(() => {
+        window.history.pushState(null, "", "/?view=atlas&mode=point&year=751&proj=mercator");
+        window.dispatchEvent(new PopStateEvent("popstate"));
+      });
+      await expect
+        .poll(readStrataTiltAndCols, { timeout: 4000 })
+        .toEqual({ proj: "mercator", ratio: 0.463, hasChangan: true, hasLuoyang: true });
+
+      await page.goBack();
+      await expect
+        .poll(readStrataTiltAndCols, { timeout: 4000 })
+        .toEqual({ proj: "globe", ratio: 0.463, hasChangan: true, hasLuoyang: true });
+
+      await page.goForward();
+      await expect
+        .poll(readStrataTiltAndCols, { timeout: 4000 })
+        .toEqual({ proj: "mercator", ratio: 0.463, hasChangan: true, hasLuoyang: true });
+
+      // 3. 桌面钻芯探针拖近右侧地层面板时，悬浮气泡自动翻折至左侧且绝不伸入面板背后。
+      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+      await expect(corePanel).toBeVisible();
+      await page.waitForTimeout(350);
+      const handleBox = await atlas.locator(".atlas-core-handle").boundingBox();
+      expect(handleBox).not.toBeNull();
+      await page.mouse.move(
+        handleBox!.x + handleBox!.width / 2,
+        handleBox!.y + handleBox!.height / 2
+      );
+      await page.mouse.down();
+      await page.mouse.move(855, handleBox!.y + handleBox!.height / 2, { steps: 8 });
+      await page.mouse.up();
+      await expect(atlas.locator(".atlas-core-handle-pill")).toHaveClass(/is-align-left/);
+      const pillClearOfPanel = await page.evaluate(() => {
+        const pill = document
+          .querySelector<HTMLElement>(".atlas-core-handle-pill")
+          ?.getBoundingClientRect();
+        const panel = document
+          .querySelector<HTMLElement>("#atlas-core-sample-panel")
+          ?.getBoundingClientRect();
+        return Boolean(pill && panel && pill.right <= panel.left + 1);
+      });
+      expect(pillClearOfPanel).toBe(true);
+    } else {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+      await page.goto("/?view=atlas");
+      await page.evaluate(() => document.fonts.ready);
+      await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+
+      // 1. 移动端 800 km 偏心跳转（安第斯 → 奇穆帝国）：探针把柄与奇穆帝国标点均完整位于顶部 HUD 与底部抽屉之间。
+      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+      await expect(corePanel).toBeVisible();
+      await corePanel.getByRole("button", { name: "安第斯" }).click();
+      await corePanel.getByRole("button", { name: "800 km" }).click();
+      await corePanel.getByRole("button", { name: /跳转至奇穆帝国/ }).click();
+      await expect
+        .poll(
+          async () =>
+            page.evaluate(() => {
+              const handle = document
+                .querySelector<HTMLElement>(".atlas-core-handle")
+                ?.getBoundingClientRect();
+              const chimu = document
+                .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="奇穆帝国"]')
+                ?.getBoundingClientRect();
+              const drawer = document
+                .querySelector<HTMLElement>("#atlas-core-sample-panel")
+                ?.getBoundingClientRect();
+              const hud = document
+                .querySelector<HTMLElement>(".atlas-top-hud")
+                ?.getBoundingClientRect();
+              if (!handle || !chimu || !drawer || !hud) return false;
+              const chimuCy = chimu.y + chimu.height / 2;
+              return (
+                handle.top >= hud.bottom - 2 &&
+                handle.bottom <= drawer.top + 1 &&
+                chimuCy >= hud.bottom &&
+                chimuCy <= drawer.top
+              );
+            }),
+          { timeout: 5000 }
+        )
+        .toBe(true);
+
+      // 2. 移动端真实触摸拖拽 .atlas-core-handle：实时改变钻芯坐标且底图不发生误平移。
+      await page.goto("/?view=atlas&mode=point&year=751");
+      await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      await expect(corePanel).toBeVisible();
+      await corePanel.getByRole("button", { name: "关中" }).click();
+      await page.waitForTimeout(250);
+      const coordBefore = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const handleBox = await atlas.locator(".atlas-core-handle").boundingBox();
+      const tangBefore = await atlas
+        .locator('.atlas-pin-button[aria-label^="唐，"], .atlas-cluster-button')
+        .first()
+        .boundingBox();
+      expect(handleBox).not.toBeNull();
+      expect(tangBefore).not.toBeNull();
+      const cdp = await page.context().newCDPSession(page);
+      const sx = Math.round(handleBox!.x + handleBox!.width / 2);
+      const sy = Math.round(handleBox!.y + handleBox!.height / 2);
+      await cdp.send("Input.dispatchTouchEvent", {
+        type: "touchStart",
+        touchPoints: [{ x: sx, y: sy, id: 1 }]
+      });
+      for (let step = 1; step <= 6; step += 1) {
+        await cdp.send("Input.dispatchTouchEvent", {
+          type: "touchMove",
+          touchPoints: [{ x: sx + step * 14, y: sy - step * 4, id: 1 }]
+        });
+        await page.waitForTimeout(20);
+      }
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+      await page.waitForTimeout(200);
+      const coordAfter = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const tangAfter = await atlas
+        .locator('.atlas-pin-button[aria-label^="唐，"], .atlas-cluster-button')
+        .first()
+        .boundingBox();
+      expect(coordAfter).not.toBe(coordBefore);
+      expect(tangAfter).not.toBeNull();
+      expect(Math.abs(tangAfter!.x - tangBefore!.x)).toBeLessThanOrEqual(2);
+
+      // 3. 移动端紧凑 2D 地层点击古都「洛阳」：镜头抬升至抽屉之上可见带，不被底部抽屉遮挡。
+      await page.goto("/?view=atlas");
+      await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+      const strataPanel = page.getByRole("complementary", { name: "时空地层列表" });
+      await expect(strataPanel).toBeVisible();
+      await strataPanel.getByRole("button", { name: /^洛阳/ }).click();
+      await expect
+        .poll(
+          async () =>
+            page.evaluate(() => {
+              const drawer = document
+                .querySelector<HTMLElement>("#atlas-strata-panel")
+                ?.getBoundingClientRect();
+              const hud = document
+                .querySelector<HTMLElement>(".atlas-top-hud")
+                ?.getBoundingClientRect();
+              const pins = [
+                ...document.querySelectorAll<HTMLElement>(
+                  ".atlas-pin-button, .atlas-cluster-button"
+                )
+              ];
+              const luoyang = pins.find((el) => {
+                const label = el.getAttribute("aria-label") ?? "";
+                return label.includes("洛阳") || label.includes("东汉") || label.includes("北魏");
+              });
+              if (!drawer || !hud || !luoyang) return false;
+              const r = luoyang.getBoundingClientRect();
+              const cy = r.y + r.height / 2;
+              return cy >= hud.bottom && cy <= drawer.top;
+            }),
+          { timeout: 5000 }
+        )
+        .toBe(true);
+
+      // 4. 移动端覆盖口径「南亚」零压盖政权标牌文字与抽屉/HUD。
+      await atlas.getByRole("button", { name: "覆盖口径", exact: true }).click();
+      const covPanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
+      await expect(covPanel).toBeVisible();
+      await covPanel.getByRole("button", { name: /^南亚/ }).click();
+      await expect
+        .poll(
+          async () =>
+            page.evaluate(() => {
+              const drawer = document
+                .querySelector<HTMLElement>("#atlas-coverage-panel")
+                ?.getBoundingClientRect();
+              const hud = document
+                .querySelector<HTMLElement>(".atlas-top-hud")
+                ?.getBoundingClientRect();
+              const badges = [...document.querySelectorAll<HTMLElement>(".atlas-coverage-badge")];
+              const pins = [...document.querySelectorAll<HTMLElement>(".atlas-pin-label")].map(
+                (el) => ({
+                  text: el.textContent?.trim() ?? "",
+                  rect: el.getBoundingClientRect()
+                })
+              );
+              const hit = (a: DOMRect, b?: DOMRect) =>
+                Boolean(
+                  b &&
+                  b.width > 0 &&
+                  b.height > 0 &&
+                  !(
+                    a.right <= b.left + 1 ||
+                    b.right <= a.left + 1 ||
+                    a.bottom <= b.top + 1 ||
+                    b.bottom <= a.top + 1
+                  )
+                );
+              if (badges.length === 0) return ["no-badges"];
+              const issues: string[] = [];
+              for (const el of badges) {
+                const r = el.getBoundingClientRect();
+                const text = el.textContent?.trim() ?? "";
+                if (hit(r, drawer)) issues.push(`${text}:drawer`);
+                if (hit(r, hud)) issues.push(`${text}:hud`);
+                for (const pin of pins) {
+                  if (hit(r, pin.rect)) issues.push(`${text}:pin(${pin.text})`);
+                }
+              }
+              return issues;
+            }),
+          { timeout: 5000 }
+        )
+        .toEqual([]);
+
+      // 5. 较矮竖屏（375×667）与移动横屏（667×375）均保持探针把柄与覆盖度徽章无遮挡可见。
+      for (const vp of [
+        { width: 375, height: 667 },
+        { width: 667, height: 375 }
+      ]) {
+        await page.setViewportSize(vp);
+        await page.goto("/?view=atlas");
+        await expect(
+          atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()
+        ).toBeVisible();
+        await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+        await expect(corePanel).toBeVisible();
+        await corePanel.getByRole("button", { name: "关中" }).click();
+        await expect
+          .poll(
+            async () =>
+              page.evaluate(() => {
+                const h = document
+                  .querySelector<HTMLElement>(".atlas-core-handle")
+                  ?.getBoundingClientRect();
+                const d = document
+                  .querySelector<HTMLElement>("#atlas-core-sample-panel")
+                  ?.getBoundingClientRect();
+                const hud = document
+                  .querySelector<HTMLElement>(".atlas-top-hud")
+                  ?.getBoundingClientRect();
+                return Boolean(h && d && hud && h.top >= hud.bottom - 2 && h.bottom <= d.top + 1);
+              }),
+            { timeout: 5000 }
+          )
+          .toBe(true);
+
+        await atlas.getByRole("button", { name: "覆盖口径", exact: true }).click();
+        await expect(covPanel).toBeVisible();
+        await covPanel.getByRole("button", { name: /^东亚/ }).click();
+        await expect
+          .poll(
+            async () =>
+              page.evaluate(() => {
+                const d = document
+                  .querySelector<HTMLElement>("#atlas-coverage-panel")
+                  ?.getBoundingClientRect();
+                const hud = document
+                  .querySelector<HTMLElement>(".atlas-top-hud")
+                  ?.getBoundingClientRect();
+                const badges = [...document.querySelectorAll<HTMLElement>(".atlas-coverage-badge")];
+                if (badges.length === 0 || !d || !hud) return false;
+                return badges.every((el) => {
+                  const r = el.getBoundingClientRect();
+                  return r.top >= hud.bottom - 1 && r.bottom <= d.top + 1;
+                });
+              }),
+            { timeout: 5000 }
+          )
+          .toBe(true);
+      }
+    }
+
+    expect(pageErrors).toEqual([]);
+  });
 });

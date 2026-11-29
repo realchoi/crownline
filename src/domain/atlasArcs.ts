@@ -135,7 +135,7 @@ export interface ProjectedArcGeometry {
 
 export type AtlasPolylineProjector = (
   coordinates: readonly GeographicCoordinates[],
-  options?: { hemisphereMargin?: number }
+  options?: { hemisphereMargin?: number; independentPoints?: boolean }
 ) => AtlasScreenPosition[];
 
 const CATEGORY_PRIORITY: Record<DisplayCategory, number> = {

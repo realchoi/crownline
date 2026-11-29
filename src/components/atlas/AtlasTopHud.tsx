@@ -22,9 +22,15 @@ export interface AtlasTopHudProps {
   activeFilterCount: number;
   relationMode: AtlasRelationMode;
   activeVoyageMomentId: string | null;
+  coreSampleActive?: boolean;
+  strataEnabled?: boolean;
+  coverageLensOpen?: boolean;
   hudRef?: React.Ref<HTMLElement>;
   listTriggerRef?: React.Ref<HTMLButtonElement>;
   voyageTriggerRef?: React.RefObject<HTMLButtonElement | null>;
+  coreTriggerRef?: React.Ref<HTMLButtonElement>;
+  strataTriggerRef?: React.Ref<HTMLButtonElement>;
+  coverageTriggerRef?: React.Ref<HTMLButtonElement>;
   onExitToTimeline: () => void;
   onOpenCommandPalette: () => void;
   onRegionScopeChange: (scope: RegionScope) => void;
@@ -34,6 +40,9 @@ export interface AtlasTopHudProps {
   onToggleList: () => void;
   onRelationModeChange: (mode: AtlasRelationMode) => void;
   onStartVoyage: (moment: CuratedMoment) => void;
+  onToggleCoreSample?: () => void;
+  onToggleStrata?: () => void;
+  onToggleCoverageLens?: () => void;
 }
 
 /** 文明图谱顶部退隐式毛玻璃导航栏：返回、搜索、地区、关系弧线、史诗剧场、大区飞镜、3D/2D、主题与名录开关。 */
@@ -48,9 +57,15 @@ export function AtlasTopHud({
   activeFilterCount,
   relationMode,
   activeVoyageMomentId,
+  coreSampleActive = false,
+  strataEnabled = false,
+  coverageLensOpen = false,
   hudRef,
   listTriggerRef,
   voyageTriggerRef: externalVoyageTriggerRef,
+  coreTriggerRef,
+  strataTriggerRef,
+  coverageTriggerRef,
   onExitToTimeline,
   onOpenCommandPalette,
   onRegionScopeChange,
@@ -59,7 +74,10 @@ export function AtlasTopHud({
   onThemeChange,
   onToggleList,
   onRelationModeChange,
-  onStartVoyage
+  onStartVoyage,
+  onToggleCoreSample,
+  onToggleStrata,
+  onToggleCoverageLens
 }: AtlasTopHudProps) {
   const [voyageMenuOpen, setVoyageMenuOpen] = useState(false);
   const voyageMenuWrapRef = useRef<HTMLDivElement>(null);
@@ -271,6 +289,42 @@ export function AtlasTopHud({
             >
               关系星图
             </button>
+          </div>
+
+          <div className="atlas-phase3-tools" role="group" aria-label="时空探针、地层与覆盖口径">
+            {onToggleCoreSample && (
+              <button
+                ref={coreTriggerRef}
+                type="button"
+                className={`atlas-explore-toggle${coreSampleActive ? " is-active" : ""}`}
+                aria-pressed={coreSampleActive}
+                onClick={onToggleCoreSample}
+              >
+                时空探针
+              </button>
+            )}
+            {onToggleStrata && (
+              <button
+                ref={strataTriggerRef}
+                type="button"
+                className={`atlas-explore-toggle${strataEnabled ? " is-active" : ""}`}
+                aria-pressed={strataEnabled}
+                onClick={onToggleStrata}
+              >
+                时空地层
+              </button>
+            )}
+            {onToggleCoverageLens && (
+              <button
+                ref={coverageTriggerRef}
+                type="button"
+                className={`atlas-explore-toggle${coverageLensOpen ? " is-active" : ""}`}
+                aria-pressed={coverageLensOpen}
+                onClick={onToggleCoverageLens}
+              >
+                覆盖口径
+              </button>
+            )}
           </div>
         </div>
 

@@ -10,6 +10,7 @@ import {
   MIN_ATLAS_ZOOM,
   clampAtlasCamera,
   isPointOnVisibleHemisphere,
+  normalizeLongitude,
   wrapLongitudeNear,
   type AtlasCameraState
 } from "../../domain/atlasCamera";
@@ -35,6 +36,7 @@ export interface MinimalMapLibreMap {
   getPitch: () => number;
   getBearing: () => number;
   project: (lngLat: [number, number]) => { x: number; y: number };
+  unproject?: (point: [number, number]) => { lng: number; lat: number };
   flyTo: (options: Record<string, unknown>) => unknown;
   jumpTo: (options: Record<string, unknown>) => unknown;
   stop: () => unknown;
@@ -146,6 +148,15 @@ export function createMapLibreAtlasEngine(
     fadeDuration: 0
   });
 
+  // 宿主容器标注 aria-hidden="true"，移除底层 WebGL canvas 的可聚焦 tabindex，满足 WCAG aria-hidden-focus。
+  const disableCanvasFocus = () => {
+    const canvas = options.container.querySelector<HTMLCanvasElement>(".maplibregl-canvas");
+    if (canvas) {
+      canvas.setAttribute("tabindex", "-1");
+    }
+  };
+  disableCanvasFocus();
+
   const emitCamera = () => {
     if (destroyed) return;
     options.onCameraSync(readCamera(map));
@@ -154,6 +165,7 @@ export function createMapLibreAtlasEngine(
   const handleStyleLoad = () => {
     if (destroyed) return;
     styleReady = true;
+    disableCanvasFocus();
     map.setProjection?.({ type: currentProjection });
     applyThemePaint(map, currentTheme);
     const source = map.getSource("polity-boundaries");
@@ -325,8 +337,13 @@ export function createMapLibreAtlasEngine(
       const margin = polyOptions?.hemisphereMargin ?? 0;
 
       if (currentProjection === "mercator") {
-        const unwrapped = unwrapPolylineNear(coordinates, rawCenterLng);
-        return unwrapped.map((coord) => {
+        const projectedCoords = polyOptions?.independentPoints
+          ? coordinates.map((coord) => ({
+              latitude: coord.latitude,
+              longitude: wrapLongitudeNear(coord.longitude, rawCenterLng)
+            }))
+          : unwrapPolylineNear(coordinates, rawCenterLng);
+        return projectedCoords.map((coord) => {
           const screen = map.project([coord.longitude, coord.latitude]);
           return {
             x: screen.x,
@@ -347,6 +364,41 @@ export function createMapLibreAtlasEngine(
           visible: Number.isFinite(screen.x) && Number.isFinite(screen.y)
         };
       });
+    },
+
+    unprojectPoint(x, y, unprojectOptions) {
+      if (destroyed || !Number.isFinite(x) || !Number.isFinite(y) || !map.unproject) return null;
+      try {
+        const lngLat = map.unproject([x, y]);
+        if (
+          !lngLat ||
+          !Number.isFinite(lngLat.lat) ||
+          !Number.isFinite(lngLat.lng) ||
+          Math.abs(lngLat.lat) > 85.0512
+        ) {
+          return null;
+        }
+        // 非拖拽场景下校验重投影贴合度：剔除 3D 球面外太空或 2D 墨卡托极区外被 MapLibre 钳位至边界的无效点击。
+        if (!unprojectOptions?.clampToSurface) {
+          const reprojected = map.project([lngLat.lng, lngLat.lat]);
+          if (!Number.isFinite(reprojected.x) || !Number.isFinite(reprojected.y)) {
+            return null;
+          }
+          if (currentProjection === "globe") {
+            if (Math.hypot(reprojected.x - x, reprojected.y - y) > 16) {
+              return null;
+            }
+          } else if (Math.abs(reprojected.y - y) > 16) {
+            return null;
+          }
+        }
+        return {
+          latitude: Object.is(lngLat.lat, -0) ? 0 : lngLat.lat,
+          longitude: normalizeLongitude(lngLat.lng)
+        };
+      } catch {
+        return null;
+      }
     },
 
     getCamera() {

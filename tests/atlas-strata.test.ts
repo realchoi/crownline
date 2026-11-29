@@ -1,0 +1,214 @@
+import { describe, expect, it } from "vitest";
+
+import { getAtlasPresetCamera } from "../src/domain/atlasCamera";
+import {
+  STRATA_TARGET_PITCH,
+  buildAtlasStrataColumns,
+  computeStrataRingElevations,
+  computeStrataSliceElevation,
+  getStrataCamera,
+  mapAltitudeToStrataYear,
+  mapYearToStrataAltitude,
+  resolveStrataRenderMode
+} from "../src/domain/atlasStrata";
+import { getHistoricalYearBounds } from "../src/domain/browseState";
+import { selectMapSnapshots } from "../src/domain/mapSnapshots";
+import { artifacts } from "./helpers/renderApp";
+
+describe("时间海拔地层（atlasStrata）纯函数", () => {
+  it("resolveStrataRenderMode 在窄屏、减少动态与无 WebGL 下优雅回退为 compact-2d", () => {
+    expect(
+      resolveStrataRenderMode({
+        enabled: false,
+        isMobile: false,
+        reducedMotion: false,
+        rendererMode: "webgl"
+      })
+    ).toBe("off");
+    expect(
+      resolveStrataRenderMode({
+        enabled: true,
+        isMobile: false,
+        reducedMotion: false,
+        rendererMode: "webgl"
+      })
+    ).toBe("3d-columns");
+    expect(
+      resolveStrataRenderMode({
+        enabled: true,
+        isMobile: true,
+        reducedMotion: false,
+        rendererMode: "webgl"
+      })
+    ).toBe("compact-2d");
+    expect(
+      resolveStrataRenderMode({
+        enabled: true,
+        isMobile: false,
+        reducedMotion: true,
+        rendererMode: "webgl"
+      })
+    ).toBe("compact-2d");
+    expect(
+      resolveStrataRenderMode({
+        enabled: true,
+        isMobile: false,
+        reducedMotion: false,
+        rendererMode: "fallback"
+      })
+    ).toBe("compact-2d");
+  });
+
+  it("getStrataCamera 平稳倾斜至约 50° 俯仰角并保留更高缩放与中心位置", () => {
+    const globalGlobe = getAtlasPresetCamera("global", "globe");
+    const tiltedGlobe = getStrataCamera(globalGlobe, "globe");
+    expect(tiltedGlobe.pitch).toBe(STRATA_TARGET_PITCH);
+    expect(tiltedGlobe.longitude).toBe(globalGlobe.longitude);
+    expect(tiltedGlobe.zoom).toBeGreaterThanOrEqual(2.85);
+
+    const closeMercator = { ...getAtlasPresetCamera("east-asia", "mercator"), zoom: 5.2 };
+    const tiltedMerc = getStrataCamera(closeMercator, "mercator");
+    expect(tiltedMerc.pitch).toBe(STRATA_TARGET_PITCH);
+    expect(tiltedMerc.zoom).toBe(5.2);
+  });
+
+  it("mapYearToStrataAltitude 与 mapAltitudeToStrataYear 严格单调且永不产生公元 0 年", () => {
+    const bounds = { min: -10, max: 10 };
+    expect(mapYearToStrataAltitude(-10, bounds)).toBe(0);
+    expect(mapYearToStrataAltitude(10, bounds)).toBe(1);
+    expect(mapYearToStrataAltitude(-1, bounds)).toBeLessThan(mapYearToStrataAltitude(1, bounds));
+    expect(mapYearToStrataAltitude(-50, bounds)).toBe(0);
+    expect(mapYearToStrataAltitude(50, bounds)).toBe(1);
+    expect(mapYearToStrataAltitude(5, { min: 5, max: 5 })).toBe(0.5);
+
+    // 扫描 0..1 区间确保逆映射永不返回 0 且单调非降。
+    let prev = Number.NEGATIVE_INFINITY;
+    for (let i = 0; i <= 100; i += 1) {
+      const year = mapAltitudeToStrataYear(i / 100, bounds);
+      expect(year).not.toBe(0);
+      expect(year).toBeGreaterThanOrEqual(prev);
+      prev = year;
+    }
+    expect(mapAltitudeToStrataYear(Number.NaN, bounds)).toBe(-10);
+  });
+
+  it("buildAtlasStrataColumns 对古都稳定聚柱、早期在下晚期在上排序、精确判定切片高亮且与输入顺序无关", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    const forward = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 751 });
+    const reversed = buildAtlasStrataColumns([...allPoints].reverse(), bounds, { sliceYear: 751 });
+
+    expect(reversed).toEqual(forward);
+    expect(forward.sliceYear).toBe(751);
+    expect(forward.sliceAltitude).not.toBeNull();
+    expect(forward.multiLayerColumnCount).toBeGreaterThanOrEqual(10);
+    expect(forward.activeRingCount).toBeGreaterThan(5);
+
+    // 长安柱汇聚西汉/隋/唐等多代驻点，严格早期在下、晚期在上，且 751 年精准点亮唐朝环。
+    const changanCol = forward.columns.find((col) => col.siteLabel === "长安");
+    expect(changanCol).toBeDefined();
+    expect(changanCol!.rings.length).toBeGreaterThanOrEqual(8);
+    for (let i = 1; i < changanCol!.rings.length; i += 1) {
+      expect(changanCol!.rings[i]!.startOrdinal).toBeGreaterThanOrEqual(
+        changanCol!.rings[i - 1]!.startOrdinal
+      );
+      expect(changanCol!.rings[i]!.stackIndex).toBe(i);
+    }
+    expect(
+      changanCol!.rings.some(
+        (ring) => ring.entity.id === "polity-cn-tang" && ring.isActiveAtSliceYear
+      )
+    ).toBe(true);
+    expect(
+      changanCol!.rings.some(
+        (ring) => ring.entity.id === "polity-cn-western-han" && !ring.isActiveAtSliceYear
+      )
+    ).toBe(true);
+
+    // 洛阳独立成柱，不与长安混并。
+    expect(forward.columns.some((col) => col.siteLabel === "洛阳")).toBe(true);
+
+    // 时间窗口裁剪仅保留与窗口重叠的地层环并收敛海拔上下界。
+    const windowed = buildAtlasStrataColumns(allPoints, bounds, {
+      timeWindow: { startYear: 600, endYear: 950 }
+    });
+    expect(windowed.bounds).toEqual({ min: 600, max: 950 });
+    expect(windowed.totalRingCount).toBeLessThan(forward.totalRingCount);
+    expect(
+      windowed.columns.every((col) =>
+        col.rings.every((r) => r.endYear >= 600 && r.startYear <= 950)
+      )
+    ).toBe(true);
+  });
+
+  it("computeStrataRingElevations 为密集多层柱保持单调升序且防坍缩", () => {
+    expect(computeStrataRingElevations([], 140)).toEqual([]);
+
+    const denseRings = Array.from({ length: 12 }, (_, idx) => ({
+      midAltitude: 0.45 + idx * 0.005
+    }));
+    const elevations = computeStrataRingElevations(denseRings, 140, 9);
+    expect(elevations).toHaveLength(12);
+    for (let i = 1; i < elevations.length; i += 1) {
+      expect(elevations[i]!).toBeGreaterThan(elevations[i - 1]!);
+    }
+  });
+
+  it("computeStrataSliceElevation 精准对准密集柱内激活地层环并在非命中柱保持单调插值", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    // 751 年长安柱：激活环「唐」经防坍缩排布在柱顶，切片玻璃环必须精准穿过唐环而非停留在下层旧环。
+    const model751 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 751 });
+    const changan = model751.columns.find((col) => col.siteLabel === "长安")!;
+    const towerH = 112;
+    const changanElevs = computeStrataRingElevations(changan.rings, towerH, 9);
+    const tangIndex = changan.rings.findIndex((ring) => ring.isActiveAtSliceYear);
+    expect(tangIndex).toBeGreaterThanOrEqual(0);
+    const sliceAtChangan = computeStrataSliceElevation(
+      changan,
+      changanElevs,
+      model751.sliceYear,
+      model751.sliceAltitude,
+      towerH
+    );
+    expect(sliceAtChangan).toBe(changanElevs[tangIndex]);
+
+    // 751 年多环同时命中的柱（Calakmul：蒂卡尔 + 卡拉克穆尔）：切片落在两激活环中心。
+    const calakmul = model751.columns.find((col) => col.siteLabel === "Calakmul")!;
+    const calakmulElevs = computeStrataRingElevations(calakmul.rings, towerH, 9);
+    const sliceAtCalakmul = computeStrataSliceElevation(
+      calakmul,
+      calakmulElevs,
+      model751.sliceYear,
+      model751.sliceAltitude,
+      towerH
+    );
+    expect(sliceAtCalakmul).toBeCloseTo((calakmulElevs[0]! + calakmulElevs[1]!) / 2, 1);
+
+    // 洛阳在跨纪元扫描时（早于最早环、夹在相邻环间、晚于最晚环）切片高度严格单调非降且容忍空/0年输入。
+    const luoyangAll = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: null }).columns.find(
+      (col) => col.siteLabel === "洛阳"
+    )!;
+    const luoyangElevs = computeStrataRingElevations(luoyangAll.rings, towerH, 9);
+    expect(computeStrataSliceElevation(luoyangAll, luoyangElevs, null, null, towerH)).toBeNull();
+    expect(computeStrataSliceElevation(luoyangAll, luoyangElevs, 0, 0.5, towerH)).toBeNull();
+    expect(
+      computeStrataSliceElevation({ rings: [] }, [], 751, model751.sliceAltitude, towerH)
+    ).toBeCloseTo(model751.sliceAltitude! * towerH, 0);
+
+    const sampleYears = [-1500, -1, 1, 200, 400, 600, 751, 1200, 1800];
+    let prevSlice = Number.NEGATIVE_INFINITY;
+    for (const year of sampleYears) {
+      const m = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: year });
+      const col = m.columns.find((item) => item.siteLabel === "洛阳")!;
+      const elevs = computeStrataRingElevations(col.rings, towerH, 9);
+      const val = computeStrataSliceElevation(col, elevs, m.sliceYear, m.sliceAltitude, towerH)!;
+      expect(val).toBeGreaterThanOrEqual(prevSlice);
+      prevSlice = val;
+    }
+  });
+});
