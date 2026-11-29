@@ -1,0 +1,104 @@
+[
+  {
+    "id": "event-makuria-georgios-embassy-835",
+    "type": "diplomatic",
+    "title": "马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》",
+    "periods": [
+      {
+        "start": { "year": 835, "precision": "exact" },
+        "end": { "year": 836, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-makuria-kingdom", "polity-abbasid-caliphate"],
+    "regionIds": ["region-east-africa", "region-west-asia", "region-north-africa"],
+    "summary": "835—836年，针对阿拔斯内乱期间《巴克特协议》长期欠缴引发的军事对峙，马库里亚国王撒迦利亚三世派遣其子王储乔治（后即位为乔治一世）率使团北上赴巴格达谒见阿拔斯哈里发穆阿台绥姆（836年哈里发正迁宫萨迈拉）。经交涉，阿拔斯朝廷豁免累积旧欠并将《巴克特协议》交付周期由每年改为每三年一次，成功巩固了尼罗河走廊的长期和平。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-spaulding-baqt",
+        "locator": "Abbasid Renegotiation：835–836 embassy of Prince Georgios to Caliph al-Mu'tasim in Baghdad"
+      },
+      {
+        "sourceId": "source-oxfordre-christian-nubia",
+        "locator": "Golden Age of Makuria：Zacharias III sending Prince Georgios to Baghdad (835–836) to settle Baqt arrears"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-fatimid-al-uswani-embassy-dongola-970",
+    "type": "diplomatic",
+    "title": "法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》",
+    "periods": [
+      {
+        "start": { "year": 969, "precision": "circa" },
+        "end": { "year": 973, "precision": "circa" }
+      }
+    ],
+    "participantEntityIds": ["polity-fatimid-caliphate", "polity-makuria-kingdom"],
+    "regionIds": ["region-north-africa", "region-east-africa"],
+    "summary": "969年法蒂玛名将焦哈尔占领埃及并营建开罗期间（969—973年，哈里发穆仪兹973年入驻开罗前），遣使节伊本·苏莱姆·阿斯瓦尼南赴旧栋古拉觐见马库里亚国王乔治二世。乔治二世同意续行《巴克特协议》并维持和平通商，但婉拒改宗伊斯兰教；阿斯瓦尼返程后撰成《努比亚纪事》（约975年献呈哈里发阿齐兹），经马克里齐转引成为中世纪努比亚最珍贵的亲历文献。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-spaulding-baqt",
+        "locator": "Fatimid Period：Jawhar's envoy Ibn Sulaym al-Uswani mission to King Georgios II at Old Dongola (969–973)"
+      },
+      {
+        "sourceId": "source-oxfordre-christian-nubia",
+        "locator": "Fatimid Relations：al-Uswani diplomatic journey to Old Dongola and Kitab Akhbar al-Nuba account"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "使团确发生于焦哈尔969—973年镇守埃及期间，但阿斯瓦尼抵旧栋古拉的具体单年无确切月份记录，故采用969—973年约略区间。"
+  },
+  {
+    "id": "event-solomonic-overthrow-zagwe-1270",
+    "type": "dissolution",
+    "title": "叶库诺·阿姆拉克推翻扎格维王朝与所罗门王朝建立",
+    "periods": [
+      {
+        "start": { "year": 1270, "precision": "exact" },
+        "end": { "year": 1270, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-ethiopian-empire", "polity-zagwe-dynasty"],
+    "regionIds": ["region-east-africa"],
+    "summary": "1270年，阿姆哈拉贵族叶库诺·阿姆拉克在南方地方势力与修道院集团支持下击败扎格维末代国王，终结统治拉斯特高原百余年的扎格维王朝，并自称恢复阿克苏姆所罗门王统，开启所罗门王朝埃塞俄比亚帝国。战事发生于拉斯特外围盖因特（Gaynt）等地而非拉利贝拉城本体，故地图不虚构事件坐标锚点。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-oxfordre-medieval-ethiopia",
+        "locator": "The 1270 Transition：overthrow of the Zagwe dynasty and accession of Yekuno Amlak in 1270"
+      },
+      {
+        "sourceId": "source-britannica-zagwe",
+        "locator": "End of the Dynasty：1270 overthrow of the Zagwe line by Yekuno Amlak"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-mansa-musa-gao-submission-1325",
+    "type": "other",
+    "title": "曼萨·穆萨朝觐归途驻跸加奥与马里确立尼日尔河弯霸权",
+    "periods": [
+      {
+        "start": { "year": 1325, "precision": "circa" },
+        "end": { "year": 1325, "precision": "circa" }
+      }
+    ],
+    "participantEntityIds": ["polity-mali-empire", "polity-gao-kingdom"],
+    "regionIds": ["region-west-africa"],
+    "summary": "约1325年马里皇帝曼萨·穆萨自麦加与开罗朝觐西返途中经行尼日尔河弯，在加奥城接受加奥统治者归附并留建清真寺（部分史料亦记马里早在曼萨·萨库拉时期已初服加奥），标志独立中世纪加奥王国正式纳入马里帝国体系，直至15世纪再兴为桑海帝国。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-mansa-musa",
+        "locator": "Return from Pilgrimage：c. 1325 arrival at Gao, submission of its ruler, and mosque construction"
+      },
+      {
+        "sourceId": "source-britannica-gao",
+        "locator": "History：early 14th-century integration of Gao into the Mali Empire"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "马里确立对加奥的控制及1324—1325年曼萨·穆萨朝觐归途巡行尼日尔河弯广见史料，但初服时间存在萨库拉（约1285—1300年）与穆萨（约1325年）两种史源口径。"
+  }
+]

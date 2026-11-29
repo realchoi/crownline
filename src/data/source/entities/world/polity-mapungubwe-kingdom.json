@@ -1,0 +1,73 @@
+{
+  "order": 1220,
+  "entities": [
+    {
+      "id": "polity-mapungubwe-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "马蓬古布韦王国",
+        "aliases": [
+          "马蓬古布韦",
+          "Mapungubwe Kingdom",
+          "Kingdom of Mapungubwe",
+          "Mapungubwe"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1220, "precision": "circa" },
+          "end": { "year": 1290, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用托马斯·赫夫曼（Huffman 2000、2005）与 UNESCO 第 1099 号世界遗产档案关于马蓬古布韦山顶神圣王权国家全盛期的严格考古口径（约1220—1290年）：林波波—沙舍河汇流处虽早在施罗达期（约900—1000年）与 K2 期（约1000—1220年）即存在农牧聚落与象牙/玻璃珠交换，但直到约1220年统治精英迁居马蓬古布韦山顶、形成石墙宫廷隔离与黄金王室墓葬后，方显现南部非洲首个明确阶级分层的集权王权形态，故绝不将公元1000年前的施罗达或早期 K2 聚落拔高为统一集权王国。大都会艺术博物馆将 K2 晚期至山顶阶段合记为约1050—1270年，另列作替代口径。该政权缺乏同期书面记录，无可靠具名君主序列与同期官方自称，按数据契约不虚构人物、任期或空位，本地原名亦保持缺省，两项均已作正式资料缺口审查说明。",
+      "alternativeChronologies": [
+        {
+          "label": "大都会艺术博物馆广义阶段口径（含 K2 过渡期）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1050, "precision": "circa" },
+              "end": { "year": 1270, "precision": "circa" }
+            }
+          ],
+          "note": "大都会艺术博物馆专题将林波波河谷 K2 社会分层过渡期与马蓬古布韦山顶王权合并叙述为约1050—1270年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-met-mapungubwe",
+              "locator": "标题与导言：Mapungubwe (ca. 1050–1270)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-southern-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "13世纪兴盛于南部非洲林波波河与沙舍河汇流处（今南非北部与津巴布韦、博茨瓦纳交界地带）的铁器时代早期王国，是南部非洲迄今获考古证实的首个以山顶神圣王权和石墙空间分层为特征的阶级社会国家。马蓬古布韦山顶王室墓葬出土了著名的黄金犀牛雕像、黄金权杖与金箔碗，以及经印度洋远程中介贸易网输入的中东/南亚玻璃珠（Mapungubwe Oblate 珠系）与中国青瓷残片，印证其通过向东非斯瓦希里海岸输出黄金与象牙而积累财富。约1290—1300年前后受小冰期前夕区域气候变干、农业承载力下降及商路北移影响，马蓬古布韦迅速废弃，区域政治与黄金贸易主导权转向北方的津巴布韦高原与大津巴布韦王国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-unesco-mapungubwe",
+          "locator": "Brief synthesis (ID 1099)：Mapungubwe kingdom climax (1220–1290), hilltop sacred leadership, and Indian Ocean trade"
+        },
+        {
+          "sourceId": "source-huffman-mapungubwe-book",
+          "locator": "Chapters 2–4：Schroda/K2 sequence vs. Mapungubwe Hill state (AD 1220–1290) and abandonment"
+        },
+        {
+          "sourceId": "source-huffman-mapungubwe-zimbabwe",
+          "locator": "正文：spatial segregation of sacred leadership at Mapungubwe (1220–1290) preceding Great Zimbabwe"
+        },
+        {
+          "sourceId": "source-britannica-mapungubwe",
+          "locator": "正文：early precolonial southern African kingdom at Limpopo-Shashe confluence and decline"
+        }
+      ],
+      "confidence": "low",
+      "confidenceNote": "无同期文字史料，存续年份、神圣王权结构与印度洋中介贸易网完全依托放射性碳测年、墓葬器物与玻璃珠类型学重建，端点均属约年。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}

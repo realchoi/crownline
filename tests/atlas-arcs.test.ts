@@ -357,4 +357,139 @@ describe("atlasArcs 3D/2D 大圆政权关系弧线", () => {
     expect(capped.length).toBeGreaterThanOrEqual(10);
     expect(new Set(capped.map((arc) => arc.visual.group)).size).toBeGreaterThanOrEqual(4);
   });
+
+  it("真实数据：973 年跨撒哈拉—尼罗河走廊与 1271 年印度洋贸易网生成已校订关系弧线且不虚构无证据连接", async () => {
+    const sel973 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 973);
+    const details973 = await loadDetailsForIds([
+      "polity-ghana-empire",
+      "polity-gao-kingdom",
+      "polity-makuria-kingdom",
+      "polity-fatimid-caliphate",
+      "polity-cn-northern-song"
+    ]);
+
+    const arcs973 = buildAtlasRelationshipArcs(sel973.points, details973, {
+      mode: "global",
+      focusEntityIds: [
+        "polity-ghana-empire",
+        "polity-gao-kingdom",
+        "polity-makuria-kingdom",
+        "polity-fatimid-caliphate",
+        "polity-cn-northern-song"
+      ],
+      currentYear: 973
+    });
+    const relIds973 = arcs973.map((arc) => arc.relationship.id);
+    expect(relIds973).toEqual(
+      expect.arrayContaining([
+        "relationship-makuria-fatimid-baqt-diplomacy",
+        "relationship-ghana-fatimid-transsaharan-gold-trade",
+        "relationship-ghana-gao-sahelian-trade"
+      ])
+    );
+    // 绝不因 973 年时间重合而在北宋与西非加纳或马库里亚之间虚构关系弧线。
+    expect(
+      arcs973.some(
+        (arc) =>
+          (arc.leftEntityId === "polity-cn-northern-song" ||
+            arc.rightEntityId === "polity-cn-northern-song") &&
+          (arc.leftEntityId === "polity-ghana-empire" ||
+            arc.rightEntityId === "polity-ghana-empire" ||
+            arc.leftEntityId === "polity-makuria-kingdom" ||
+            arc.rightEntityId === "polity-makuria-kingdom")
+      )
+    ).toBe(false);
+
+    // 1271 年东南非：马蓬古布韦与基尔瓦苏丹国之间存在已校订印度洋黄金中介贸易弧线。
+    const sel1271 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 1271);
+    const details1271 = await loadDetailsForIds([
+      "polity-mapungubwe-kingdom",
+      "polity-kilwa-sultanate"
+    ]);
+    const arcs1271 = buildAtlasRelationshipArcs(sel1271.points, details1271, {
+      mode: "focus",
+      focusEntityIds: ["polity-mapungubwe-kingdom"],
+      currentYear: 1271
+    });
+    expect(arcs1271.map((arc) => arc.relationship.id)).toContain(
+      "relationship-mapungubwe-kilwa-indian-ocean-trade"
+    );
+
+    // 710 年马库里亚—倭马亚、835 年马库里亚—阿拔斯、1238 年加纳—马里兴替与 1325 年马里—加奥归附全部正确映射大圆弧线及关联事件。
+    const corridorCases = [
+      {
+        year: 710,
+        detailIds: ["polity-makuria-kingdom", "polity-umayyad-caliphate"],
+        focusId: "polity-makuria-kingdom",
+        expectedRelId: "relationship-makuria-umayyad-baqt-framework",
+        expectedType: "diplomacy",
+        expectedEventId: null
+      },
+      {
+        year: 835,
+        detailIds: ["polity-makuria-kingdom", "polity-abbasid-caliphate"],
+        focusId: "polity-makuria-kingdom",
+        expectedRelId: "relationship-makuria-abbasid-baqt-diplomacy",
+        expectedType: "diplomacy",
+        expectedEventId: "event-makuria-georgios-embassy-835"
+      },
+      {
+        year: 1238,
+        detailIds: ["polity-ghana-empire", "polity-mali-empire"],
+        focusId: "polity-ghana-empire",
+        expectedRelId: "relationship-ghana-mali-succession-absorption",
+        expectedType: "war",
+        expectedEventId: null
+      },
+      {
+        year: 1325,
+        detailIds: ["polity-mali-empire", "polity-gao-kingdom"],
+        focusId: "polity-mali-empire",
+        expectedRelId: "relationship-mali-gao-subjugation",
+        expectedType: "war",
+        expectedEventId: "event-mansa-musa-gao-submission-1325"
+      }
+    ] as const;
+
+    for (const tc of corridorCases) {
+      const sel = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, tc.year);
+      const details = await loadDetailsForIds(tc.detailIds);
+      const arcs = buildAtlasRelationshipArcs(sel.points, details, {
+        mode: "focus",
+        focusEntityIds: [tc.focusId],
+        currentYear: tc.year
+      });
+      const matched = arcs.find((arc) => arc.relationship.id === tc.expectedRelId);
+      expect(matched, `${tc.year} ${tc.expectedRelId}`).toBeDefined();
+      expect(matched!.type).toBe(tc.expectedType);
+      if (tc.expectedEventId) {
+        expect(matched!.events.map((event) => event.id)).toContain(tc.expectedEventId);
+      }
+    }
+
+    // 1270 年扎格维—埃塞俄比亚易代：埃塞俄比亚帝国 1270 年为移动王庭、诚实保留无固定都城点位（贡德尔始于 1636），弧线层安全跳过且不虚构坐标，关系仍保留于详情闭包中。
+    const sel1270 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 1270);
+    expect(sel1270.points.some((point) => point.entity.id === "polity-ethiopian-empire")).toBe(
+      false
+    );
+    const details1270 = await loadDetailsForIds([
+      "polity-zagwe-dynasty",
+      "polity-ethiopian-empire"
+    ]);
+    const arcs1270 = buildAtlasRelationshipArcs(sel1270.points, details1270, {
+      mode: "focus",
+      focusEntityIds: ["polity-zagwe-dynasty"],
+      currentYear: 1270
+    });
+    expect(
+      arcs1270.some(
+        (arc) => arc.relationship.id === "relationship-zagwe-ethiopia-dynastic-overthrow-1270"
+      )
+    ).toBe(false);
+    expect(
+      details1270[0]!.relationships.some(
+        (rel) => rel.id === "relationship-zagwe-ethiopia-dynastic-overthrow-1270"
+      )
+    ).toBe(true);
+  });
 });

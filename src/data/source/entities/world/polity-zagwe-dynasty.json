@@ -1,0 +1,172 @@
+{
+  "order": 1210,
+  "entities": [
+    {
+      "id": "polity-zagwe-dynasty",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "kingdom"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "扎格维王朝",
+        "aliases": [
+          "扎格韦王朝",
+          "拉利贝拉王朝",
+          "Zagwe dynasty",
+          "Zagwe Kingdom",
+          "Zague"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1137, "precision": "circa" },
+          "end": { "year": 1270, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用现代埃塞俄比亚史学（Conti Rossini、Taddesse Tamrat、Marie-Laure Derat 及不列颠百科全书）通行的短年表口径（约1137—1270年）；埃塞俄比亚传统吉兹语王表另载约333至375年的长年表口径（约900—1270年），已列为替代口径。1270年叶库诺·阿姆拉克击败扎格维末代君主并建立所罗门王朝，本条下限与既有「埃塞俄比亚帝国」起点精确衔接。当代研究指出「扎格维」主要是1270年后所罗门王朝编年史对前朝阿高王统的追称，同期拉利贝拉土地赐予文书则使用 negus 与 hasani 王衔而未以「扎格维」为统一国号，故原名保持缺省并已作审查说明。鉴于马拉·塔克拉·海马诺特、坦塔维登与耶姆雷哈纳·克里斯托斯等12世纪早期诸王均缺乏带公元纪年的同期文书或钱币，绝不据后出圣徒传与王表倒推虚构起止年；页面仅收录有同期文书与外来纪年锚点的格布雷·梅斯克尔·拉利贝拉（1204、1225年土地赐予文书及1209/1210年埃及使团）与锚定1270年易代的耶特巴拉克两位代表君主，其余时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "传统埃塞俄比亚王表长年表口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 900, "precision": "circa" },
+              "end": { "year": 1270, "precision": "exact" }
+            }
+          ],
+          "note": "后出吉兹语传统王表将扎格维王朝追溯至10世纪初阿克苏姆衰落之际，现代文献校勘多认为其中存在名号重复与年数拉长。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-zagwe",
+              "locator": "Chronology：1137–1270 short chronology vs. traditional 10th-century origin"
+            },
+            {
+              "sourceId": "source-oxfordre-medieval-ethiopia",
+              "locator": "The Zagwe Period：modern reassessment of Zagwe regnal lists and short chronology"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-east-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "12—13世纪统治埃塞俄比亚中北部高原的阿高人（Agaw）基督教王朝，衔接阿克苏姆王国衰落与1270年所罗门王朝兴起之间的中世纪关键阶段。王朝将政治中心南移至拉斯特山区的罗哈（Roha，后以格布雷·梅斯克尔·拉利贝拉国王之名改称拉利贝拉），通过复兴阿克苏姆式石木建筑母题、向修道院颁赐土地及与埃及亚历山大科普特牧首区维持联系来确立基督教王权正统。拉利贝拉治下在火山凝灰岩中向下整岩开凿的11座岩石教堂群（被塑造成「非洲新耶路撒冷」）成为埃塞俄比亚中世纪建筑的巅峰。1270年叶库诺·阿姆拉克在阿姆哈拉与绍阿支持下推翻扎格维末代统治，开启所罗门王朝埃塞俄比亚帝国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-medieval-ethiopia",
+          "locator": "The Zagwe Period：Lasta power base, royal land grants, and 1270 Solomonic transition"
+        },
+        {
+          "sourceId": "source-derat-zagwe-monograph",
+          "locator": "Introduction & Chapters 1–4：Zagwe kingship, Lalibela charters (1204/1225), hasani title, and rock-hewn churches"
+        },
+        {
+          "sourceId": "source-britannica-zagwe",
+          "locator": "正文：c. 1137–1270 Agaw Christian dynasty centered at Roha/Lalibela"
+        },
+        {
+          "sourceId": "source-unesco-lalibela",
+          "locator": "Brief synthesis (ID 18)：12th–13th century rock-hewn churches commissioned under the Zagwe dynasty"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "拉利贝拉时期土地赐予文书与1270年易代确凿，但王朝立国起点（短年表约1137年与传统长年表约900年）及诸王早期排序存在学界争议。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-zagwe-lalibela",
+      "names": {
+        "primary": "格布雷·梅斯克尔·拉利贝拉",
+        "aliases": ["Gebre Mesqel Lalibela", "Lalibela", "拉利贝拉"]
+      },
+      "description": "扎格维王朝最著名且同期史料最充实的国王，德布雷·利巴诺斯福音书保存其1204年与1225年的同期吉兹语土地赐予文书（自称 negus 与 hasani），埃及科普特《亚历山大牧首史》亦记其1209—1210年遣使开罗；其名与罗哈（拉利贝拉）11座整岩开凿教堂紧密相连。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-derat-zagwe-monograph",
+          "locator": "Chapters 2–3：contemporary 1204 and 1225 land grants of King Lalibela and monolithic church complex"
+        },
+        {
+          "sourceId": "source-britannica-lalibela-king",
+          "locator": "正文：reign of King Lalibela (c. 1185–1225) and construction of Roha/Lalibela churches"
+        }
+      ]
+    },
+    {
+      "id": "person-zagwe-yetbarak",
+      "names": {
+        "primary": "耶特巴拉克",
+        "aliases": ["Yetbarak", "Yitbarek"]
+      },
+      "description": "13世纪中后期扎格维王朝末期代表国王（传统视为拉利贝拉之子），同期土地赐予文书确证其在位；1270年叶库诺·阿姆拉克起兵推翻扎格维王朝，现代史学（如 Taddesse Tamrat）多将传统文献所记战死末王「无名者」（Za-Ilmaknun）对应至耶特巴拉克，但具体登基起年缺乏同期纪年文书。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-medieval-ethiopia",
+          "locator": "The Zagwe Period：Yetbarak charters and the 1270 Solomonic overthrow"
+        },
+        {
+          "sourceId": "source-derat-zagwe-monograph",
+          "locator": "Chapter 4：late Zagwe land charters of Yetbarak and the 1270 transition"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-zagwe-lalibela",
+      "personId": "person-zagwe-lalibela",
+      "polityId": "polity-zagwe-dynasty",
+      "titles": ["扎格维国王"],
+      "localTitles": ["Negus", "Hasani"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1185, "precision": "circa" },
+          "end": { "year": 1225, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "1137—1184年间早期君主（含传统王表与圣徒传中的马拉·塔克拉·海马诺特、坦塔维登与耶姆雷哈纳·克里斯托斯）缺乏带确切公元年的同期文书，按数据契约保留「资料尚未校订」而不倒推虚构任期。本表采用不列颠百科全书与现代文书校勘之拉利贝拉约1185—1225年口径（1204年、1225年德布雷·利巴诺斯土地赐予文书及1209/1210年埃及使团为其硬锚点）；传统 Taddesse Tamrat 方案另作约1181—1221年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-lalibela-king",
+          "locator": "正文：King Lalibela (reigned c. 1185–1225)"
+        },
+        {
+          "sourceId": "source-derat-zagwe-monograph",
+          "locator": "Chapter 2：1204 and 1225 land grants anchoring Lalibela's active reign"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "1204—1225年间在位有同期文书与埃及文献双重确证，但确切登基与逝世年份存在数年的学界差异。"
+    },
+    {
+      "id": "reign-zagwe-yetbarak",
+      "personId": "person-zagwe-yetbarak",
+      "polityId": "polity-zagwe-dynasty",
+      "titles": ["扎格维国王"],
+      "localTitles": ["Negus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1270, "precision": "circa" },
+          "end": { "year": 1270, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "1226—1269年间（含纳阿库埃托·拉阿布及耶特巴拉克登基确年）缺乏带公元纪年的同期文书，保留「资料尚未校订」而不虚构即位年份；同期土地赐予文书确证耶特巴拉克实为扎格维国王，1270年叶库诺·阿姆拉克推翻扎格维王朝确切，此处保守锚定1270年易代节点（学界对当年战死末王 Za-Ilmaknun 是否即耶特巴拉克本人仍有讨论）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-medieval-ethiopia",
+          "locator": "The Zagwe Period：Yetbarak as attested late Zagwe ruler and 1270 dynastic end"
+        },
+        {
+          "sourceId": "source-britannica-zagwe",
+          "locator": "End of the Dynasty：1270 overthrow by Yekuno Amlak"
+        }
+      ],
+      "confidence": "low",
+      "confidenceNote": "1270年王朝终结年份确切，但耶特巴拉克即位起年无同期纪年且其与1270年战死末王的身份对应仍有学术讨论。"
+    }
+  ],
+  "reignVacancies": []
+}

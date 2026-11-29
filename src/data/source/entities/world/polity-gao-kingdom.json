@@ -1,0 +1,244 @@
+{
+  "order": 1180,
+  "entities": [
+    {
+      "id": "polity-gao-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "加奥王国",
+        "aliases": [
+          "高高王国",
+          "加奥古国",
+          "Gao Kingdom",
+          "Kingdom of Gao",
+          "Kawkaw",
+          "Kuku",
+          "Gao-Saney"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 800, "precision": "circa" },
+          "end": { "year": 1325, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用约800—1325年独立中世纪加奥（阿拉伯文献称 Kawkaw）王国口径：9世纪初花剌子密与9世纪后期雅库比已将 Kawkaw 记为西苏丹最强盛王国之一，加奥古城（Gao-Ancien）石构王宫与加奥萨内（Gao-Saney）考古层位亦支持9—12世纪形成跨撒哈拉贸易重镇与区域王权；13世纪末至约1325年前后（曼萨·萨库拉或曼萨·穆萨朝觐归途期间）加奥被纳入马里帝国体系，1353年伊本·白图泰到访时已属马里治下，15世纪中叶再以松尼王朝之姿独立并于1464年演进为桑海帝国。17世纪《苏丹史》所载早年扎（Za）王朝名录不得倒推为早期精确纪年，本条仅收录加奥萨内同期阿拉伯文大理石王室墓碑（Farias 校订）确证具名并带伊历卒年的12世纪初三位国王，其余年份保持「资料尚未校订」。中世纪外部文献写作阿拉伯语 Kawkaw，同期墓碑使用阿拉伯语 Malik 与扎吉（Zāghī）王族名而未见统一桑海语官方国号，故原名保持缺省并登记覆盖审查。",
+      "alternativeChronologies": [
+        {
+          "label": "马里早期征服口径（曼萨·萨库拉时期）",
+          "existencePeriods": [
+            {
+              "start": { "year": 800, "precision": "circa" },
+              "end": { "year": 1295, "precision": "circa" }
+            }
+          ],
+          "note": "伊本·赫勒敦记载曼萨·萨库拉（约1285—1300年）已将加奥纳入马里势力范围，约1325年曼萨·穆萨再行巩固。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-gao",
+              "locator": "History：late 13th to early 14th century incorporation of Gao into the Mali Empire"
+            },
+            {
+              "sourceId": "source-britannica-mansa-musa",
+              "locator": "Return from Pilgrimage：c. 1325 formal submission of Gao under Mansa Musa"
+            }
+          ]
+        },
+        {
+          "label": "连续至桑海帝国前夕的广义地方政权口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 800, "precision": "circa" },
+              "end": { "year": 1464, "precision": "circa" }
+            }
+          ],
+          "note": "若将14世纪马里藩属期及随后松尼王朝在加奥复兴的地方政权并入同一条目，则直接衔接1464年松尼·阿里建立的桑海帝国。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-insoll-gao",
+              "locator": "Introduction & Chronology：continuity from medieval Gao/Kawkaw to 15th-century Songhai"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "位于今马里东部尼日尔河大转弯处的中世纪西非商业与王权国家，阿拉伯地理文献称其为「高高」（Kawkaw）。早在9世纪雅库比即称其为苏丹诸国中最强盛者；加奥古城（Gao-Ancien）发掘的9—12世纪大型烧砖与石构王宫复合体、玻璃珠、铜锭及伊斯兰陶瓷表明，加奥通过撒哈拉中部商路直接连通北非马格里布、安达卢西亚与埃及。加奥萨内（Gao-Saney）出土的12世纪初安达卢西亚阿尔梅里亚大理石王室墓碑（刻有确切伊历卒年与 Malik 王衔），是西非最早的同期纪年王室铭文群之一。13世纪末至约1325年加奥归附马里帝国，后于15世纪演进为桑海帝国的政治核心。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-insoll-gao",
+          "locator": "Chapters 1–3：archaeology and history of Gao-Ancien and Gao-Saney (ca. AD 900–1250)"
+        },
+        {
+          "sourceId": "source-takezawa-cisse-gao",
+          "locator": "正文：9th–12th century royal palace excavations at Gao-Ancien and state formation of Kawkaw"
+        },
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Royal Stelae：contemporary dated Arabic epitaphs vs. 17th-century Timbuktu chronicles"
+        },
+        {
+          "sourceId": "source-britannica-gao",
+          "locator": "正文：early medieval Niger Bend trading center, Mali annexation, and Songhai prelude"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "9—12世纪加奥王国的存在与跨撒哈拉贸易地位有阿拉伯地理文献、王宫发掘及大理石纪年墓碑多重确证，但立国起年与归附马里的确切年份仍属约年口径。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-gao-abu-abdallah-muhammad",
+      "names": {
+        "primary": "阿布·阿卜杜拉·穆罕默德",
+        "aliases": [
+          "Abū ʿAbd Allāh Muḥammad ibn ʿAbd Allāh ibn Zāghī",
+          "Abu Abdallah Muhammad",
+          "Māma"
+        ]
+      },
+      "description": "加奥萨内（Gao-Saney）王室大理石墓碑所载最早具确切纪年的扎吉（Zāghī）王系国王（Malik），其安达卢西亚阿尔梅里亚大理石墓碑刻明卒于伊历494年1月1日（公元1100年11月6日），实证加奥王室在11—12世纪之交已采纳伊斯兰王号并与西地中海保持远程商贸联系。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Stela 1：Malik Abū ʿAbd Allāh Muḥammad b. ʿAbd Allāh b. Zāghī (d. 1 Muharram 494 AH / 1100 CE)"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：Almerian marble stelae of Gao-Saney Zāghī kings beginning in 1100 CE"
+        }
+      ]
+    },
+    {
+      "id": "person-gao-abu-bakr",
+      "names": {
+        "primary": "阿布·伯克尔",
+        "aliases": ["Abū Bakr ibn Abī Quḥāfa", "Abu Bakr"]
+      },
+      "description": "加奥萨内王室墓碑所载国王（Malik），袭用正统哈里发名号作为伊斯兰王室尊称，墓碑确证其卒于伊历503年（公元1110年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Royal Stelae：Malik Abū Bakr b. Abī Quḥāfa (d. 503 AH / 1110 CE)"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：dated 1110 CE royal epitaph at Gao-Saney"
+        }
+      ]
+    },
+    {
+      "id": "person-gao-yama-ibn-kuma",
+      "names": {
+        "primary": "亚马·伊本·库马",
+        "aliases": [
+          "Yāmā ibn Kumā ibn Zāghī",
+          "ʿUmar ibn al-Khaṭṭāb",
+          "Yama ibn Kuma"
+        ]
+      },
+      "description": "加奥萨内王室墓碑所载扎吉王系国王（Malik），铭文同时记载其本土名号 Yāmā ibn Kumā 与所采伊斯兰名号 ʿUmar ibn al-Khaṭṭāb，确证卒于伊历514年（公元1120年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Royal Stelae：Malik Yāmā b. Kumā b. Zāghī / ʿUmar b. al-Khaṭṭāb (d. 514 AH / 1120 CE)"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：1120 CE royal stela showing dual local and Islamic naming at Gao-Saney"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-gao-abu-abdallah-muhammad",
+      "personId": "person-gao-abu-abdallah-muhammad",
+      "polityId": "polity-gao-kingdom",
+      "titles": ["加奥国王"],
+      "localTitles": ["Malik"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1100, "precision": "circa" },
+          "end": { "year": 1100, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "加奥萨内大理石墓碑确证其卒于伊历494年1月1日（公元1100年11月6日），但未镌刻即位年份；本表仅锚定确证卒年，不据17世纪《苏丹史》倒推即位起年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Stela 1：death dated 1 Muharram 494 AH (6 November 1100 CE); accession unrecorded"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：1100 CE royal stela of Malik Abū ʿAbd Allāh Muḥammad"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "卒年有同期石刻精确纪年支撑，即位起年与在位时长未知。"
+    },
+    {
+      "id": "reign-gao-abu-bakr",
+      "personId": "person-gao-abu-bakr",
+      "polityId": "polity-gao-kingdom",
+      "titles": ["加奥国王"],
+      "localTitles": ["Malik"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1110, "precision": "circa" },
+          "end": { "year": 1110, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "加奥萨内大理石墓碑确证其卒于伊历503年（1110年），未镌刻即位年份；1101—1109年间可能即由其在位，但为严守铭文证据边界，不虚构未见刻载之即位年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Royal Stelae：death of Malik Abū Bakr dated 503 AH (1110 CE); accession unrecorded"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：1110 CE royal epitaph of Malik Abū Bakr"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "卒年有同期石刻精确纪年支撑，即位起年未见铭文记载。"
+    },
+    {
+      "id": "reign-gao-yama-ibn-kuma",
+      "personId": "person-gao-yama-ibn-kuma",
+      "polityId": "polity-gao-kingdom",
+      "titles": ["加奥国王"],
+      "localTitles": ["Malik"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1120, "precision": "circa" },
+          "end": { "year": 1120, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "加奥萨内大理石墓碑确证其卒于伊历514年（1120年），未镌刻即位年份；此处仅锚定确证卒年，不虚构早年在位起年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-farias-mali-inscriptions",
+          "locator": "Gao-Saney Royal Stelae：death of Malik Yāmā b. Kumā dated 514 AH (1120 CE); accession unrecorded"
+        },
+        {
+          "sourceId": "source-farias-1990-epigraphs",
+          "locator": "Saney Epigraphs (pp. 65–113)：1120 CE royal stela at Gao-Saney"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "卒年有同期石刻精确纪年支撑，即位起年与在位总年数未知。"
+    }
+  ],
+  "reignVacancies": []
+}

@@ -1,0 +1,394 @@
+{
+  "order": 1200,
+  "entities": [
+    {
+      "id": "polity-makuria-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "马库里亚王国",
+        "aliases": [
+          "穆库拉王国",
+          "栋古拉王国",
+          "多塔沃",
+          "Kingdom of Makuria",
+          "Makuria",
+          "Makouria",
+          "Dotawo",
+          "al-Muqurra"
+        ],
+        "local": "Dotawo",
+        "localLanguageTag": "onw-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 480, "precision": "circa" },
+          "end": { "year": 1317, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用现代努比亚考古学（Godlewski、Obłuski、Welsby）通行的约480—1317年马库里亚王国口径：5世纪末库施麦罗埃解体后的后麦罗埃努比亚精英在尼罗河东岸兴建旧栋古拉（Tungul）堡垒都城，6世纪中叶改宗基督教，约7世纪末至8世纪初默丘里奥斯时期与北方诺巴蒂亚合并；1317年5月29日穆斯林国王阿卜杜拉·巴尔尚布将旧栋古拉王座厅改建为清真寺（现存同期阿拉伯文碑铭确证），通常视为基督教马库里亚以旧栋古拉为都城之终结。另将6世纪中叶基督教化起年口径与1365年王廷迁离旧栋古拉延续口径列为替代年表。自12世纪以来的古努比亚语本土文书（如卡斯尔·伊卜里姆档案）称本国为 Dotawo（多塔沃），希腊语与阿拉伯语外部/官方文书则常称 Makuria / al-Muqurra；本表仅收录阿拉伯编年史与努比亚铭文直接锚定的7位代表君主，其余时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "基督教化起年口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 550, "precision": "circa" },
+              "end": { "year": 1317, "precision": "exact" }
+            }
+          ],
+          "note": "部分历史概述以6世纪中叶（约550—569年）接受拜占庭传教士改宗基督教作为中世纪马库里亚起点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-nubia",
+              "locator": "Christian Nubia：6th-century Christianization of Makuria and medieval Nubian kingdoms"
+            }
+          ]
+        },
+        {
+          "label": "含旧栋古拉废弃前晚期过渡口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 480, "precision": "circa" },
+              "end": { "year": 1365, "precision": "circa" }
+            }
+          ],
+          "note": "1317年王座厅改为清真寺后基督教与穆斯林王系仍在栋古拉拉锯数十年，直至1365年内乱后王廷永久迁离旧栋古拉并退守下努比亚多（Daw，今杰贝勒阿达一带），以古努比亚语自称多塔沃（Dotawo）延续至15世纪末。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-obluski-medieval-nubia",
+              "locator": "Old Dongola & Late Makuria：late 5th-century citadel foundation to 1317 mosque conversion and 1365 abandonment"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-east-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "库施王国解体后兴起于尼罗河中游（今苏丹北部及埃及最南部下努比亚）的中世纪基督教努比亚王国，以旧栋古拉（古努比亚语 Tungul）为都城。6世纪中叶接受基督教，约700年前后与北邻诺巴蒂亚合并，成为控扼尼罗河第一瀑布至第五瀑布走廊的区域强国。公元652年卡利杜鲁特在第二次栋古拉战役中抵御阿拉伯军队后，双方缔结著名的《巴克特协议》（Baqt），在倭马亚、阿拔斯与法蒂玛数百年间维系了埃及与努比亚相对和平的外交与礼仪贸易格局。马库里亚发展出繁荣的壁画艺术、大教堂建筑及古努比亚语、希腊语、科普特语并行的书写传统；1276年遭埃及马穆鲁克苏丹拜巴尔斯攻破旧栋古拉后陷入外部干预，1317年旧栋古拉王座厅改建为清真寺，标志着基督教马库里亚中心时代的终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-obluski-medieval-nubia",
+          "locator": "正文：archaeology of Makuria, late 5th-century founding of Old Dongola, and 14th-century transition"
+        },
+        {
+          "sourceId": "source-ruffini-medieval-nubia",
+          "locator": "Introduction & Chapter 1：Old Nubian endonym Dotawo, administrative literacy, and Makurian society"
+        },
+        {
+          "sourceId": "source-zurawski-nubia-topography",
+          "locator": "正文：unification with Nobatia and political geography of Makuria along the Middle Nile"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Christian Nubia & Old Dongola：Makuria chronology, Baqt diplomacy, and 1317 throne-hall mosque conversion"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "652—1317年间的核心史事与若干君主获阿拉伯史料与努比亚铭文交叉确证，但5世纪末立国上限及大量国王的精确交接年仍存在年代争议。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-makuria-qalidurut",
+      "names": { "primary": "卡利杜鲁特", "aliases": ["Qalidurut"] },
+      "description": "7世纪中叶马库里亚国王，历史文献中最早具名可考的马库里亚君主。公元652年在第二次栋古拉战役中率努比亚弓手击退阿拉伯远征军，随后与埃及长官阿卜杜拉·伊本·萨德议定延续数世纪的《巴克特协议》（Baqt）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "正文：652 CE defense of Dongola under Qalidurut and establishment of the Baqt framework"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Arab Invasions and the Baqt：Qalidurut (fl. 651–652) as earliest named Makurian king"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-merkurios",
+      "names": { "primary": "默丘里奥斯", "aliases": ["Merkurios", "Mercurius"] },
+      "description": "7世纪末至8世纪初马库里亚国王，被后世埃及科普特文献誉为「新君士坦丁」。下努比亚法拉斯（Faras，公元707年在位第11年）奠基碑铭与泰法（Taifa，公元710年12月14日）建筑铭文确证其纪年与北向统治，学界普遍认为马库里亚与诺巴蒂亚的政治整合在其治下完成。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-zurawski-nubia-topography",
+          "locator": "Unification of Makuria and Nobatia：reign of Merkurios (acc. c. 697) and Faras/Taifa inscriptions"
+        },
+        {
+          "sourceId": "source-lajtar-ochala-nubian-literacy",
+          "locator": "Epigraphy：Faras (707 CE, Year 11) and Taifa (710 CE) dated inscriptions of King Merkurios"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-zacharias-iii",
+      "names": { "primary": "撒迦利亚三世", "aliases": ["Zacharias III", "Zacharias"] },
+      "description": "9世纪马库里亚国王，在阿拉伯内战后因《巴克特协议》欠缴危机面临阿拔斯哈里发国军事压力，于835—836年派遣长子乔治（后为乔治一世）赴巴格达谒见哈里发穆阿台绥姆，成功豁免旧欠并将交付周期改订为三年一次。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Abbasid Renegotiation：Zacharias III dispatching Prince Georgios in 835–836 to Caliph al-Mu'tasim"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Golden Age of Makuria：Zacharias III (c. 835–856) and the 835–836 diplomatic mission to Baghdad"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-georgios-i",
+      "names": { "primary": "乔治一世", "aliases": ["Georgios I", "George I"] },
+      "description": "9世纪马库里亚著名国王，撒迦利亚三世之子。早年作为王储/共治者于835—836年率庞大使团出使巴格达重订《巴克特协议》，归国继位后大兴旧栋古拉与努比亚教堂营建，开启马库里亚盛世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Abbasid Renegotiation：Prince Georgios mission (835–836) and subsequent reign"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Golden Age of Makuria：reign of Georgios I (c. 856–887) following the Baghdad mission"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-georgios-ii",
+      "names": { "primary": "乔治二世", "aliases": ["Georgios II", "George II"] },
+      "description": "10世纪后期马库里亚国王。969年法蒂玛王朝占领埃及后，乔治二世在旧栋古拉接待法蒂玛使节伊本·苏莱姆·阿斯瓦尼，同意续行《巴克特协议》但婉拒改宗伊斯兰教，并与亚历山大科普特牧首区及埃塞俄比亚教会保持书信往来。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Fatimid Period：King Georgios II hosting Ibn Sulaym al-Uswani at Old Dongola (969–973)"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Fatimid Relations：Georgios II (c. 969–1002) and al-Uswani diplomatic mission"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-solomon",
+      "names": { "primary": "所罗门", "aliases": ["Solomon", "Salomo"] },
+      "description": "11世纪后期马库里亚国王，约1077—1079/1080年间在位，后按母系继位惯例逊位予外甥乔治并退隐至阿斯旺附近圣奥努弗里乌斯修道院（al-Wadi）苦修；约1079—1080年被上埃及库斯长官截获押送开罗，法蒂玛宰相巴德尔·贾马利遂以王礼款待并赐宅供养，约1081年终老于开罗。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Fatimid Relations：King Solomon (c. 1077–1080), abdication to monastic life, capture near Aswan, and honorable reception in Cairo"
+        },
+        {
+          "sourceId": "source-ruffini-medieval-nubia",
+          "locator": "Royal Succession：matrilineal succession and abdication of King Solomon"
+        }
+      ]
+    },
+    {
+      "id": "person-makuria-david",
+      "names": { "primary": "大卫", "aliases": ["David", "Dawud"] },
+      "description": "13世纪后期马库里亚国王，1272年袭击红海港口艾扎卜与阿斯旺，引发埃及马穆鲁克苏丹拜巴尔斯于1276年大举南征攻破旧栋古拉；大卫逃亡，马库里亚从此步入马穆鲁克频繁干预的晚期衰落阶段。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-dongola",
+          "locator": "History：1272 Nubian raids and 1276 Mamluk capture of Old Dongola"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Mamluk Intervention：King David (c. 1268–1276) and Baybars 1276 campaign"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-makuria-qalidurut",
+      "personId": "person-makuria-qalidurut",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 651, "precision": "circa" },
+          "end": { "year": 652, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "仅651—652年第二次栋古拉战役及缔结《巴克特协议》见载于阿拉伯史料，其即位与卒年均无同期纪年，不虚构扩展任期；480—650年间早期国王保留「资料尚未校订」。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "正文：Qalidurut attested in 651–652 CE at Dongola"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Arab Invasions and the Baqt：Qalidurut (fl. 651–652)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "652年战事与议和有明确历史锚点，但前后在位起止未见记载。"
+    },
+    {
+      "id": "reign-makuria-merkurios",
+      "personId": "person-makuria-merkurios",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 697, "precision": "circa" },
+          "end": { "year": 710, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "707年（在位第11年）法拉斯大教堂奠基铭文反推其约697年即位，710年12月14日泰法建筑铭文进一步实证其在下努比亚执政；部分学者推算其在位可延至约722年，本表保守锚定至铭文实证之710年前后。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-lajtar-ochala-nubian-literacy",
+          "locator": "Epigraphy：Faras (707 CE, Year 11) and Taifa (710 CE) inscriptions dating Merkurios from c. 697"
+        },
+        {
+          "sourceId": "source-zurawski-nubia-topography",
+          "locator": "Unification of Makuria and Nobatia：Merkurios (c. 697–710+)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "697年即位与710年在位获法拉斯、泰法同期石刻精确交叉印证，终年无明确碑铭。"
+    },
+    {
+      "id": "reign-makuria-zacharias-iii",
+      "personId": "person-makuria-zacharias-iii",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 835, "precision": "circa" },
+          "end": { "year": 856, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "711—834年间的西里亚库斯（Cyriacus）等君主精确交接年多缺载，保留自然空档；835—836年遣子乔治出使巴格达为撒迦利亚三世关键纪年锚点。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Abbasid Renegotiation：Zacharias III active in 835–836"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Golden Age of Makuria：Zacharias III (c. 835–856)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "835—836年外交事件纪年确凿，即位与退位精确年份依努比亚史学约年口径。"
+    },
+    {
+      "id": "reign-makuria-georgios-i",
+      "personId": "person-makuria-georgios-i",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 856, "precision": "circa" },
+          "end": { "year": 887, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "835—836年以王储/共治者身份出使阿拔斯宫廷；独立在位期据努比亚铭文与编年校勘多定于约856—887年（亦有文献推延至约892年或10世纪初），均属约年口径。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Golden Age of Makuria：Georgios I sole reign (c. 856–887)"
+        },
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Abbasid Renegotiation：Georgios I reign following Baghdad mission"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "独立在位起止年依赖努比亚铭文与编年校勘推算，标作约年。"
+    },
+    {
+      "id": "reign-makuria-georgios-ii",
+      "personId": "person-makuria-georgios-ii",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 969, "precision": "circa" },
+          "end": { "year": 1002, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "969—973年间接待法蒂玛使节阿斯瓦尼为明确同期锚点；9世纪末至10世纪中叶部分君主序次存在分歧，保留「资料尚未校订」。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spaulding-baqt",
+          "locator": "Fatimid Period：Georgios II active from 969 during al-Uswani mission"
+        },
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Fatimid Relations：Georgios II (c. 969–1002)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "969年后在位有阿斯瓦尼与科普特教会书信确证，终年属努比亚史学约年口径。"
+    },
+    {
+      "id": "reign-makuria-solomon",
+      "personId": "person-makuria-solomon",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1077, "precision": "circa" },
+          "end": { "year": 1080, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "法蒂玛文献载其约1079—1080年逊位隐修并被押送至开罗获礼遇，具体即位起年与逊位单年存在1077—1079或1077—1080等校勘差异。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Fatimid Relations：Solomon (c. 1077–1080) abdication attested in Fatimid sources"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "退位赴开罗年份较为清楚，但即位起年与精确逊位年份仍属约年。"
+    },
+    {
+      "id": "reign-makuria-david",
+      "personId": "person-makuria-david",
+      "polityId": "polity-makuria-kingdom",
+      "titles": ["马库里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1268, "precision": "circa" },
+          "end": { "year": 1276, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "1272年袭艾扎卜与阿斯旺及1276年马穆鲁克攻破旧栋古拉流亡纪年确切；1276—1317年间受马穆鲁克扶持或反抗的诸短命王系变动频仍，暂保留自然空档。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-christian-nubia",
+          "locator": "Mamluk Intervention：King David (c. 1268–1276) and Baybars 1276 campaign"
+        },
+        {
+          "sourceId": "source-britannica-dongola",
+          "locator": "History：1276 Mamluk sack of Old Dongola"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "1272年军事冲突与1276年马穆鲁克攻破旧栋古拉纪年确凿，但大卫即位起年（约1268年）属约年口径。"
+    }
+  ],
+  "reignVacancies": []
+}

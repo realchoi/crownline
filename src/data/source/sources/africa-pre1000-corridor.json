@@ -1,0 +1,454 @@
+[
+  {
+    "id": "source-oxfordre-ghana",
+    "title": "The Empire of Ghana",
+    "sourceType": "secondary",
+    "citation": "Nikolas Gestrich, 'The Empire of Ghana', Oxford Research Encyclopedia of African History (Oxford University Press, 2019)；用于核对加纳（瓦加杜）帝国文献首见（8世纪末法扎里）、昆比萨利赫与西萨赫勒考古分期、巴克里记载及13世纪并入马里帝国的现代学术口径。",
+    "authors": ["Nikolas Gestrich"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.396",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-gestrich-macdonald-ghana-kawkaw",
+    "title": "On the Margins of Ghana and Kawkaw: Four Seasons of Excavation at Tongo Maaré Diabal (AD 500–1150), Mali",
+    "sourceType": "secondary",
+    "citation": "Nikolas Gestrich and Kevin C. MacDonald, 'On the Margins of Ghana and Kawkaw: Four Seasons of Excavation at Tongo Maaré Diabal (AD 500–1150), Mali', Journal of African Archaeology (2018)；用于核对公元500—1150年西非萨赫勒地带加纳与加奥（Kawkaw）之间的区域贸易与聚落联系。",
+    "authors": ["Nikolas Gestrich", "Kevin C. MacDonald"],
+    "publisher": "Brill / De Gruyter",
+    "url": "https://doi.org/10.1163/21915784-20180001",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-ghana-empire",
+    "title": "Ghana (historical West African empire)",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Ghana (historical West African empire)；用于核对加纳帝国7—13世纪存续区间、索宁克语自称 Wagadu、黄金与食盐跨撒哈拉贸易课税体系及13世纪被马里吸纳的通史口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Ghana-historical-West-African-empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-trans-saharan-gold",
+    "title": "The Trans-Saharan Gold Trade (7th–14th Century)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Trans-Saharan Gold Trade (7th–14th Century)；用于核对7—14世纪跨撒哈拉黄金贸易网络、北非铸币需求（含法蒂玛王朝）与加纳帝国黄金贸易枢纽地位。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-western-sudan",
+    "title": "The Empires of the Western Sudan",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: The Empires of the Western Sudan；用于核对加纳、马里与桑海在西苏丹萨赫勒—草原贸易带中的兴替脉络。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-empires-of-the-western-sudan",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-koumbi-saleh",
+    "title": "Site archéologique de Kumbi Saleh",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 1546): Site archéologique de Kumbi Saleh (Mauritania)；说明昆比萨利赫片岩建筑群、清真寺遗址及其作为加纳帝国核心城市遗址的考古地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/1546/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-koumbi-saleh",
+    "title": "OpenStreetMap Way 431889023: Koumbi Saleh",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 431889023 (Koumbi Saleh, Hodh Ech Chargui, Mauritania)；提供昆比萨利赫考古遗址 WGS 84 实测坐标锚点。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/431889023",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-koumbi-saleh",
+    "title": "GeoNames Feature 2378480: Koumbi Salèh",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 2378480 (Koumbi Salèh, Hodh Ech Chargui, Mauritania, SRUIN)；交叉核对昆比萨利赫遗址 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/2378480/koumbi-saleh.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-al-bakri",
+    "title": "al-Bakri",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: al-Bakri；用于核对1067—1068年成书的《道里邦国志》对加纳国王巴斯、通卡·马宁、加奥（Kawkaw）及西非跨撒哈拉贸易的同期记载。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/al-Bakri",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-sundiata",
+    "title": "Sundiata Keita",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Sundiata Keita；用于核对约1235—1240年松迪亚塔击败索索并吸纳衰落中的加纳（瓦加杜）故地、奠定马里帝国霸权的口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Sundiata-Keita",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-mansa-musa",
+    "title": "Musa I of Mali",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Musa I of Mali；用于核对约1325年曼萨·穆萨朝觐归途收服加奥与廷巴克图、巩固马里对尼日尔河弯控制的史料口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Musa-I-of-Mali",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-insoll-gao",
+    "title": "Islam, Archaeology and History: Gao Region (Mali) ca. AD 900–1250",
+    "sourceType": "secondary",
+    "citation": "Timothy Insoll, Islam, Archaeology and History: Gao Region (Mali) ca. AD 900–1250 (BAR International Series 647, 1996)；用于核对加奥古城（Gao-Ancien）与加奥萨内（Gao-Saney）9—13世纪跨撒哈拉贸易、伊斯兰化与物质文化考古分期。",
+    "authors": ["Timothy Insoll"],
+    "publisher": "BAR Publishing / University of Michigan Press",
+    "url": "https://doi.org/10.30861/9780860548324",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-takezawa-cisse-gao",
+    "title": "Discovery of the earliest royal palace in Gao and its implications for the history of West Africa",
+    "sourceType": "secondary",
+    "citation": "Shoichiro Takezawa and Mamadou Cissé, 'Discovery of the earliest royal palace in Gao and its implications for the history of West Africa', Cahiers d'études africaines 208 (2012)；用于核对加奥古城（Gao-Ancien）9—12世纪王宫石构建筑发掘与加奥王国（Kawkaw）早期国家化证据。",
+    "authors": ["Shoichiro Takezawa", "Mamadou Cissé"],
+    "publisher": "OpenEdition / Éditions de l'EHESS",
+    "url": "https://doi.org/10.4000/etudesafricaines.17167",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-farias-mali-inscriptions",
+    "title": "West African Medieval Arabic Inscriptions",
+    "sourceType": "secondary",
+    "citation": "Paulo Fernando de Moraes Farias, 'West African Medieval Arabic Inscriptions', in Encyclopédie des historiographies: Afriques, Amériques, Asies (Presses de l'Inalco, 2020)；概述并校订加奥萨内（Gao-Saney）12世纪初带确切伊历纪年的安达卢西亚阿尔梅里亚大理石王室墓碑（阿布·阿卜杜拉·穆罕默德、阿布·伯克尔、亚马·伊本·库马）与后出廷巴克图编年史之差异。",
+    "authors": ["Paulo Fernando de Moraes Farias"],
+    "publisher": "Presses de l'Inalco",
+    "url": "https://doi.org/10.4000/books.pressesinalco.29920",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-farias-1990-epigraphs",
+    "title": "The Oldest Extant Writing of West Africa: Medieval Epigraphs from Issuk, Saney, and Egef-n-Tawaqqast (Mali)",
+    "sourceType": "secondary",
+    "citation": "Paulo Fernando de Moraes Farias, 'The Oldest Extant Writing of West Africa: Medieval Epigraphs from Issuk, Saney, and Egef-n-Tawaqqast (Mali)', Journal des africanistes 60, no. 2 (1990): 65–113；用于核对加奥萨内（Saney）12世纪初带确切伊历卒年的扎吉（Zāghī）王室阿拉伯文大理石墓碑（1100、1110、1120年）及其与后出编年史的考据关系。",
+    "authors": ["Paulo Fernando de Moraes Farias"],
+    "publisher": "Société des Africanistes / Persée",
+    "url": "https://doi.org/10.3406/jafr.1990.2452",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-gao",
+    "title": "Gao",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Gao；用于核对加奥作为尼日尔河弯早期商业王国中心、14世纪归附马里帝国并于15世纪成为桑海帝国都城的历史脉络。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Gao",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-gao",
+    "title": "GeoNames Feature 2457163: Gao",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 2457163 (Gao, Gao Region, Mali)；提供加奥古城所在地 WGS 84 实测坐标锚点，与桑海帝国加奥点位衔接。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/2457163/gao.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-fattovich-yeha",
+    "title": "Reconsidering Yeha, c. 800–400 BC",
+    "sourceType": "secondary",
+    "citation": "Rodolfo Fattovich, 'Reconsidering Yeha, c. 800–400 BC', African Archaeological Review 26 (2009)；用于核对达姆特（Dʿmt）前阿克苏姆埃塞—萨巴王国约公元前800—前400年考古年代、耶哈大庙与格拉特·贝阿尔·格布里宫殿遗址，以及缺乏独立绝对纪年王表的史料边界。",
+    "authors": ["Rodolfo Fattovich"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1007/s10437-009-9063-3",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-oxfordre-meroe-aksum",
+    "title": "Meroe and Aksum",
+    "sourceType": "secondary",
+    "citation": "Alemseged Beldados, 'Meroe and Aksum', Oxford Research Encyclopedia of African History (Oxford University Press, 2023)；用于核对非洲之角北部前阿克苏姆达姆特（Dʿmt）传统向阿克苏姆王国演进的长期考古脉络。",
+    "authors": ["Alemseged Beldados"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.1083",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-yeha",
+    "title": "The Cultural Heritage of Yeha",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 6477): The Cultural Heritage of Yeha (Ethiopia)；说明耶哈大庙（奉阿尔马卡神）、格拉特·贝阿尔·格布里宫殿与竖井墓群作为公元前1千纪前半期达姆特政治宗教中心的遗产价值。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/6477/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-yeha-temple",
+    "title": "OpenStreetMap Way 263669786: Yeha Temple",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 263669786 (Yeha Temple, Central Tigray, Ethiopia)；提供耶哈大庙遗址本体 WGS 84 实测坐标锚点。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/263669786",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-yeha",
+    "title": "GeoNames Feature 325927: Yeha",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 325927 (Yeha, Tigray Region, Ethiopia, SRUIN)；交叉核对耶哈前阿克苏姆遗址区现代地名与区域位置。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/325927/yeha.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-obluski-medieval-nubia",
+    "title": "The Archaeology of Medieval Nubian Kingdoms",
+    "sourceType": "secondary",
+    "citation": "Artur Obłuski, 'The Archaeology of Medieval Nubian Kingdoms', in The Oxford Handbook of Ancient Nubia (Oxford University Press, 2021)；用于核对后麦罗埃时代马库里亚王国兴起、5世纪末旧栋古拉（Tungul）堡垒建都及14世纪初转型考古年代。",
+    "authors": ["Artur Obłuski"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780190496272.013.39",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-lajtar-ochala-nubian-literacy",
+    "title": "Language Use and Literacy in Late Antique and Medieval Nubia",
+    "sourceType": "secondary",
+    "citation": "Adam Łajtar and Grzegorz Ochała, 'Language Use and Literacy in Late Antique and Medieval Nubia', in The Oxford Handbook of Ancient Nubia (Oxford University Press, 2021)；用于核对中世纪努比亚古努比亚语（Old Nubian）、希腊语与科普特语铭文文书体系及王室纪年铭文。",
+    "authors": ["Adam Łajtar", "Grzegorz Ochała"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780190496272.013.37",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-zurawski-nubia-topography",
+    "title": "The Topography of Power in Medieval Nubia",
+    "sourceType": "secondary",
+    "citation": "Bogdan Żurawski, 'The Topography of Power in Medieval Nubia', in The Oxford Handbook of Ancient Nubia (Oxford University Press, 2021)；用于核对马库里亚合并诺巴蒂亚后的政治地理格局与旧栋古拉王权核心。",
+    "authors": ["Bogdan Żurawski"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780190496272.013.38",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-ruffini-medieval-nubia",
+    "title": "Medieval Nubia: A Social and Economic History",
+    "sourceType": "secondary",
+    "citation": "Giovanni R. Ruffini, Medieval Nubia: A Social and Economic History (Oxford University Press, 2012)；用于核对古努比亚语自称 Dotawo（多塔沃）作为马库里亚王国本国称谓的文书实证及努比亚社会行政结构。",
+    "authors": ["Giovanni R. Ruffini"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199891634.001.0001",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-spaulding-baqt",
+    "title": "Medieval Christian Nubia and the Islamic World: A Reconsideration of the Baqt Treaty",
+    "sourceType": "secondary",
+    "citation": "Jay Spaulding, 'Medieval Christian Nubia and the Islamic World: A Reconsideration of the Baqt Treaty', The International Journal of African Historical Studies 28 (1995)；用于核对公元652年《巴克特协议》在倭马亚、阿拔斯与法蒂玛时期作为埃及—马库里亚对等外交与礼仪贸易框架的史学重估，不将其误读为政治臣属。",
+    "authors": ["Jay Spaulding"],
+    "publisher": "Boston University African Studies Center / JSTOR",
+    "url": "https://doi.org/10.2307/221175",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-oxfordre-christian-nubia",
+    "title": "Christian and Islamic Nubia, 543–1820",
+    "sourceType": "secondary",
+    "citation": "Bogdan Żurawski, 'Christian and Islamic Nubia, 543–1820', Oxford Research Encyclopedia of African History (Oxford University Press, 2021)；用于核对基督教马库里亚王国存续脉络、代表君主（卡利杜鲁特、默丘里奥斯、撒迦利亚三世、乔治一世、乔治二世、所罗门、大卫）、835—836年乔治出使巴格达、阿斯瓦尼使团及1317年旧栋古拉王座厅改建清真寺口径。",
+    "authors": ["Bogdan Żurawski"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.407",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-dongola",
+    "title": "Dongola",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Dongola；用于核对旧栋古拉（Old Dongola）作为基督教马库里亚王国都城、652年抵御阿拉伯进攻与14世纪衰落的历史概况。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Dongola",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-nubia",
+    "title": "Nubia",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Nubia；用于核对库施王国解体后诺巴蒂亚、马库里亚与阿洛迪亚三个基督教努比亚王国的兴起与尼罗河中游延续脉络。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Nubia",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-old-dongola",
+    "title": "Old Dongola",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 652): Old Dongola (Sudan)；说明旧栋古拉作为马库里亚王国都城、教堂壁画与王座厅遗址的突出价值。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/652/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-old-dongola",
+    "title": "GeoNames Feature 11887229: Old Dongola",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 11887229 (Old Dongola, Northern State, Sudan)；提供旧栋古拉考古遗址本体 WGS 84 实测坐标锚点（区分下游现代新栋古拉）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/11887229/old-dongola.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-old-dongola",
+    "title": "OpenStreetMap Way 194217480: Old Dongola",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 194217480 (Old Dongola, Northern State, Sudan)；交叉核对尼罗河东岸旧栋古拉堡垒遗址坐标。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/194217480",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-oxfordre-medieval-ethiopia",
+    "title": "“Medieval” Ethiopia",
+    "sourceType": "secondary",
+    "citation": "Alessandro Bausi and Jacopo Gnisci, '“Medieval” Ethiopia', Oxford Research Encyclopedia of African History (Oxford University Press, 2024)；用于核对后阿克苏姆至扎格维王朝、长短年表争议、土地赐予文书与1270年所罗门王朝易代的现代史学口径。",
+    "authors": ["Alessandro Bausi", "Jacopo Gnisci"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.1082",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-derat-zagwe-monograph",
+    "title": "L'énigme d'une dynastie sainte et usurpatrice dans le royaume chrétien d'Éthiopie, XIe au XIIIe siècle",
+    "sourceType": "secondary",
+    "citation": "Marie-Laure Derat, L'énigme d'une dynastie sainte et usurpatrice dans le royaume chrétien d'Éthiopie, XIe au XIIIe siècle (Hagiologia 14, Brepols, 2018)；用于核对扎格维王朝土地赐予文书（含拉利贝拉1204、1225年文书）、hasani 王衔、岩石教堂营建、早期诸王纪年缺口及「扎格维」称号在后世所罗门编年史中的构建。",
+    "authors": ["Marie-Laure Derat"],
+    "publisher": "Brepols",
+    "url": "https://doi.org/10.1484/M.HAG-EB.5.114822",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-zagwe",
+    "title": "Zagwe dynasty",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Zagwe dynasty；用于核对扎格维王朝约1137—1270年短年表口径、阿高人拉斯特中心、主要君主与1270年被叶库诺·阿姆拉克推翻的通史叙述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Zagwe-dynasty",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-lalibela-king",
+    "title": "Lalibela (Zagwe emperor of Ethiopia)",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Lalibela (Zagwe emperor of Ethiopia)；用于核对拉利贝拉国王约1185—1225年在位口径、罗哈（拉利贝拉）岩石教堂群及遣使埃及记述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Lalibela",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-lalibela",
+    "title": "Rock-Hewn Churches, Lalibela",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (ID 18): Rock-Hewn Churches, Lalibela；说明拉利贝拉（古称罗哈）11座12—13世纪整岩开凿教堂及作为扎格维王朝宗教政治中心的遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/18",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-lalibela",
+    "title": "GeoNames Feature 332288: Lalibela",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 332288 (Lalibela, Amhara Region, Ethiopia)；提供拉利贝拉城与岩石教堂群实际 WGS 84 坐标锚点。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/332288/lalibela.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-lalibela",
+    "title": "OpenStreetMap Node 71464974: Lalibela",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 71464974 (Lalibela, North Wollo, Amhara, Ethiopia)；交叉核对拉利贝拉现代城镇与教堂群核心位置坐标。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/71464974",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-huffman-mapungubwe-book",
+    "title": "Mapungubwe: Ancient African Civilisation on the Limpopo",
+    "sourceType": "secondary",
+    "citation": "Thomas N. Huffman, Mapungubwe: Ancient African Civilisation on the Limpopo (Wits University Press, 2005)；用于核对林波波—沙舍河汇流处施罗达（约900—1000年）、K2（约1000—1220年）向马蓬古布韦山顶神圣王权国家（约1220—1290年）演进的考古分期与无同期书面王表边界。",
+    "authors": ["Thomas N. Huffman"],
+    "publisher": "Wits University Press",
+    "url": "https://doi.org/10.18772/12005014082",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-huffman-mapungubwe-zimbabwe",
+    "title": "Mapungubwe and the Origins of the Zimbabwe Culture",
+    "sourceType": "secondary",
+    "citation": "Thomas N. Huffman, 'Mapungubwe and the Origins of the Zimbabwe Culture', South African Archaeological Society Goodwin Series 8 (2000)；用于核对马蓬古布韦（约1220—1290年）山顶王宫空间分层与大津巴布韦文化兴起之衔接。",
+    "authors": ["Thomas N. Huffman"],
+    "publisher": "South African Archaeological Society / JSTOR",
+    "url": "https://doi.org/10.2307/3858043",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wood-glass-bead-sequence",
+    "title": "A Glass Bead Sequence for Southern Africa from the 8th to the 16th Century AD",
+    "sourceType": "secondary",
+    "citation": "Marilee Wood, 'A Glass Bead Sequence for Southern Africa from the 8th to the 16th Century AD', Journal of African Archaeology 9, no. 1 (2011): 67–84；用于以玻璃珠类型学（Mapungubwe Oblate 珠系）实证马蓬古布韦通过印度洋中介贸易网与东非斯瓦希里港口（含基尔瓦）的物资联系。",
+    "authors": ["Marilee Wood"],
+    "publisher": "Brill / De Gruyter",
+    "url": "https://doi.org/10.3213/1612-1651-10184",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-chirikure-great-zimbabwe",
+    "title": "Great Zimbabwe: Reclaiming a 'Confiscated' Past",
+    "sourceType": "secondary",
+    "citation": "Shadreck Chirikure, Great Zimbabwe: Reclaiming a 'Confiscated' Past (Routledge, 2020)；用于核对马蓬古布韦与大津巴布韦在13世纪并存、黄金贸易网络与多中心演进的当代南部非洲考古讨论。",
+    "authors": ["Shadreck Chirikure"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9780367810412",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-met-mapungubwe",
+    "title": "Mapungubwe (ca. 1050–1270)",
+    "sourceType": "institutional",
+    "citation": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History: Mapungubwe (ca. 1050–1270)；用于核对马蓬古布韦黄金犀牛雕像、山顶王室墓葬、含K2过渡期之约1050—1270年替代口径及与基尔瓦印度洋贸易的衔接。",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/mapungubwe",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-mapungubwe",
+    "title": "Mapungubwe",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Mapungubwe；用于核对马蓬古布韦作为南部非洲早期分层王国、13世纪全盛与1300年前后气候变干后废弃的通史叙述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Mapungubwe",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-mapungubwe",
+    "title": "Mapungubwe Cultural Landscape",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (ID 1099): Mapungubwe Cultural Landscape (South Africa)；说明林波波—沙舍河汇流处公元900—1300年文化景观及约1220—1290年马蓬古布韦王国全盛期、与印度洋及中国瓷器/玻璃珠贸易联系。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1099",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-mapungubwe-maps",
+    "title": "Mapungubwe Cultural Landscape - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre (ID 1099): Mapungubwe Cultural Landscape 官方遗产地图与登记坐标；提供马蓬古布韦文化景观 WGS 84 登记经纬度（S22 11 33 E29 14 20）作区域锚点。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1099/maps/",
+    "accessedAt": "2026-11-29"
+  }
+]

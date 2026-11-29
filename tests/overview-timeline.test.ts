@@ -130,9 +130,9 @@ describe("多地区全览分组", () => {
       range: { startYear: 700, endYear: 1893 }
     });
     expect(groups[0]!.matches.map(({ entity }) => entity.names.primary)).toEqual(
-      expect.arrayContaining(["马里帝国", "桑海帝国", "卡涅姆-博尔努帝国"])
+      expect.arrayContaining(["加纳帝国", "加奥王国", "卡涅姆-博尔努帝国", "马里帝国", "桑海帝国"])
     );
-    expect(groups[0]!.matches).toHaveLength(3);
+    expect(groups[0]!.matches).toHaveLength(5);
   });
 
   it("单年实体扩展为安全绘制跨度且不产生空组", () => {

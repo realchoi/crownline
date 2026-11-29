@@ -185,7 +185,7 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     });
   });
 
-  it("史诗历史切片镜头剧场支持 7 个切片飞越、首帧鼠标拖拽/滚轮立即打断自动镜头及下一站/退出剧场", async () => {
+  it("史诗历史切片镜头剧场支持 8 个切片飞越、首帧鼠标拖拽/滚轮立即打断自动镜头及下一站/退出剧场", async () => {
     window.history.replaceState(null, "", "/?view=atlas&mode=point&year=100");
     const user = setupUser();
     const { container } = renderApp();
@@ -208,7 +208,7 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
 
     await user.click(voyageTrigger);
     const voyageMenu = screen.getByRole("region", { name: "史诗历史切片镜头剧场列表" });
-    expect(within(voyageMenu).getAllByRole("button")).toHaveLength(7);
+    expect(within(voyageMenu).getAllByRole("button")).toHaveLength(8);
 
     await user.click(within(voyageMenu).getByRole("button", { name: /盛唐与阿拔斯/ }));
 

@@ -32,7 +32,7 @@ export const EVENT_BEACON_EPISTEMIC_NOTE =
 /**
  * 已校订事件的既有地理快照锚点映射（只复用源数据既有坐标，绝不虚构事件坐标）：
  * - 无明确既有地理快照承载点的事件（如卡迭石战役、埃德萨战役、曼齐克特战役、黑石号沉船、澶渊之盟、
- *   维也纳之战、第一次帕尼帕特战役、阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
+ *   叶库诺·阿姆拉克推翻扎格维王朝、维也纳之战、第一次帕尼帕特战役、阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
  */
 export interface EventBeaconAnchorSpec {
   readonly eventId: string;
@@ -137,6 +137,22 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorNote: "复用拉萨会盟碑所在吐蕃都城逻些地理快照（双方亦曾于长安盟誓）"
   },
   {
+    eventId: "event-makuria-georgios-embassy-835",
+    snapshotId: "geo-abbasid-baghdad",
+    anchorEntityId: "polity-abbasid-caliphate",
+    years: [835],
+    anchorNote:
+      "马库里亚王储乔治抵巴格达谒见哈里发穆阿台绥姆重订《巴克特协议》，复用阿拔斯都城巴格达地理快照"
+  },
+  {
+    eventId: "event-fatimid-al-uswani-embassy-dongola-970",
+    snapshotId: "geo-makuria-old-dongola",
+    anchorEntityId: "polity-makuria-kingdom",
+    years: [969, 970, 971, 972, 973],
+    anchorNote:
+      "法蒂玛使节阿斯瓦尼南赴旧栋古拉觐见乔治二世并续订《巴克特协议》，复用马库里亚都城旧栋古拉地理快照"
+  },
+  {
     eventId: "event-chola-embassy-song-1015",
     snapshotId: "geo-northern-song-kaifeng",
     anchorEntityId: "polity-cn-northern-song",
@@ -163,6 +179,14 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorEntityId: "polity-abbasid-caliphate",
     years: [1258],
     anchorNote: "攻陷发生于阿拔斯都城巴格达，复用已校订都城地理快照"
+  },
+  {
+    eventId: "event-mansa-musa-gao-submission-1325",
+    snapshotId: "geo-gao-kingdom-gao",
+    anchorEntityId: "polity-gao-kingdom",
+    years: [1325],
+    anchorNote:
+      "曼萨·穆萨朝觐归途驻跸加奥接受归附并建清真寺，复用加奥古城地理快照（初服年份存在萨库拉与穆萨两种史源口径）"
   },
   {
     eventId: "event-ayutthaya-angkor-1431",
@@ -330,6 +354,14 @@ function resolvePrecisionLabel(periods: readonly HistoricalInterval[]): string {
   return DATE_PRECISION_LABELS.exact;
 }
 
+function isAnchorActiveForYear(
+  spec: EventBeaconAnchorSpec,
+  currentYear: number,
+  activeSnapshotIds: ReadonlySet<string>
+): boolean {
+  return spec.years.includes(currentYear) && activeSnapshotIds.has(spec.snapshotId);
+}
+
 /**
  * 仅在当前历史年份存在已锚定事件的承载点时返回需要按需预取的宿主政权 ID，
  * 避免在无事件年份（如 751）或非指定年份模式触发任何额外详情请求。
@@ -344,8 +376,7 @@ export function selectEventBeaconPrefetchEntityIds(
   const activeSnapshotIds = new Set(points.map((point) => point.snapshot.id));
   const ids = new Set<string>();
   for (const spec of EVENT_BEACON_ANCHORS) {
-    if (!spec.years.includes(currentYear)) continue;
-    if (activeSnapshotIds.has(spec.snapshotId)) {
+    if (isAnchorActiveForYear(spec, currentYear, activeSnapshotIds)) {
       ids.add(spec.anchorEntityId);
     }
   }
@@ -390,6 +421,7 @@ export function buildAtlasEventBeacons(
 
   const entityById = new Map(entities.map((entity) => [entity.id, entity]));
   const visibleEntityIds = new Set(points.map((point) => point.entity.id));
+  const activeSnapshotIds = new Set(points.map((point) => point.snapshot.id));
   const snapshotById = new Map(allSnapshots.map((snapshot) => [snapshot.id, snapshot]));
   const pointsByEntityId = new Map<string, MapPoint[]>();
   for (const point of points) {
@@ -454,6 +486,10 @@ export function buildAtlasEventBeacons(
       for (const rel of detail.relationships) {
         if (!Array.isArray(rel?.eventIds)) continue;
         for (const eventId of rel.eventIds) {
+          const anchorSpec = ANCHOR_BY_EVENT_ID.get(eventId);
+          if (!anchorSpec || !isAnchorActiveForYear(anchorSpec, currentYear, activeSnapshotIds)) {
+            continue;
+          }
           const matchedEvent = detail.events.find((ev) => ev.id === eventId);
           if (matchedEvent && isYearInPeriods(currentYear, matchedEvent.periods)) {
             registerCandidate(matchedEvent, rel.type, rel.participants);
@@ -461,7 +497,12 @@ export function buildAtlasEventBeacons(
         }
       }
       for (const event of detail.events) {
-        if (isYearInPeriods(currentYear, event.periods)) {
+        const anchorSpec = ANCHOR_BY_EVENT_ID.get(event.id);
+        if (
+          anchorSpec &&
+          isAnchorActiveForYear(anchorSpec, currentYear, activeSnapshotIds) &&
+          isYearInPeriods(currentYear, event.periods)
+        ) {
           registerCandidate(event);
         }
       }
@@ -523,8 +564,11 @@ export function buildAtlasEventBeacons(
     if (participants.length === 0) continue;
 
     const isExactYearMatch =
-      inYearContext && currentYear !== undefined && isYearInPeriods(currentYear, event.periods);
-    const jumpYear = event.periods[0]!.start.year;
+      inYearContext &&
+      currentYear !== undefined &&
+      isYearInPeriods(currentYear, event.periods) &&
+      isAnchorActiveForYear(anchorSpec, currentYear, activeSnapshotIds);
+    const jumpYear = anchorSpec.years[0] ?? event.periods[0]!.start.year;
     const linkedRelationshipTypes = [...linkedTypes].sort((left, right) =>
       RELATIONSHIP_TYPE_LABELS[left].localeCompare(RELATIONSHIP_TYPE_LABELS[right], "zh-Hans-CN")
     );

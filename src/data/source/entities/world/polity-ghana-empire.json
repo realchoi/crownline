@@ -1,0 +1,184 @@
+{
+  "order": 1170,
+  "entities": [
+    {
+      "id": "polity-ghana-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire", "kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "加纳帝国",
+        "aliases": [
+          "瓦加杜",
+          "瓦加杜王国",
+          "古加纳",
+          "Ghana Empire",
+          "Wagadu",
+          "Wagadou",
+          "Empire of Ghana"
+        ],
+        "local": "Wagadu",
+        "localLanguageTag": "snk-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 700, "precision": "circa" },
+          "end": { "year": 1240, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用学界通行的约700—1240年加纳（索宁克语自称 Wagadu）帝国口径：最早具名文献见于8世纪末法扎里所记「黄金之地」加纳，西萨赫勒与昆比萨利赫遗址考古亦支持公元1千纪后期出现跨撒哈拉贸易枢纽与区域王权；1067—1068年巴克里《道里邦国志》留下最详尽的同期宫廷与商贸记录，12世纪后随商道东移与地方势力兴起而衰弱，至约1235—1240年被松迪亚塔领导的马里帝国吸纳。17世纪廷巴克图编年史将其远溯至约公元300年前后，缺乏同期文字佐证，仅作替代口径披露，绝不倒推早期王表；当前仅收录巴克里同期具名并带伊历年份锚点的巴斯与通卡·马宁两位君主，其余时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "阿拉伯文献严格首见口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 780, "precision": "circa" },
+              "end": { "year": 1240, "precision": "circa" }
+            }
+          ],
+          "note": "以8世纪末天文学家法扎里首次在阿拉伯文献中提及「黄金之地加纳」作为严格文献下限起点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-oxfordre-ghana",
+              "locator": "Early Arabic References：al-Fazari late 8th-century reference to Ghana as the land of gold"
+            }
+          ]
+        },
+        {
+          "label": "廷巴克图后出编年史长年表口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 300, "precision": "circa" },
+              "end": { "year": 1240, "precision": "circa" }
+            }
+          ],
+          "note": "17世纪《苏丹史》等编年史追述伊斯兰纪元前已有数十代国王，但缺少4—7世纪同期文献印证，不能视作精确王表。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-ghana-empire",
+              "locator": "Origins：traditional early dating vs. 7th–13th century historical flourishing"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-west-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "西非萨赫勒地带首个见于阿拉伯地理文献的大型跨撒哈拉贸易帝国，由索宁克人建立，本族传统称其为「瓦加杜」（Wagadu），「加纳」（Ghana）原为君主称号，后为阿拉伯世界用作国名。其核心位于今毛里塔尼亚东南部与马里西部之间，以昆比萨利赫为重要都会与贸易枢纽，凭借对南部班布克等金矿沙金与北部撒哈拉岩盐的双重课税积累财富，并向北非地中海铸币市场输出黄金。11世纪巴克里记述其王城与穆斯林商镇并立的二元格局与宗教宽容；12世纪后受商路转移、气候波动及索索等地方势力挤压而衰落，13世纪前叶融入新兴的马里帝国。需区分古代加纳帝国与1957年独立、地处几内亚湾沿岸的现代加纳共和国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-ghana",
+          "locator": "Summary & Political History：Wagadu/Ghana state formation, trans-Saharan trade, and 13th-century absorption into Mali"
+        },
+        {
+          "sourceId": "source-britannica-ghana-empire",
+          "locator": "正文：7th–13th century Soninke empire of Wagadu, gold-salt taxation, and decline"
+        },
+        {
+          "sourceId": "source-met-western-sudan",
+          "locator": "Ghana：Soninke empire in the western savanna and trans-Saharan commerce"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "加纳帝国8—12世纪的跨撒哈拉贸易枢纽地位获阿拉伯文献与昆比萨利赫考古双重确证，但早期立国上限与12—13世纪衰亡过程仍存在文献缺口与学界争议。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-ghana-basi",
+      "names": {
+        "primary": "巴斯",
+        "aliases": ["Basi", "Bassi"]
+      },
+      "description": "11世纪加纳帝国国王，通卡·马宁的舅父与前任。据1067—1068年成书的巴克里《道里邦国志》，巴斯信奉传统宗教但善待穆斯林，以公正治国著称，高龄失明后仍由大臣协理朝政，约卒于伊历454/455年（公元1062—1063年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-ghana",
+          "locator": "Al-Bakri Account：matrilineal succession from Basi (d. 1062/1063) to Tunka Manin"
+        },
+        {
+          "sourceId": "source-britannica-al-bakri",
+          "locator": "Book of Roads and Kingdoms：1067–1068 contemporary account of the Ghana court"
+        }
+      ]
+    },
+    {
+      "id": "person-ghana-tunka-manin",
+      "names": {
+        "primary": "通卡·马宁",
+        "aliases": ["Tunka Manin", "Tenkamenin", "Tunka Menin"]
+      },
+      "description": "11世纪加纳帝国代表国王，按索宁克母系继位惯例继承舅父巴斯王位（约1062—1063年即位）。巴克里于1067—1068年记其治下王廷仪仗华贵、课税严密、统治稳固，是古代加纳同期文献中记载最具体的君主。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-ghana",
+          "locator": "Al-Bakri Account：reign of Tunka Manin from AH 454/455 (1062–1063) attested in 1067–1068"
+        },
+        {
+          "sourceId": "source-britannica-ghana-empire",
+          "locator": "Government and Trade：court of Tunka Manin as described by al-Bakri"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-ghana-basi",
+      "personId": "person-ghana-basi",
+      "polityId": "polity-ghana-empire",
+      "titles": ["加纳国王"],
+      "localTitles": ["Ghana"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1062, "precision": "circa" },
+          "end": { "year": 1062, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "巴克里《道里邦国志》载巴斯高龄卒于伊历454/455年（约1062—1063年），但其即位年代无同期记载；此处仅锚定有文献依据的卒年附近，绝不倒推虚构早年在位起年，其前时段保持「资料尚未校订」。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-ghana",
+          "locator": "Al-Bakri Account：Basi predecessor of Tunka Manin, died AH 454/455 (c. 1062–1063)"
+        },
+        {
+          "sourceId": "source-britannica-al-bakri",
+          "locator": "Book of Roads and Kingdoms：1067–1068 account of Ghana royal succession"
+        }
+      ],
+      "confidence": "low",
+      "confidenceNote": "同期文献仅提供卒年及由甥继位信息，未记录即位年份与总在位年数。"
+    },
+    {
+      "id": "reign-ghana-tunka-manin",
+      "personId": "person-ghana-tunka-manin",
+      "polityId": "polity-ghana-empire",
+      "titles": ["加纳国王"],
+      "localTitles": ["Ghana"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1062, "precision": "circa" },
+          "end": { "year": 1068, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "巴克里于伊历460年（1067—1068年）成书时载通卡·马宁自伊历454/455年（1062/1063年）继位并仍在位；其卒年无同期记载，且现代史学（Conrad & Fisher、Gestrich）已质疑所谓1076年穆拉比特攻灭加纳说，故本表保守止于文献实证的1068年前后而不虚构终年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-oxfordre-ghana",
+          "locator": "Al-Bakri Account & Almoravid Debate：Tunka Manin ruling in AH 460 (1067–1068) after AH 454/455 accession"
+        },
+        {
+          "sourceId": "source-britannica-ghana-empire",
+          "locator": "Government and Trade：Tunka Manin attested by al-Bakri (1067–1068)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "即位与在位盛期有巴克里同期记载直接支撑，但最终退位或卒年缺乏同期文献。"
+    }
+  ],
+  "reignVacancies": []
+}

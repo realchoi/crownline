@@ -1,0 +1,37 @@
+[
+  {
+    "id": "geo-dmt-yeha",
+    "polityId": "polity-dmt-kingdom",
+    "periods": [
+      {
+        "start": { "year": -800, "precision": "circa" },
+        "end": { "year": -400, "precision": "circa" }
+      }
+    ],
+    "placeName": "Yeha",
+    "role": "capital",
+    "coordinates": { "latitude": 14.2857, "longitude": 39.0192 },
+    "positionPrecision": "approximate",
+    "positionNote": "耶哈位于今埃塞俄比亚提格雷高原中部、阿克苏姆以东约36公里处，保存约公元前7世纪奉阿尔马卡神的干砌石构耶哈大庙、格拉特·贝阿尔·格布里宫殿与王室竖井墓群，被视为达姆特（Dʿmt）最核心的政治与宗教中心。坐标取 OSM Way 263669786 耶哈大庙本体实测点位（并经 GeoNames 325927 交叉核对），不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-yeha",
+        "locator": "Tentative List Ref. 6477：The Cultural Heritage of Yeha 作为达姆特核心政治宗教遗址"
+      },
+      {
+        "sourceId": "source-fattovich-yeha",
+        "locator": "正文：Yeha (Great Temple and Grat Be'al Geubri) as capital center of Dʿmt (c. 800–400 BC)"
+      },
+      {
+        "sourceId": "source-osm-yeha-temple",
+        "locator": "OSM Way 263669786 (Yeha Temple, Central Tigray)：14.2857086, 39.0192023"
+      },
+      {
+        "sourceId": "source-geonames-yeha",
+        "locator": "GeoNames ID 325927 (Yeha, Tigray, SRUIN)：14.25000, 38.91667"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "耶哈大庙与宫殿遗址位置确凿，但达姆特是否为单一固定都城或多中心联盟仍存在考古讨论。"
+  }
+]

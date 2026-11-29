@@ -1,0 +1,36 @@
+[
+  {
+    "id": "geo-zagwe-lalibela",
+    "polityId": "polity-zagwe-dynasty",
+    "periods": [
+      {
+        "start": { "year": 1137, "precision": "circa" },
+        "end": { "year": 1270, "precision": "exact" }
+      }
+    ],
+    "placeName": "Lalibela (Roha)",
+    "role": "capital",
+    "coordinates": { "latitude": 12.0322, "longitude": 39.0476 },
+    "positionPrecision": "approximate",
+    "positionNote": "拉利贝拉（古称罗哈 Roha）位于埃塞俄比亚北部拉斯特山区，为扎格维王朝核心政治与宗教中心及11座12—13世纪整岩开凿教堂群所在地（UNESCO WHC ID 18）。鉴于 UNESCO 早期目录登记经度存在约0.23°偏移，此处采用 GeoNames ID 332288 与 OSM Node 71464974 实测拉利贝拉城镇及教堂群坐标作区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-lalibela",
+        "locator": "Brief synthesis (ID 18)：Roha / Lalibela rock-hewn churches as spiritual and royal center of the Zagwe dynasty"
+      },
+      {
+        "sourceId": "source-britannica-zagwe",
+        "locator": "正文：Roha (modern Lalibela) in Lasta as capital of the Zagwe dynasty (c. 1137–1270)"
+      },
+      {
+        "sourceId": "source-geonames-lalibela",
+        "locator": "GeoNames ID 332288 (Lalibela, Amhara, Ethiopia)：12.03219, 39.04756"
+      },
+      {
+        "sourceId": "source-osm-lalibela",
+        "locator": "OSM Node 71464974 (Lalibela, Ethiopia)：12.0360639, 39.0456845"
+      }
+    ],
+    "confidence": "high"
+  }
+]

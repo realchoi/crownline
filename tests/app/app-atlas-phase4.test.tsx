@@ -334,4 +334,85 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     expect(dialog).toHaveTextContent("古埃及新王国");
     expect(dialog).toHaveTextContent("赫梯帝国");
   });
+
+  it("在公元 973 年展示尼罗河外交事件信标「法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》」并支持双政权对比与「撒哈拉与尼罗河」剧场", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=973");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元 973 年");
+
+    const baqtBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》/
+    });
+    await user.click(baqtBeacon);
+
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》"
+    });
+    expect(panel).toHaveTextContent("Old Dongola");
+    expect(panel).toHaveTextContent("法蒂玛王朝");
+    expect(panel).toHaveTextContent("马库里亚王国");
+
+    await user.click(within(panel).getByRole("button", { name: "对比参与政权" }));
+    const dialog = await screen.findByRole("dialog", { name: /对比/ });
+    expect(dialog).toHaveTextContent("法蒂玛王朝");
+    expect(dialog).toHaveTextContent("马库里亚王国");
+  });
+
+  it("公元 835↔836 年阿拔斯迁都萨迈拉边界：仅年份模式切至 836 不漏出缓存巴格达信标，关系模式下 836 点击跳至 835 且回滑 836 面板展示定位至 835 按钮", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(
+      null,
+      "",
+      "/?view=atlas&mode=point&year=836&rel=focus&compare=polity-makuria-kingdom&compare=polity-abbasid-caliphate"
+    );
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元 836 年");
+
+    // 在 836 年关系聚焦模式下，借由马库里亚—阿拔斯《巴克特协议》弧线展示 835 巴格达使团信标；点击应跳转至 835 年并打开面板。
+    const embassyBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》/
+    });
+    await user.click(embassyBeacon);
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 835 年"));
+
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》"
+    });
+    expect(panel).toHaveTextContent("Baghdad");
+    expect(within(panel).queryByRole("button", { name: /定位至事件年份/ })).not.toBeInTheDocument();
+
+    // 面板保持打开时将年份滑杆拨至 836（巴格达已于 835 结束、阿拔斯迁至萨迈拉），面板必须显露「定位至事件年份（公元 835年）」按钮。
+    const slider = within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" });
+    fireEvent.change(slider, { target: { value: "836" } });
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 836 年"));
+
+    const jumpBtn = await within(panel).findByRole("button", {
+      name: "定位至事件年份（835年）"
+    });
+    await user.click(jumpBtn);
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 835 年"));
+    expect(within(panel).queryByRole("button", { name: /定位至事件年份/ })).not.toBeInTheDocument();
+
+    // 关闭关系弧线后（此时阿拔斯与马库里亚详情均已在前端缓存），从 835 滑至 836 必须同步收起巴格达信标与面板。
+    await user.click(within(atlas).getByRole("button", { name: "关闭关系弧线" }));
+    fireEvent.change(slider, { target: { value: "836" } });
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 836 年"));
+    expect(
+      screen.queryByRole("complementary", {
+        name: "历史事件时空信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》"
+      })
+    ).not.toBeInTheDocument();
+    expect(
+      within(atlas).queryByRole("button", {
+        name: /历史事件信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》/
+      })
+    ).not.toBeInTheDocument();
+  });
 });

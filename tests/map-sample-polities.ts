@@ -75,7 +75,13 @@ export const WORLD_MAP_POLITY_IDS = [
   "polity-old-babylonian-empire",
   "polity-hittite-empire",
   "polity-neo-assyrian-empire",
-  "polity-neo-babylonian-empire"
+  "polity-neo-babylonian-empire",
+  "polity-ghana-empire",
+  "polity-gao-kingdom",
+  "polity-dmt-kingdom",
+  "polity-makuria-kingdom",
+  "polity-zagwe-dynasty",
+  "polity-mapungubwe-kingdom"
 ] as const;
 
 export const CHINA_MAP_POLITY_IDS = [

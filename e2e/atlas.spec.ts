@@ -2649,4 +2649,175 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(overflow).toBe(false);
     expect(pageErrors).toEqual([]);
   });
+
+  test("阶段 6 · 非洲公元 1000 年以前及跨撒哈拉—尼罗河—印度洋脉络：973旧栋古拉信标、撒哈拉与尼罗河剧场、尼罗河钻芯、加奥/阿克苏姆地层与南部非洲诚实空态", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=973");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 973 年");
+
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "非洲" })
+        .click();
+    }
+
+    const baqtBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》/
+    });
+    await expect(baqtBeacon).toBeVisible({ timeout: 5000 });
+    await baqtBeacon.click();
+
+    const eventPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：法蒂玛使节阿斯瓦尼出使旧栋古拉与续订《巴克特协议》"
+    });
+    await expect(eventPanel).toBeVisible();
+    await expect(eventPanel).toContainText("Old Dongola");
+    await expect(eventPanel).toContainText("法蒂玛王朝");
+    await expect(eventPanel).toContainText("马库里亚王国");
+    await expectNoSeriousA11yViolations(page);
+
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(eventPanel).toHaveCount(0);
+    }
+
+    // 启动「撒哈拉与尼罗河」历史剧场，验证公元 973 年跨撒哈拉—尼罗河走廊共时切片。
+    await atlas.getByRole("button", { name: "历史剧场" }).click();
+    const voyageMenu = page.getByRole("region", { name: "史诗历史切片镜头剧场列表" });
+    await voyageMenu.getByRole("button", { name: /撒哈拉与尼罗河/ }).click();
+    const voyageCard = page.getByRole("complementary", { name: "历史切片剧场：撒哈拉与尼罗河" });
+    await expect(voyageCard).toBeVisible();
+    await expect(atlas).toContainText("公元 973 年");
+    await expect(voyageCard).toContainText("第 1 / 3 站");
+    await voyageCard.getByRole("button", { name: "退出剧场" }).click();
+    await expect(voyageCard).toHaveCount(0);
+
+    // 验证尼罗河中游（旧栋古拉 400 km）地理历史钻芯：库施王国 → 马库里亚王国，并可叠加全局关系网。
+    await page.goto("/?view=atlas&mode=point&year=973&core=18.22,30.74,400&rel=global");
+    const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel).toContainText("库施王国");
+    await expect(corePanel).toContainText("马库里亚王国");
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(corePanel).toHaveCount(0);
+    }
+
+    // 桌面端验证公元 973 年 2.5D 古都年轮柱包含西非加奥（加奥王国→桑海帝国）与埃塞俄比亚北部高原阿克苏姆（达姆特→阿克苏姆）。
+    if (!isMobile) {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+      await page.goto("/?view=atlas&mode=point&year=973&strata=1");
+      await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "非洲" })
+        .click();
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Gao"]')).toBeVisible({
+        timeout: 5000
+      });
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Axum"]')).toBeVisible({
+        timeout: 5000
+      });
+    }
+
+    // 验证公元 1000 年前南部非洲时间轴诚实保留有限覆盖空态（绝不将施罗达/K2 聚落拔高为统一集权王国）。
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?mode=point&year=970&scope=custom&region=region-southern-africa");
+    await expect(page.getByRole("region", { name: "当时存在的政权" })).toContainText(
+      "当前数据覆盖有限，不表示当时不存在政权"
+    );
+    await expectNoSeriousA11yViolations(page);
+
+    // 验证公元 836 年（阿拔斯迁都萨迈拉首年）关系聚焦下点击 835 巴格达使团信标自动跳至 835，桌面端回步 836 后出现定位至 835 按钮并可一键回跳。
+    await page.goto(
+      "/?view=atlas&mode=point&year=836&rel=focus&compare=polity-makuria-kingdom&compare=polity-abbasid-caliphate"
+    );
+    await expect(atlas).toContainText("公元 836 年");
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: /西亚/ })
+        .click();
+    }
+    const embassyBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》/
+    });
+    await expect(embassyBeacon).toBeVisible({ timeout: 5000 });
+    await embassyBeacon.click();
+    await expect(atlas).toContainText("公元 835 年");
+    const embassyPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》"
+    });
+    await expect(embassyPanel).toBeVisible();
+    await expect(embassyPanel).toContainText("Baghdad");
+    await expect(embassyPanel.getByRole("button", { name: /定位至事件年份/ })).toHaveCount(0);
+    if (!isMobile) {
+      const slider = atlas.getByRole("slider", { name: "文明图谱年份滑杆" });
+      await slider.focus();
+      await page.keyboard.press("ArrowRight");
+      await expect(atlas).toContainText("公元 836 年");
+      const jumpTo835Btn = embassyPanel.getByRole("button", { name: "定位至事件年份（835年）" });
+      await expect(jumpTo835Btn).toBeVisible();
+      await jumpTo835Btn.click();
+      await expect(atlas).toContainText("公元 835 年");
+      await expect(embassyPanel.getByRole("button", { name: /定位至事件年份/ })).toHaveCount(0);
+    }
+    await expectNoSeriousA11yViolations(page);
+
+    // 验证公元 1325 年加奥事件信标、暗色主题无障碍对比与无具名君主政权（马蓬古布韦）详情弹窗。
+    await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=1325");
+    await expect(atlas).toContainText("公元 1325 年");
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: "非洲" })
+        .click();
+    }
+    const gaoBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：曼萨·穆萨朝觐归途驻跸加奥与马里确立尼日尔河弯霸权/
+    });
+    await expect(gaoBeacon).toBeVisible({ timeout: 5000 });
+    await gaoBeacon.click();
+    const gaoEventPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：曼萨·穆萨朝觐归途驻跸加奥与马里确立尼日尔河弯霸权"
+    });
+    await expect(gaoEventPanel).toBeVisible();
+    await expect(gaoEventPanel).toContainText("Gao");
+    await expectNoSeriousA11yViolations(page);
+
+    await page.goto("/?detail=polity-mapungubwe-kingdom");
+    const detailDialog = page.getByRole("dialog");
+    await expect(detailDialog).toBeVisible();
+    await expect(detailDialog).toContainText("马蓬古布韦王国");
+    await expect(detailDialog).not.toContainText("reviewed-unavailable");
+    await expect(detailDialog).not.toContainText("rulerDetails");
+    await expectNoSeriousA11yViolations(page);
+
+    await page.goto("/?detail=polity-dmt-kingdom");
+    const dmtDetailDialog = page.getByRole("dialog");
+    await expect(dmtDetailDialog).toBeVisible();
+    await expect(dmtDetailDialog).toContainText("达姆特王国");
+    await expect(dmtDetailDialog).toContainText("Dʿmt");
+    await expect(dmtDetailDialog).not.toContainText("reviewed-unavailable");
+    await expect(dmtDetailDialog).not.toContainText("rulerDetails");
+    await expectNoSeriousA11yViolations(page);
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
 });

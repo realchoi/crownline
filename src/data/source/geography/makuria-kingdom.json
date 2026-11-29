@@ -1,0 +1,36 @@
+[
+  {
+    "id": "geo-makuria-old-dongola",
+    "polityId": "polity-makuria-kingdom",
+    "periods": [
+      {
+        "start": { "year": 480, "precision": "circa" },
+        "end": { "year": 1317, "precision": "exact" }
+      }
+    ],
+    "placeName": "Old Dongola",
+    "role": "capital",
+    "coordinates": { "latitude": 18.2238, "longitude": 30.7431 },
+    "positionPrecision": "approximate",
+    "positionNote": "旧栋古拉（古努比亚语 Tungul）位于今苏丹北部尼罗河东岸，5世纪末兴建堡垒城垣，为基督教马库里亚王国历时八百余年的王都，保存大教堂、修道院壁画与1317年改建为清真寺的王座厅（需区分下游约80公里处的现代新栋古拉）。坐标取 GeoNames ID 11887229 旧栋古拉遗址锚点（并经 OSM Way 194217480 交叉核对），不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-old-dongola",
+        "locator": "Tentative List Ref. 652：Old Dongola 作为马库里亚王国都城遗址"
+      },
+      {
+        "sourceId": "source-obluski-medieval-nubia",
+        "locator": "Old Dongola：late 5th-century citadel foundation and royal capital of Makuria through 1317"
+      },
+      {
+        "sourceId": "source-geonames-old-dongola",
+        "locator": "GeoNames ID 11887229 (Old Dongola, Northern State, Sudan)：18.2238, 30.74312"
+      },
+      {
+        "sourceId": "source-osm-old-dongola",
+        "locator": "OSM Way 194217480 (Old Dongola, Sudan)：18.2268221, 30.7431190"
+      }
+    ],
+    "confidence": "high"
+  }
+]

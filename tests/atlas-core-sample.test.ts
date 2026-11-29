@@ -360,6 +360,158 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     ]);
   });
 
+  it("在真实尼罗河中游、埃塞俄比亚高原、西非萨赫勒与林波波—津巴布韦钻芯中保持跨公元前后纪年与诚实间隙", () => {
+    // 1. 尼罗河中游（旧栋古拉 400 km）：库施纳帕塔（-760..-250）→ 库施麦罗埃（-250..350，跨公元前后 600 年）→ 后麦罗埃诚实间隙（351..479）→ 马库里亚旧栋古拉（480..1317）。
+    const middleNile = buildGeoCoreSample(
+      { latitude: 18.2238, longitude: 30.7431 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 973 }
+    );
+    expect(middleNile.polityCount).toBe(2);
+    expect(middleNile.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-kush-napata",
+      "geo-kush-meroe",
+      "geo-makuria-old-dongola"
+    ]);
+    expect(middleNile.gaps).toEqual([
+      expect.objectContaining({ startYear: 351, endYear: 479, gapYears: 129 })
+    ]);
+    expect(
+      middleNile.strata.find((s) => s.snapshot.id === "geo-makuria-old-dongola")!
+        .isActiveInCurrentYear
+    ).toBe(true);
+
+    // 1b. 完整尼罗河走廊（上埃及—下努比亚 23.5°N, 32.0°E，800 km）：古埃及古/中/新王国 → 库施王国（纳帕塔/麦罗埃跨公元前后）→ 马库里亚王国 → 法蒂玛王朝。
+    const nileCorridor800 = buildGeoCoreSample(
+      { latitude: 23.5, longitude: 32.0 },
+      800,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 973 }
+    );
+    expect(nileCorridor800.polityCount).toBe(6);
+    expect(nileCorridor800.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-old-kingdom-memphis",
+      "geo-middle-kingdom-thebes",
+      "geo-middle-kingdom-itjtawy",
+      "geo-new-kingdom-thebes",
+      "geo-new-kingdom-memphis",
+      "geo-new-kingdom-amarna",
+      "geo-new-kingdom-thebes",
+      "geo-kush-napata",
+      "geo-kush-meroe",
+      "geo-makuria-old-dongola",
+      "geo-fatimid-cairo"
+    ]);
+    expect(nileCorridor800.gaps).toEqual([
+      expect.objectContaining({ startYear: -2180, endYear: -2056, gapYears: 125 }),
+      expect.objectContaining({ startYear: -1649, endYear: -1551, gapYears: 99 }),
+      expect.objectContaining({ startYear: -1068, endYear: -761, gapYears: 308 }),
+      expect.objectContaining({ startYear: 351, endYear: 479, gapYears: 129 })
+    ]);
+    expect(nileCorridor800.strata.every((s) => s.startYear !== 0 && s.endYear !== 0)).toBe(true);
+    expect(nileCorridor800.gaps.every((g) => g.startYear !== 0 && g.endYear !== 0)).toBe(true);
+    const nileMakuria = nileCorridor800.strata.find(
+      (s) => s.snapshot.id === "geo-makuria-old-dongola"
+    )!;
+    expect(nileMakuria.isActiveInCurrentYear).toBe(true);
+    expect(nileMakuria.isOverlapping).toBe(true);
+    expect(nileMakuria.concurrentPolityNames).toContain("法蒂玛王朝");
+
+    // 2. 埃塞俄比亚北部高原（阿克苏姆 400 km）：达姆特耶哈（-800..-400）→ 跨公元前后间隙（-399..99，共 498 年不含公元 0 年）→ 阿克苏姆（100..940）→ 扎格维拉利贝拉（1137..1270）→ 埃塞俄比亚贡德尔（1636..1769）。
+    const ethiopia400 = buildGeoCoreSample(
+      { latitude: 14.1221, longitude: 38.7322 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1204 }
+    );
+    expect(ethiopia400.polityCount).toBe(4);
+    expect(ethiopia400.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-dmt-yeha",
+      "geo-aksum-axum",
+      "geo-zagwe-lalibela",
+      "geo-ethiopian-gondar"
+    ]);
+    expect(ethiopia400.gaps).toEqual([
+      expect.objectContaining({ startYear: -399, endYear: 99, gapYears: 498 }),
+      expect.objectContaining({ startYear: 941, endYear: 1136, gapYears: 196 }),
+      expect.objectContaining({ startYear: 1271, endYear: 1635, gapYears: 365 })
+    ]);
+    expect(
+      ethiopia400.strata.find((s) => s.snapshot.id === "geo-zagwe-lalibela")!.isActiveInCurrentYear
+    ).toBe(true);
+    expect(ethiopia400.gaps.every((g) => g.startYear !== 0 && g.endYear !== 0)).toBe(true);
+
+    // 3. 西非萨赫勒尼日尔河弯（加奥 150 km）：加奥王国（800..1325）→ 马里统治/过渡间隙（1326..1463）→ 桑海帝国（1464..1591）。
+    const gao150 = buildGeoCoreSample(
+      { latitude: 16.2717, longitude: -0.0447 },
+      150,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 973 }
+    );
+    expect(gao150.polityCount).toBe(2);
+    expect(gao150.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-gao-kingdom-gao",
+      "geo-songhai-gao"
+    ]);
+    expect(gao150.gaps).toEqual([
+      expect.objectContaining({ startYear: 1326, endYear: 1463, gapYears: 138 })
+    ]);
+    expect(
+      gao150.strata.find((s) => s.snapshot.id === "geo-gao-kingdom-gao")!.isActiveInCurrentYear
+    ).toBe(true);
+
+    // 3b. 西非萨赫勒核心兴替（昆比萨利赫 800 km）：加纳帝国（700..1240）与马里帝国（1235..1610）在 1235—1240 年兴替重叠衔接。
+    const westSahel800 = buildGeoCoreSample(
+      { latitude: 15.7658, longitude: -7.9685 },
+      800,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1238 }
+    );
+    expect(westSahel800.polityCount).toBe(2);
+    expect(westSahel800.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-ghana-koumbi-saleh",
+      "geo-mali-niani"
+    ]);
+    expect(westSahel800.gaps).toEqual([]);
+    const ghanaStratum = westSahel800.strata.find(
+      (s) => s.snapshot.id === "geo-ghana-koumbi-saleh"
+    )!;
+    const maliStratum = westSahel800.strata.find((s) => s.snapshot.id === "geo-mali-niani")!;
+    expect(ghanaStratum.isActiveInCurrentYear).toBe(true);
+    expect(maliStratum.isActiveInCurrentYear).toBe(true);
+    expect(ghanaStratum.isOverlapping).toBe(true);
+    expect(ghanaStratum.concurrentPolityNames).toContain("马里帝国");
+    expect(maliStratum.concurrentPolityNames).toContain("加纳帝国");
+
+    // 4. 南部非洲林波波—津巴布韦高原（马蓬古布韦 400 km）：马蓬古布韦（1220..1290）与大津巴布韦（1220..1450）重叠并存，严格不含公元 1000 年前虚拟政权。
+    const limpopo400 = buildGeoCoreSample(
+      { latitude: -22.1925, longitude: 29.2389 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1271 }
+    );
+    expect(limpopo400.polityCount).toBe(3);
+    expect(limpopo400.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-mapungubwe-hill",
+      "geo-great-zimbabwe-site",
+      "geo-ndebele-bulawayo"
+    ]);
+    expect(limpopo400.strata.every((s) => s.startYear >= 1220)).toBe(true);
+    const mapungubweStratum = limpopo400.strata.find(
+      (s) => s.snapshot.id === "geo-mapungubwe-hill"
+    )!;
+    expect(mapungubweStratum.isActiveInCurrentYear).toBe(true);
+    expect(mapungubweStratum.isOverlapping).toBe(true);
+    expect(mapungubweStratum.concurrentPolityNames).toContain("大津巴布韦王国");
+  });
+
   it("unprojectPointForFallback 与 projectPointForFallback 在球面与平面模式下互为精确逆运算", () => {
     const viewport = { width: 1000, height: 700 };
     const target = { latitude: 34.26, longitude: 108.94 };

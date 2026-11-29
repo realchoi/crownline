@@ -32,9 +32,9 @@ function createBrowseState(overrides: Partial<BrowseState> = {}): BrowseState {
 }
 
 describe("curatedMoments", () => {
-  it("提供 7 个有效非零历史年份的精选切片，且均落在真实数据集年份边界内", () => {
+  it("提供 8 个有效非零历史年份的精选切片，且均落在真实数据集年份边界内", () => {
     const dataBounds = getHistoricalYearBounds(sourceData);
-    expect(CURATED_MOMENTS).toHaveLength(7);
+    expect(CURATED_MOMENTS).toHaveLength(8);
 
     const ids = new Set(CURATED_MOMENTS.map((moment) => moment.id));
     expect(ids.size).toBe(CURATED_MOMENTS.length);
@@ -48,6 +48,21 @@ describe("curatedMoments", () => {
         "polity-cn-shang",
         "polity-egypt-new-kingdom",
         "polity-hittite-empire"
+      ])
+    );
+
+    const africaMoment = CURATED_MOMENTS.find(
+      (moment) => moment.id === "moment-trans-saharan-nile"
+    );
+    expect(africaMoment).toBeDefined();
+    expect(africaMoment?.year).toBe(973);
+    expect(africaMoment?.viewMode).toBe("map");
+    expect(africaMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toEqual(
+      expect.arrayContaining([
+        "polity-ghana-empire",
+        "polity-gao-kingdom",
+        "polity-fatimid-caliphate",
+        "polity-makuria-kingdom"
       ])
     );
 
@@ -158,7 +173,7 @@ describe("curatedMoments", () => {
     ).toBe(false);
   });
 
-  it("全部 7 个精选切片均编排 2–4 个文明图谱镜头剧场机位，且全部高亮政权在对应年份真实存续", () => {
+  it("全部 8 个精选切片均编排 2–4 个文明图谱镜头剧场机位，且全部高亮政权在对应年份真实存续", () => {
     const entityById = new Map(sourceData.entities.map((entity) => [entity.id, entity]));
 
     for (const moment of CURATED_MOMENTS) {

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-mapungubwe-hill",
+    "polityId": "polity-mapungubwe-kingdom",
+    "periods": [
+      {
+        "start": { "year": 1220, "precision": "circa" },
+        "end": { "year": 1290, "precision": "circa" }
+      }
+    ],
+    "placeName": "Mapungubwe",
+    "role": "capital",
+    "coordinates": { "latitude": -22.1925, "longitude": 29.2389 },
+    "positionPrecision": "approximate",
+    "positionNote": "马蓬古布韦位于南部非洲林波波河与沙舍河汇流处（今南非林波波省最北部与津巴布韦、博茨瓦纳交界），约1220—1290年为山顶神圣王权宫廷与黄金墓葬中心。坐标取 UNESCO WHC ID 1099 官方遗产地图登记经纬度（S22 11 33 / E29 14 20）作文化景观区域锚点，不表示政权疆域或现代主权。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-mapungubwe",
+        "locator": "Brief synthesis (ID 1099)：Mapungubwe Cultural Landscape at the Shashe-Limpopo confluence (kingdom climax 1220–1290)"
+      },
+      {
+        "sourceId": "source-huffman-mapungubwe-book",
+        "locator": "Chapter 3：Mapungubwe Hill palace and royal burials (AD 1220–1290)"
+      },
+      {
+        "sourceId": "source-unesco-mapungubwe-maps",
+        "locator": "WHC ID 1099 Mapungubwe Cultural Landscape：S22 11 33 / E29 14 20（-22.1925, 29.2389）"
+      }
+    ],
+    "confidence": "high"
+  }
+]

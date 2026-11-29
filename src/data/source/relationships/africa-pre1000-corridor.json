@@ -1,0 +1,279 @@
+[
+  {
+    "id": "relationship-makuria-umayyad-baqt-framework",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-makuria-kingdom", "role": "缔约与对等方" },
+      { "entityId": "polity-umayyad-caliphate", "role": "缔约与埃及管辖方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 661, "precision": "exact" },
+        "end": { "year": 750, "precision": "exact" }
+      }
+    ],
+    "summary": "公元652年马库里亚国王卡利杜鲁特在第二次栋古拉战役抵御阿拉伯远征军后，努比亚与正统哈里发治下埃及议定著名的《巴克特协议》（Baqt）。倭马亚哈里发国于661年接掌埃及后继续沿袭这一互不侵犯与对等礼仪交换框架：努比亚向埃及交付约定数量奴隶，埃及回赠谷物、织物与葡萄酒，保障双方商旅通行与避难者引渡，同时维持马库里亚独立主权而非政治臣属。因652年早于倭马亚建国，本区间严格限定于661—750年倭马亚存续期。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-spaulding-baqt",
+        "locator": "正文：reconsideration of the Baqt as a reciprocal diplomatic and trade pact preserving Makurian sovereignty under Islamic Egypt"
+      },
+      {
+        "sourceId": "source-oxfordre-christian-nubia",
+        "locator": "Arab Invasions and the Baqt：652 CE Baqt origin and continuity of peaceful Nubian-Egyptian relations under Umayyad rule"
+      },
+      {
+        "sourceId": "source-britannica-dongola",
+        "locator": "History：652 truce and centuries-long Baqt arrangement between Christian Dongola and Muslim Egypt"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "《巴克特协议》全文主要见于马克里齐等后世阿拉伯史家转引，其条款在数世纪间逐步演化，但倭马亚时期延续该对等停战与物资交换框架为学界共识。"
+  },
+  {
+    "id": "relationship-makuria-abbasid-baqt-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-makuria-kingdom", "role": "缔约与遣使方" },
+      { "entityId": "polity-abbasid-caliphate", "role": "缔约与受使方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 750, "precision": "exact" },
+        "end": { "year": 868, "precision": "exact" }
+      }
+    ],
+    "summary": "750年阿拔斯哈里发国接管埃及后继续与马库里亚王国维持《巴克特协议》外交与交换框架，直至868年图伦王朝在埃及割据自治前均由巴格达/萨迈拉中央直接统筹。9世纪初因阿拔斯内乱导致努比亚多年欠缴，哈里发穆阿台绥姆一度以兵威追索；835—836年马库里亚国王撒迦利亚三世派遣王储乔治（后为乔治一世）亲赴巴格达谒见哈里发，成功谈判豁免旧欠并将交付周期改订为三年一次，使尼罗河走廊和平延续。",
+    "eventIds": ["event-makuria-georgios-embassy-835"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-spaulding-baqt",
+        "locator": "Abbasid Renegotiation：750–868 Baqt operation and 835–836 embassy of Prince Georgios to Caliph al-Mu'tasim"
+      },
+      {
+        "sourceId": "source-oxfordre-christian-nubia",
+        "locator": "Golden Age of Makuria：Zacharias III and Georgios I diplomatic mission to Baghdad renegotiating triennial Baqt"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-makuria-fatimid-baqt-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-makuria-kingdom", "role": "缔约与受使方" },
+      { "entityId": "polity-fatimid-caliphate", "role": "缔约与遣使方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 969, "precision": "exact" },
+        "end": { "year": 1171, "precision": "exact" }
+      }
+    ],
+    "summary": "969年法蒂玛名将焦哈尔占领埃及后，随即派遣使节伊本·苏莱姆·阿斯瓦尼前往旧栋古拉觐见马库里亚国王乔治二世，续订《巴克特协议》并留下珍贵的努比亚亲历记述。此后直至1171年法蒂玛王朝覆亡的两个世纪间，双方总体维持和平外交、商旅通商与努比亚士兵应募入埃及服役的密切互动，1079—1080年逊位隐修后被押送开罗的马库里亚前国王所罗门亦获法蒂玛宰相巴德尔·贾马利王礼款待。",
+    "eventIds": ["event-fatimid-al-uswani-embassy-dongola-970"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-spaulding-baqt",
+        "locator": "Fatimid Period：969–1171 diplomatic stability and al-Uswani embassy to King Georgios II"
+      },
+      {
+        "sourceId": "source-oxfordre-christian-nubia",
+        "locator": "Fatimid Relations：Makurian-Fatimid diplomacy from Jawhar's 969 conquest to 1171, including King Solomon in Cairo"
+      },
+      {
+        "sourceId": "source-obluski-medieval-nubia",
+        "locator": "Foreign Relations：Makuria's peaceful diplomatic and commercial flourishing during Fatimid Egypt"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-ghana-fatimid-transsaharan-gold-trade",
+    "type": "trade",
+    "participants": [
+      { "entityId": "polity-ghana-empire", "role": "西非黄金供应与课税枢纽" },
+      { "entityId": "polity-fatimid-caliphate", "role": "北非铸币与地中海黄金需求方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 909, "precision": "circa" },
+        "end": { "year": 1050, "precision": "circa" }
+      }
+    ],
+    "summary": "10世纪至11世纪上半叶，法蒂玛王朝自伊夫里基亚（马赫迪耶、曼苏里亚）及973年定都开罗后铸行高成色金第纳尔，强烈依赖经西吉勒马萨与奥达戈斯特北运的西非沙金，而加纳（瓦加杜）帝国正控扼萨赫勒南端金矿输出与课税节点（10世纪中叶伊本·豪卡勒即记述西吉勒马萨与奥达戈斯特之间巨额汇票往来）。此联系由柏柏尔桑哈贾与北非穆斯林商队多级中介完成，绝不代表双方存在直接政府间条约或主权从属；约1050年代后穆拉比特兴起控制西吉勒马萨并改组西线商道，本区间保守止于约1050年。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-met-trans-saharan-gold",
+        "locator": "正文：Fatimid gold coinage demand driving 10th–11th century trans-Saharan gold trade from Ghana"
+      },
+      {
+        "sourceId": "source-oxfordre-ghana",
+        "locator": "Trans-Saharan Trade：gold flows linking Wagadu/Awdaghust with Sijilmasa and Fatimid North Africa"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "贸易往来由钱币学、伊本·豪卡勒记载及跨撒哈拉考古证实，属商队多级中介网络，非直接政府间双边条约。"
+  },
+  {
+    "id": "relationship-ghana-gao-sahelian-trade",
+    "type": "trade",
+    "participants": [
+      { "entityId": "polity-ghana-empire", "role": "西萨赫勒黄金贸易枢纽" },
+      { "entityId": "polity-gao-kingdom", "role": "尼日尔河弯商道枢纽" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 872, "precision": "circa" },
+        "end": { "year": 1068, "precision": "circa" }
+      }
+    ],
+    "summary": "9世纪雅库比至11世纪巴克里的阿拉伯地理文献并行记述西非萨赫勒的两大强盛商贸王国——加纳与高高（加奥），并勾勒出连接塞内加尔—尼日尔河上游、尼日尔河内陆三角洲至尼日尔河弯的横向商道与食盐、黄金、铜器、玻璃珠流通网络；马里中部通戈·马雷·迪亚巴尔等遗址考古亦印证公元6—12世纪加纳与加奥之间的跨区域物资流动。双方属于多级商人与区域贸易网络联系，不代表政治隶属或官方条约。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-gestrich-macdonald-ghana-kawkaw",
+        "locator": "正文：archaeological evidence for regional exchange corridors between Ghana and Kawkaw (AD 500–1150)"
+      },
+      {
+        "sourceId": "source-insoll-gao",
+        "locator": "Chapter 3：9th–11th century Arabic sources (al-Yaqubi, al-Bakri) linking Gao/Kawkaw with western Sahel trade"
+      },
+      {
+        "sourceId": "source-britannica-al-bakri",
+        "locator": "Book of Roads and Kingdoms：1067–1068 parallel description of Ghana and Kawkaw trade routes"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "起止锚定雅库比（约872年）至巴克里（1068年）同期地理记载与考古交集，严格限定于区域商贸网络口径。"
+  },
+  {
+    "id": "relationship-ghana-mali-succession-absorption",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-mali-empire", "role": "兴起与吸纳方" },
+      { "entityId": "polity-ghana-empire", "role": "衰落与被并入方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1235, "precision": "circa" },
+        "end": { "year": 1240, "precision": "circa" }
+      }
+    ],
+    "summary": "约1235年松迪亚塔·凯塔在基里纳战役击败一度压制加纳残余势力的索索王国并建立马里帝国后，随即于1230年代后期将长期衰微的加纳（瓦加杜）故地纳入马里帝国体系（部分索宁克地方贵族仍保有区域称号），西非跨撒哈拉黄金与食盐贸易主导权由加纳正式转向马里。相关过程综合自伊本·赫勒敦史料与曼丁/索宁克口传整理，具体战役年份属约年。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-oxfordre-ghana",
+        "locator": "Decline and Incorporation：c. 1235–1240 absorption of weakened Wagadu into Sundiata's Mali Empire"
+      },
+      {
+        "sourceId": "source-britannica-ghana-empire",
+        "locator": "Decline：13th-century conquest and absorption of Ghana into the rising Mali Empire"
+      },
+      {
+        "sourceId": "source-britannica-sundiata",
+        "locator": "正文：Sundiata Keita victory over Sosso and consolidation over former Ghana territories"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "马里吸纳加纳故地并接管西非黄金商道为史学共识，但具体军事行动起止年份依赖14世纪伊本·赫勒敦与口传重建，标作约年。"
+  },
+  {
+    "id": "relationship-mali-gao-subjugation",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-mali-empire", "role": "扩张与兼并方" },
+      { "entityId": "polity-gao-kingdom", "role": "被并入方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1290, "precision": "circa" },
+        "end": { "year": 1325, "precision": "circa" }
+      }
+    ],
+    "summary": "13世纪末至14世纪初，马里帝国沿尼日尔河东向扩张并制服加奥王国：伊本·赫勒敦载曼萨·萨库拉（约1285—1300年）已初克加奥，廷巴克图编年史则将正式收服系于约1325年曼萨·穆萨朝觐麦加归途驻跸加奥、接受加奥统治者臣服并建清真寺之时；1353年伊本·白图泰到访加奥时该城确在马里帝国治下。本区间涵括萨库拉至曼萨·穆萨两阶段并揭示史源分歧，独立加奥王国阶段至此暂告段落，直至15世纪兴起为桑海帝国。",
+    "eventIds": ["event-mansa-musa-gao-submission-1325"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-britannica-gao",
+        "locator": "History：incorporation of Gao into the Mali Empire by the early 14th century"
+      },
+      {
+        "sourceId": "source-britannica-mansa-musa",
+        "locator": "Return from Pilgrimage：c. 1325 submission of Gao and mosque construction under Mansa Musa"
+      },
+      {
+        "sourceId": "source-met-western-sudan",
+        "locator": "Mali：eastward expansion along the Niger Bend encompassing Timbuktu and Gao"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "马里于13世纪末至1325年间确立对加奥的宗主统治为多源互证，但伊本·赫勒敦（归功萨库拉）与廷巴克图编年史（归功曼萨·穆萨）对确切征服年份记载不同。"
+  },
+  {
+    "id": "relationship-zagwe-ethiopia-dynastic-overthrow-1270",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-ethiopian-empire", "role": "推翻与建朝方" },
+      { "entityId": "polity-zagwe-dynasty", "role": "被推翻方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1270, "precision": "exact" },
+        "end": { "year": 1270, "precision": "exact" }
+      }
+    ],
+    "summary": "1270年，出身阿姆哈拉地区的叶库诺·阿姆拉克在南方教俗力量支持下起兵击败扎格维王朝末代国王（传统常系于耶特巴拉克），宣称恢复古阿克苏姆所罗门王统，建立所罗门王朝埃塞俄比亚帝国，扎格维王朝统治终结。",
+    "eventIds": ["event-solomonic-overthrow-zagwe-1270"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-oxfordre-medieval-ethiopia",
+        "locator": "The 1270 Transition：Yekuno Amlak's overthrow of the last Zagwe ruler establishing the Solomonic dynasty"
+      },
+      {
+        "sourceId": "source-britannica-zagwe",
+        "locator": "End of the Dynasty：1270 defeat of the Zagwe dynasty by Yekuno Amlak"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-mapungubwe-kilwa-indian-ocean-trade",
+    "type": "trade",
+    "participants": [
+      { "entityId": "polity-mapungubwe-kingdom", "role": "内陆黄金与象牙供应方" },
+      { "entityId": "polity-kilwa-sultanate", "role": "东非海岸转口港枢纽" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1220, "precision": "circa" },
+        "end": { "year": 1290, "precision": "circa" }
+      }
+    ],
+    "summary": "13世纪马蓬古布韦山顶王室遗址出土大量经印度洋输入的中东/南亚玻璃珠（Mapungubwe Oblate 珠系）与中国青瓷残片，而东非斯瓦希里海岸的基尔瓦苏丹国正通过索法拉等南方港口转运南部非洲内陆黄金与象牙进入印度洋市场。珠饰类型学与考古层位表明双方处于跨区域多级中介贸易网络的两端，不代表存在直接政府间条约、使节往来或任何主权从属关系。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wood-glass-bead-sequence",
+        "locator": "Mapungubwe Oblate Series (pp. 67–84)：glass bead typology linking Mapungubwe (1220–1290) to Swahili Indian Ocean ports"
+      },
+      {
+        "sourceId": "source-met-mapungubwe",
+        "locator": "Trade Networks：interior gold and ivory from Mapungubwe entering Indian Ocean commerce via coastal ports such as Kilwa"
+      },
+      {
+        "sourceId": "source-unesco-mapungubwe",
+        "locator": "Brief synthesis (ID 1099)：Mapungubwe long-distance gold and ivory exchange with Indian Ocean markets"
+      },
+      {
+        "sourceId": "source-chirikure-great-zimbabwe",
+        "locator": "Indian Ocean Connectivity：intermediary trade networks linking Limpopo Valley sites with East African coast"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "马蓬古布韦参与印度洋黄金—玻璃珠远程贸易网获考古与珠饰类型学直接证实，但经索法拉与基尔瓦的具体转运层级属多级中介贸易，不存在直接官方条约证据。"
+  }
+]

@@ -29,6 +29,36 @@
       "dimension": "localNames",
       "status": "reviewed-unavailable",
       "note": "2026-11-29正式审查：「古王国」系现代埃及学分期称谓；古王国同期王室铭文主要以「上下埃及双土」（Tawy）与王室地产体系表达统一王权，而「黑土」（Kmt / Kemet）作为通指埃及全国的自称自第一中间期后期至中王国方广泛入文；按数据契约不将后世通用地名或现代分期名回填为同期专属国号，保持原名缺省。依据 source-met-egypt-old-kingdom、source-britannica-old-kingdom。"
+    },
+    {
+      "entityId": "polity-dmt-kingdom",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：耶哈与阿迪·加拉莫等遗址的古南阿拉伯文碑铭保存了四位达姆特国王/穆卡里布名号（Wʿrn Ḥywt、Rdʿm、Rbḥ、Lmn），但均缺乏独立绝对纪年与可核查在位年数；按数据契约不虚构估算任期或空位，继续保留资料缺口。依据 source-fattovich-yeha、source-unesco-yeha。"
+    },
+    {
+      "entityId": "polity-mapungubwe-kingdom",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：UNESCO 第 1099 号档案、大都会艺术博物馆及赫夫曼考古研究确证马蓬古布韦在约1220—1290年存在山顶神圣王权、石墙空间分层与黄金王室墓葬，但无同期文字记载可恢复具名统治者及任期序列；按数据契约不新增人物、任期或空位，不将资料缺口写成无人统治。依据 source-unesco-mapungubwe、source-huffman-mapungubwe-book、source-met-mapungubwe。"
+    },
+    {
+      "entityId": "polity-gao-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：9—11世纪阿拉伯地理文献以他称 Kawkaw（高高）指称中世纪加奥王国，而加奥萨内12世纪初王室墓碑使用阿拉伯语 Malik 与扎吉（Zāghī）王族名号，未保存统一规范的同期桑海语官方国号；按数据契约不以现代桑海语地名或阿拉伯他称充当同期本土国号，保持原名缺省。依据 source-farias-mali-inscriptions、source-insoll-gao。"
+    },
+    {
+      "entityId": "polity-zagwe-dynasty",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：现代埃塞俄比亚史学（Derat、Bausi）指出「扎格维」（Zagwe）主要作为1270年后所罗门王朝吉兹语编年史对前朝阿高王统的追称流传；拉利贝拉1204与1225年同期土地赐予文书使用 negus 与 hasani 王衔，未以「扎格维」为统一官方国号；按数据契约不将后出王朝他称回填为同期国名，保持原名缺省。依据 source-derat-zagwe-monograph、source-oxfordre-medieval-ethiopia。"
+    },
+    {
+      "entityId": "polity-mapungubwe-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：马蓬古布韦缺乏同期书写记录，今名源于后世当地口传地名，无法可靠恢复13世纪林波波—沙舍河汇流处王权的同期官方自称；按数据契约保持原名缺省。依据 source-unesco-mapungubwe、source-huffman-mapungubwe-book。"
     }
   ]
 }

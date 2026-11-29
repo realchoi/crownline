@@ -341,4 +341,55 @@ describe("时间海拔地层（atlasStrata）纯函数", () => {
       prevBabylonSlice = val;
     }
   });
+
+  it("西非加奥与埃塞俄比亚北部高原（达姆特→阿克苏姆）古都年轮柱自动聚柱、跨公元前后升序且精准切换激活环", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    // 1. 西非加奥年轮柱：加奥王国（800..1325）在下，桑海帝国（1464..1591）在上；973 激活加奥王国，1500 激活桑海帝国。
+    const model973 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 973 });
+    const model1500 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 1500 });
+    const gao973 = model973.columns.find((col) => col.siteLabel === "Gao");
+    const gao1500 = model1500.columns.find((col) => col.siteLabel === "Gao");
+    expect(gao973).toBeDefined();
+    expect(gao973!.isMultiLayer).toBe(true);
+    expect(gao973!.polityCount).toBe(2);
+    expect(gao973!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-gao-kingdom",
+      "polity-songhai-empire"
+    ]);
+    expect(gao973!.rings[0]!.isActiveAtSliceYear).toBe(true);
+    expect(gao973!.rings[1]!.isActiveAtSliceYear).toBe(false);
+    expect(gao1500!.rings[0]!.isActiveAtSliceYear).toBe(false);
+    expect(gao1500!.rings[1]!.isActiveAtSliceYear).toBe(true);
+
+    // 2. 埃塞俄比亚北部高原年轮柱：达姆特（耶哈，-800..-400）与阿克苏姆（阿克苏姆城，100..940，相距约 36 km）聚为双层柱，跨公元前后严格单调且永不产生公元 0 年。
+    const ethiopiaCol = model973.columns.find((col) =>
+      col.rings.some((ring) => ring.snapshot.id === "geo-dmt-yeha")
+    );
+    expect(ethiopiaCol).toBeDefined();
+    expect(ethiopiaCol!.isMultiLayer).toBe(true);
+    expect(ethiopiaCol!.polityCount).toBe(2);
+    expect(ethiopiaCol!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-dmt-kingdom",
+      "polity-aksumite-kingdom"
+    ]);
+    expect(
+      ethiopiaCol!.rings.every((r) => r.startYear !== 0 && r.endYear !== 0 && r.midYear !== 0)
+    ).toBe(true);
+
+    const towerH = 112;
+    let prevSlice = Number.NEGATIVE_INFINITY;
+    for (const year of [-900, -600, -400, -1, 1, 100, 350, 940, 1200]) {
+      const m = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: year });
+      const col = m.columns.find((item) =>
+        item.rings.some((ring) => ring.snapshot.id === "geo-dmt-yeha")
+      )!;
+      const elevs = computeStrataRingElevations(col.rings, towerH, 9);
+      const val = computeStrataSliceElevation(col, elevs, m.sliceYear, m.sliceAltitude, towerH)!;
+      expect(val).toBeGreaterThanOrEqual(prevSlice);
+      prevSlice = val;
+    }
+  });
 });

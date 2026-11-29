@@ -42,7 +42,7 @@ export interface CuratedMoment {
   voyage?: CuratedMomentVoyage;
 }
 
-/** 覆盖青铜时代晚期至近代关键历史节点的 7 个精选切片及其文明图谱镜头剧场编排。 */
+/** 覆盖青铜时代晚期至近代关键历史节点的 8 个精选切片及其文明图谱镜头剧场编排。 */
 export const CURATED_MOMENTS: readonly CuratedMoment[] = [
   {
     id: "moment-late-bronze-age",
@@ -248,14 +248,67 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
           id: "tang-global-horizon",
           title: "八世纪中叶 · 跨洲共时全览",
           caption:
-            "放大至大洲尺度可见，南亚遮娄其、东非阿克苏姆与中美洲玛雅诸城邦均在同年并行演进。",
+            "放大至大洲尺度可见，西非加纳、尼罗河中游马库里亚、东非阿克苏姆、南亚遮娄其与中美洲玛雅诸城邦均在同年并行演进。",
           highlightEntityIds: [
             "polity-cn-tang",
             "polity-tibet-empire",
             "polity-byzantine-empire",
-            "polity-chalukya-dynasty"
+            "polity-chalukya-dynasty",
+            "polity-makuria-kingdom",
+            "polity-ghana-empire"
           ],
-          camera: { longitude: 68, latitude: 25, zoom: 2.0, pitch: 10, bearing: 0 },
+          camera: { longitude: 52, latitude: 24, zoom: 1.95, pitch: 10, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        }
+      ]
+    }
+  },
+  {
+    id: "moment-trans-saharan-nile",
+    year: 973,
+    title: "撒哈拉与尼罗河",
+    subtitle: "加纳、加奥连通跨撒哈拉金道，法蒂玛开罗与马库里亚续行《巴克特协议》",
+    regionScope: { mode: "global" },
+    viewMode: "map",
+    voyage: {
+      kicker: "公元 973 年 · 跨撒哈拉—尼罗河走廊共时切片",
+      summary:
+        "从西非昆比萨利赫与加奥出发，沿黄金商道东望法蒂玛新都开罗与努比亚旧栋古拉，再放眼同期北宋与欧亚格局。",
+      waypoints: [
+        {
+          id: "africa-sahel-ghana-gao",
+          title: "西非萨赫勒 · 加纳（瓦加杜）与加奥",
+          caption:
+            "973 年加纳帝国据昆比萨利赫、加奥王国扼尼日尔河弯，经萨赫勒与跨撒哈拉商队中介网络将黄金北运至北非铸币市场。",
+          highlightEntityIds: ["polity-ghana-empire", "polity-gao-kingdom"],
+          camera: { longitude: -4.0, latitude: 16.5, zoom: 4.15, pitch: 20, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5400
+        },
+        {
+          id: "africa-nile-fatimid-makuria",
+          title: "尼罗河走廊 · 法蒂玛开罗与马库里亚旧栋古拉",
+          caption:
+            "法蒂玛哈里发穆仪兹入驻新都开罗之际，使节阿斯瓦尼访旧栋古拉觐见乔治二世，与马库里亚续行对等外交与交换框架《巴克特协议》。",
+          highlightEntityIds: ["polity-fatimid-caliphate", "polity-makuria-kingdom"],
+          camera: { longitude: 31.0, latitude: 24.0, zoom: 3.7, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "africa-eurasia-973",
+          title: "十世纪后期 · 非洲与欧亚共时全览",
+          caption:
+            "十世纪后期，西非萨赫勒、尼罗河走廊与东亚北宋开封、西亚阿拔斯及拜占庭并行演进；未点亮区域不代表历史上无政权。",
+          highlightEntityIds: [
+            "polity-ghana-empire",
+            "polity-makuria-kingdom",
+            "polity-fatimid-caliphate",
+            "polity-byzantine-empire",
+            "polity-cn-northern-song"
+          ],
+          camera: { longitude: 48, latitude: 25, zoom: 1.95, pitch: 10, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         }
@@ -266,7 +319,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     id: "moment-eurasian-realignment",
     year: 1271,
     title: "欧亚大变局",
-    subtitle: "元朝建号，南宋、德里苏丹国与欧洲诸国同现",
+    subtitle: "元朝建号，南宋、德里苏丹国、马蓬古布韦与欧洲诸国同现",
     regionScope: { mode: "global" },
     viewMode: "map",
     voyage: {
@@ -300,14 +353,15 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
           id: "yuan-indian-ocean-west",
           title: "印度洋金贸与欧亚西缘",
           caption:
-            "东南非的大津巴布韦与基尔瓦苏丹国展开黄金贸易；欧陆可见光复后的拜占庭与英格兰王国。",
+            "东南非的马蓬古布韦与大津巴布韦通过印度洋中介贸易网连接基尔瓦苏丹国；西非萨赫勒并立马里与加奥，欧陆可见拜占庭与英格兰王国。",
           highlightEntityIds: [
             "polity-kilwa-sultanate",
+            "polity-mapungubwe-kingdom",
             "polity-great-zimbabwe",
             "polity-byzantine-empire",
             "polity-kingdom-of-england"
           ],
-          camera: { longitude: 26, latitude: 10, zoom: 2.25, pitch: 12, bearing: 0 },
+          camera: { longitude: 26, latitude: 6, zoom: 2.2, pitch: 12, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         }

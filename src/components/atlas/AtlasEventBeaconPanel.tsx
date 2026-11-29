@@ -52,7 +52,10 @@ export function AtlasEventBeaconPanel({
   }, [isMobile]);
 
   const showBody = !isMobile || !collapsedOnMobile;
-  const inEventPeriod = timeRange === "year" && isYearInPeriods(currentYear, beacon.event.periods);
+  const isAtExactAnchorYear =
+    timeRange === "year" &&
+    beacon.isExactYearMatch &&
+    isYearInPeriods(currentYear, beacon.event.periods);
   const jumpYearLabel = formatHistoricalYear({ year: beacon.jumpYear, precision: "exact" });
   const canComparePair = Boolean(onCompareParticipants) && beacon.participants.length >= 2;
 
@@ -113,7 +116,7 @@ export function AtlasEventBeaconPanel({
               <strong>{beacon.anchorPlaceName}</strong>
             </div>
             <p className="atlas-event-anchor-note">{beacon.anchorNote}</p>
-            {!inEventPeriod && (
+            {!isAtExactAnchorYear && (
               <button
                 type="button"
                 className="atlas-event-jump-btn"

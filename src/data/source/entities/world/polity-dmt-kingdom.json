@@ -1,0 +1,74 @@
+{
+  "order": 1190,
+  "entities": [
+    {
+      "id": "polity-dmt-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "达姆特王国",
+        "aliases": [
+          "达阿马特王国",
+          "达马特王国",
+          "D'mt",
+          "Dʿmt",
+          "Da'amat",
+          "Di'amat",
+          "Kingdom of D'mt"
+        ],
+        "local": "Dʿmt",
+        "localLanguageTag": "xsa-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -800, "precision": "circa" },
+          "end": { "year": -400, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用鲁道夫·法托维奇（Fattovich 2009）与耶哈现代考古研究通行的约公元前800—前400年前阿克苏姆埃塞—萨巴（Ethio-Sabaean）王国口径；较早研究曾据古南阿拉伯文字体比较将其上限推至约前980年，已列为替代口径。现存耶哈、阿迪·加拉莫等遗址的古南阿拉伯文（萨巴语）碑铭保留了四位具名王/穆卡里布（Wʿrn Ḥywt、Rdʿm、Rbḥ、Lmn）及「达姆特与萨巴之穆卡里布」（mkrb dʿmt w-sbʾ）王衔，但均无独立绝对纪年或可核查在位年数；按数据契约不虚构君主任期或空位，保持统治者资料缺口并已作正式审查说明。前400年前后达姆特解体，提格雷高原经历数百年地方前阿克苏姆聚落重组，至约公元100年前后形成阿克苏姆王国，二者之间不强行合并为连续政权。",
+      "alternativeChronologies": [
+        {
+          "label": "较早古文字学高年表口径",
+          "existencePeriods": [
+            {
+              "start": { "year": -980, "precision": "circa" },
+              "end": { "year": -400, "precision": "circa" }
+            }
+          ],
+          "note": "较早文献常将达姆特起年宽泛置于前10—前9世纪，近年耶哈大庙与宫殿地层及碳十四研究倾向集中于前800—前400年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-fattovich-yeha",
+              "locator": "Chronology：reconsidering Yeha and the Ethio-Sabaean phase at c. 800–400 BC vs. earlier higher dates"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-east-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元前1千纪前半期兴起于今埃塞俄比亚北部提格雷高原与厄立特里亚一带的非洲之角早期复杂王权国家，为阿克苏姆王国之前东非高原最早留有纪念性石构建筑与王室碑铭的政权。以耶哈（Yeha）为核心政治与宗教中心，建有撒哈拉以南非洲现存最古老的大型干砌石构建筑——奉阿尔马卡神的耶哈大庙（约前7世纪）以及格拉特·贝阿尔·格布里多层宫殿遗址。碑铭显示其融合了本土非洲之角高原社会与红海对岸南阿拉伯（萨巴）礼仪、文字与建筑传统，但绝非单纯外来殖民地；约前400年前后瓦解，为后来阿克苏姆文明奠定了高原农业、铁器、宗教与书写基础。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-fattovich-yeha",
+          "locator": "正文：Yeha as capital of the Ethio-Sabaean polity of Dʿmt (c. 800–400 BC) and epigraphic limits"
+        },
+        {
+          "sourceId": "source-unesco-yeha",
+          "locator": "Description (Ref. 6477)：Great Temple of Yeha, Grat Be'al Geubri palace, and pre-Aksumite centralized society"
+        },
+        {
+          "sourceId": "source-oxfordre-meroe-aksum",
+          "locator": "Pre-Aksumite Foundations：Dʿmt horizon in northern Ethiopia and Eritrea preceding Aksum"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "耶哈遗址群与古南阿拉伯文王室碑铭确证前1千纪前半期达姆特政权的存在，但具体立国、解体年份及诸王绝对年代均无同期历法锚点。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}

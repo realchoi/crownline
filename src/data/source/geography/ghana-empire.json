@@ -1,0 +1,37 @@
+[
+  {
+    "id": "geo-ghana-koumbi-saleh",
+    "polityId": "polity-ghana-empire",
+    "periods": [
+      {
+        "start": { "year": 700, "precision": "circa" },
+        "end": { "year": 1240, "precision": "circa" }
+      }
+    ],
+    "placeName": "Koumbi Saleh",
+    "role": "capital",
+    "coordinates": { "latitude": 15.7658, "longitude": -7.9685 },
+    "positionPrecision": "approximate",
+    "positionNote": "昆比萨利赫为毛里塔尼亚东南部片岩建筑群与大型清真寺遗址，学界普遍将其对应为加纳（瓦加杜）帝国核心都会与穆斯林商镇区（放射性碳测年涵盖约6—14世纪，11世纪后石构城市最为繁盛；巴克里所载与之相隔数公里的王城确址仍有考古讨论）。坐标取 OSM Way 431889023（并经 GeoNames 2378480 交叉核对）作古城区域锚点，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-koumbi-saleh",
+        "locator": "Tentative List Ref. 1546：Site archéologique de Kumbi Saleh 作为加纳帝国都城遗址与片岩建筑群"
+      },
+      {
+        "sourceId": "source-oxfordre-ghana",
+        "locator": "Archaeology of Koumbi Saleh：settlement chronology and twin-town capital debate"
+      },
+      {
+        "sourceId": "source-osm-koumbi-saleh",
+        "locator": "OSM Way 431889023 (Koumbi Saleh)：15.7658085, -7.9685401"
+      },
+      {
+        "sourceId": "source-geonames-koumbi-saleh",
+        "locator": "GeoNames ID 2378480 (Koumbi Salèh, SRUIN)：15.76684, -7.97693"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "昆比萨利赫作为加纳核心商镇遗址获广泛认可，但其与巴克里所述双城中王城的具体空间对应及早期都邑是否流动仍存在考古讨论。"
+  }
+]

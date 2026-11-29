@@ -116,7 +116,7 @@ describe("CommandPalette", () => {
       name: "搜索政权、年份、历史切片或操作"
     });
     expect(input).toHaveFocus();
-    expect(within(dialog).getAllByRole("option").length).toBe(13);
+    expect(within(dialog).getAllByRole("option").length).toBe(14);
 
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("dialog", { name: "快捷跳转" })).not.toBeInTheDocument();

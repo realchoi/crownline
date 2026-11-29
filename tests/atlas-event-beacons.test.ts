@@ -8,7 +8,7 @@ import {
   layoutEventBeacons,
   selectEventBeaconPrefetchEntityIds
 } from "../src/domain/atlasEventBeacons";
-import { isYearInPeriods } from "../src/domain/chronology";
+import { fromOrdinal, isYearInPeriods, toOrdinal } from "../src/domain/chronology";
 import { selectMapSnapshots } from "../src/domain/mapSnapshots";
 import type { CrownlineDetail } from "../src/domain/types";
 import { loadSourceData } from "../scripts/data-source";
@@ -45,6 +45,19 @@ describe("历史事件时空信标领域逻辑", () => {
       expect(event!.sourceRefs.some((ref) => Boolean(ref.locator && ref.locator.trim()))).toBe(
         true
       );
+      expect(anchor.years.length, anchor.eventId).toBeGreaterThan(0);
+      const expectedIntersectionYears: number[] = [];
+      for (const period of event!.periods) {
+        const startOrd = toOrdinal(period.start.year);
+        const endOrd = toOrdinal(period.end.year);
+        for (let ord = startOrd; ord <= endOrd; ord += 1) {
+          const candidateYear = fromOrdinal(ord);
+          if (isYearInPeriods(candidateYear, snap!.periods)) {
+            expectedIntersectionYears.push(candidateYear);
+          }
+        }
+      }
+      expect(anchor.years, anchor.eventId).toEqual(expectedIntersectionYears);
       for (const year of anchor.years) {
         expect(isYearInPeriods(year, event!.periods)).toBe(true);
         expect(isYearInPeriods(year, snap!.periods)).toBe(true);
@@ -280,6 +293,143 @@ describe("历史事件时空信标领域逻辑", () => {
       { timeRange: "year", currentYear: -1274, relationMode: "off" }
     );
     expect(beacons1274).toEqual([]);
+  });
+
+  it("在非洲跨撒哈拉与尼罗河关键年份（835、973、1325）构建已锚定事件信标，1270年扎格维易代不虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+
+    const africaCases = [
+      {
+        year: 835,
+        expectedEventId: "event-makuria-georgios-embassy-835",
+        expectedSnapshotId: "geo-abbasid-baghdad",
+        prefetchIds: ["polity-abbasid-caliphate"],
+        detailIds: ["polity-abbasid-caliphate", "polity-makuria-kingdom"]
+      },
+      {
+        year: 973,
+        expectedEventId: "event-fatimid-al-uswani-embassy-dongola-970",
+        expectedSnapshotId: "geo-makuria-old-dongola",
+        prefetchIds: ["polity-makuria-kingdom"],
+        detailIds: ["polity-makuria-kingdom", "polity-fatimid-caliphate"]
+      },
+      {
+        year: 1325,
+        expectedEventId: "event-mansa-musa-gao-submission-1325",
+        expectedSnapshotId: "geo-gao-kingdom-gao",
+        prefetchIds: ["polity-gao-kingdom"],
+        detailIds: ["polity-gao-kingdom", "polity-mali-empire"]
+      }
+    ] as const;
+
+    for (const tc of africaCases) {
+      const sel = selectMapSnapshots(polities, data.geographicSnapshots, tc.year);
+      expect(selectEventBeaconPrefetchEntityIds(sel.points, tc.year), String(tc.year)).toEqual(
+        tc.prefetchIds
+      );
+      const details = await loadDetailsMap(tc.detailIds);
+      const beacons = buildAtlasEventBeacons(
+        data.entities,
+        sel.points,
+        data.geographicSnapshots,
+        details,
+        [],
+        { timeRange: "year", currentYear: tc.year, relationMode: "off" }
+      );
+      expect(
+        beacons.map((b) => b.id),
+        String(tc.year)
+      ).toEqual([tc.expectedEventId]);
+      const snap = data.geographicSnapshots.find((s) => s.id === tc.expectedSnapshotId)!;
+      expect(beacons[0]!.coordinates).toEqual(snap.coordinates);
+      expect(beacons[0]!.sources.every((item) => item.locator !== "全文未分节")).toBe(true);
+      expect(beacons[0]!.epistemicNote).toBe(EVENT_BEACON_EPISTEMIC_NOTE);
+    }
+
+    // 1270 年叶库诺·阿姆拉克推翻扎格维王朝战事发生于拉斯特外围盖因特（Gaynt）而非拉利贝拉城本体，严格不虚构事件坐标信标。
+    const sel1270 = selectMapSnapshots(polities, data.geographicSnapshots, 1270);
+    expect(selectEventBeaconPrefetchEntityIds(sel1270.points, 1270)).toEqual([]);
+    const details1270 = await loadDetailsMap(["polity-ethiopian-empire", "polity-zagwe-dynasty"]);
+    const beacons1270 = buildAtlasEventBeacons(
+      data.entities,
+      sel1270.points,
+      data.geographicSnapshots,
+      details1270,
+      [],
+      { timeRange: "year", currentYear: 1270, relationMode: "off" }
+    );
+    expect(beacons1270).toEqual([]);
+  });
+
+  it("836年阿拔斯迁都萨迈拉后，仅年份模式与预取严格对称（不因缓存漏出巴格达信标），关系模式仍可经巴克特弧线锚定至835巴格达", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const sel836 = selectMapSnapshots(polities, data.geographicSnapshots, 836);
+
+    // 836 年阿拔斯当期点位为萨迈拉而非巴格达，因此预取不触发巴格达事件锚点。
+    expect(
+      sel836.points
+        .filter((point) => point.entity.id === "polity-abbasid-caliphate")
+        .map((point) => point.snapshot.id)
+    ).toEqual(["geo-abbasid-samarra"]);
+    expect(selectEventBeaconPrefetchEntityIds(sel836.points, 836)).toEqual([]);
+
+    // 即使阿拔斯与马库里亚详情已提前缓存，relationMode: "off" 的仅年份模式也必须与预取严格一致返回 []。
+    const details836 = await loadDetailsMap([
+      "polity-abbasid-caliphate",
+      "polity-makuria-kingdom",
+      "polity-cn-tang"
+    ]);
+    const yearOnlyBeacons836 = buildAtlasEventBeacons(
+      data.entities,
+      sel836.points,
+      data.geographicSnapshots,
+      details836,
+      [],
+      { timeRange: "year", currentYear: 836, relationMode: "off" }
+    );
+    expect(yearOnlyBeacons836).toEqual([]);
+
+    // 聚焦无关政权（唐朝）时同样不会因缓存阿拔斯详情而误漏出巴格达信标。
+    const tangArcs836 = buildAtlasRelationshipArcs(sel836.points, [...details836.values()], {
+      mode: "focus",
+      focusEntityIds: ["polity-cn-tang"],
+      currentYear: 836
+    });
+    const tangFocusBeacons836 = buildAtlasEventBeacons(
+      data.entities,
+      sel836.points,
+      data.geographicSnapshots,
+      details836,
+      tangArcs836,
+      { timeRange: "year", currentYear: 836, relationMode: "focus" }
+    );
+    expect(tangFocusBeacons836.map((beacon) => beacon.id)).not.toContain(
+      "event-makuria-georgios-embassy-835"
+    );
+
+    // 开启关系模式并聚焦马库里亚—阿拔斯《巴克特协议》弧线时，仍按需展示该关联事件信标，并标记为非当年锚点以跳转至 835 年巴格达。
+    const makuriaArcs836 = buildAtlasRelationshipArcs(sel836.points, [...details836.values()], {
+      mode: "focus",
+      focusEntityIds: ["polity-makuria-kingdom"],
+      currentYear: 836
+    });
+    const relationBeacons836 = buildAtlasEventBeacons(
+      data.entities,
+      sel836.points,
+      data.geographicSnapshots,
+      details836,
+      makuriaArcs836,
+      { timeRange: "year", currentYear: 836, relationMode: "focus" }
+    );
+    expect(relationBeacons836.map((beacon) => beacon.id)).toEqual([
+      "event-makuria-georgios-embassy-835"
+    ]);
+    expect(relationBeacons836[0]).toMatchObject({
+      snapshotId: "geo-abbasid-baghdad",
+      jumpYear: 835,
+      isExactYearMatch: false,
+      linkedRelationshipTypes: ["diplomacy"]
+    });
   });
 
   it("在关系弧线模式下随关系弧线呈现关联事件信标，并对输入顺序保持严格不变性", async () => {

@@ -142,7 +142,7 @@ function mappedTopLevelRegionIds(): Set<string> {
 describe("生产历史数据", () => {
   it("保留中国七个阶段和七十三个时间轴实体，并扩展全球总实体数量", () => {
     expect(data.timelineSections).toHaveLength(7);
-    expect(data.entities).toHaveLength(151);
+    expect(data.entities).toHaveLength(157);
     expect(data.timelineSections.flatMap((section) => section.entityIds)).toHaveLength(73);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([
@@ -158,7 +158,7 @@ describe("生产历史数据", () => {
   });
 
   it("收录全球均衡样本政权并为每条政权接入任期", () => {
-    expect(data.entities).toHaveLength(151);
+    expect(data.entities).toHaveLength(157);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([...GLOBAL_SAMPLE_POLITY_IDS])
     );
@@ -175,14 +175,14 @@ describe("生产历史数据", () => {
       return entityKind === "polity" && !historicalRegionIds.includes("region-china");
     });
 
-    expect(worldPolities).toHaveLength(77);
+    expect(worldPolities).toHaveLength(83);
     expect(worldPolities.every(({ displayCategory }) => displayCategory === "regional")).toBe(true);
   });
 
   it("有本地名称的实体均携带有效语言标签", () => {
     const localizedEntities = data.entities.filter(({ names }) => names.local !== undefined);
 
-    expect(localizedEntities).toHaveLength(60);
+    expect(localizedEntities).toHaveLength(63);
     for (const entity of localizedEntities) {
       expect(entity.names.localLanguageTag, entity.id).toBeTruthy();
       expect(
@@ -192,12 +192,12 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为七十七个世界样本政权提供一百二十三条可追溯地理快照", () => {
+  it("为八十三个世界样本政权提供一百二十九条可追溯地理快照", () => {
     const worldSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return WORLD_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(worldSnapshots).toHaveLength(123);
+    expect(worldSnapshots).toHaveLength(129);
     expect(worldSnapshots.every(({ sourceRefs }) => sourceRefs.length > 0)).toBe(true);
     for (const polityId of WORLD_MAP_POLITY_IDS) {
       expect(
@@ -213,7 +213,7 @@ describe("生产历史数据", () => {
     });
 
     expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(222);
+    expect(data.geographicSnapshots).toHaveLength(228);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -436,16 +436,16 @@ describe("生产历史数据", () => {
 
   it("通过结构和跨记录校验", () => {
     expect(validateCrownlineData(data)).toEqual({ valid: true, issues: [] });
-    expect(data.entities).toHaveLength(151);
+    expect(data.entities).toHaveLength(157);
   });
 
   it("结构化关系覆盖七种类型并保持事件与来源闭合", () => {
     expect(new Set(data.relationships.map(({ type }) => type))).toEqual(
       new Set(RELATIONSHIP_TYPES)
     );
-    expect(data.relationships).toHaveLength(157);
-    expect(data.events).toHaveLength(45);
-    expect(data.sources).toHaveLength(416);
+    expect(data.relationships).toHaveLength(166);
+    expect(data.events).toHaveLength(49);
+    expect(data.sources).toHaveLength(464);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -680,7 +680,7 @@ describe("生产历史数据", () => {
     ).toBe(true);
   });
 
-  it("固定两个统治者缺口的正式审查状态而不制造任期", async () => {
+  it("固定四个统治者缺口的正式审查状态而不制造任期", async () => {
     const { loadCoverageReviewData } = await import("../scripts/coverage-review");
     const review = await loadCoverageReviewData(undefined, data);
     expect(review.entries.filter(({ dimension }) => dimension === "rulerDetails")).toEqual([
@@ -691,10 +691,33 @@ describe("生产历史数据", () => {
       expect.objectContaining({
         entityId: "polity-teotihuacan-state",
         status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-dmt-kingdom",
+        status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-mapungubwe-kingdom",
+        status: "reviewed-unavailable"
       })
     ]);
-    expect(data.reigns.some(({ polityId }) => polityId === "polity-great-zimbabwe")).toBe(false);
-    expect(data.reigns.some(({ polityId }) => polityId === "polity-teotihuacan-state")).toBe(false);
+    for (const id of [
+      "polity-great-zimbabwe",
+      "polity-teotihuacan-state",
+      "polity-dmt-kingdom",
+      "polity-mapungubwe-kingdom"
+    ]) {
+      expect(
+        data.reigns.some(({ polityId }) => polityId === id),
+        id
+      ).toBe(false);
+    }
+    for (const id of ["polity-dmt-kingdom", "polity-mapungubwe-kingdom"]) {
+      expect(
+        data.reignVacancies.some(({ polityId }) => polityId === id),
+        id
+      ).toBe(false);
+    }
   });
 
   it("为全部十六个中国主线政权提供经过校订的任期数据", () => {
@@ -1819,6 +1842,272 @@ describe("生产历史数据", () => {
     expect(sourceById.get("source-bm-fall-of-nineveh-chronicle")?.url).toContain("W_1896-0409-6");
     expect(sourceById.get("source-bm-nabonidus-chronicle")?.url).toContain("W_Sp-II-964");
     expect(sourceById.get("source-bm-cyrus-cylinder")?.url).toContain("W_1880-0617-1941");
+    expect(data.sources.some(({ url }) => url?.includes("/toah/hd/"))).toBe(false);
+  });
+
+  it("固定阶段 6 非洲公元 1000 年以前及跨撒哈拉—尼罗河—印度洋脉络六个政权、代表君主、地理快照与关系事件边界", async () => {
+    const africaCorridorPolityIds = [
+      "polity-ghana-empire",
+      "polity-gao-kingdom",
+      "polity-dmt-kingdom",
+      "polity-makuria-kingdom",
+      "polity-zagwe-dynasty",
+      "polity-mapungubwe-kingdom"
+    ] as const;
+
+    const entityById = new Map(data.entities.map((entity) => [entity.id, entity]));
+    for (const polityId of africaCorridorPolityIds) {
+      const entity = entityById.get(polityId);
+      expect(entity, polityId).toBeDefined();
+      expect(entity!.description.length, polityId).toBeGreaterThanOrEqual(80);
+      expect(entity!.sourceRefs.length, polityId).toBeGreaterThanOrEqual(3);
+      expect(
+        entity!.sourceRefs.every(({ locator }) => Boolean(locator?.trim())),
+        polityId
+      ).toBe(true);
+      expect(entity!.alternativeChronologies?.length, polityId).toBeGreaterThanOrEqual(1);
+    }
+
+    // 南部非洲严守考古证据边界：绝不将公元 1000 年前的施罗达/K2 聚落拔高为统一集权政权，前 1000 年诚实保持 0 政权。
+    const southernAfricaPolities = data.entities.filter(
+      ({ entityKind, historicalRegionIds }) =>
+        entityKind === "polity" && historicalRegionIds.includes("region-southern-africa")
+    );
+    expect(
+      southernAfricaPolities.every(({ existencePeriods }) =>
+        existencePeriods.every(({ start }) => start.year >= 1100)
+      )
+    ).toBe(true);
+
+    // 本地原名与 coverage-review.json 严格成对：有可靠同期自称者带合法 BCP 47 标签；缺乏同期统一自称者缺省并登记 reviewed-unavailable。
+    const ghana = entityById.get("polity-ghana-empire")!;
+    const gao = entityById.get("polity-gao-kingdom")!;
+    const dmt = entityById.get("polity-dmt-kingdom")!;
+    const makuria = entityById.get("polity-makuria-kingdom")!;
+    const zagwe = entityById.get("polity-zagwe-dynasty")!;
+    const mapungubwe = entityById.get("polity-mapungubwe-kingdom")!;
+
+    expect(ghana.names).toMatchObject({ local: "Wagadu", localLanguageTag: "snk-Latn" });
+    expect(dmt.names).toMatchObject({ local: "Dʿmt", localLanguageTag: "xsa-Latn" });
+    expect(makuria.names).toMatchObject({ local: "Dotawo", localLanguageTag: "onw-Latn" });
+    expect(gao.names.local).toBeUndefined();
+    expect(zagwe.names.local).toBeUndefined();
+    expect(mapungubwe.names.local).toBeUndefined();
+    expect(makuria.chronologyNote).not.toMatch(/[\u0370-\u03ff]/);
+    // 用户可见的 chronologyNote 不得泄漏内部覆盖审查字段名或英文枚举。
+    for (const entity of [dmt, mapungubwe, zagwe, gao]) {
+      expect(entity.chronologyNote ?? "", entity.id).not.toMatch(
+        /rulerDetails|localNames|reviewed-unavailable/
+      );
+    }
+
+    const { loadCoverageReviewData } = await import("../scripts/coverage-review");
+    const review = await loadCoverageReviewData(undefined, data);
+    expect(review.entries).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          entityId: "polity-dmt-kingdom",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-mapungubwe-kingdom",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-gao-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-zagwe-dynasty",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-mapungubwe-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        })
+      ])
+    );
+
+    // 代表君主与诚实未校订缺口（绝不倒推口传王表或虚构缺年任期）。
+    expect(rulerSnapshot("polity-dmt-kingdom", -600).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-mapungubwe-kingdom", 1250).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-ghana-empire", 973).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-ghana-empire", 1062).entries.map((e) => e.person.id)).toEqual([
+      "person-ghana-basi",
+      "person-ghana-tunka-manin"
+    ]);
+    expect(rulerSnapshot("polity-ghana-empire", 1067).entries.map((e) => e.person.id)).toEqual([
+      "person-ghana-tunka-manin"
+    ]);
+    expect(rulerSnapshot("polity-gao-kingdom", 973).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-gao-kingdom", 1100).entries.map((e) => e.person.id)).toEqual([
+      "person-gao-abu-abdallah-muhammad"
+    ]);
+    expect(rulerSnapshot("polity-gao-kingdom", 1105).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-gao-kingdom", 1110).entries.map((e) => e.person.id)).toEqual([
+      "person-gao-abu-bakr"
+    ]);
+    expect(rulerSnapshot("polity-gao-kingdom", 1120).entries.map((e) => e.person.id)).toEqual([
+      "person-gao-yama-ibn-kuma"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 652).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-qalidurut"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 707).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-merkurios"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 751).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-makuria-kingdom", 835).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-zacharias-iii"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 860).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-georgios-i"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 973).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-georgios-ii"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 1079).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-solomon"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 1272).entries.map((e) => e.person.id)).toEqual([
+      "person-makuria-david"
+    ]);
+    expect(rulerSnapshot("polity-makuria-kingdom", 1300).status).toBe("unrecorded");
+    // 默丘里奥斯碑铭年代顺序与地点须准确：法拉斯 707 年（在位第 11 年）与泰法 710 年，不得张冠李戴。
+    const merkurios = data.persons.find(({ id }) => id === "person-makuria-merkurios")!;
+    expect(merkurios.description).toMatch(/法拉斯.*707/);
+    expect(merkurios.description).toMatch(/泰法.*710/);
+    const makuriaDavidReign = data.reigns.find(({ id }) => id === "reign-makuria-david")!;
+    expect(makuriaDavidReign.confidence).toBe("medium");
+    expect(makuriaDavidReign.confidenceNote).toBeTruthy();
+
+    // 扎格维王朝严守不倒推王表边界：1137—1184 与 1226—1269 均保持资料尚未校订，仅锚定拉利贝拉与 1270 年易代。
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1145).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1170).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1204).entries.map((e) => e.person.id)).toEqual([
+      "person-zagwe-lalibela"
+    ]);
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1240).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1265).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-zagwe-dynasty", 1270).entries.map((e) => e.person.id)).toEqual([
+      "person-zagwe-yetbarak"
+    ]);
+
+    // 全部新增非洲政权任期：凡引用 c. 约年的起点不得标 exact，相邻交接年精度须一致。
+    for (const polityId of africaCorridorPolityIds) {
+      const polityReigns = data.reigns.filter((reign) => reign.polityId === polityId);
+      for (const reign of polityReigns) {
+        const hasCircaStartLocator = reign.sourceRefs.some(({ locator }) =>
+          /\(c\.\s*\d/.test(locator ?? "")
+        );
+        if (hasCircaStartLocator) {
+          expect(reign.periods[0]?.start.precision, reign.id).toBe("circa");
+        }
+      }
+      for (let index = 1; index < polityReigns.length; index += 1) {
+        const prev = polityReigns[index - 1]!;
+        const curr = polityReigns[index]!;
+        const prevEnd = prev.periods[prev.periods.length - 1]!.end;
+        const currStart = curr.periods[0]!.start;
+        if (prevEnd.year === currStart.year) {
+          expect(currStart.precision, `${prev.id} → ${curr.id}`).toBe(prevEnd.precision);
+        }
+      }
+    }
+
+    // 6 条新增地理快照坐标与实测核验值一致。
+    const geoById = new Map(data.geographicSnapshots.map((snapshot) => [snapshot.id, snapshot]));
+    expect(geoById.get("geo-ghana-koumbi-saleh")?.coordinates).toEqual({
+      latitude: 15.7658,
+      longitude: -7.9685
+    });
+    expect(geoById.get("geo-gao-kingdom-gao")?.coordinates).toEqual({
+      latitude: 16.2717,
+      longitude: -0.0447
+    });
+    expect(geoById.get("geo-dmt-yeha")?.coordinates).toEqual({
+      latitude: 14.2857,
+      longitude: 39.0192
+    });
+    expect(geoById.get("geo-makuria-old-dongola")?.coordinates).toEqual({
+      latitude: 18.2238,
+      longitude: 30.7431
+    });
+    expect(geoById.get("geo-zagwe-lalibela")?.coordinates).toEqual({
+      latitude: 12.0322,
+      longitude: 39.0476
+    });
+    expect(geoById.get("geo-mapungubwe-hill")?.coordinates).toEqual({
+      latitude: -22.1925,
+      longitude: 29.2389
+    });
+
+    // 9 条结构化关系与 4 个事件闭合、每条来源均带定位，且贸易网关系严守中介网络口径。
+    const africaRelationshipIds = [
+      "relationship-makuria-umayyad-baqt-framework",
+      "relationship-makuria-abbasid-baqt-diplomacy",
+      "relationship-makuria-fatimid-baqt-diplomacy",
+      "relationship-ghana-fatimid-transsaharan-gold-trade",
+      "relationship-ghana-gao-sahelian-trade",
+      "relationship-ghana-mali-succession-absorption",
+      "relationship-mali-gao-subjugation",
+      "relationship-zagwe-ethiopia-dynastic-overthrow-1270",
+      "relationship-mapungubwe-kilwa-indian-ocean-trade"
+    ] as const;
+    const africaEventIds = [
+      "event-makuria-georgios-embassy-835",
+      "event-fatimid-al-uswani-embassy-dongola-970",
+      "event-solomonic-overthrow-zagwe-1270",
+      "event-mansa-musa-gao-submission-1325"
+    ] as const;
+    expect(data.relationships.map(({ id }) => id)).toEqual(
+      expect.arrayContaining([...africaRelationshipIds])
+    );
+    expect(data.events.map(({ id }) => id)).toEqual(expect.arrayContaining([...africaEventIds]));
+
+    const relById = new Map(data.relationships.map((rel) => [rel.id, rel]));
+    for (const relId of [
+      "relationship-ghana-fatimid-transsaharan-gold-trade",
+      "relationship-ghana-gao-sahelian-trade",
+      "relationship-mapungubwe-kilwa-indian-ocean-trade"
+    ]) {
+      const rel = relById.get(relId)!;
+      expect(rel.type, relId).toBe("trade");
+      expect(rel.summary, relId).toMatch(/不代表|并非/);
+    }
+
+    const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+    expect(sourceById.get("source-spaulding-baqt")?.url).toBe("https://doi.org/10.2307/221175");
+    expect(sourceById.get("source-oxfordre-ghana")?.url).toBe(
+      "https://doi.org/10.1093/acrefore/9780190277734.013.396"
+    );
+    expect(sourceById.get("source-oxfordre-christian-nubia")?.url).toBe(
+      "https://doi.org/10.1093/acrefore/9780190277734.013.407"
+    );
+    expect(sourceById.get("source-farias-1990-epigraphs")?.url).toBe(
+      "https://doi.org/10.3406/jafr.1990.2452"
+    );
+    expect(sourceById.get("source-derat-zagwe-monograph")?.url).toBe(
+      "https://doi.org/10.1484/M.HAG-EB.5.114822"
+    );
+    expect(sourceById.get("source-wood-glass-bead-sequence")?.url).toBe(
+      "https://doi.org/10.3213/1612-1651-10184"
+    );
+    expect(sourceById.get("source-unesco-mapungubwe-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/1099/maps/"
+    );
+    expect(sourceById.get("source-geonames-old-dongola")?.url).toBe(
+      "https://www.geonames.org/11887229/old-dongola.html"
+    );
+    expect(sourceById.get("source-osm-yeha-temple")?.url).toBe(
+      "https://www.openstreetmap.org/way/263669786"
+    );
+    expect(data.sources.some(({ title }) => /^Review:/i.test(title))).toBe(false);
     expect(data.sources.some(({ url }) => url?.includes("/toah/hd/"))).toBe(false);
   });
 

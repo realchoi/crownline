@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-gao-kingdom-gao",
+    "polityId": "polity-gao-kingdom",
+    "periods": [
+      {
+        "start": { "year": 800, "precision": "circa" },
+        "end": { "year": 1325, "precision": "circa" }
+      }
+    ],
+    "placeName": "Gao",
+    "role": "capital",
+    "coordinates": { "latitude": 16.2717, "longitude": -0.0447 },
+    "positionPrecision": "approximate",
+    "positionNote": "加奥古城（Gao-Ancien）位于尼日尔河东岸，考古发掘出9—12世纪烧砖与石构王宫复合体，东郊约6公里处的加奥萨内（Gao-Saney）保存中世纪商镇与12世纪初王室大理石墓地。坐标取 GeoNames ID 2457163 加奥城市锚点，与后继桑海帝国加奥点位共柱衔接，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-takezawa-cisse-gao",
+        "locator": "正文：9th–12th century royal palace complex excavated at Gao-Ancien"
+      },
+      {
+        "sourceId": "source-insoll-gao",
+        "locator": "Chapters 2–3：twin archaeological zones of Gao-Ancien and Gao-Saney (ca. AD 900–1250)"
+      },
+      {
+        "sourceId": "source-geonames-gao",
+        "locator": "GeoNames ID 2457163 (Gao, Mali)：16.27167, -0.04472"
+      }
+    ],
+    "confidence": "high"
+  }
+]
