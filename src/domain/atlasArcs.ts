@@ -1,6 +1,6 @@
 import type { AtlasCameraState, AtlasScreenPosition, AtlasViewportSize } from "./atlasCamera";
 import { greatCircleDistanceRad, polylineCrossesAntimeridian, sampleGreatCircle } from "./atlasGeo";
-import type { AtlasProjection } from "./browseState";
+import type { AtlasProjection, AtlasRelationMode } from "./browseState";
 import { formatPeriods, isYearInPeriods, toOrdinal } from "./chronology";
 import { RELATIONSHIP_TYPE_LABELS, selectHistoricalRelationships } from "./historicalRelationships";
 import type { MapPoint } from "./mapSnapshots";
@@ -16,7 +16,7 @@ import type {
   RelationshipType
 } from "./types";
 
-export type AtlasRelationMode = "off" | "global" | "focus";
+export type { AtlasRelationMode } from "./browseState";
 
 export type AtlasArcVisualGroup = "war" | "trade" | "diplomacy" | "tribute" | "cultural";
 

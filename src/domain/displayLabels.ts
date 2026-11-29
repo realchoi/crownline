@@ -1,7 +1,9 @@
 import type {
-  ConfidenceLevel,
   BoundaryPrecision,
+  ConfidenceLevel,
+  DatePrecision,
   DisplayCategory,
+  EventType,
   GeographicRole,
   PolityForm,
   ReignRole,
@@ -83,4 +85,22 @@ export const GEOGRAPHIC_ROLE_NAMES: Record<GeographicRole, string> = {
   capital: "都城",
   "political-center": "政治中心",
   "representative-center": "代表性中心"
+};
+
+export const EVENT_TYPE_LABELS: Record<EventType, string> = {
+  foundation: "建制",
+  dissolution: "政权终结",
+  succession: "继位",
+  battle: "战役",
+  treaty: "盟约",
+  diplomatic: "外交",
+  other: "史事"
+};
+
+export const DATE_PRECISION_LABELS: Record<DatePrecision, string> = {
+  exact: "精确纪年",
+  circa: "约年口径",
+  decade: "年代范围",
+  century: "世纪口径",
+  unknown: "未知年代"
 };

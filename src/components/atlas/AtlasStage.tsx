@@ -23,6 +23,7 @@ import {
 } from "../../domain/atlasCamera";
 import type { AtlasPolylineProjector, AtlasRelationshipArc } from "../../domain/atlasArcs";
 import type { RegionCoverageEntry } from "../../domain/atlasCoverage";
+import type { AtlasEventBeacon } from "../../domain/atlasEventBeacons";
 import {
   layoutAtlasLabels,
   type AtlasOverlayItem,
@@ -100,6 +101,8 @@ export interface AtlasStageProps {
   selectedStrataColumnId?: string | null;
   coverageRegions?: readonly RegionCoverageEntry[];
   activeCoverageRegionId?: string | null;
+  eventBeacons?: readonly AtlasEventBeacon[];
+  selectedEventBeaconId?: string | null;
   /** 允许测试注入 mock 引擎或强制降级渲染。 */
   webglSupported?: boolean;
   engineFactory?: AtlasEngineFactory;
@@ -111,6 +114,7 @@ export interface AtlasStageProps {
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
   onTriggerCoreSampleAt?: (coordinates: GeographicCoordinates) => void;
   onMoveCoreSample?: (coordinates: GeographicCoordinates) => void;
+  onCommitCoreSample?: (coordinates: GeographicCoordinates) => void;
   onStepCoreRadius?: (direction: 1 | -1) => void;
   onSelectStrataRing?: (ring: StrataRing, column: StrataColumn) => void;
   onSelectStrataColumn?: (column: StrataColumn) => void;
@@ -118,6 +122,7 @@ export interface AtlasStageProps {
   onClearStrataSlice?: () => void;
   onOpenStrataList?: () => void;
   onFocusCoverageRegion?: (entry: RegionCoverageEntry) => void;
+  onSelectEventBeacon?: (beacon: AtlasEventBeacon, triggerEl: HTMLButtonElement | null) => void;
   onInspectEntity: (entityId: string, snapshotId?: string) => void;
 }
 
@@ -295,6 +300,8 @@ export function AtlasStage({
   selectedStrataColumnId = null,
   coverageRegions = [],
   activeCoverageRegionId = null,
+  eventBeacons = [],
+  selectedEventBeaconId = null,
   webglSupported,
   engineFactory = loadMapLibreAtlasEngine,
   onRendererModeChange,
@@ -305,6 +312,7 @@ export function AtlasStage({
   onComparePair,
   onTriggerCoreSampleAt,
   onMoveCoreSample,
+  onCommitCoreSample,
   onStepCoreRadius,
   onSelectStrataRing,
   onSelectStrataColumn,
@@ -312,6 +320,7 @@ export function AtlasStage({
   onClearStrataSlice,
   onOpenStrataList,
   onFocusCoverageRegion,
+  onSelectEventBeacon,
   onInspectEntity
 }: AtlasStageProps) {
   const stageRef = useRef<HTMLDivElement>(null);
@@ -440,7 +449,7 @@ export function AtlasStage({
       if (!(target instanceof Element)) return false;
       return Boolean(
         target.closest(
-          ".atlas-label-overlay, .atlas-vector-wrap, .atlas-strata-layer, .atlas-core-handle-wrap, .atlas-coverage-overlay"
+          ".atlas-label-overlay, .atlas-vector-wrap, .atlas-strata-layer, .atlas-core-handle-wrap, .atlas-coverage-overlay, .atlas-event-beacon-overlay"
         )
       );
     };
@@ -677,7 +686,7 @@ export function AtlasStage({
   const isStageBackgroundTarget = (target: EventTarget | null): boolean => {
     if (!(target instanceof Element)) return true;
     return !target.closest(
-      "button, a, input, [role='slider'], .atlas-zoom-stack, .atlas-cluster-popover, .atlas-core-handle-wrap, .atlas-strata-gauge, .atlas-coverage-overlay"
+      "button, a, input, [role='slider'], .atlas-zoom-stack, .atlas-cluster-popover, .atlas-core-handle-wrap, .atlas-strata-gauge, .atlas-coverage-overlay, .atlas-event-beacon-overlay"
     );
   };
 
@@ -1073,14 +1082,18 @@ export function AtlasStage({
         coreSample={coreSample}
         coverageRegions={coverageRegions}
         activeCoverageRegionId={activeCoverageRegionId}
+        eventBeacons={show3DStrata ? [] : eventBeacons}
+        selectedEventBeaconId={selectedEventBeaconId}
         unprojectPoint={unprojectPoint}
         vectorWrapRef={vectorWrapRef}
         {...(emphasizedEntityIds ? { emphasizedEntityIds } : {})}
         {...(onHoveredArcChange ? { onHoveredArcChange } : {})}
         {...(onComparePair ? { onComparePair } : {})}
         {...(onMoveCoreSample ? { onMoveCoreSample } : {})}
+        {...(onCommitCoreSample ? { onCommitCoreSample } : {})}
         {...(onStepCoreRadius ? { onStepCoreRadius } : {})}
         {...(onFocusCoverageRegion ? { onFocusCoverageRegion } : {})}
+        {...(onSelectEventBeacon ? { onSelectEventBeacon } : {})}
       />
 
       {show3DStrata &&

@@ -4,8 +4,12 @@ import { describe, expect, it, vi } from "vitest";
 import { useBoundaryData } from "../src/app/useBoundaryData";
 import { useGeographyData } from "../src/app/useGeographyData";
 import {
+  buildBrowseShareUrl,
+  formatAtlasCoreParam,
   getEffectiveAtlasProjection,
+  getEffectiveAtlasRelationMode,
   getHistoricalYearBounds,
+  parseAtlasCoreParam,
   readBrowseState,
   writeBrowseState
 } from "../src/domain/browseState";
@@ -111,5 +115,95 @@ describe("文明图谱浏览状态与按需加载", () => {
     });
     expect(summary.primary).toBe("正在准备地图点位。");
     expect(summary.secondary).toContain("不表示疆域");
+  });
+
+  it("解析、清洗与序列化第四阶段图谱透镜 URL 参数（rel/core/strata/cov），默认省略并处理冲突优先级", () => {
+    // 1. 默认状态完全省略全部透镜参数
+    const plain = readBrowseState("?view=atlas&rel=off&strata=0&cov=false", bounds);
+    expect(plain.atlasRelationMode).toBeUndefined();
+    expect(plain.atlasCoreSample).toBeUndefined();
+    expect(plain.atlasStrata).toBeUndefined();
+    expect(plain.atlasCoverage).toBeUndefined();
+    expect(getEffectiveAtlasRelationMode(plain)).toBe("off");
+    expect(writeBrowseState(plain, bounds).toString()).toBe("view=atlas");
+
+    // 2. 公元 751 年关中钻芯深链往返 + 未知参数保留
+    const coreState = readBrowseState(
+      "?view=atlas&mode=point&year=751&rel=global&core=34.26,108.94,400&ref=share",
+      bounds
+    );
+    expect(coreState).toMatchObject({
+      viewMode: "atlas",
+      timeRange: "year",
+      year: 751,
+      atlasRelationMode: "global",
+      atlasCoreSample: { latitude: 34.26, longitude: 108.94, radiusKm: 400 }
+    });
+    expect(getEffectiveAtlasRelationMode(coreState)).toBe("global");
+    expect(writeBrowseState(coreState, bounds, "?ref=share").toString()).toBe(
+      "ref=share&view=atlas&rel=global&core=34.26%2C108.94%2C400&mode=point&year=751"
+    );
+
+    // 3. 钻芯坐标规范化、非法值清洗与默认半径回退
+    expect(parseAtlasCoreParam("bad")).toBeUndefined();
+    expect(parseAtlasCoreParam("95,10,400")).toBeUndefined();
+    expect(parseAtlasCoreParam("34.26,190,400")).toBeUndefined();
+    expect(parseAtlasCoreParam("34.26,108.94,999")).toEqual({
+      latitude: 34.26,
+      longitude: 108.94,
+      radiusKm: 400
+    });
+    expect(parseAtlasCoreParam("-89.4,-0,800")).toEqual({
+      latitude: -85,
+      longitude: 0,
+      radiusKm: 800
+    });
+    expect(formatAtlasCoreParam({ latitude: 34.264, longitude: -180, radiusKm: 150 })).toBe(
+      "34.26,-180,150"
+    );
+
+    // 4. 互斥抽屉参数冲突优先级：core > strata > cov，rel 正交共存
+    const conflict = readBrowseState(
+      "?view=atlas&rel=focus&core=34.26,108.94,150&strata=1&cov=1",
+      bounds
+    );
+    expect(conflict.atlasRelationMode).toBe("focus");
+    expect(conflict.atlasCoreSample).toEqual({
+      latitude: 34.26,
+      longitude: 108.94,
+      radiusKm: 150
+    });
+    expect(conflict.atlasStrata).toBeUndefined();
+    expect(conflict.atlasCoverage).toBeUndefined();
+
+    const strataAndCov = readBrowseState("?view=atlas&strata=1&cov=1", bounds);
+    expect(strataAndCov.atlasStrata).toBe(true);
+    expect(strataAndCov.atlasCoverage).toBeUndefined();
+    expect(writeBrowseState(strataAndCov, bounds).toString()).toBe("view=atlas&strata=1");
+
+    const covOnly = readBrowseState("?view=atlas&cov=1", bounds);
+    expect(covOnly.atlasCoverage).toBe(true);
+    expect(writeBrowseState(covOnly, bounds).toString()).toBe("view=atlas&cov=1");
+
+    // 5. 切离文明图谱时自动清除全部图谱透镜参数并保留外部查询参数
+    const leftAtlas = writeBrowseState(
+      { ...conflict, viewMode: "timeline" },
+      bounds,
+      "?view=atlas&rel=focus&core=34.26,108.94,150&strata=1&cov=1&utm=kept"
+    );
+    expect(leftAtlas.has("rel")).toBe(false);
+    expect(leftAtlas.has("core")).toBe(false);
+    expect(leftAtlas.has("strata")).toBe(false);
+    expect(leftAtlas.has("cov")).toBe(false);
+    expect(leftAtlas.get("utm")).toBe("kept");
+
+    // 6. buildBrowseShareUrl 构造完整绝对分享链接
+    const shareUrl = buildBrowseShareUrl(strataAndCov, bounds, {
+      origin: "https://example.test",
+      pathname: "/crownline/",
+      search: "?ref=card",
+      hash: "#top"
+    });
+    expect(shareUrl).toBe("https://example.test/crownline/?ref=card&view=atlas&strata=1#top");
   });
 });

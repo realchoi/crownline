@@ -1,6 +1,5 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import { AtlasView } from "../components/atlas/AtlasView";
 import { CommandPalette } from "../components/CommandPalette";
 import { DetailDialog } from "../components/DetailDialog";
 import { ComparisonDialog } from "../components/ComparisonDialog";
@@ -12,7 +11,9 @@ import {
   getHistoricalYearBounds,
   selectBrowseYear,
   selectTimeRange,
+  type AtlasCoreSampleUrlState,
   type AtlasProjection,
+  type AtlasRelationMode,
   type HistoricalYearBounds,
   type MapLayer,
   type TimeRange
@@ -39,6 +40,10 @@ import { useBrowseUrlState } from "./useBrowseUrlState";
 import { useEntityDetail } from "./useEntityDetail";
 import { useGeographyData } from "./useGeographyData";
 import { useBoundaryData } from "./useBoundaryData";
+
+const LazyAtlasView = lazy(() =>
+  import("../components/atlas/AtlasView").then((module) => ({ default: module.AtlasView }))
+);
 
 /** 应用根组件接收的已校验数据。 */
 interface AppProps {
@@ -277,6 +282,95 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     [setBrowseState]
   );
 
+  const handleAtlasRelationModeChange = useCallback(
+    (mode: AtlasRelationMode) => {
+      setBrowseState((current) => {
+        if (mode === "off") {
+          if (!current.atlasRelationMode) return current;
+          const { atlasRelationMode: _removed, ...rest } = current;
+          return rest;
+        }
+        if (current.atlasRelationMode === mode) return current;
+        return { ...current, atlasRelationMode: mode };
+      });
+    },
+    [setBrowseState]
+  );
+
+  const handleAtlasCoreSampleChange = useCallback(
+    (core: AtlasCoreSampleUrlState | null) => {
+      setBrowseState((current) => {
+        const {
+          atlasCoreSample: _prevCore,
+          atlasStrata: _prevStrata,
+          atlasCoverage: _prevCov,
+          ...rest
+        } = current;
+        if (!core) {
+          return current.atlasCoreSample
+            ? {
+                ...rest,
+                ...(current.atlasStrata ? { atlasStrata: true as const } : {}),
+                ...(current.atlasCoverage ? { atlasCoverage: true as const } : {})
+              }
+            : current;
+        }
+        return { ...rest, atlasCoreSample: core };
+      });
+    },
+    [setBrowseState]
+  );
+
+  const handleAtlasStrataChange = useCallback(
+    (enabled: boolean) => {
+      setBrowseState((current) => {
+        const {
+          atlasCoreSample: _prevCore,
+          atlasStrata: _prevStrata,
+          atlasCoverage: _prevCov,
+          ...rest
+        } = current;
+        if (!enabled) {
+          if (!current.atlasStrata) return current;
+          return {
+            ...rest,
+            ...(current.atlasCoreSample ? { atlasCoreSample: current.atlasCoreSample } : {}),
+            ...(current.atlasCoverage ? { atlasCoverage: true as const } : {})
+          };
+        }
+        if (current.atlasStrata && !current.atlasCoreSample && !current.atlasCoverage)
+          return current;
+        return { ...rest, atlasStrata: true };
+      });
+    },
+    [setBrowseState]
+  );
+
+  const handleAtlasCoverageChange = useCallback(
+    (open: boolean) => {
+      setBrowseState((current) => {
+        const {
+          atlasCoreSample: _prevCore,
+          atlasStrata: _prevStrata,
+          atlasCoverage: _prevCov,
+          ...rest
+        } = current;
+        if (!open) {
+          if (!current.atlasCoverage) return current;
+          return {
+            ...rest,
+            ...(current.atlasCoreSample ? { atlasCoreSample: current.atlasCoreSample } : {}),
+            ...(current.atlasStrata ? { atlasStrata: true as const } : {})
+          };
+        }
+        if (current.atlasCoverage && !current.atlasCoreSample && !current.atlasStrata)
+          return current;
+        return { ...rest, atlasCoverage: true };
+      });
+    },
+    [setBrowseState]
+  );
+
   const handleRegionScopeChange = useCallback(
     (regionScope: RegionScope) => {
       setBrowseState((current) => ({ ...current, regionScope }));
@@ -507,33 +601,45 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           tabIndex={-1}
           className={`atlas-main-shell${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
         >
-          <AtlasView
-            data={data}
-            browseState={browseState}
-            yearBounds={yearBounds}
-            geographyState={geographyState}
-            mapSelection={mapSelection}
-            boundaryState={boundaryState}
-            boundarySelection={boundarySelection}
-            polityCount={results.polities.length}
-            polities={filteredPolities}
-            loadDetail={loadDetail}
-            focusEntityId={mapFocusEntityId}
-            onFocusEntityHandled={handleFocusEntityHandled}
-            onRetryGeography={retryGeography}
-            onRetryBoundaries={retryBoundaries}
-            onExitToTimeline={handleExitAtlasToTimeline}
-            onOpenCommandPalette={openCommandPalette}
-            onProjectionChange={handleAtlasProjectionChange}
-            onRegionScopeChange={handleRegionScopeChange}
-            onCategoryChange={handleCategoryChange}
-            onClearAdditionalFilters={handleClearAdditionalFilters}
-            onSelectYear={handleSelectYear}
-            onTimeRangeChange={handleTimeRangeChange}
-            onOpenFullDetail={openDetail}
-            onToggleComparison={toggleComparison}
-            onComparePair={handleComparePair}
-          />
+          <Suspense
+            fallback={
+              <div className="atlas-lazy-loading" role="status" aria-live="polite">
+                正在载入文明图谱…
+              </div>
+            }
+          >
+            <LazyAtlasView
+              data={data}
+              browseState={browseState}
+              yearBounds={yearBounds}
+              geographyState={geographyState}
+              mapSelection={mapSelection}
+              boundaryState={boundaryState}
+              boundarySelection={boundarySelection}
+              polityCount={results.polities.length}
+              polities={filteredPolities}
+              loadDetail={loadDetail}
+              focusEntityId={mapFocusEntityId}
+              onFocusEntityHandled={handleFocusEntityHandled}
+              onRetryGeography={retryGeography}
+              onRetryBoundaries={retryBoundaries}
+              onExitToTimeline={handleExitAtlasToTimeline}
+              onOpenCommandPalette={openCommandPalette}
+              onProjectionChange={handleAtlasProjectionChange}
+              onRelationModeChange={handleAtlasRelationModeChange}
+              onCoreSampleChange={handleAtlasCoreSampleChange}
+              onStrataChange={handleAtlasStrataChange}
+              onCoverageChange={handleAtlasCoverageChange}
+              onRegionScopeChange={handleRegionScopeChange}
+              onCategoryChange={handleCategoryChange}
+              onClearAdditionalFilters={handleClearAdditionalFilters}
+              onSelectYear={handleSelectYear}
+              onTimeRangeChange={handleTimeRangeChange}
+              onOpenFullDetail={openDetail}
+              onToggleComparison={toggleComparison}
+              onComparePair={handleComparePair}
+            />
+          </Suspense>
         </main>
       ) : (
         <main

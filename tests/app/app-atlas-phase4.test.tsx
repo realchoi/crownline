@@ -1,0 +1,253 @@
+import { act, fireEvent, screen, waitFor, within } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+import { installAppTestLifecycle, renderApp } from "../helpers/renderApp";
+import { setupUser } from "../helpers/user";
+
+installAppTestLifecycle();
+
+const originalMatchMedia = window.matchMedia;
+const originalClipboard = navigator.clipboard;
+
+function mockMediaQueries(options: { mobile?: boolean; dark?: boolean; reducedMotion?: boolean }) {
+  Object.defineProperty(window, "matchMedia", {
+    configurable: true,
+    value: vi.fn().mockImplementation((query: string) => ({
+      matches:
+        (query === "(max-width: 800px)" && Boolean(options.mobile)) ||
+        (query === "(prefers-color-scheme: dark)" && Boolean(options.dark)) ||
+        (query === "(prefers-reduced-motion: reduce)" && Boolean(options.reducedMotion)),
+      media: query,
+      onchange: null,
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+      addListener: vi.fn(),
+      removeListener: vi.fn(),
+      dispatchEvent: vi.fn()
+    }))
+  });
+}
+
+afterEach(() => {
+  Object.defineProperty(window, "matchMedia", {
+    configurable: true,
+    value: originalMatchMedia
+  });
+  Object.defineProperty(navigator, "clipboard", {
+    configurable: true,
+    value: originalClipboard
+  });
+  vi.useRealTimers();
+  vi.restoreAllMocks();
+});
+
+describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历史事件时空信标", () => {
+  it("支持「公元 751 年关中钻芯」深链直达、2.5D 时空地层与 popstate 恢复及「复制探索链接」", async () => {
+    window.history.replaceState(
+      null,
+      "",
+      "/?view=atlas&mode=point&year=751&core=34.26,108.94,400&rel=global&ref=share"
+    );
+    const user = setupUser();
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: { writeText }
+    });
+    const { container } = renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    await waitFor(() => {
+      expect(container.querySelector(".atlas-pin-button, .atlas-cluster-button")).not.toBeNull();
+    });
+
+    // 1. 深链直接打开关中钻芯与全局关系网，保留未知参数
+    expect(atlas).toHaveTextContent("公元 751 年");
+    const corePanel = screen.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    expect(corePanel).toBeInTheDocument();
+    expect(within(corePanel).getByRole("button", { name: "关中" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    expect(within(atlas).getByRole("button", { name: "全局关系网" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+
+    // 2. 点击顶部「复制探索链接」，校验 clipboard 调用与 role="status" 播报
+    const shareBtn = within(atlas).getByRole("button", { name: "复制探索链接" });
+    await user.click(shareBtn);
+    await waitFor(() => expect(writeText).toHaveBeenCalledTimes(1));
+    expect(writeText.mock.calls[0]![0]).toContain("view=atlas");
+    expect(writeText.mock.calls[0]![0]).toContain("core=34.26%2C108.94%2C400");
+    expect(writeText.mock.calls[0]![0]).toContain("ref=share");
+    const toastWrap = container.querySelector<HTMLElement>(".atlas-share-toast-wrap")!;
+    expect(toastWrap).toHaveAttribute("role", "status");
+    expect(toastWrap).toHaveTextContent("已复制探索链接");
+
+    // 3. 关闭钻芯再切入「覆盖口径」与「时空地层」，校验 URL 同步且默认关闭时省略
+    await user.click(within(corePanel).getByRole("button", { name: "关闭时空探针" }));
+    await waitFor(() =>
+      expect(new URLSearchParams(window.location.search).has("core")).toBe(false)
+    );
+
+    await user.click(within(atlas).getByRole("button", { name: "覆盖口径" }));
+    expect(screen.getByRole("complementary", { name: "数据覆盖诚实度透镜" })).toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).get("cov")).toBe("1");
+
+    await user.click(within(atlas).getByRole("button", { name: "时空地层" }));
+    expect(new URLSearchParams(window.location.search).get("strata")).toBe("1");
+    expect(new URLSearchParams(window.location.search).has("cov")).toBe(false);
+
+    // 4. popstate 外部恢复关中钻芯
+    act(() => {
+      window.history.pushState(
+        null,
+        "",
+        "/?view=atlas&mode=point&year=751&core=34.26,108.94,800&ref=share"
+      );
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    });
+    const restoredCore = await screen.findByRole("complementary", {
+      name: "此地历代政权地层剖面"
+    });
+    expect(within(restoredCore).getByRole("button", { name: "800 km" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    expect(new URLSearchParams(window.location.search).get("ref")).toBe("share");
+  });
+
+  it("剪贴板不可用时优雅回退至 execCommand（成功与失败分支），并支持关闭所有图谱透镜与关系网回到干净 URL", async () => {
+    window.history.replaceState(null, "", "/?view=atlas&strata=1&rel=global");
+
+    const user = setupUser();
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: undefined
+    });
+    const execMock = vi.fn().mockReturnValue(false);
+    document.execCommand = execMock;
+
+    const { container } = renderApp();
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+
+    // 1. execCommand 返回 false 时播报降级提示
+    await user.click(within(atlas).getByRole("button", { name: "复制探索链接" }));
+    const toastWrap = container.querySelector<HTMLElement>(".atlas-share-toast-wrap")!;
+    expect(toastWrap).toHaveTextContent("无法自动复制，请直接复制浏览器地址栏链接");
+
+    // 2. execCommand 返回 true 时回退复制成功，并在切换关闭关系网与地层后清理 URL 参数
+    execMock.mockReturnValue(true);
+    await user.click(within(atlas).getByRole("button", { name: "关闭关系弧线" }));
+    expect(new URLSearchParams(window.location.search).has("rel")).toBe(false);
+    await user.click(within(atlas).getByRole("button", { name: "复制探索链接" }));
+    expect(toastWrap).toHaveTextContent("已复制探索链接（全时期总览 · 时空地层）");
+
+    await user.click(within(atlas).getByRole("button", { name: "时空地层" }));
+    expect(new URLSearchParams(window.location.search).has("strata")).toBe(false);
+  });
+
+  it("在 1453 年展示历史事件时空信标「君士坦丁堡陷落」，打开详情查看来源 locator、严格区隔提示并支持对比与 Escape 归还焦点", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1453");
+    const user = setupUser();
+    const { container } = renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const beaconBtn = await within(atlas).findByRole("button", {
+      name: /历史事件信标：君士坦丁堡陷落/
+    });
+    expect(beaconBtn).toBeInTheDocument();
+
+    await user.click(beaconBtn);
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：君士坦丁堡陷落"
+    });
+    expect(panel).toBeInTheDocument();
+    expect(panel).toHaveTextContent("地理承载点");
+    expect(panel).toHaveTextContent("Constantinople");
+    expect(panel).toHaveTextContent("Late Byzantium：1453年段落");
+    expect(panel).toHaveTextContent(
+      "同年并存的其他政权仅表示时间重合，不据此推断因果联系、外交结盟或直接参战"
+    );
+    expect(panel).toHaveTextContent("奥斯曼帝国");
+    expect(panel).toHaveTextContent("拜占庭帝国");
+
+    // 按 Escape 关闭事件面板并将焦点归还触发信标按钮
+    await user.keyboard("{Escape}");
+    expect(
+      screen.queryByRole("complementary", { name: "历史事件时空信标：君士坦丁堡陷落" })
+    ).not.toBeInTheDocument();
+    expect(document.activeElement).toBe(container.querySelector(".atlas-event-beacon-btn"));
+
+    // 再度打开后可直接进入双政权对比弹窗
+    await user.click(container.querySelector<HTMLButtonElement>(".atlas-event-beacon-btn")!);
+    const reopened = screen.getByRole("complementary", {
+      name: "历史事件时空信标：君士坦丁堡陷落"
+    });
+    await user.click(within(reopened).getByRole("button", { name: "对比参与政权" }));
+    expect(screen.getByRole("dialog", { name: /对比/ })).toBeInTheDocument();
+  });
+
+  it("关系弧线模式下按需展示跨年份关联事件信标，并支持一键定位至事件年份", async () => {
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1644&rel=global");
+    const user = setupUser();
+    const { container } = renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    await waitFor(() => {
+      expect(container.querySelector(".atlas-arc-path")).not.toBeNull();
+    });
+    // 1644 年无精确命中 1644 的锚定事件（清—朝鲜/朝鲜—德川等无单独都城事件锚点），信标列表保持克制
+    // 切换至 1033 年并开启宋—朱罗全局关系，关联 1015 朱罗使团事件信标可跳转定位至 1015 年
+    fireEvent.change(within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" }), {
+      target: { value: "1033" }
+    });
+    const cholaBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：朱罗使团抵达北宋/
+    });
+    await user.click(cholaBeacon);
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 1015 年"));
+
+    // 离开事件年份后可点击面板内的「定位至事件年份」按钮回跳，并可打开参与政权巡检与完整档案
+    fireEvent.change(within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" }), {
+      target: { value: "1033" }
+    });
+    const beaconPanel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：朱罗使团抵达北宋"
+    });
+    await user.click(within(beaconPanel).getByRole("button", { name: /定位至事件年份/ }));
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 1015 年"));
+
+    await user.click(within(beaconPanel).getByRole("button", { name: "查看北宋完整档案" }));
+    expect(await screen.findByRole("dialog")).toBeInTheDocument();
+  });
+
+  it("移动端事件信标抽屉支持折叠/展开与切换参与政权巡检卡片", async () => {
+    mockMediaQueries({ mobile: true, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1453");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const beaconBtn = await within(atlas).findByRole("button", {
+      name: /历史事件信标：君士坦丁堡陷落/
+    });
+    await user.click(beaconBtn);
+
+    const panel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：君士坦丁堡陷落"
+    });
+    const foldBtn = within(panel).getByRole("button", { name: "收起" });
+    await user.click(foldBtn);
+    expect(within(panel).getByRole("button", { name: "展开" })).toBeInTheDocument();
+    expect(within(panel).queryByRole("button", { name: "对比参与政权" })).not.toBeInTheDocument();
+
+    await user.click(within(panel).getByRole("button", { name: "展开" }));
+    await user.click(within(panel).getByRole("button", { name: /^奥斯曼帝国/ }));
+    expect(
+      await screen.findByRole("complementary", { name: /时空情报卡：奥斯曼帝国/ })
+    ).toBeInTheDocument();
+  });
+});

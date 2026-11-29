@@ -122,4 +122,53 @@ describe("useBrowseUrlState", () => {
     expect(location.search).toContain("external=kept");
     expect(replaceState).not.toHaveBeenCalled();
   });
+
+  it("文明图谱透镜（rel/core/strata/cov）使用 replaceState 同步，支持刷新与 popstate 前进后退且不回写", async () => {
+    window.history.replaceState(
+      null,
+      "",
+      "/?view=atlas&mode=point&year=751&core=34.26,108.94,400&rel=global&campaign=p4"
+    );
+    const pushState = vi.spyOn(window.history, "pushState");
+    const replaceState = vi.spyOn(window.history, "replaceState");
+
+    const { result, unmount } = renderHook(() => useBrowseUrlState(options));
+    expect(result.current.browseState).toMatchObject({
+      viewMode: "atlas",
+      timeRange: "year",
+      year: 751,
+      atlasRelationMode: "global",
+      atlasCoreSample: { latitude: 34.26, longitude: 108.94, radiusKm: 400 }
+    });
+
+    // 切换至时空地层并切出全时期：仅调用 replaceState，保留外部查询参数
+    act(() =>
+      result.current.setBrowseState((current) => {
+        const { atlasCoreSample: _c, ...rest } = current;
+        return { ...rest, timeRange: "all", atlasStrata: true };
+      })
+    );
+    await waitFor(() => expect(new URLSearchParams(location.search).get("strata")).toBe("1"));
+    expect(new URLSearchParams(location.search).has("core")).toBe(false);
+    expect(new URLSearchParams(location.search).get("campaign")).toBe("p4");
+    expect(pushState).not.toHaveBeenCalled();
+
+    // 卸载重新挂载（模拟刷新）后完整恢复
+    unmount();
+    const refreshed = renderHook(() => useBrowseUrlState(options));
+    expect(refreshed.result.current.browseState.atlasStrata).toBe(true);
+    expect(refreshed.result.current.browseState.atlasRelationMode).toBe("global");
+
+    // popstate 外部历史切换恢复且不会立即触发 replaceState 回写覆盖
+    replaceState.mockClear();
+    window.history.replaceState(null, "", "/?view=atlas&cov=1&rel=focus&campaign=p4");
+    replaceState.mockClear();
+    act(() => window.dispatchEvent(new PopStateEvent("popstate")));
+
+    await waitFor(() => expect(refreshed.result.current.browseState.atlasCoverage).toBe(true));
+    expect(refreshed.result.current.browseState.atlasStrata).toBeUndefined();
+    expect(refreshed.result.current.browseState.atlasRelationMode).toBe("focus");
+    expect(location.search).toContain("campaign=p4");
+    expect(replaceState).not.toHaveBeenCalled();
+  });
 });

@@ -506,9 +506,7 @@ body:has(.atlas-main-shell) {
   border-radius: 9px;
   background: transparent;
   color: var(--atlas-ink);
-  transition:
-    background-color 140ms ease,
-    border-color 140ms ease;
+  transition: border-color 140ms ease;
 }
 
 .atlas-cluster-popover li button:hover {
@@ -562,10 +560,7 @@ body:has(.atlas-main-shell) {
   color: var(--atlas-ink);
   font-size: 1.05rem;
   font-weight: 700;
-  transition:
-    transform 130ms var(--ease-out),
-    background-color 140ms ease,
-    color 140ms ease;
+  transition: transform 130ms var(--ease-out);
 }
 
 .atlas-zoom-stack button:hover:not(:disabled) {
@@ -1189,9 +1184,12 @@ body:has(.atlas-main-shell) {
 }
 
 @starting-style {
-  .atlas-inspector:not(.is-mobile-sheet) {
-    opacity: 0;
+  .atlas-inspector:not(.is-mobile-sheet):not(.is-mobile-drawer) {
     transform: translate3d(20px, 0, 0);
+  }
+
+  .atlas-inspector.is-mobile-drawer:not(.is-mobile-sheet) {
+    transform: translate3d(0, 12px, 0);
   }
 }
 
@@ -1455,8 +1453,7 @@ body:has(.atlas-main-shell) {
   text-align: left;
   transition:
     transform 140ms var(--ease-out),
-    border-color 140ms ease,
-    background-color 140ms ease;
+    border-color 140ms ease;
 }
 
 .atlas-point-fly-button:hover {
@@ -3799,7 +3796,34 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
 }
 
 @media (max-width: 800px) and (max-height: 440px) {
-  /* 极矮移动横屏（如 568×320、667×375）收束剧场导读卡高度与内边距，避免与右上横向缩放按钮碰撞。 */
+  /* 极矮移动横屏（如 568×320、667×375）保持顶部主栏单行可滚且收束剧场导读卡高度与内边距，避免与右上横向缩放按钮碰撞。 */
+  .atlas-hud-primary {
+    flex-wrap: nowrap;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .atlas-hud-primary::-webkit-scrollbar {
+    display: none;
+  }
+
+  .atlas-hud-brand,
+  .atlas-hud-tools {
+    flex: none;
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+
+  .atlas-title {
+    font-size: 0.86rem;
+  }
+
+  .atlas-segmented button {
+    padding: 0 6px;
+    font-size: 0.7rem;
+  }
+
   .atlas-voyage-card {
     max-height: min(46dvh, 172px);
     padding: 7px 10px;
@@ -3956,9 +3980,7 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   white-space: nowrap;
   transition:
     transform 120ms var(--ease-out),
-    border-color 140ms ease,
-    background-color 140ms ease,
-    color 140ms ease;
+    border-color 140ms ease;
 }
 
 .atlas-explore-toggle:hover {
@@ -4189,9 +4211,7 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   font-weight: 700;
   transition:
     transform 120ms var(--ease-out),
-    border-color 140ms ease,
-    background-color 140ms ease,
-    color 140ms ease;
+    border-color 140ms ease;
 }
 
 .atlas-core-preset-chip:hover,
@@ -4302,9 +4322,7 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   border-left: 3px solid var(--stratum-color);
   border-radius: 11px;
   background: var(--atlas-glass-soft);
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease;
+  transition: border-color 140ms ease;
 }
 
 .atlas-core-stratum.is-current-year .atlas-core-stratum-card,
@@ -5115,9 +5133,7 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   background: var(--atlas-glass-soft);
   color: var(--atlas-ink);
   text-align: left;
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease;
+  transition: border-color 140ms ease;
 }
 
 .atlas-coverage-region-btn:hover,
@@ -5299,11 +5315,14 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
 
 @media (prefers-reduced-transparency: reduce) {
   .atlas-explore-toggle,
+  .atlas-share-button,
+  .atlas-share-toast,
   .atlas-core-handle,
   .atlas-core-handle-pill,
   .atlas-strata-callout,
   .atlas-strata-gauge,
-  .atlas-coverage-badge {
+  .atlas-coverage-badge,
+  .atlas-event-beacon-btn {
     backdrop-filter: none;
   }
 
@@ -5311,11 +5330,486 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
     background: var(--atlas-glass);
   }
 
+  .atlas-share-button,
+  .atlas-share-toast,
   .atlas-core-handle,
   .atlas-core-handle-pill,
   .atlas-strata-callout,
   .atlas-strata-gauge,
-  .atlas-coverage-badge {
+  .atlas-coverage-badge,
+  .atlas-event-beacon-btn {
     background: var(--surface-strong);
+  }
+}
+
+/* ── 第四阶段：异步载入态、探索快照分享、历史事件时空信标与 320px 超窄竖屏专项加固 ── */
+
+.atlas-lazy-loading {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  letter-spacing: 0.04em;
+}
+
+.atlas-share-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 4px 10px;
+  border: 1px solid var(--atlas-glass-border);
+  border-radius: 10px;
+  background: var(--atlas-glass-strong);
+  color: var(--atlas-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    transform 120ms var(--ease-out),
+    border-color 140ms ease;
+}
+
+.atlas-share-button:hover {
+  border-color: var(--atlas-accent);
+  color: var(--atlas-accent);
+}
+
+.atlas-share-button:active {
+  transform: scale(0.97);
+}
+
+.atlas-share-button.is-copied {
+  border-color: var(--atlas-cov-partial);
+  color: var(--atlas-cov-partial);
+}
+
+.atlas-share-toast-wrap {
+  position: absolute;
+  top: calc(var(--atlas-hud-offset, 108px) + 6px);
+  left: 50%;
+  z-index: 29;
+  transform: translateX(-50%);
+  pointer-events: none;
+  max-width: calc(100vw - 24px);
+}
+
+.atlas-share-toast {
+  margin: 0;
+  padding: 6px 14px;
+  border: 1px solid var(--atlas-glass-border);
+  border-radius: 999px;
+  background: var(--atlas-glass-strong);
+  box-shadow: var(--atlas-panel-shadow);
+  backdrop-filter: blur(18px) saturate(160%);
+  color: var(--atlas-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.atlas-share-toast.is-copied {
+  border-color: color-mix(in srgb, var(--atlas-cov-partial) 55%, var(--atlas-glass-border));
+  color: var(--atlas-cov-partial);
+}
+
+.atlas-share-toast.is-fallback {
+  border-color: color-mix(in srgb, var(--atlas-parallel) 55%, var(--atlas-glass-border));
+}
+
+/* 历史事件时空信标层 */
+.atlas-event-beacon-leader {
+  stroke: var(--atlas-migration-gold);
+  stroke-width: 1.25;
+  stroke-dasharray: 3 3;
+  opacity: 0.78;
+  pointer-events: none;
+}
+
+.atlas-event-beacon-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.atlas-event-beacon-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+
+.atlas-event-beacon-btn {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 28px;
+  max-width: 186px;
+  padding: 3px 9px;
+  border: 1px solid color-mix(in srgb, var(--atlas-migration-gold) 58%, var(--atlas-glass-border));
+  border-radius: 999px;
+  background: var(--atlas-glass-strong);
+  box-shadow: var(--atlas-label-shadow);
+  backdrop-filter: blur(12px);
+  color: var(--atlas-ink);
+  font-size: 0.71rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  transition:
+    transform 140ms var(--ease-out),
+    border-color 140ms ease;
+}
+
+.atlas-event-beacon-btn.is-compact {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+}
+
+.atlas-event-beacon-btn:hover,
+.atlas-event-beacon-btn.is-active {
+  border-color: var(--atlas-accent);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--atlas-accent) 26%, transparent),
+    var(--atlas-label-shadow);
+}
+
+.atlas-event-beacon-diamond {
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border: 1.5px solid var(--atlas-pin-ring);
+  border-radius: 2px;
+  background: var(--atlas-migration-gold);
+  transform: rotate(45deg);
+}
+
+.atlas-event-beacon-btn.is-type-battle .atlas-event-beacon-diamond,
+.atlas-event-beacon-btn.is-type-dissolution .atlas-event-beacon-diamond {
+  background: var(--atlas-arc-war);
+}
+
+.atlas-event-beacon-btn.is-type-treaty .atlas-event-beacon-diamond,
+.atlas-event-beacon-btn.is-type-diplomatic .atlas-event-beacon-diamond {
+  background: var(--atlas-arc-diplomacy);
+}
+
+.atlas-event-beacon-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 历史事件时空信标详情抽屉 */
+.atlas-event-kicker-pill,
+.atlas-event-type-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.atlas-event-kicker-pill {
+  background: color-mix(in srgb, var(--atlas-migration-gold) 18%, transparent);
+  color: var(--parallel-on-soft);
+}
+
+.atlas-event-type-pill {
+  background: var(--atlas-glass-soft);
+  color: var(--atlas-ink);
+}
+
+.atlas-event-type-pill.is-type-battle,
+.atlas-event-type-pill.is-type-dissolution {
+  background: color-mix(in srgb, var(--atlas-accent) 16%, transparent);
+  color: var(--accent-on-soft);
+}
+
+.atlas-event-type-pill.is-type-treaty,
+.atlas-event-type-pill.is-type-diplomatic {
+  background: color-mix(in srgb, var(--atlas-period) 16%, transparent);
+  color: var(--atlas-period);
+}
+
+.atlas-event-anchor-card {
+  display: grid;
+  gap: 5px;
+  padding: 9px 10px;
+  border: 1px solid var(--atlas-glass-border);
+  border-left: 3px solid var(--atlas-migration-gold);
+  border-radius: 10px;
+  background: var(--atlas-glass-soft);
+}
+
+.atlas-event-anchor-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.atlas-event-anchor-kicker {
+  color: var(--parallel-on-soft);
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.atlas-event-anchor-head strong {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+}
+
+.atlas-event-anchor-note {
+  margin: 0;
+  color: var(--atlas-muted);
+  font-size: 0.72rem;
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+
+.atlas-event-jump-btn,
+.atlas-event-compare-btn {
+  justify-self: start;
+  min-height: 30px;
+  padding: 3px 10px;
+  border: 1px solid var(--atlas-accent);
+  border-radius: 8px;
+  background: var(--atlas-glass-strong);
+  color: var(--atlas-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.atlas-event-jump-btn:hover,
+.atlas-event-compare-btn:hover {
+  background: var(--atlas-accent);
+  color: var(--atlas-on-accent);
+}
+
+.atlas-event-rel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  color: var(--atlas-muted);
+  font-size: 0.72rem;
+}
+
+.atlas-event-epistemic-note {
+  margin: 0;
+  padding: 6px 9px;
+  border-left: 2.5px solid var(--atlas-lens-stroke);
+  border-radius: 0 8px 8px 0;
+  background: var(--atlas-glass-soft);
+  color: var(--atlas-muted);
+  font-size: 0.7rem;
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+
+.atlas-event-participant-list,
+.atlas-event-source-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.atlas-event-participant-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+}
+
+.atlas-event-participant-btn {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--atlas-glass-border);
+  border-radius: 10px;
+  background: var(--atlas-glass-soft);
+  color: var(--atlas-ink);
+  text-align: left;
+}
+
+.atlas-event-participant-btn:hover {
+  border-color: var(--atlas-accent);
+  background: var(--atlas-glass-strong);
+}
+
+.atlas-event-participant-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.atlas-event-participant-head strong {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+}
+
+.atlas-event-participant-meta {
+  color: var(--atlas-muted);
+  font-size: 0.7rem;
+}
+
+.atlas-event-source-item {
+  display: grid;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--atlas-glass-border);
+  border-radius: 10px;
+  background: var(--atlas-glass-soft);
+}
+
+.atlas-event-source-item strong {
+  font-size: 0.76rem;
+  color: var(--atlas-ink);
+}
+
+.atlas-event-source-locator {
+  color: var(--atlas-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.atlas-event-source-item small {
+  color: var(--atlas-muted);
+  font-size: 0.68rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.atlas-event-source-note {
+  padding-top: 2px;
+  border-top: 1px dashed var(--atlas-glass-border);
+}
+
+@media (max-width: 800px) {
+  .atlas-share-label {
+    display: none;
+  }
+
+  .atlas-share-button {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    padding: 0 10px;
+  }
+
+  .atlas-event-beacon-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .atlas-event-beacon-btn.is-compact {
+    width: 44px;
+    height: 44px;
+  }
+
+  .atlas-event-jump-btn,
+  .atlas-event-compare-btn,
+  .atlas-event-participant-btn {
+    min-height: 44px;
+  }
+}
+
+/* 320×568 超窄竖屏专项加固：防碰撞、防截断与 44px 触控保障 */
+@media (max-width: 380px) {
+  .atlas-hud-tools {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .atlas-hud-tools::-webkit-scrollbar {
+    display: none;
+  }
+
+  .atlas-inspector.is-mobile-drawer .atlas-inspector-header,
+  .atlas-inspector.is-mobile-drawer .atlas-inspector-body {
+    padding-inline: 10px;
+  }
+
+  .atlas-inspector.is-mobile-drawer .atlas-inspector-header h2 {
+    font-size: 1.08rem;
+    line-height: 1.24;
+  }
+
+  .atlas-core-control-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .atlas-core-radius-group {
+    width: 100%;
+  }
+
+  .atlas-core-radius-group button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: 6px;
+  }
+
+  .atlas-core-handle-pill {
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 2px 7px;
+    font-size: 0.66rem;
+  }
+
+  .atlas-coverage-region-head {
+    flex-wrap: wrap;
+  }
+
+  .atlas-coverage-metrics {
+    gap: 4px;
+  }
+
+  .atlas-coverage-metric {
+    padding: 6px 4px;
+  }
+}
+
+@media (max-width: 380px) and (max-height: 600px) {
+  .atlas-shell.is-inspector-open .atlas-preset-bar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-share-button,
+  .atlas-event-beacon-btn {
+    transition: opacity 150ms ease;
+  }
+
+  .atlas-share-button:active {
+    transform: none;
   }
 }

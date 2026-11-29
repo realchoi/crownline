@@ -1985,7 +1985,11 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         });
 
       await page.evaluate(() => {
-        window.history.pushState(null, "", "/?view=atlas&mode=point&year=751&proj=mercator");
+        window.history.pushState(
+          null,
+          "",
+          "/?view=atlas&mode=point&year=751&proj=mercator&strata=1"
+        );
         window.dispatchEvent(new PopStateEvent("popstate"));
       });
       await expect
@@ -2252,6 +2256,226 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
           )
           .toBe(true);
       }
+    }
+
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("第四阶段：时间轴首屏零 WebGL 请求、探索深链/复制与 popstate、事件时空信标、0ms 主题切换对比度与 320×568 极窄竖屏加固", async ({
+    page,
+    isMobile
+  }, testInfo) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    // 1. 审计时间轴首屏与轻量地图视图：绝不请求 AtlasView、MapLibre 或任何离线地形资源。
+    const atlasAssetRequests: string[] = [];
+    page.on("request", (req) => {
+      const url = req.url();
+      if (/AtlasView|maplibre|ne-land|ne-lakes|ne-rivers|natural-relief/i.test(url)) {
+        atlasAssetRequests.push(url);
+      }
+    });
+
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/");
+    await expect(page.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeVisible();
+    await page.goto("/?view=map&mode=point&year=751");
+    await expect(page.getByRole("button", { name: "进入沉浸式文明图谱" })).toBeVisible();
+    expect(atlasAssetRequests).toEqual([]);
+
+    // 2. 深链直开「公元 751 年关中钻芯」+ 未知参数保留 + 「复制探索链接」+ 刷新/真实 popstate 恢复
+    await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+    await page.goto(
+      "/?view=atlas&mode=point&year=751&core=34.26,108.94,400&rel=global&campaign=p4"
+    );
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel.getByRole("button", { name: "关中" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await expect(atlas.getByRole("button", { name: "全局关系网" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+
+    const shareBtn = atlas.getByRole("button", { name: "复制探索链接" });
+    await shareBtn.click();
+    await expect(atlas.locator(".atlas-share-toast-wrap")).toContainText("已复制探索链接");
+    const copiedText = await page.evaluate(() => navigator.clipboard.readText());
+    expect(copiedText).toContain("view=atlas");
+    expect(copiedText).toContain("core=34.26%2C108.94%2C400");
+    expect(copiedText).toContain("campaign=p4");
+
+    // 0ms 瞬态主题对比度审计（不等待任何 transition 延迟立即运行 axe）
+    await atlas
+      .getByRole("group", { name: "图册视觉主题" })
+      .getByRole("button", { name: "暗木" })
+      .click();
+    await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
+    await expectNoSeriousA11yViolations(page);
+    await atlas
+      .getByRole("group", { name: "图册视觉主题" })
+      .getByRole("button", { name: "宣纸" })
+      .click();
+    await expect(atlas).toHaveAttribute("data-atlas-theme", "light");
+    await expectNoSeriousA11yViolations(page);
+
+    // 切入时空地层并验证刷新及真实浏览器历史前进/后退
+    await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+    await expect.poll(() => new URL(page.url()).searchParams.get("strata")).toBe("1");
+    await expect.poll(() => new URL(page.url()).searchParams.has("core")).toBe(false);
+    await page.reload();
+    await expect(atlas.getByRole("button", { name: "时空地层", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+
+    await page.evaluate(() => {
+      window.history.pushState(
+        null,
+        "",
+        "/?view=atlas&mode=point&year=751&core=34.26,108.94,800&campaign=p4"
+      );
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel.getByRole("button", { name: "800 km" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await page.goBack();
+    await expect(atlas.getByRole("button", { name: "时空地层", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    await page.goForward();
+    await expect(corePanel).toBeVisible();
+
+    // 3. 历史事件时空信标：1453 年君士坦丁堡陷落信标、1071 年曼齐克特不虚构假信标
+    await page.goto("/?view=atlas&mode=point&year=1071");
+    await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+    expect(await atlas.locator(".atlas-event-beacon-btn").count()).toBe(0);
+
+    await page.goto("/?view=atlas&mode=point&year=1453");
+    const beaconBtn = atlas.getByRole("button", { name: /历史事件信标：君士坦丁堡陷落/ });
+    await expect(beaconBtn).toBeVisible({ timeout: 5000 });
+    await beaconBtn.click();
+    const eventPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：君士坦丁堡陷落"
+    });
+    await expect(eventPanel).toBeVisible();
+    await expect(eventPanel).toContainText("Late Byzantium：1453年段落");
+    await expect(eventPanel).toContainText(
+      "同年并存的其他政权仅表示时间重合，不据此推断因果联系、外交结盟或直接参战"
+    );
+    await expectNoSeriousA11yViolations(page);
+    await page.screenshot({
+      path: testInfo.outputPath(
+        isMobile ? "atlas-p4-mobile-event-beacon.png" : "atlas-p4-desktop-event-beacon.png"
+      )
+    });
+
+    // 4. 移动端超窄竖屏（320×568）全量抽屉防碰撞、防截断与 44px 触控专项测试
+    if (isMobile) {
+      await page.setViewportSize({ width: 320, height: 568 });
+
+      const assertNoOverflowAndTargets = async (panelSelector: string) => {
+        const result = await page.evaluate((sel) => {
+          const docOverflow =
+            document.documentElement.scrollWidth > document.documentElement.clientWidth + 1;
+          const panel = document.querySelector<HTMLElement>(sel);
+          const panelOverflow = panel ? panel.scrollWidth > panel.clientWidth + 1 : true;
+          const targetIssues: string[] = [];
+          const targetSelectors = [
+            ".atlas-back-button",
+            ".atlas-search-pill",
+            ".atlas-share-button",
+            ".atlas-list-toggle",
+            ".atlas-explore-toggle",
+            `${sel} button`
+          ];
+          for (const ts of targetSelectors) {
+            for (const el of document.querySelectorAll<HTMLElement>(ts)) {
+              const r = el.getBoundingClientRect();
+              if (r.width === 0 || r.height === 0) continue;
+              if (r.width < 43.5 || r.height < 43.5) {
+                targetIssues.push(
+                  `${ts} (${el.getAttribute("aria-label") ?? el.textContent?.trim()}): ${Math.round(r.width)}x${Math.round(r.height)}`
+                );
+              }
+            }
+          }
+          const hud = document
+            .querySelector<HTMLElement>(".atlas-top-hud")
+            ?.getBoundingClientRect();
+          const drawer = panel?.getBoundingClientRect();
+          const hudDrawerOverlap = Boolean(hud && drawer && hud.bottom > drawer.top + 1);
+          const title = panel?.querySelector<HTMLElement>("h2")?.getBoundingClientRect();
+          const titleClipped = Boolean(
+            title && drawer && (title.left < drawer.left - 1 || title.right > drawer.right + 1)
+          );
+          return {
+            docOverflow,
+            panelOverflow,
+            hudDrawerOverlap,
+            titleClipped,
+            targetIssues
+          };
+        }, panelSelector);
+
+        expect(result.docOverflow).toBe(false);
+        expect(result.panelOverflow).toBe(false);
+        expect(result.hudDrawerOverlap).toBe(false);
+        expect(result.titleClipped).toBe(false);
+        expect(result.targetIssues).toEqual([]);
+      };
+
+      // (a) 320×568 关中钻芯抽屉 + 切换半径 + 探针气泡不溢出
+      await page.goto("/?view=atlas&mode=point&year=751&core=34.26,108.94,400");
+      await expect(corePanel).toBeVisible();
+      await corePanel.getByRole("button", { name: "150 km" }).click();
+      await assertNoOverflowAndTargets("#atlas-core-sample-panel");
+      await expectNoSeriousA11yViolations(page);
+      const pillFits = await page.evaluate(() => {
+        const pill = document
+          .querySelector<HTMLElement>(".atlas-core-handle-pill")
+          ?.getBoundingClientRect();
+        return Boolean(pill && pill.left >= 0 && pill.right <= window.innerWidth + 1);
+      });
+      expect(pillFits).toBe(true);
+
+      // (b) 320×568 时空地层（含 year=751 切回全时期芯片 >=44px）
+      await page.goto("/?view=atlas&mode=point&year=751&strata=1");
+      const strataPanel = page.getByRole("complementary", { name: "时空地层列表" });
+      await expect(strataPanel).toBeVisible();
+      await assertNoOverflowAndTargets("#atlas-strata-panel");
+      await expectNoSeriousA11yViolations(page);
+
+      // (c) 320×568 覆盖口径抽屉 + 暗木主题
+      await page.goto("/?view=atlas&cov=1");
+      const covPanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
+      await expect(covPanel).toBeVisible();
+      await covPanel.getByRole("button", { name: /^东亚/ }).click();
+      await assertNoOverflowAndTargets("#atlas-coverage-panel");
+      await atlas
+        .getByRole("group", { name: "图册视觉主题" })
+        .getByRole("button", { name: "暗木" })
+        .click();
+      await expectNoSeriousA11yViolations(page);
+
+      // (d) 320×568 历史事件时空信标抽屉
+      await page.goto("/?view=atlas&mode=point&year=1453");
+      await atlas.getByRole("button", { name: /历史事件信标：君士坦丁堡陷落/ }).click();
+      await expect(eventPanel).toBeVisible();
+      await assertNoOverflowAndTargets("#atlas-event-beacon-panel");
+      await expectNoSeriousA11yViolations(page);
+      await page.screenshot({ path: testInfo.outputPath("atlas-p4-320x568-event-beacon.png") });
     }
 
     expect(pageErrors).toEqual([]);

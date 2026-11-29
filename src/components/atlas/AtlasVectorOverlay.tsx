@@ -22,6 +22,7 @@ import {
 } from "../../domain/atlasArcs";
 import { sampleGeodesicCircle, type CoreSampleRadiusKm } from "../../domain/atlasCoreSample";
 import { layoutCoverageBadges, type RegionCoverageEntry } from "../../domain/atlasCoverage";
+import { layoutEventBeacons, type AtlasEventBeacon } from "../../domain/atlasEventBeacons";
 import type { ScreenRect } from "../../domain/atlasLabels";
 import {
   layoutMigrationOverlayBadges,
@@ -72,13 +73,17 @@ export interface AtlasVectorOverlayProps {
   coreSample?: CoreSampleVisualState | null;
   coverageRegions?: readonly RegionCoverageEntry[];
   activeCoverageRegionId?: string | null;
+  eventBeacons?: readonly AtlasEventBeacon[];
+  selectedEventBeaconId?: string | null;
   unprojectPoint?: (x: number, y: number, clampToSurface?: boolean) => GeographicCoordinates | null;
   vectorWrapRef?: Ref<HTMLDivElement>;
   onHoveredArcChange?: (data: HoveredArcTooltipData | null) => void;
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
   onMoveCoreSample?: (center: GeographicCoordinates) => void;
+  onCommitCoreSample?: (center: GeographicCoordinates) => void;
   onStepCoreRadius?: (direction: 1 | -1) => void;
   onFocusCoverageRegion?: (entry: RegionCoverageEntry) => void;
+  onSelectEventBeacon?: (beacon: AtlasEventBeacon, triggerEl: HTMLButtonElement | null) => void;
 }
 
 interface ProjectedRelationshipArc {
@@ -189,13 +194,17 @@ export function AtlasVectorOverlay({
   coreSample = null,
   coverageRegions = [],
   activeCoverageRegionId = null,
+  eventBeacons = [],
+  selectedEventBeaconId = null,
   unprojectPoint,
   vectorWrapRef,
   onHoveredArcChange,
   onComparePair,
   onMoveCoreSample,
+  onCommitCoreSample,
   onStepCoreRadius,
-  onFocusCoverageRegion
+  onFocusCoverageRegion,
+  onSelectEventBeacon
 }: AtlasVectorOverlayProps) {
   const [hoveredArcId, setHoveredArcId] = useState<string | null>(null);
   const [isDraggingProbe, setIsDraggingProbe] = useState(false);
@@ -203,6 +212,7 @@ export function AtlasVectorOverlay({
     pointerId: number;
     grabOffsetX: number;
     grabOffsetY: number;
+    latestCenter: GeographicCoordinates | null;
   } | null>(null);
 
   const projectedArcs = useMemo<ProjectedRelationshipArc[]>(() => {
@@ -498,6 +508,47 @@ export function AtlasVectorOverlay({
     viewport
   ]);
 
+  const projectedEventBeacons = useMemo(() => {
+    if (eventBeacons.length === 0 || viewport.width <= 0 || viewport.height <= 0) return [];
+    const coords = eventBeacons.map((beacon) => beacon.coordinates);
+    const projected = projectPolyline(coords, { hemisphereMargin: 0, independentPoints: true });
+    const candidates = eventBeacons.flatMap((beacon, index) => {
+      const pos = projected[index];
+      if (!pos) return [];
+      return [{ beacon, x: pos.x, y: pos.y, visible: pos.visible }];
+    });
+    const effectiveLabelRects =
+      occupiedLabelRects !== undefined
+        ? occupiedLabelRects
+        : occupiedPointRects === undefined
+          ? occupiedRects
+          : [];
+    return layoutEventBeacons(candidates, viewport, {
+      selectedBeaconId: selectedEventBeaconId,
+      exclusionRects,
+      occupiedLabelRects: effectiveLabelRects,
+      occupiedPointRects: occupiedPointRects ?? [],
+      ...(projection === "globe" && unprojectPoint
+        ? {
+            isPositionAllowed: (x: number, y: number) => unprojectPoint(x, y, false) !== null
+          }
+        : {}),
+      ...(isMobile !== undefined ? { isMobile } : {})
+    });
+  }, [
+    eventBeacons,
+    exclusionRects,
+    isMobile,
+    occupiedLabelRects,
+    occupiedPointRects,
+    occupiedRects,
+    projectPolyline,
+    projection,
+    selectedEventBeaconId,
+    unprojectPoint,
+    viewport
+  ]);
+
   const handleProbePointerDown = (event: PointerEvent<HTMLButtonElement>) => {
     if (event.button !== 0 || !projectedCoreLens || !unprojectPoint || !onMoveCoreSample) return;
     event.stopPropagation();
@@ -508,7 +559,8 @@ export function AtlasVectorOverlay({
     probeDragRef.current = {
       pointerId: event.pointerId,
       grabOffsetX: pointerX - projectedCoreLens.centerX,
-      grabOffsetY: pointerY - projectedCoreLens.centerY
+      grabOffsetY: pointerY - projectedCoreLens.centerY,
+      latestCenter: coreSample?.center ?? null
     };
     setIsDraggingProbe(true);
     if (typeof event.currentTarget.setPointerCapture === "function") {
@@ -536,6 +588,7 @@ export function AtlasVectorOverlay({
       true
     );
     if (nextCoords) {
+      session.latestCenter = nextCoords;
       onMoveCoreSample(nextCoords);
     }
   };
@@ -543,8 +596,12 @@ export function AtlasVectorOverlay({
   const handleProbePointerEnd = (event: PointerEvent<HTMLButtonElement>) => {
     const session = probeDragRef.current;
     if (!session || session.pointerId !== event.pointerId) return;
+    const latestCenter = session.latestCenter;
     probeDragRef.current = null;
     setIsDraggingProbe(false);
+    if (latestCenter) {
+      onCommitCoreSample?.(latestCenter);
+    }
     if (
       typeof event.currentTarget.hasPointerCapture === "function" &&
       event.currentTarget.hasPointerCapture(event.pointerId) &&
@@ -591,7 +648,7 @@ export function AtlasVectorOverlay({
 
   const alignCorePillLeft = useMemo(() => {
     if (!projectedCoreLens) return false;
-    const pillExtent = isMobile ? 168 : 162;
+    const pillExtent = viewport.width <= 380 ? 148 : isMobile ? 168 : 162;
     let rightBound = viewport.width - 8;
     let leftBound = 8;
     for (const rect of exclusionRects) {
@@ -620,7 +677,8 @@ export function AtlasVectorOverlay({
     migrationLayout.badges.length > 0 ||
     migrationLayout.interruptionTags.length > 0 ||
     projectedPulses.length > 0 ||
-    projectedCoreLens !== null;
+    projectedCoreLens !== null ||
+    projectedEventBeacons.some((item) => item.hasLeader);
 
   return (
     <>
@@ -836,6 +894,24 @@ export function AtlasVectorOverlay({
                 />
               </g>
             )}
+
+            {/* 5. 历史事件时空信标牵引细线 */}
+            {projectedEventBeacons.some((item) => item.hasLeader) && (
+              <g className="atlas-event-beacon-leaders" aria-hidden="true">
+                {projectedEventBeacons.map((item) =>
+                  item.hasLeader ? (
+                    <line
+                      key={`beacon-leader-${item.beacon.id}`}
+                      className="atlas-event-beacon-leader"
+                      x1={item.anchorX}
+                      y1={item.anchorY}
+                      x2={item.x}
+                      y2={item.y}
+                    />
+                  ) : null
+                )}
+              </g>
+            )}
           </svg>
         )}
       </div>
@@ -897,6 +973,38 @@ export function AtlasVectorOverlay({
                   <span className="atlas-coverage-badge-swatch" aria-hidden="true" />
                   <strong>{entry.region.names.primary}</strong>
                   <small>{entry.statusLabel}</small>
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* 历史事件时空信标交互按钮层（仅展示已校订且锚定于既有地理快照的事件） */}
+      {projectedEventBeacons.length > 0 && (
+        <div className="atlas-event-beacon-overlay" role="group" aria-label="历史事件时空信标">
+          {projectedEventBeacons.map((item) => {
+            const isSelected = selectedEventBeaconId === item.beacon.id;
+            return (
+              <div
+                key={item.beacon.id}
+                className="atlas-event-beacon-anchor"
+                style={{ transform: `translate3d(${item.x}px, ${item.y}px, 0)` }}
+              >
+                <button
+                  type="button"
+                  className={`atlas-event-beacon-btn is-type-${item.beacon.event.type}${item.compact ? " is-compact" : ""}${isSelected ? " is-active" : ""}`}
+                  aria-pressed={isSelected}
+                  aria-label={`历史事件信标：${item.beacon.event.title}（${item.beacon.periodLabel}，${item.beacon.anchorPlaceName}）`}
+                  onClick={(event) => {
+                    event.stopPropagation();
+                    onSelectEventBeacon?.(item.beacon, event.currentTarget);
+                  }}
+                >
+                  <span className="atlas-event-beacon-diamond" aria-hidden="true" />
+                  {!item.compact && (
+                    <span className="atlas-event-beacon-label">{item.beacon.event.title}</span>
+                  )}
                 </button>
               </div>
             );

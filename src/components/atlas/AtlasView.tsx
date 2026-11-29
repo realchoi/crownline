@@ -36,12 +36,18 @@ import {
   CORE_SAMPLE_RADII_KM,
   DEFAULT_CORE_SAMPLE_RADIUS_KM,
   buildGeoCoreSample,
+  findCoreSamplePresetByCoordinates,
   haversineDistanceKm,
   type CoreSamplePreset,
   type CoreSampleRadiusKm,
   type GeoCoreStratum
 } from "../../domain/atlasCoreSample";
 import { buildAtlasCoverageSummary, type RegionCoverageEntry } from "../../domain/atlasCoverage";
+import {
+  buildAtlasEventBeacons,
+  selectEventBeaconPrefetchEntityIds,
+  type AtlasEventBeacon
+} from "../../domain/atlasEventBeacons";
 import { computeAtlasCameraForCoordinates } from "../../domain/atlasGeo";
 import { computePolityLifecycleMap } from "../../domain/atlasLifecycle";
 import {
@@ -64,7 +70,11 @@ import {
 } from "../../domain/atlasStrata";
 import type { BoundarySelection } from "../../domain/boundarySnapshots";
 import {
+  buildBrowseShareUrl,
+  formatAtlasCoreParam,
   getEffectiveAtlasProjection,
+  getEffectiveAtlasRelationMode,
+  type AtlasCoreSampleUrlState,
   type AtlasProjection,
   type BrowseState,
   type HistoricalYearBounds,
@@ -91,6 +101,7 @@ import { MapLoadPanel } from "../MapLoadPanel";
 import { AtlasChronoDock } from "./AtlasChronoDock";
 import { AtlasCoreSamplePanel } from "./AtlasCoreSamplePanel";
 import { AtlasCoveragePanel } from "./AtlasCoveragePanel";
+import { AtlasEventBeaconPanel } from "./AtlasEventBeaconPanel";
 import { AtlasInspector } from "./AtlasInspector";
 import { AtlasListPanel } from "./AtlasListPanel";
 import type { AtlasTheme } from "./atlasMapStyle";
@@ -120,6 +131,10 @@ export interface AtlasViewProps {
   onExitToTimeline: () => void;
   onOpenCommandPalette: () => void;
   onProjectionChange: (projection: AtlasProjection) => void;
+  onRelationModeChange?: (mode: AtlasRelationMode) => void;
+  onCoreSampleChange?: (core: AtlasCoreSampleUrlState | null) => void;
+  onStrataChange?: (enabled: boolean) => void;
+  onCoverageChange?: (open: boolean) => void;
   onRegionScopeChange: (scope: RegionScope) => void;
   onCategoryChange: (category: CategoryFilter) => void;
   onClearAdditionalFilters: () => void;
@@ -222,6 +237,10 @@ export function AtlasView({
   onExitToTimeline,
   onOpenCommandPalette,
   onProjectionChange,
+  onRelationModeChange,
+  onCoreSampleChange,
+  onStrataChange,
+  onCoverageChange,
   onRegionScopeChange,
   onCategoryChange,
   onClearAdditionalFilters,
@@ -245,23 +264,170 @@ export function AtlasView({
   const [listOpen, setListOpen] = useState(false);
   const [inspectedEntityId, setInspectedEntityId] = useState<string | null>(null);
   const [highlightedPointId, setHighlightedPointId] = useState<string | null>(null);
+  const [selectedEventBeaconId, setSelectedEventBeaconId] = useState<string | null>(null);
+  const [shareToast, setShareToast] = useState<{
+    message: string;
+    copied: boolean;
+  } | null>(null);
+  const shareTimerRef = useRef<number | null>(null);
 
-  // 第三阶段核心状态：地理历史钻芯探针、时间海拔地层（Strata）与数据覆盖诚实度透镜。
-  const [coreSample, setCoreSample] = useState<{
+  // 第三阶段核心状态（支持受控 URL 深链同步，未传回调时兼容独立组件本地状态）。
+  const [uncontrolledCoreSample, setUncontrolledCoreSample] = useState<{
     center: GeographicCoordinates;
     radiusKm: CoreSampleRadiusKm;
     presetId: string | null;
   } | null>(null);
+  const [draggingCoreCenter, setDraggingCoreCenter] = useState<GeographicCoordinates | null>(null);
   const [focusedCoreStratumId, setFocusedCoreStratumId] = useState<string | null>(null);
-  const [strataEnabled, setStrataEnabled] = useState(false);
-  const [strataListOpen, setStrataListOpen] = useState(false);
-  const [selectedStrataColumnId, setSelectedStrataColumnId] = useState<string | null>(null);
-  const [coverageLensOpen, setCoverageLensOpen] = useState(false);
-  const [activeCoverageRegionId, setActiveCoverageRegionId] = useState<string | null>(null);
-  const preStrataPitchRef = useRef<number | null>(null);
+  const [uncontrolledStrataEnabled, setUncontrolledStrataEnabled] = useState(false);
+  const [uncontrolledCoverageOpen, setUncontrolledCoverageOpen] = useState(false);
 
-  // 第二阶段核心空间动态状态：关系弧线模式、单政权迁都路线与回放、动态脉冲、视野政权集合、镜头剧场。
-  const [relationMode, setRelationMode] = useState<AtlasRelationMode>("off");
+  const coreControlled = Boolean(onCoreSampleChange);
+  const strataControlled = Boolean(onStrataChange);
+  const coverageControlled = Boolean(onCoverageChange);
+  const relationControlled = Boolean(onRelationModeChange);
+
+  const coreSample = useMemo(() => {
+    if (!coreControlled) return uncontrolledCoreSample;
+    const urlCore = browseState.atlasCoreSample;
+    if (!urlCore) return null;
+    const center = draggingCoreCenter ?? {
+      latitude: urlCore.latitude,
+      longitude: urlCore.longitude
+    };
+    const matchedPreset = findCoreSamplePresetByCoordinates(center);
+    return {
+      center,
+      radiusKm: urlCore.radiusKm,
+      presetId: matchedPreset?.id ?? null
+    };
+  }, [browseState.atlasCoreSample, coreControlled, draggingCoreCenter, uncontrolledCoreSample]);
+
+  const strataEnabled = strataControlled
+    ? Boolean(browseState.atlasStrata)
+    : uncontrolledStrataEnabled;
+  const coverageLensOpen = coverageControlled
+    ? Boolean(browseState.atlasCoverage)
+    : uncontrolledCoverageOpen;
+
+  const initialStrataCompact = useMemo(() => {
+    const initialMode = resolveStrataRenderMode({
+      enabled: strataEnabled,
+      isMobile,
+      reducedMotion,
+      rendererMode: stageRendererMode
+    });
+    return initialMode === "compact-2d";
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const [strataListOpen, setStrataListOpen] = useState(initialStrataCompact);
+  const [selectedStrataColumnId, setSelectedStrataColumnId] = useState<string | null>(null);
+  const [activeCoverageRegionId, setActiveCoverageRegionId] = useState<string | null>(null);
+  const preStrataPitchRef = useRef<number | null>(
+    strataEnabled && !initialStrataCompact ? (projection === "globe" ? 18 : 0) : null
+  );
+
+  // 第二阶段核心空间动态状态：关系弧线模式（支持 URL 同步）、单政权迁都路线与回放、动态脉冲、视野政权集合、镜头剧场。
+  const [uncontrolledRelationMode, setUncontrolledRelationMode] =
+    useState<AtlasRelationMode>("off");
+  const relationMode: AtlasRelationMode = relationControlled
+    ? getEffectiveAtlasRelationMode(browseState)
+    : uncontrolledRelationMode;
+
+  const prevUrlCoreKeyRef = useRef(
+    browseState.atlasCoreSample ? formatAtlasCoreParam(browseState.atlasCoreSample) : ""
+  );
+  const prevUrlStrataRef = useRef(Boolean(browseState.atlasStrata));
+  const prevUrlCovRef = useRef(Boolean(browseState.atlasCoverage));
+
+  const setCoreSampleState = useCallback(
+    (
+      next:
+        | {
+            center: GeographicCoordinates;
+            radiusKm: CoreSampleRadiusKm;
+            presetId: string | null;
+          }
+        | null
+        | ((
+            prev: {
+              center: GeographicCoordinates;
+              radiusKm: CoreSampleRadiusKm;
+              presetId: string | null;
+            } | null
+          ) => {
+            center: GeographicCoordinates;
+            radiusKm: CoreSampleRadiusKm;
+            presetId: string | null;
+          } | null)
+    ) => {
+      if (coreControlled && onCoreSampleChange) {
+        const resolved = typeof next === "function" ? next(coreSample) : next;
+        const nextUrlVal = resolved
+          ? {
+              latitude: resolved.center.latitude,
+              longitude: resolved.center.longitude,
+              radiusKm: resolved.radiusKm
+            }
+          : null;
+        prevUrlCoreKeyRef.current = nextUrlVal ? formatAtlasCoreParam(nextUrlVal) : "";
+        if (nextUrlVal) {
+          prevUrlStrataRef.current = false;
+          prevUrlCovRef.current = false;
+        }
+        setDraggingCoreCenter(null);
+        onCoreSampleChange(nextUrlVal);
+        return;
+      }
+      setUncontrolledCoreSample(next);
+    },
+    [coreControlled, coreSample, onCoreSampleChange]
+  );
+
+  const setStrataEnabledState = useCallback(
+    (enabled: boolean) => {
+      if (strataControlled && onStrataChange) {
+        prevUrlStrataRef.current = enabled;
+        if (enabled) {
+          prevUrlCoreKeyRef.current = "";
+          prevUrlCovRef.current = false;
+        }
+        onStrataChange(enabled);
+      } else {
+        setUncontrolledStrataEnabled(enabled);
+      }
+    },
+    [onStrataChange, strataControlled]
+  );
+
+  const setCoverageLensState = useCallback(
+    (open: boolean) => {
+      if (coverageControlled && onCoverageChange) {
+        prevUrlCovRef.current = open;
+        if (open) {
+          prevUrlCoreKeyRef.current = "";
+          prevUrlStrataRef.current = false;
+        }
+        onCoverageChange(open);
+      } else {
+        setUncontrolledCoverageOpen(open);
+      }
+    },
+    [coverageControlled, onCoverageChange]
+  );
+
+  const setRelationModeState = useCallback(
+    (next: AtlasRelationMode | ((current: AtlasRelationMode) => AtlasRelationMode)) => {
+      if (relationControlled && onRelationModeChange) {
+        const resolved = typeof next === "function" ? next(relationMode) : next;
+        onRelationModeChange(resolved);
+      } else {
+        setUncontrolledRelationMode(next);
+      }
+    },
+    [onRelationModeChange, relationControlled, relationMode]
+  );
   const [migrationRouteEntityId, setMigrationRouteEntityId] = useState<string | null>(null);
   const [migrationReplay, setMigrationReplay] = useState<{
     playing: boolean;
@@ -277,12 +443,43 @@ export function AtlasView({
     epoch: number;
   }>({ prevYear: null, epoch: 0 });
 
-  const [activePresetId, setActivePresetId] = useState<MapViewportPresetId | null>(() =>
-    getPresetIdForRegionScope(browseState.regionScope)
-  );
-  const [initialCamera] = useState<AtlasCameraState>(() =>
-    getAtlasPresetCamera(getPresetIdForRegionScope(browseState.regionScope), projection)
-  );
+  const [activePresetId, setActivePresetId] = useState<MapViewportPresetId | null>(() => {
+    if (browseState.atlasCoreSample) return null;
+    return getPresetIdForRegionScope(browseState.regionScope);
+  });
+  const [initialCamera] = useState<AtlasCameraState>(() => {
+    const basePresetCam = getAtlasPresetCamera(
+      getPresetIdForRegionScope(browseState.regionScope),
+      projection
+    );
+    let cam = basePresetCam;
+    if (browseState.atlasCoreSample) {
+      const matched = findCoreSamplePresetByCoordinates({
+        latitude: browseState.atlasCoreSample.latitude,
+        longitude: browseState.atlasCoreSample.longitude
+      });
+      cam = clampAtlasCamera({
+        longitude: browseState.atlasCoreSample.longitude,
+        latitude: browseState.atlasCoreSample.latitude,
+        zoom: matched?.suggestedZoom ?? (projection === "globe" ? 4.1 : 4.2),
+        pitch: projection === "globe" ? 18 : 0,
+        bearing: 0
+      });
+    }
+    if (
+      browseState.atlasStrata &&
+      !browseState.atlasCoreSample &&
+      resolveStrataRenderMode({
+        enabled: true,
+        isMobile,
+        reducedMotion,
+        rendererMode: stageRendererMode
+      }) === "3d-columns"
+    ) {
+      cam = getStrataCamera(cam, projection);
+    }
+    return cam;
+  });
   const cameraRequestIdRef = useRef(0);
   const lastCameraTargetRef = useRef<AtlasCameraState>(initialCamera);
   const prevProjectionRef = useRef<AtlasProjection>(projection);
@@ -296,7 +493,14 @@ export function AtlasView({
   const [watermarkTop, setWatermarkTop] = useState<number | null>(null);
   const [mobileDrawerTop, setMobileDrawerTop] = useState<number | null>(null);
   const [desktopVoyageMaxHeight, setDesktopVoyageMaxHeight] = useState<number | null>(null);
-  const prevStrataRenderModeRef = useRef<StrataRenderMode>("off");
+  const prevStrataRenderModeRef = useRef<StrataRenderMode>(
+    resolveStrataRenderMode({
+      enabled: strataEnabled,
+      isMobile,
+      reducedMotion,
+      rendererMode: stageRendererMode
+    })
+  );
   const listTriggerRef = useRef<HTMLButtonElement>(null);
   const voyageTriggerRef = useRef<HTMLButtonElement>(null);
   const coreTriggerRef = useRef<HTMLButtonElement>(null);
@@ -306,6 +510,9 @@ export function AtlasView({
   const pendingInspectorFocusRef = useRef<HTMLElement | null>(null);
   const shouldRestoreInspectorFocusRef = useRef(false);
   const shouldRestoreVoyageFocusRef = useRef(false);
+  const eventBeaconTriggerRef = useRef<HTMLButtonElement | null>(null);
+  const pendingEventFocusRef = useRef<HTMLButtonElement | null>(null);
+  const shouldRestoreEventFocusRef = useRef(false);
 
   const prevYearRef = useRef<number | null>(
     browseState.timeRange === "year" ? browseState.year : null
@@ -397,8 +604,8 @@ export function AtlasView({
           ? window.innerHeight
           : 800;
     let topInsetPx = hudBottomOffset ?? 210;
-    // 矮横屏移动端（<=460px 高）展开底部抽屉时会同步隐藏大区预设条，提前扣除其高度使首次飞镜即精准落于可视带中轴。
-    if (height <= 460) {
+    // 矮横屏或 320px 超窄竖屏移动端展开底部抽屉时会同步隐藏大区预设条，提前扣除其高度使首次飞镜即精准落于可视带中轴。
+    if (height <= 460 || (width <= 380 && height <= 600)) {
       const presetRect = topHudRef.current
         ?.querySelector<HTMLElement>(".atlas-preset-bar")
         ?.getBoundingClientRect();
@@ -554,6 +761,7 @@ export function AtlasView({
       }
       if (migrationTimerRef.current !== null) window.clearTimeout(migrationTimerRef.current);
       if (voyageTimerRef.current !== null) window.clearTimeout(voyageTimerRef.current);
+      if (shareTimerRef.current !== null) window.clearTimeout(shareTimerRef.current);
     };
   }, []);
 
@@ -710,6 +918,35 @@ export function AtlasView({
     visibleEntityIds
   ]);
 
+  const eventBeaconPrefetchIds = useMemo(
+    () =>
+      geographyState.status === "ready"
+        ? selectEventBeaconPrefetchEntityIds(
+            points,
+            browseState.timeRange === "year" ? browseState.year : undefined
+          )
+        : [],
+    [browseState.timeRange, browseState.year, geographyState.status, points]
+  );
+
+  const immediateDetailIds = useMemo(() => {
+    const merged: string[] = [];
+    const seen = new Set<string>();
+    for (const id of relationFocusIds) {
+      if (!seen.has(id)) {
+        seen.add(id);
+        merged.push(id);
+      }
+    }
+    for (const id of eventBeaconPrefetchIds) {
+      if (!seen.has(id)) {
+        seen.add(id);
+        merged.push(id);
+      }
+    }
+    return merged;
+  }, [eventBeaconPrefetchIds, relationFocusIds]);
+
   const {
     details: atlasDetails,
     errors: atlasDetailErrors,
@@ -719,7 +956,7 @@ export function AtlasView({
   } = useAtlasDetails(
     loadDetail,
     detailEntityIdSet,
-    relationFocusIds,
+    immediateDetailIds,
     rulerPrefetchIds,
     rulerDebounceMs !== undefined ? { debounceMs: rulerDebounceMs } : {}
   );
@@ -745,6 +982,49 @@ export function AtlasView({
     relationFocusIds,
     relationMode
   ]);
+
+  const eventBeacons = useMemo<AtlasEventBeacon[]>(() => {
+    if (geographyState.status !== "ready" || strataEnabled) return [];
+    return buildAtlasEventBeacons(
+      data.entities,
+      points,
+      allSnapshots,
+      atlasDetails,
+      relationshipArcs,
+      {
+        timeRange: browseState.timeRange,
+        ...(browseState.timeRange === "year" ? { currentYear: browseState.year } : {}),
+        relationMode,
+        activeVoyageMomentId: voyageState?.momentId ?? null
+      }
+    );
+  }, [
+    allSnapshots,
+    atlasDetails,
+    browseState.timeRange,
+    browseState.year,
+    data.entities,
+    geographyState.status,
+    points,
+    relationMode,
+    relationshipArcs,
+    strataEnabled,
+    voyageState?.momentId
+  ]);
+
+  const selectedEventBeacon = useMemo(
+    () =>
+      selectedEventBeaconId
+        ? (eventBeacons.find((beacon) => beacon.id === selectedEventBeaconId) ?? null)
+        : null,
+    [eventBeacons, selectedEventBeaconId]
+  );
+
+  useEffect(() => {
+    if (selectedEventBeaconId && !selectedEventBeacon) {
+      setSelectedEventBeaconId(null);
+    }
+  }, [selectedEventBeacon, selectedEventBeaconId]);
 
   const contemporaryRulers = useMemo(() => {
     if (browseState.timeRange !== "year" || atlasDetails.size === 0) return [];
@@ -781,8 +1061,11 @@ export function AtlasView({
     [activePolities, browseState.timeRange, browseState.year, lifecycleTransition.prevYear]
   );
 
-  // 视觉聚焦集合：剧场进行中或聚焦关系星图时突出核心关联政权、轻度退隐其余标点。
+  // 视觉聚焦集合：事件信标选中、剧场进行中或聚焦关系星图时突出核心关联政权、轻度退隐其余标点。
   const emphasizedEntityIds = useMemo<ReadonlySet<string> | undefined>(() => {
+    if (selectedEventBeacon) {
+      return new Set(selectedEventBeacon.participants.map((item) => item.entity.id));
+    }
     if (activeVoyage && activeVoyage.waypoint.highlightEntityIds.length > 0) {
       return new Set(activeVoyage.waypoint.highlightEntityIds);
     }
@@ -795,7 +1078,7 @@ export function AtlasView({
       return set;
     }
     return undefined;
-  }, [activeVoyage, relationFocusIds, relationMode, relationshipArcs]);
+  }, [activeVoyage, relationFocusIds, relationMode, relationshipArcs, selectedEventBeacon]);
 
   // 单政权迁都轨迹自动回放定时器（在 prefers-reduced-motion 下由 AtlasStage 自动降级为无位移瞬切，且随时可被打断）。
   useEffect(() => {
@@ -853,15 +1136,18 @@ export function AtlasView({
     projection
   ]);
 
-  const syncVoyageRelationMode = useCallback((showRelationships: boolean | undefined) => {
-    const restore = voyageRestoreRef.current;
-    if (restore?.userChangedRelation) return;
-    if (showRelationships) {
-      setRelationMode("global");
-    } else if (restore) {
-      setRelationMode(restore.relationMode);
-    }
-  }, []);
+  const syncVoyageRelationMode = useCallback(
+    (showRelationships: boolean | undefined) => {
+      const restore = voyageRestoreRef.current;
+      if (restore?.userChangedRelation) return;
+      if (showRelationships) {
+        setRelationModeState("global");
+      } else if (restore) {
+        setRelationModeState(restore.relationMode);
+      }
+    },
+    [setRelationModeState]
+  );
 
   // 史诗历史切片镜头剧场自动推进定时器（所有副作用位于回调主体而非 setState updater 内，首帧打断即刻失效）。
   useEffect(() => {
@@ -1111,7 +1397,7 @@ export function AtlasView({
     voyageRestoreRef.current = null;
     if (restore) {
       if (!restore.userChangedRelation) {
-        setRelationMode(restore.relationMode);
+        setRelationModeState(restore.relationMode);
       }
       if (!restore.userChangedRegion) {
         const currentScope = browseState.regionScope;
@@ -1125,7 +1411,7 @@ export function AtlasView({
         }
       }
     }
-  }, [browseState.regionScope, onRegionScopeChange, stopCameraFlight]);
+  }, [browseState.regionScope, onRegionScopeChange, setRelationModeState, stopCameraFlight]);
 
   // 主动退出剧场并在次级 HUD 恢复显示后，将焦点安全交还至顶部「历史剧场」按钮。
   useLayoutEffect(() => {
@@ -1143,25 +1429,48 @@ export function AtlasView({
     }
   }, [voyageState]);
 
-  const closeCoreSample = useCallback((restoreFocus = true) => {
-    setCoreSample(null);
-    setFocusedCoreStratumId(null);
-    if (restoreFocus) {
-      coreTriggerRef.current?.focus({ preventScroll: true });
-    }
+  const closeCoreSample = useCallback(
+    (restoreFocus = true) => {
+      setCoreSampleState(null);
+      setFocusedCoreStratumId(null);
+      if (restoreFocus) {
+        coreTriggerRef.current?.focus({ preventScroll: true });
+      }
+    },
+    [setCoreSampleState]
+  );
+
+  const closeCoverageLens = useCallback(
+    (restoreFocus = true) => {
+      setCoverageLensState(false);
+      setActiveCoverageRegionId(null);
+      if (restoreFocus) {
+        coverageTriggerRef.current?.focus({ preventScroll: true });
+      }
+    },
+    [setCoverageLensState]
+  );
+
+  const closeEventBeaconPanel = useCallback((restoreFocus = true) => {
+    pendingEventFocusRef.current = restoreFocus ? eventBeaconTriggerRef.current : null;
+    eventBeaconTriggerRef.current = null;
+    shouldRestoreEventFocusRef.current = restoreFocus;
+    setSelectedEventBeaconId(null);
   }, []);
 
-  const closeCoverageLens = useCallback((restoreFocus = true) => {
-    setCoverageLensOpen(false);
-    setActiveCoverageRegionId(null);
-    if (restoreFocus) {
-      coverageTriggerRef.current?.focus({ preventScroll: true });
+  useLayoutEffect(() => {
+    if (selectedEventBeaconId !== null || !shouldRestoreEventFocusRef.current) return;
+    shouldRestoreEventFocusRef.current = false;
+    const trigger = pendingEventFocusRef.current;
+    pendingEventFocusRef.current = null;
+    if (trigger && trigger.isConnected) {
+      trigger.focus({ preventScroll: true });
     }
-  }, []);
+  }, [selectedEventBeaconId]);
 
   const exitStrataMode = useCallback(
     (restoreFocus = false) => {
-      setStrataEnabled(false);
+      setStrataEnabledState(false);
       setStrataListOpen(false);
       setSelectedStrataColumnId(null);
       const savedPitch = preStrataPitchRef.current;
@@ -1178,13 +1487,14 @@ export function AtlasView({
         strataTriggerRef.current?.focus({ preventScroll: true });
       }
     },
-    [issueCameraFly, projection]
+    [issueCameraFly, projection, setStrataEnabledState]
   );
 
   // 图谱内全局 Escape 快捷收起：按浮层层级依次关闭，不抢占原生模态 dialog 或已处理的弹层。
   useEffect(() => {
     if (
       !inspectedEntityId &&
+      !selectedEventBeacon &&
       !coverageLensOpen &&
       !coreSample &&
       !strataListOpen &&
@@ -1207,6 +1517,8 @@ export function AtlasView({
       event.preventDefault();
       if (inspectedEntityId) {
         closeInspector();
+      } else if (selectedEventBeacon) {
+        closeEventBeaconPanel(true);
       } else if (coverageLensOpen) {
         closeCoverageLens(true);
       } else if (coreSample) {
@@ -1230,6 +1542,7 @@ export function AtlasView({
   }, [
     closeCoreSample,
     closeCoverageLens,
+    closeEventBeaconPanel,
     closeInspector,
     coreSample,
     coverageLensOpen,
@@ -1237,6 +1550,7 @@ export function AtlasView({
     handleExitVoyage,
     inspectedEntityId,
     listOpen,
+    selectedEventBeacon,
     strataListOpen,
     strataRenderMode,
     voyageState
@@ -1295,12 +1609,15 @@ export function AtlasView({
     [interruptVoyageAutoPlay, issueCameraFly, onRegionScopeChange, projection, strataRenderMode]
   );
 
-  const handleUserRelationModeChange = useCallback((mode: AtlasRelationMode) => {
-    if (voyageRestoreRef.current) {
-      voyageRestoreRef.current.userChangedRelation = true;
-    }
-    setRelationMode(mode);
-  }, []);
+  const handleUserRelationModeChange = useCallback(
+    (mode: AtlasRelationMode) => {
+      if (voyageRestoreRef.current) {
+        voyageRestoreRef.current.userChangedRelation = true;
+      }
+      setRelationModeState(mode);
+    },
+    [setRelationModeState]
+  );
 
   const handleToggleMigrationRoute = useCallback(() => {
     if (!inspectedEntityId || !inspectedMigrationTrajectory?.hasTrajectory) return;
@@ -1383,8 +1700,8 @@ export function AtlasView({
     if (voyageRestoreRef.current) {
       voyageRestoreRef.current.userChangedRelation = true;
     }
-    setRelationMode((current) => (current === "focus" ? "off" : "focus"));
-  }, []);
+    setRelationModeState((current) => (current === "focus" ? "off" : "focus"));
+  }, [setRelationModeState]);
 
   const handleStartVoyage = useCallback(
     (moment: CuratedMoment) => {
@@ -1413,10 +1730,11 @@ export function AtlasView({
       inspectorTriggerRef.current = null;
       shouldRestoreInspectorFocusRef.current = false;
       setInspectedEntityId(null);
-      setCoreSample(null);
+      setSelectedEventBeaconId(null);
+      setCoreSampleState(null);
       setFocusedCoreStratumId(null);
-      setCoverageLensOpen(false);
-      setStrataEnabled(false);
+      setCoverageLensState(false);
+      setStrataEnabledState(false);
       setStrataListOpen(false);
       setSelectedStrataColumnId(null);
       preStrataPitchRef.current = null;
@@ -1442,6 +1760,9 @@ export function AtlasView({
       onSelectYear,
       projection,
       relationMode,
+      setCoreSampleState,
+      setCoverageLensState,
+      setStrataEnabledState,
       syncVoyageRelationMode,
       yearBounds
     ]
@@ -1515,17 +1836,29 @@ export function AtlasView({
       inspectorTriggerRef.current = null;
       shouldRestoreInspectorFocusRef.current = false;
       setInspectedEntityId(null);
-      setCoverageLensOpen(false);
+      setSelectedEventBeaconId(null);
+      setCoverageLensState(false);
       setActiveCoverageRegionId(null);
+      if (strataEnabled) {
+        setStrataEnabledState(false);
+        setSelectedStrataColumnId(null);
+        preStrataPitchRef.current = null;
+      }
       setStrataListOpen(false);
       setFocusedCoreStratumId(null);
-      setCoreSample((current) => ({
+      setCoreSampleState((current) => ({
         center: coordinates,
         radiusKm: current?.radiusKm ?? DEFAULT_CORE_SAMPLE_RADIUS_KM,
         presetId
       }));
     },
-    [interruptVoyageAutoPlay]
+    [
+      interruptVoyageAutoPlay,
+      setCoreSampleState,
+      setCoverageLensState,
+      setStrataEnabledState,
+      strataEnabled
+    ]
   );
 
   const triggerCoreSampleAt = useCallback(
@@ -1536,18 +1869,17 @@ export function AtlasView({
         setActivePresetId(null);
         issueCameraFly(
           frameCameraForMobileDrawer(
-            preserveStrataPitch(
-              clampAtlasCamera({
-                ...cam,
-                longitude: coordinates.longitude,
-                latitude: coordinates.latitude
-              })
-            )
+            clampAtlasCamera({
+              ...cam,
+              longitude: coordinates.longitude,
+              latitude: coordinates.latitude,
+              pitch: projection === "globe" ? 18 : 0
+            })
           )
         );
       }
     },
-    [frameCameraForMobileDrawer, isMobile, issueCameraFly, openCoreSampleState, preserveStrataPitch]
+    [frameCameraForMobileDrawer, isMobile, issueCameraFly, openCoreSampleState, projection]
   );
 
   const handleToggleCoreSample = useCallback(() => {
@@ -1566,7 +1898,14 @@ export function AtlasView({
       openCoreSampleState(camCenter, null);
       if (isMobile) {
         setActivePresetId(null);
-        issueCameraFly(frameCameraForMobileDrawer(preserveStrataPitch(cam)));
+        issueCameraFly(
+          frameCameraForMobileDrawer(
+            clampAtlasCamera({
+              ...cam,
+              pitch: projection === "globe" ? 18 : 0
+            })
+          )
+        );
       }
       return;
     }
@@ -1579,12 +1918,7 @@ export function AtlasView({
           longitude: defaultPreset.coordinates.longitude,
           latitude: defaultPreset.coordinates.latitude,
           zoom: Math.max(lastCameraTargetRef.current.zoom, defaultPreset.suggestedZoom),
-          pitch:
-            strataRenderMode === "3d-columns"
-              ? STRATA_TARGET_PITCH
-              : projection === "globe"
-                ? 18
-                : 0,
+          pitch: projection === "globe" ? 18 : 0,
           bearing: 0
         })
       )
@@ -1598,37 +1932,65 @@ export function AtlasView({
     isMobile,
     issueCameraFly,
     openCoreSampleState,
-    preserveStrataPitch,
-    projection,
-    strataRenderMode
+    projection
   ]);
 
-  const handleMoveCoreSample = useCallback((coordinates: GeographicCoordinates) => {
-    setFocusedCoreStratumId(null);
-    setCoreSample((current) =>
-      current ? { ...current, center: coordinates, presetId: null } : null
-    );
-  }, []);
+  const handleMoveCoreSample = useCallback(
+    (coordinates: GeographicCoordinates) => {
+      setFocusedCoreStratumId(null);
+      if (coreControlled) {
+        setDraggingCoreCenter(coordinates);
+        return;
+      }
+      setUncontrolledCoreSample((current) =>
+        current ? { ...current, center: coordinates, presetId: null } : null
+      );
+    },
+    [coreControlled]
+  );
 
-  const handleCoreRadiusChange = useCallback((radiusKm: CoreSampleRadiusKm) => {
-    setCoreSample((current) => (current ? { ...current, radiusKm } : null));
-  }, []);
+  const handleCommitCoreSample = useCallback(
+    (coordinates: GeographicCoordinates) => {
+      if (!coreControlled || !onCoreSampleChange) return;
+      const radius = browseState.atlasCoreSample?.radiusKm ?? DEFAULT_CORE_SAMPLE_RADIUS_KM;
+      const nextUrlVal = {
+        latitude: coordinates.latitude,
+        longitude: coordinates.longitude,
+        radiusKm: radius
+      };
+      prevUrlCoreKeyRef.current = formatAtlasCoreParam(nextUrlVal);
+      setDraggingCoreCenter(null);
+      onCoreSampleChange(nextUrlVal);
+    },
+    [browseState.atlasCoreSample?.radiusKm, coreControlled, onCoreSampleChange]
+  );
 
-  const handleStepCoreRadius = useCallback((direction: 1 | -1) => {
-    setCoreSample((current) => {
-      if (!current) return null;
-      const idx = CORE_SAMPLE_RADII_KM.indexOf(current.radiusKm);
-      const nextIdx = Math.max(0, Math.min(CORE_SAMPLE_RADII_KM.length - 1, idx + direction));
-      return { ...current, radiusKm: CORE_SAMPLE_RADII_KM[nextIdx]! };
-    });
-  }, []);
+  const handleCoreRadiusChange = useCallback(
+    (radiusKm: CoreSampleRadiusKm) => {
+      setCoreSampleState((current) => (current ? { ...current, radiusKm } : null));
+    },
+    [setCoreSampleState]
+  );
+
+  const handleStepCoreRadius = useCallback(
+    (direction: 1 | -1) => {
+      setCoreSampleState((current) => {
+        if (!current) return null;
+        const idx = CORE_SAMPLE_RADII_KM.indexOf(current.radiusKm);
+        const nextIdx = Math.max(0, Math.min(CORE_SAMPLE_RADII_KM.length - 1, idx + direction));
+        return { ...current, radiusKm: CORE_SAMPLE_RADII_KM[nextIdx]! };
+      });
+    },
+    [setCoreSampleState]
+  );
 
   const handleSelectCorePreset = useCallback(
     (preset: CoreSamplePreset) => {
       interruptVoyageAutoPlay();
       setActivePresetId(null);
       setFocusedCoreStratumId(null);
-      setCoreSample((current) => ({
+      setSelectedEventBeaconId(null);
+      setCoreSampleState((current) => ({
         center: preset.coordinates,
         radiusKm: current?.radiusKm ?? DEFAULT_CORE_SAMPLE_RADIUS_KM,
         presetId: preset.id
@@ -1639,12 +2001,7 @@ export function AtlasView({
             longitude: preset.coordinates.longitude,
             latitude: preset.coordinates.latitude,
             zoom: preset.suggestedZoom,
-            pitch:
-              strataRenderMode === "3d-columns"
-                ? STRATA_TARGET_PITCH
-                : projection === "globe"
-                  ? 18
-                  : 0,
+            pitch: projection === "globe" ? 18 : 0,
             bearing: 0
           })
         )
@@ -1655,7 +2012,7 @@ export function AtlasView({
       interruptVoyageAutoPlay,
       issueCameraFly,
       projection,
-      strataRenderMode
+      setCoreSampleState
     ]
   );
 
@@ -1736,12 +2093,13 @@ export function AtlasView({
     inspectorTriggerRef.current = null;
     shouldRestoreInspectorFocusRef.current = false;
     setInspectedEntityId(null);
+    setSelectedEventBeaconId(null);
     setHighlightedPointId(null);
-    setCoreSample(null);
+    setCoreSampleState(null);
     setFocusedCoreStratumId(null);
-    setCoverageLensOpen(false);
+    setCoverageLensState(false);
     setActiveCoverageRegionId(null);
-    setStrataEnabled(true);
+    setStrataEnabledState(true);
     const nextMode = resolveStrataRenderMode({
       enabled: true,
       isMobile,
@@ -1764,6 +2122,9 @@ export function AtlasView({
     issueCameraFly,
     projection,
     reducedMotion,
+    setCoreSampleState,
+    setCoverageLensState,
+    setStrataEnabledState,
     stageRendererMode,
     strataEnabled
   ]);
@@ -1773,8 +2134,9 @@ export function AtlasView({
       interruptVoyageAutoPlay();
       setSelectedStrataColumnId(column.id);
       setInspectedEntityId(null);
-      setCoverageLensOpen(false);
-      setCoreSample(null);
+      setSelectedEventBeaconId(null);
+      setCoverageLensState(false);
+      setCoreSampleState(null);
       setStrataListOpen(true);
       setActivePresetId(null);
       const baseCam = getAtlasCameraForPoint(
@@ -1789,7 +2151,9 @@ export function AtlasView({
       interruptVoyageAutoPlay,
       issueCameraFly,
       preserveStrataPitch,
-      projection
+      projection,
+      setCoreSampleState,
+      setCoverageLensState
     ]
   );
 
@@ -1834,11 +2198,253 @@ export function AtlasView({
     inspectorTriggerRef.current = null;
     shouldRestoreInspectorFocusRef.current = false;
     setInspectedEntityId(null);
-    setCoreSample(null);
+    setSelectedEventBeaconId(null);
+    setCoreSampleState(null);
     setFocusedCoreStratumId(null);
+    if (strataEnabled) {
+      setStrataEnabledState(false);
+      setSelectedStrataColumnId(null);
+      preStrataPitchRef.current = null;
+    }
     setStrataListOpen(false);
-    setCoverageLensOpen(true);
-  }, [closeCoverageLens, coverageLensOpen, interruptVoyageAutoPlay]);
+    setCoverageLensState(true);
+  }, [
+    closeCoverageLens,
+    coverageLensOpen,
+    interruptVoyageAutoPlay,
+    setCoreSampleState,
+    setCoverageLensState,
+    setStrataEnabledState,
+    strataEnabled
+  ]);
+
+  const handleSelectEventBeacon = useCallback(
+    (beacon: AtlasEventBeacon, triggerEl: HTMLButtonElement | null) => {
+      interruptVoyageAutoPlay();
+      if (triggerEl) {
+        eventBeaconTriggerRef.current = triggerEl;
+      }
+      inspectorTriggerRef.current = null;
+      shouldRestoreInspectorFocusRef.current = false;
+      setInspectedEntityId(null);
+      setCoverageLensState(false);
+      setCoreSampleState(null);
+      setStrataListOpen(false);
+      setListOpen(false);
+      setSelectedEventBeaconId(beacon.id);
+      setActivePresetId(null);
+      setHighlightedPointId(beacon.snapshotId);
+      if (browseState.timeRange !== "year" || !beacon.isExactYearMatch) {
+        onSelectYear(beacon.jumpYear);
+      }
+      const targetCam = preserveStrataPitch(
+        getAtlasCameraForPoint(beacon.coordinates, projection, lastCameraTargetRef.current.zoom)
+      );
+      issueCameraFly(frameCameraForMobileDrawer(targetCam));
+    },
+    [
+      browseState.timeRange,
+      frameCameraForMobileDrawer,
+      interruptVoyageAutoPlay,
+      issueCameraFly,
+      onSelectYear,
+      preserveStrataPitch,
+      projection,
+      setCoreSampleState,
+      setCoverageLensState
+    ]
+  );
+
+  // 响应外部 popstate 导航带来的透镜变化（钻芯 / 地层 / 覆盖口径），同步镜头与侧栏状态。
+  const initialMobileCoreFramedRef = useRef(false);
+
+  useEffect(() => {
+    if (
+      !isMobile ||
+      initialMobileCoreFramedRef.current ||
+      !browseState.atlasCoreSample ||
+      hudBottomOffset === null
+    ) {
+      return;
+    }
+    initialMobileCoreFramedRef.current = true;
+    issueCameraFly(frameCameraForMobileDrawer(lastCameraTargetRef.current), true);
+  }, [
+    browseState.atlasCoreSample,
+    frameCameraForMobileDrawer,
+    hudBottomOffset,
+    isMobile,
+    issueCameraFly
+  ]);
+
+  useEffect(() => {
+    const nextCoreKey = browseState.atlasCoreSample
+      ? formatAtlasCoreParam(browseState.atlasCoreSample)
+      : "";
+    if (coreControlled && nextCoreKey !== prevUrlCoreKeyRef.current) {
+      prevUrlCoreKeyRef.current = nextCoreKey;
+      setDraggingCoreCenter(null);
+      if (browseState.atlasCoreSample) {
+        setInspectedEntityId(null);
+        setSelectedEventBeaconId(null);
+        setActiveCoverageRegionId(null);
+        setStrataListOpen(false);
+        const matched = findCoreSamplePresetByCoordinates({
+          latitude: browseState.atlasCoreSample.latitude,
+          longitude: browseState.atlasCoreSample.longitude
+        });
+        setActivePresetId(null);
+        const targetCam = clampAtlasCamera({
+          longitude: browseState.atlasCoreSample.longitude,
+          latitude: browseState.atlasCoreSample.latitude,
+          zoom: matched?.suggestedZoom ?? Math.max(lastCameraTargetRef.current.zoom, 4.1),
+          pitch:
+            strataRenderMode === "3d-columns"
+              ? STRATA_TARGET_PITCH
+              : projection === "globe"
+                ? 18
+                : 0,
+          bearing: 0
+        });
+        issueCameraFly(frameCameraForMobileDrawer(targetCam));
+      }
+    }
+
+    const nextStrata = Boolean(browseState.atlasStrata);
+    if (strataControlled && nextStrata !== prevUrlStrataRef.current) {
+      prevUrlStrataRef.current = nextStrata;
+      if (nextStrata) {
+        dismissVoyageForModeSwitch();
+        setInspectedEntityId(null);
+        setSelectedEventBeaconId(null);
+        const nextMode = resolveStrataRenderMode({
+          enabled: true,
+          isMobile,
+          reducedMotion,
+          rendererMode: stageRendererMode
+        });
+        if (nextMode === "3d-columns") {
+          preStrataPitchRef.current = lastCameraTargetRef.current.pitch;
+          setStrataListOpen(false);
+          issueCameraFly(getStrataCamera(lastCameraTargetRef.current, projection));
+        } else {
+          preStrataPitchRef.current = null;
+          setStrataListOpen(true);
+        }
+      } else {
+        setStrataListOpen(false);
+        setSelectedStrataColumnId(null);
+        const savedPitch = preStrataPitchRef.current;
+        preStrataPitchRef.current = null;
+        if (savedPitch !== null) {
+          issueCameraFly(
+            clampAtlasCamera({
+              ...lastCameraTargetRef.current,
+              pitch: projection === "globe" ? savedPitch : 0
+            })
+          );
+        }
+      }
+    }
+
+    const nextCov = Boolean(browseState.atlasCoverage);
+    if (coverageControlled && nextCov !== prevUrlCovRef.current) {
+      prevUrlCovRef.current = nextCov;
+      if (nextCov) {
+        setInspectedEntityId(null);
+        setSelectedEventBeaconId(null);
+        setStrataListOpen(false);
+      } else {
+        setActiveCoverageRegionId(null);
+      }
+    }
+  }, [
+    browseState.atlasCoreSample,
+    browseState.atlasCoverage,
+    browseState.atlasStrata,
+    coreControlled,
+    coverageControlled,
+    dismissVoyageForModeSwitch,
+    frameCameraForMobileDrawer,
+    isMobile,
+    issueCameraFly,
+    projection,
+    reducedMotion,
+    stageRendererMode,
+    strataControlled,
+    strataRenderMode
+  ]);
+
+  const handleCopyShareLink = useCallback(async () => {
+    const shareUrl = buildBrowseShareUrl(browseState, yearBounds, window.location);
+    const descriptorParts: string[] = [
+      browseState.timeRange === "year"
+        ? formatAtlasYearHeading("year", browseState.year)
+        : "全时期总览"
+    ];
+    if (coreSample) {
+      const matched = findCoreSamplePresetByCoordinates(coreSample.center);
+      descriptorParts.push(matched ? `${matched.label}钻芯` : "地理钻芯");
+    } else if (strataEnabled) {
+      descriptorParts.push(strataRenderMode === "3d-columns" ? "2.5D 时空地层" : "时空地层");
+    } else if (coverageLensOpen) {
+      descriptorParts.push("覆盖口径");
+    }
+    if (relationMode === "global") descriptorParts.push("全局关系网");
+    else if (relationMode === "focus") descriptorParts.push("关系星图");
+
+    let copied = false;
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(shareUrl);
+        copied = true;
+      }
+    } catch {
+      copied = false;
+    }
+
+    if (!copied && typeof document !== "undefined" && typeof document.execCommand === "function") {
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = shareUrl;
+        textarea.setAttribute("readonly", "");
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        copied = document.execCommand("copy");
+        document.body.removeChild(textarea);
+      } catch {
+        copied = false;
+      }
+    }
+
+    if (shareTimerRef.current !== null) {
+      window.clearTimeout(shareTimerRef.current);
+      shareTimerRef.current = null;
+    }
+    setShareToast({
+      copied,
+      message: copied
+        ? `已复制探索链接（${descriptorParts.join(" · ")}）`
+        : "无法自动复制，请直接复制浏览器地址栏链接"
+    });
+    shareTimerRef.current = window.setTimeout(
+      () => {
+        shareTimerRef.current = null;
+        setShareToast(null);
+      },
+      copied ? 2600 : 3600
+    );
+  }, [
+    browseState,
+    coreSample,
+    coverageLensOpen,
+    relationMode,
+    strataEnabled,
+    strataRenderMode,
+    yearBounds
+  ]);
 
   const handleChronoDockMoment = useCallback(
     (moment: CuratedMoment) => {
@@ -1909,12 +2515,20 @@ export function AtlasView({
   const hasComparisonTray = browseState.compareEntityIds.length > 0;
   const hasRulerMarquee = browseState.timeRange === "year" && contemporaryRulers.length > 0;
   const voyageOpen = Boolean(activeVoyage);
-  const showCoveragePanel = Boolean(!inspectedEntity && coverageLensOpen && coverageSummary);
+  const showEventBeaconPanel = Boolean(!inspectedEntity && selectedEventBeacon);
+  const showCoveragePanel = Boolean(
+    !inspectedEntity && !showEventBeaconPanel && coverageLensOpen && coverageSummary
+  );
   const showCoreSamplePanel = Boolean(
-    !inspectedEntity && !showCoveragePanel && coreSample && coreSampleResult
+    !inspectedEntity &&
+    !showEventBeaconPanel &&
+    !showCoveragePanel &&
+    coreSample &&
+    coreSampleResult
   );
   const showStrataPanel = Boolean(
     !inspectedEntity &&
+    !showEventBeaconPanel &&
     !showCoveragePanel &&
     !showCoreSamplePanel &&
     strataEnabled &&
@@ -1922,7 +2536,11 @@ export function AtlasView({
     strataListOpen
   );
   const inspectorOpen = Boolean(
-    inspectedEntity || showCoveragePanel || showCoreSamplePanel || showStrataPanel
+    inspectedEntity ||
+    showEventBeaconPanel ||
+    showCoveragePanel ||
+    showCoreSamplePanel ||
+    showStrataPanel
   );
 
   // 动态同步顶部 HUD 下沿、剧场卡片实际高度、移动端抽屉实测上沿及桌面端剧场卡防压盖底部可见元素（水印/对比快捷栏/操控坞）的最大可用高度。
@@ -2033,6 +2651,7 @@ export function AtlasView({
     listOpen,
     showCoreSamplePanel,
     showCoveragePanel,
+    showEventBeaconPanel,
     showStrataPanel,
     voyageOpen,
     voyageState?.momentId,
@@ -2161,6 +2780,8 @@ export function AtlasView({
         selectedStrataColumnId={selectedStrataColumnId}
         coverageRegions={coverageLensOpen && coverageSummary ? coverageSummary.regions : []}
         activeCoverageRegionId={activeCoverageRegionId}
+        eventBeacons={eventBeacons}
+        selectedEventBeaconId={selectedEventBeaconId}
         {...(webglSupported !== undefined ? { webglSupported } : {})}
         {...(engineFactory ? { engineFactory } : {})}
         onRendererModeChange={setStageRendererMode}
@@ -2171,6 +2792,7 @@ export function AtlasView({
         {...(onComparePair ? { onComparePair: handleComparePairFromAtlas } : {})}
         onTriggerCoreSampleAt={triggerCoreSampleAt}
         onMoveCoreSample={handleMoveCoreSample}
+        onCommitCoreSample={handleCommitCoreSample}
         onStepCoreRadius={handleStepCoreRadius}
         onSelectStrataRing={handleSelectStrataRing}
         onSelectStrataColumn={handleSelectStrataColumn}
@@ -2178,13 +2800,16 @@ export function AtlasView({
         onClearStrataSlice={handleClearStrataSlice}
         onOpenStrataList={() => {
           setInspectedEntityId(null);
-          setCoverageLensOpen(false);
-          setCoreSample(null);
+          setSelectedEventBeaconId(null);
+          setCoverageLensState(false);
+          setCoreSampleState(null);
           setStrataListOpen(true);
         }}
         onFocusCoverageRegion={handleFocusCoverageRegion}
+        onSelectEventBeacon={handleSelectEventBeacon}
         onInspectEntity={(entityId, snapshotId) => {
           interruptVoyageAutoPlay();
+          setSelectedEventBeaconId(null);
           openInspectorForEntity(entityId);
           const match = snapshotId ? undefined : pickPrimaryPoint(points, entityId);
           setHighlightedPointId(snapshotId ?? match?.snapshot.id ?? null);
@@ -2205,6 +2830,7 @@ export function AtlasView({
         coreSampleActive={Boolean(coreSample)}
         strataEnabled={strataEnabled}
         coverageLensOpen={coverageLensOpen}
+        shareCopied={Boolean(shareToast?.copied)}
         hudRef={topHudRef}
         listTriggerRef={listTriggerRef}
         voyageTriggerRef={voyageTriggerRef}
@@ -2218,12 +2844,23 @@ export function AtlasView({
         onProjectionChange={handleProjectionChange}
         onThemeChange={setThemeOverride}
         onToggleList={() => setListOpen((current) => !current)}
+        onCopyShareLink={() => {
+          void handleCopyShareLink();
+        }}
         onRelationModeChange={handleUserRelationModeChange}
         onStartVoyage={handleStartVoyage}
         onToggleCoreSample={handleToggleCoreSample}
         onToggleStrata={handleToggleStrata}
         onToggleCoverageLens={handleToggleCoverageLens}
       />
+
+      <div className="atlas-share-toast-wrap" role="status" aria-live="polite" aria-atomic="true">
+        {shareToast && (
+          <p className={`atlas-share-toast${shareToast.copied ? " is-copied" : " is-fallback"}`}>
+            {shareToast.message}
+          </p>
+        )}
+      </div>
 
       {activeVoyage && voyageState && (
         <AtlasVoyageCard
@@ -2428,6 +3065,25 @@ export function AtlasView({
         />
       )}
 
+      {showEventBeaconPanel && selectedEventBeacon && (
+        <AtlasEventBeaconPanel
+          beacon={selectedEventBeacon}
+          timeRange={browseState.timeRange}
+          currentYear={browseState.year}
+          isMobile={isMobile}
+          onJumpToEventYear={onSelectYear}
+          onInspectParticipant={(entityId, snapshotId) => {
+            const targetSnap = snapshotId
+              ? allSnapshots.find((s) => s.id === snapshotId)
+              : undefined;
+            handleFocusPolityFromList(entityId, targetSnap?.coordinates, snapshotId);
+          }}
+          {...(onComparePair ? { onCompareParticipants: handleComparePairFromAtlas } : {})}
+          onOpenFullDetail={handleOpenFullDetailFromAtlas}
+          onClose={() => closeEventBeaconPanel(true)}
+        />
+      )}
+
       {showCoreSamplePanel && coreSample && coreSampleResult && (
         <AtlasCoreSamplePanel
           result={coreSampleResult}
@@ -2440,6 +3096,7 @@ export function AtlasView({
           onJumpToStratum={handleJumpToCoreStratum}
           onInspectEntity={(entityId, snapshotId) => {
             interruptVoyageAutoPlay();
+            setSelectedEventBeaconId(null);
             openInspectorForEntity(entityId);
             setHighlightedPointId(snapshotId);
           }}

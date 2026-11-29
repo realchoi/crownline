@@ -25,6 +25,7 @@ export interface AtlasTopHudProps {
   coreSampleActive?: boolean;
   strataEnabled?: boolean;
   coverageLensOpen?: boolean;
+  shareCopied?: boolean;
   hudRef?: React.Ref<HTMLElement>;
   listTriggerRef?: React.Ref<HTMLButtonElement>;
   voyageTriggerRef?: React.RefObject<HTMLButtonElement | null>;
@@ -38,6 +39,7 @@ export interface AtlasTopHudProps {
   onProjectionChange: (projection: AtlasProjection) => void;
   onThemeChange: (theme: AtlasTheme) => void;
   onToggleList: () => void;
+  onCopyShareLink?: () => void;
   onRelationModeChange: (mode: AtlasRelationMode) => void;
   onStartVoyage: (moment: CuratedMoment) => void;
   onToggleCoreSample?: () => void;
@@ -60,6 +62,7 @@ export function AtlasTopHud({
   coreSampleActive = false,
   strataEnabled = false,
   coverageLensOpen = false,
+  shareCopied = false,
   hudRef,
   listTriggerRef,
   voyageTriggerRef: externalVoyageTriggerRef,
@@ -73,6 +76,7 @@ export function AtlasTopHud({
   onProjectionChange,
   onThemeChange,
   onToggleList,
+  onCopyShareLink,
   onRelationModeChange,
   onStartVoyage,
   onToggleCoreSample,
@@ -194,6 +198,40 @@ export function AtlasTopHud({
               暗木
             </button>
           </div>
+
+          {onCopyShareLink && (
+            <button
+              type="button"
+              className={`atlas-share-button${shareCopied ? " is-copied" : ""}`}
+              aria-label={shareCopied ? "已复制探索链接" : "复制探索链接"}
+              onClick={onCopyShareLink}
+            >
+              {shareCopied ? (
+                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none">
+                  <path
+                    d="M3.2 8.4 6.5 11.7 13 4.8"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              ) : (
+                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none">
+                  <path
+                    d="M6.4 9.6 9.6 6.4M5.4 7.4 4.1 8.7a2.6 2.6 0 0 0 3.7 3.7l1.3-1.3M10.6 8.6l1.3-1.3a2.6 2.6 0 0 0-3.7-3.7L6.9 4.9"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              )}
+              <span className="atlas-share-label">
+                {shareCopied ? "已复制探索链接" : "复制探索链接"}
+              </span>
+            </button>
+          )}
 
           <button
             ref={listTriggerRef}

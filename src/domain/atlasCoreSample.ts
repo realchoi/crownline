@@ -1,6 +1,11 @@
 import { normalizeLongitude } from "./atlasCamera";
 import { extractExistenceInterruptions, type MigrationInterruption } from "./atlasMigration";
 import {
+  ATLAS_CORE_RADII_KM,
+  DEFAULT_ATLAS_CORE_RADIUS_KM,
+  type AtlasCoreRadiusKm
+} from "./browseState";
+import {
   formatHistoricalYear,
   formatPeriods,
   fromOrdinal,
@@ -18,9 +23,9 @@ import type {
 export const EARTH_MEAN_RADIUS_KM = 6371.0088;
 
 /** 时空探针支持的预设钻芯半径档位（千米）。 */
-export const CORE_SAMPLE_RADII_KM = [150, 400, 800] as const;
-export type CoreSampleRadiusKm = (typeof CORE_SAMPLE_RADII_KM)[number];
-export const DEFAULT_CORE_SAMPLE_RADIUS_KM: CoreSampleRadiusKm = 400;
+export const CORE_SAMPLE_RADII_KM = ATLAS_CORE_RADII_KM;
+export type CoreSampleRadiusKm = AtlasCoreRadiusKm;
+export const DEFAULT_CORE_SAMPLE_RADIUS_KM: CoreSampleRadiusKm = DEFAULT_ATLAS_CORE_RADIUS_KM;
 
 export interface CoreSamplePreset {
   id: string;
@@ -68,6 +73,23 @@ export const CORE_SAMPLE_PRESETS: readonly CoreSamplePreset[] = [
     suggestedZoom: 4.0
   }
 ];
+
+/** 按经纬度近似匹配经典文化核心区预设（供 URL 钻芯参数恢复时高亮对应快捷芯片）。 */
+export function findCoreSamplePresetByCoordinates(
+  center: GeographicCoordinates,
+  toleranceDeg = 0.015
+): CoreSamplePreset | null {
+  const normalizedLng = normalizeLongitude(center.longitude);
+  for (const preset of CORE_SAMPLE_PRESETS) {
+    if (
+      Math.abs(preset.coordinates.latitude - center.latitude) <= toleranceDeg &&
+      Math.abs(normalizeLongitude(preset.coordinates.longitude - normalizedLng)) <= toleranceDeg
+    ) {
+      return preset;
+    }
+  }
+  return null;
+}
 
 export interface GeoCoreStratum {
   id: string;

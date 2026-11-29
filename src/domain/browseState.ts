@@ -9,6 +9,18 @@ export type ViewMode = "timeline" | "map" | "atlas";
 export type MapLayer = "points" | "boundaries" | "combined";
 /** 文明图谱投影方式：默认 3D 古典地球仪，可无缝切换至 2D 墨卡托平面。 */
 export type AtlasProjection = "globe" | "mercator";
+export type AtlasRelationMode = "off" | "global" | "focus";
+export type AtlasActiveRelationMode = Exclude<AtlasRelationMode, "off">;
+
+export const ATLAS_CORE_RADII_KM = [150, 400, 800] as const;
+export type AtlasCoreRadiusKm = (typeof ATLAS_CORE_RADII_KM)[number];
+export const DEFAULT_ATLAS_CORE_RADIUS_KM: AtlasCoreRadiusKm = 400;
+
+export interface AtlasCoreSampleUrlState {
+  latitude: number;
+  longitude: number;
+  radiusKm: AtlasCoreRadiusKm;
+}
 
 export const DEFAULT_ATLAS_PROJECTION: AtlasProjection = "globe";
 
@@ -22,6 +34,14 @@ export interface BrowseState {
   mapLayer: MapLayer;
   /** 文明图谱非默认投影；缺省时等价于 "globe"，写入 URL 时默认省略。 */
   atlasProjection?: AtlasProjection;
+  /** 文明图谱非默认关系弧线模式；缺省等价于 "off"，写入 URL 时省略。 */
+  atlasRelationMode?: AtlasActiveRelationMode;
+  /** 文明图谱地理历史钻芯位置与半径；缺省关闭，写入 URL 时省略。 */
+  atlasCoreSample?: AtlasCoreSampleUrlState;
+  /** 文明图谱时空地层透镜开关；缺省关闭，写入 URL 时省略。 */
+  atlasStrata?: true;
+  /** 文明图谱数据覆盖诚实度透镜开关；缺省关闭，写入 URL 时省略。 */
+  atlasCoverage?: true;
   timeRange: TimeRange;
   /** 最近一次浏览的有效年份；全时期状态下仅保留，不参与结果筛选。 */
   year: number;
@@ -40,6 +60,76 @@ export function getEffectiveAtlasProjection(
   state: Pick<BrowseState, "atlasProjection">
 ): AtlasProjection {
   return state.atlasProjection ?? DEFAULT_ATLAS_PROJECTION;
+}
+
+/** 返回当前生效的文明图谱关系弧线模式；未显式指定时回退为默认的 "off"。 */
+export function getEffectiveAtlasRelationMode(
+  state: Pick<BrowseState, "atlasRelationMode">
+): AtlasRelationMode {
+  return state.atlasRelationMode ?? "off";
+}
+
+const MAX_CORE_SAMPLE_LAT = 85;
+const DECIMAL_COORD_RE = /^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/;
+
+function normalizeUrlLongitude(longitude: number): number {
+  let wrapped = ((((longitude + 180) % 360) + 360) % 360) - 180;
+  if (wrapped === -180 && longitude > 0) wrapped = 180;
+  return Object.is(wrapped, -0) ? 0 : wrapped;
+}
+
+function roundCoord2(value: number): number {
+  const rounded = Math.round(value * 100) / 100;
+  return Object.is(rounded, -0) ? 0 : rounded;
+}
+
+function normalizeCoreCoordinates(
+  latitude: number,
+  longitude: number
+): {
+  latitude: number;
+  longitude: number;
+} {
+  const clampedLat = Math.max(-MAX_CORE_SAMPLE_LAT, Math.min(MAX_CORE_SAMPLE_LAT, latitude));
+  return {
+    latitude: roundCoord2(clampedLat),
+    longitude: roundCoord2(normalizeUrlLongitude(longitude))
+  };
+}
+
+/** 解析并清洗 URL `core=lat,lng[,radius]` 参数；非法输入返回 `undefined`。 */
+export function parseAtlasCoreParam(raw: string | null): AtlasCoreSampleUrlState | undefined {
+  if (!raw) return undefined;
+  const parts = raw.split(",").map((part) => part.trim());
+  if (parts.length !== 2 && parts.length !== 3) return undefined;
+  const latStr = parts[0]!;
+  const lngStr = parts[1]!;
+  if (!DECIMAL_COORD_RE.test(latStr) || !DECIMAL_COORD_RE.test(lngStr)) return undefined;
+  const rawLat = Number(latStr);
+  const rawLng = Number(lngStr);
+  if (!Number.isFinite(rawLat) || !Number.isFinite(rawLng)) return undefined;
+  if (Math.abs(rawLat) > 90 || Math.abs(rawLng) > 180) return undefined;
+
+  let radiusKm: AtlasCoreRadiusKm = DEFAULT_ATLAS_CORE_RADIUS_KM;
+  if (parts[2] !== undefined && parts[2].length > 0 && DECIMAL_COORD_RE.test(parts[2])) {
+    const parsedRadius = Number(parts[2]);
+    if (ATLAS_CORE_RADII_KM.includes(parsedRadius as AtlasCoreRadiusKm)) {
+      radiusKm = parsedRadius as AtlasCoreRadiusKm;
+    }
+  }
+
+  const normalized = normalizeCoreCoordinates(rawLat, rawLng);
+  return {
+    latitude: normalized.latitude,
+    longitude: normalized.longitude,
+    radiusKm
+  };
+}
+
+/** 将钻芯中心与半径序列化为稳定紧凑的 `lat,lng,radius` 查询值。 */
+export function formatAtlasCoreParam(core: AtlasCoreSampleUrlState): string {
+  const normalized = normalizeCoreCoordinates(core.latitude, core.longitude);
+  return `${normalized.latitude},${normalized.longitude},${core.radiusKm}`;
 }
 
 /** 时间窗口只作用于全时期时间轴；地图与指定年份视图保留但不应用。 */
@@ -107,7 +197,18 @@ export function readBrowseState(
   const isSpatialView = viewMode === "map" || viewMode === "atlas";
   const rawProj = params.get("proj");
   const atlasProjection: AtlasProjection | undefined =
-    rawProj === "mercator" ? "mercator" : undefined;
+    viewMode === "atlas" && rawProj === "mercator" ? "mercator" : undefined;
+  const rawRel = params.get("rel");
+  const atlasRelationMode: AtlasActiveRelationMode | undefined =
+    viewMode === "atlas" && (rawRel === "global" || rawRel === "focus") ? rawRel : undefined;
+  const parsedCore = viewMode === "atlas" ? parseAtlasCoreParam(params.get("core")) : undefined;
+  const atlasCoreSample = parsedCore;
+  const atlasStrata: true | undefined =
+    viewMode === "atlas" && !atlasCoreSample && params.get("strata") === "1" ? true : undefined;
+  const atlasCoverage: true | undefined =
+    viewMode === "atlas" && !atlasCoreSample && !atlasStrata && params.get("cov") === "1"
+      ? true
+      : undefined;
   const rawLayer = params.get("layer");
   const mapLayer: MapLayer =
     boundariesAvailable && (rawLayer === "boundaries" || rawLayer === "combined")
@@ -152,6 +253,10 @@ export function readBrowseState(
     viewMode,
     mapLayer,
     ...(atlasProjection ? { atlasProjection } : {}),
+    ...(atlasRelationMode ? { atlasRelationMode } : {}),
+    ...(atlasCoreSample ? { atlasCoreSample } : {}),
+    ...(atlasStrata ? { atlasStrata } : {}),
+    ...(atlasCoverage ? { atlasCoverage } : {}),
     timeRange,
     year,
     query: params.get("q") ?? "",
@@ -177,6 +282,10 @@ export function writeBrowseState(
   [
     "view",
     "proj",
+    "rel",
+    "core",
+    "strata",
+    "cov",
     "mode",
     "year",
     "q",
@@ -196,6 +305,16 @@ export function writeBrowseState(
     params.set("view", "atlas");
     if (state.atlasProjection === "mercator") {
       params.set("proj", "mercator");
+    }
+    if (state.atlasRelationMode) {
+      params.set("rel", state.atlasRelationMode);
+    }
+    if (state.atlasCoreSample) {
+      params.set("core", formatAtlasCoreParam(state.atlasCoreSample));
+    } else if (state.atlasStrata) {
+      params.set("strata", "1");
+    } else if (state.atlasCoverage) {
+      params.set("cov", "1");
     }
   }
   if ((state.viewMode === "map" || state.viewMode === "atlas") && state.mapLayer !== "points") {
@@ -227,4 +346,15 @@ export function writeBrowseState(
     params.set("comparison", "open");
   }
   return params;
+}
+
+/** 根据当前浏览状态与地址栏构造保留未知参数和锚点的完整可分享链接。 */
+export function buildBrowseShareUrl(
+  state: BrowseState,
+  bounds: HistoricalYearBounds,
+  currentLocation: { origin: string; pathname: string; search: string; hash: string }
+): string {
+  const params = writeBrowseState(state, bounds, currentLocation.search);
+  const query = params.toString();
+  return `${currentLocation.origin}${currentLocation.pathname}${query ? `?${query}` : ""}${currentLocation.hash}`;
 }

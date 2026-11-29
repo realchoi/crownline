@@ -1,0 +1,266 @@
+import { describe, expect, it } from "vitest";
+
+import { buildAtlasRelationshipArcs } from "../src/domain/atlasArcs";
+import {
+  EVENT_BEACON_ANCHORS,
+  EVENT_BEACON_EPISTEMIC_NOTE,
+  buildAtlasEventBeacons,
+  layoutEventBeacons,
+  selectEventBeaconPrefetchEntityIds
+} from "../src/domain/atlasEventBeacons";
+import { isYearInPeriods } from "../src/domain/chronology";
+import { selectMapSnapshots } from "../src/domain/mapSnapshots";
+import type { CrownlineDetail } from "../src/domain/types";
+import { loadSourceData } from "../scripts/data-source";
+import { loadGeneratedDetail } from "./helpers/renderApp";
+
+const data = await loadSourceData();
+
+async function loadDetailsMap(ids: readonly string[]): Promise<Map<string, CrownlineDetail>> {
+  const entries = await Promise.all(
+    ids.map(async (id) => {
+      const detail = await loadGeneratedDetail(id);
+      return detail ? ([id, detail] as const) : null;
+    })
+  );
+  const map = new Map<string, CrownlineDetail>();
+  for (const entry of entries) {
+    if (entry) map.set(entry[0], entry[1]);
+  }
+  return map;
+}
+
+describe("历史事件时空信标领域逻辑", () => {
+  it("所有已登记 EVENT_BEACON_ANCHORS 均指向真实源事件、有效地理快照且具备非空来源定位", () => {
+    const eventById = new Map(data.events.map((ev) => [ev.id, ev]));
+    const snapById = new Map(data.geographicSnapshots.map((snap) => [snap.id, snap]));
+
+    expect(EVENT_BEACON_ANCHORS.length).toBeGreaterThanOrEqual(8);
+    for (const anchor of EVENT_BEACON_ANCHORS) {
+      const event = eventById.get(anchor.eventId);
+      const snap = snapById.get(anchor.snapshotId);
+      expect(event).toBeDefined();
+      expect(snap).toBeDefined();
+      expect(snap!.polityId).toBe(anchor.anchorEntityId);
+      expect(event!.sourceRefs.some((ref) => Boolean(ref.locator && ref.locator.trim()))).toBe(
+        true
+      );
+      for (const year of anchor.years) {
+        expect(isYearInPeriods(year, event!.periods)).toBe(true);
+        expect(isYearInPeriods(year, snap!.periods)).toBe(true);
+      }
+    }
+  });
+
+  it("全时期无关系模式按需静默返回空列表，751 年无锚定事件不额外预取详情", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const selection751 = selectMapSnapshots(polities, data.geographicSnapshots, 751);
+    expect(selectEventBeaconPrefetchEntityIds(selection751.points, 751)).toEqual([]);
+
+    const selection1453 = selectMapSnapshots(polities, data.geographicSnapshots, 1453);
+    expect(selectEventBeaconPrefetchEntityIds(selection1453.points, 1453)).toEqual([
+      "polity-byzantine-empire"
+    ]);
+
+    const details = await loadDetailsMap(["polity-byzantine-empire", "polity-ottoman-empire"]);
+    const overviewBeacons = buildAtlasEventBeacons(
+      data.entities,
+      selection1453.points,
+      data.geographicSnapshots,
+      details,
+      [],
+      { timeRange: "all", relationMode: "off" }
+    );
+    expect(overviewBeacons).toEqual([]);
+  });
+
+  it("在指定年份（1453、1127、378、1431）精确构建已锚定事件信标，绝不为无地理承载点的事件虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+
+    // 1453: 君士坦丁堡陷落，直接复用 geo-byzantine-constantinople 坐标，包含精确来源定位与区隔声明
+    const sel1453 = selectMapSnapshots(polities, data.geographicSnapshots, 1453);
+    const details1453 = await loadDetailsMap(["polity-byzantine-empire", "polity-ottoman-empire"]);
+    const beacons1453 = buildAtlasEventBeacons(
+      data.entities,
+      sel1453.points,
+      data.geographicSnapshots,
+      details1453,
+      [],
+      { timeRange: "year", currentYear: 1453, relationMode: "off" }
+    );
+    expect(beacons1453.map((b) => b.id)).toEqual(["event-fall-of-constantinople"]);
+    const constantinopleSnap = data.geographicSnapshots.find(
+      (snap) => snap.id === "geo-byzantine-constantinople"
+    )!;
+    expect(beacons1453[0]!.coordinates).toEqual(constantinopleSnap.coordinates);
+    expect(beacons1453[0]!.sources[0]!.locator).toContain("1453");
+    expect(beacons1453[0]!.epistemicNote).toBe(EVENT_BEACON_EPISTEMIC_NOTE);
+    expect(beacons1453[0]!.participants.map((p) => p.entity.id).sort()).toEqual([
+      "polity-byzantine-empire",
+      "polity-ottoman-empire"
+    ]);
+
+    // 1071（曼齐克特战役发生地不在两方都城，无锚定点）：严格返回 0 个信标
+    const sel1071 = selectMapSnapshots(polities, data.geographicSnapshots, 1071);
+    const details1071 = await loadDetailsMap(["polity-byzantine-empire", "polity-seljuk-empire"]);
+    const beacons1071 = buildAtlasEventBeacons(
+      data.entities,
+      sel1071.points,
+      data.geographicSnapshots,
+      details1071,
+      [],
+      { timeRange: "year", currentYear: 1071, relationMode: "off" }
+    );
+    expect(beacons1071).toEqual([]);
+
+    // 1431（阿瑜陀耶介入并占领吴哥，争议可信度）：保留争议说明
+    const sel1431 = selectMapSnapshots(polities, data.geographicSnapshots, 1431);
+    const details1431 = await loadDetailsMap(["polity-khmer-empire", "polity-ayutthaya-kingdom"]);
+    const beacons1431 = buildAtlasEventBeacons(
+      data.entities,
+      sel1431.points,
+      data.geographicSnapshots,
+      details1431,
+      [],
+      { timeRange: "year", currentYear: 1431, relationMode: "off" }
+    );
+    expect(beacons1431).toHaveLength(1);
+    expect(beacons1431[0]!.event.confidence).toBe("disputed");
+    expect(beacons1431[0]!.event.confidenceNote).toContain("争议");
+  });
+
+  it("在关系弧线模式下随关系弧线呈现关联事件信标，并对输入顺序保持严格不变性", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const sel1127 = selectMapSnapshots(polities, data.geographicSnapshots, 1127);
+    const details1127 = await loadDetailsMap(["polity-cn-northern-song", "polity-cn-jin"]);
+    const arcs = buildAtlasRelationshipArcs(sel1127.points, [...details1127.values()], {
+      mode: "focus",
+      focusEntityIds: ["polity-cn-northern-song"],
+      currentYear: 1127
+    });
+    expect(arcs.length).toBeGreaterThan(0);
+
+    const forward = buildAtlasEventBeacons(
+      data.entities,
+      sel1127.points,
+      data.geographicSnapshots,
+      details1127,
+      arcs,
+      { timeRange: "year", currentYear: 1127, relationMode: "focus" }
+    );
+    const reversed = buildAtlasEventBeacons(
+      [...data.entities].reverse(),
+      [...sel1127.points].reverse(),
+      [...data.geographicSnapshots].reverse(),
+      details1127,
+      [...arcs].reverse(),
+      { timeRange: "year", currentYear: 1127, relationMode: "focus" }
+    );
+
+    expect(forward.map((item) => item.id)).toEqual(["event-jingkang-incident"]);
+    expect(reversed.map((item) => item.id)).toEqual(forward.map((item) => item.id));
+    expect(forward[0]!.linkedRelationshipTypes).toEqual(["war"]);
+  });
+
+  it("运行时隔离缺少 locator、缺少来源或争议缺少说明的损坏事件记录", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const sel1453 = selectMapSnapshots(polities, data.geographicSnapshots, 1453);
+    const validDetail = (await loadGeneratedDetail("polity-byzantine-empire"))!;
+
+    // 构造去除 locator 的坏事件副本
+    const brokenDetail: CrownlineDetail = {
+      ...validDetail,
+      events: validDetail.events.map((ev) =>
+        ev.id === "event-fall-of-constantinople"
+          ? {
+              ...ev,
+              sourceRefs: ev.sourceRefs.map(({ sourceId }) => ({ sourceId }))
+            }
+          : ev
+      )
+    };
+    const beacons = buildAtlasEventBeacons(
+      data.entities,
+      sel1453.points,
+      data.geographicSnapshots,
+      new Map([["polity-byzantine-empire", brokenDetail]]),
+      [],
+      { timeRange: "year", currentYear: 1453, relationMode: "off" }
+    );
+    expect(beacons).toEqual([]);
+  });
+
+  it("layoutEventBeacons 在 320×568 极窄屏与桌面视口下避开排除区和点位，保留 44px 移动端碰撞盒", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const sel1453 = selectMapSnapshots(polities, data.geographicSnapshots, 1453);
+    const details1453 = await loadDetailsMap(["polity-byzantine-empire", "polity-ottoman-empire"]);
+    const beacons = buildAtlasEventBeacons(
+      data.entities,
+      sel1453.points,
+      data.geographicSnapshots,
+      details1453,
+      [],
+      { timeRange: "year", currentYear: 1453, relationMode: "off" }
+    );
+    expect(beacons).toHaveLength(1);
+
+    const mobilePlaced = layoutEventBeacons(
+      [{ beacon: beacons[0]!, x: 160, y: 210, visible: true }],
+      { width: 320, height: 568 },
+      {
+        isMobile: true,
+        exclusionRects: [
+          { left: 0, top: 0, right: 320, bottom: 136 },
+          { left: 0, top: 380, right: 320, bottom: 568 }
+        ],
+        occupiedPointRects: [{ left: 149, top: 199, right: 171, bottom: 221 }],
+        occupiedLabelRects: [{ left: 174, top: 196, right: 260, bottom: 224 }]
+      }
+    );
+
+    expect(mobilePlaced).toHaveLength(1);
+    const box = mobilePlaced[0]!.box;
+    expect(box.top).toBeGreaterThanOrEqual(136);
+    expect(box.bottom).toBeLessThanOrEqual(380);
+    expect(box.right - box.left).toBeGreaterThanOrEqual(44);
+    expect(box.bottom - box.top).toBeGreaterThanOrEqual(44);
+  });
+
+  it("320×568 左上角靠近 HUD 排除区的锚点仍可通过内收下对角候选稳定落位于极窄可视带内", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const sel1453 = selectMapSnapshots(polities, data.geographicSnapshots, 1453);
+    const details1453 = await loadDetailsMap(["polity-byzantine-empire", "polity-ottoman-empire"]);
+    const beacons = buildAtlasEventBeacons(
+      data.entities,
+      sel1453.points,
+      data.geographicSnapshots,
+      details1453,
+      [],
+      { timeRange: "year", currentYear: 1453, relationMode: "off" }
+    );
+    expect(beacons).toHaveLength(1);
+
+    const placed = layoutEventBeacons(
+      [{ beacon: beacons[0]!, x: 18, y: 196, visible: true }],
+      { width: 320, height: 568 },
+      {
+        isMobile: true,
+        exclusionRects: [
+          { left: 0, top: 0, right: 320, bottom: 232 },
+          { left: 0, top: 310, right: 320, bottom: 568 }
+        ],
+        occupiedPointRects: [{ left: 7, top: 185, right: 29, bottom: 207 }],
+        occupiedLabelRects: []
+      }
+    );
+
+    expect(placed).toHaveLength(1);
+    const box = placed[0]!.box;
+    expect(box.left).toBeGreaterThanOrEqual(8);
+    expect(box.right).toBeLessThanOrEqual(312);
+    expect(box.top).toBeGreaterThanOrEqual(232);
+    expect(box.bottom).toBeLessThanOrEqual(310);
+    expect(box.right - box.left).toBeGreaterThanOrEqual(44);
+    expect(box.bottom - box.top).toBeGreaterThanOrEqual(44);
+  });
+});
