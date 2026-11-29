@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest";
 
 import { getHistoricalYearBounds, type BrowseState } from "../src/domain/browseState";
+import { isYearInPeriods } from "../src/domain/chronology";
 import {
   CURATED_MOMENTS,
   applyCuratedMoment,
   clampHistoricalYear,
+  getVoyageWaypointCamera,
   isCuratedMomentActive,
   type CuratedMoment
 } from "../src/domain/curatedMoments";
@@ -142,5 +144,43 @@ describe("curatedMoments", () => {
         defaultBounds
       )
     ).toBe(false);
+  });
+
+  it("全部 6 个精选切片均编排 2–4 个文明图谱镜头剧场机位，且全部高亮政权在对应年份真实存续", () => {
+    const entityById = new Map(sourceData.entities.map((entity) => [entity.id, entity]));
+
+    for (const moment of CURATED_MOMENTS) {
+      expect(moment.voyage).toBeDefined();
+      const voyage = moment.voyage!;
+      expect(voyage.kicker.trim().length).toBeGreaterThan(0);
+      expect(voyage.summary.trim().length).toBeGreaterThan(0);
+      expect(voyage.waypoints.length).toBeGreaterThanOrEqual(2);
+      expect(voyage.waypoints.length).toBeLessThanOrEqual(4);
+
+      const wpIds = new Set<string>();
+      for (const wp of voyage.waypoints) {
+        expect(wpIds.has(wp.id)).toBe(false);
+        wpIds.add(wp.id);
+        expect(wp.title.trim().length).toBeGreaterThan(0);
+        expect(wp.caption.trim().length).toBeGreaterThan(0);
+        expect(wp.highlightEntityIds.length).toBeGreaterThan(0);
+
+        for (const entityId of wp.highlightEntityIds) {
+          const entity = entityById.get(entityId);
+          expect(entity, `${moment.id}/${wp.id} 引用未知实体 ${entityId}`).toBeDefined();
+          expect(entity!.entityKind).toBe("polity");
+          expect(
+            isYearInPeriods(moment.year, entity!.existencePeriods),
+            `${entityId} 在 ${moment.year} 年未存续`
+          ).toBe(true);
+        }
+
+        const globeCam = getVoyageWaypointCamera(wp, "globe");
+        const mercCam = getVoyageWaypointCamera(wp, "mercator");
+        expect(globeCam.pitch).toBeGreaterThanOrEqual(0);
+        expect(mercCam.pitch).toBe(0);
+        expect(mercCam.bearing).toBe(0);
+      }
+    }
   });
 });

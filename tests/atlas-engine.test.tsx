@@ -307,6 +307,100 @@ describe("文明图谱底图样式与 MapLibre 适配器", () => {
     expect(engine.projectPoints([samplePoint])).toEqual([]);
   });
 
+  it("createMapLibreAtlasEngine 对 dragstart/zoomstart 的 originalEvent 手势打断与折线投影行为准确", () => {
+    const container = document.createElement("div");
+    const childCanvas = document.createElement("canvas");
+    container.appendChild(childCanvas);
+    const { map, mod, emit } = createMockMapLibre();
+    const onCameraSync = vi.fn();
+    const onUserInteract = vi.fn();
+
+    const engine = createMapLibreAtlasEngine(
+      {
+        container,
+        initialCamera: getAtlasPresetCamera("east-asia", "globe"),
+        projection: "globe",
+        theme: "light",
+        onCameraSync,
+        onUserInteract
+      },
+      mod
+    );
+    emit("style.load");
+
+    const target = getAtlasPresetCamera("europe", "globe");
+
+    // 1. 程序触发的 dragstart / zoomstart（无 originalEvent）不得误判为用户打断，也不清除飞镜标记。
+    engine.flyTo(target);
+    emit("dragstart");
+    emit("dragstart", {});
+    emit("zoomstart", null);
+    emit("zoomstart", { originalEvent: undefined });
+    expect(onUserInteract).not.toHaveBeenCalled();
+
+    // 由于程序飞镜标记仍在，随后的 wheel 会触发一次 map.stop()。
+    childCanvas.dispatchEvent(new Event("wheel", { bubbles: true }));
+    expect(map.stop).toHaveBeenCalledTimes(1);
+    expect(onUserInteract).toHaveBeenCalledTimes(1);
+
+    // 2. 带 originalEvent 的 dragstart 立即触发 onUserInteract 并清除程序飞镜标记。
+    engine.flyTo(target);
+    emit("dragstart", { originalEvent: new Event("mousedown") });
+    expect(onUserInteract).toHaveBeenCalledTimes(2);
+    // 飞镜标记已清除，后续 wheel 不再额外调用 map.stop()。
+    childCanvas.dispatchEvent(new Event("wheel", { bubbles: true }));
+    expect(map.stop).toHaveBeenCalledTimes(1);
+    expect(onUserInteract).toHaveBeenCalledTimes(3);
+
+    // 3. 带 originalEvent 的 zoomstart 同样触发 onUserInteract 并清除程序飞镜标记。
+    engine.flyTo(target);
+    emit("zoomstart", { originalEvent: new Event("wheel") });
+    expect(onUserInteract).toHaveBeenCalledTimes(4);
+    childCanvas.dispatchEvent(new Event("wheel", { bubbles: true }));
+    expect(map.stop).toHaveBeenCalledTimes(1);
+    expect(onUserInteract).toHaveBeenCalledTimes(5);
+
+    // 4. projectPolyline 在 3D 球面与 2D 墨卡托下分别处理背面剔除与跨越 ±180° 展开。
+    engine.flyTo(
+      { longitude: 109, latitude: 34, zoom: 3, pitch: 12, bearing: 0 },
+      { instant: true }
+    );
+    expect(engine.projectPolyline?.([])).toEqual([]);
+    const globeLine = engine.projectPolyline?.([
+      { longitude: 108.94, latitude: 34.26 },
+      { longitude: -72, latitude: -13.5 }
+    ]);
+    expect(globeLine?.[0]?.visible).toBe(true);
+    expect(globeLine?.[1]?.visible).toBe(false);
+
+    engine.setProjection("mercator");
+    engine.flyTo(
+      { longitude: 175, latitude: 20, zoom: 2.5, pitch: 0, bearing: 0 },
+      { instant: true }
+    );
+    const mercLine = engine.projectPolyline?.([
+      { longitude: 170, latitude: 15 },
+      { longitude: -170, latitude: 15 }
+    ]);
+    expect(mercLine).toHaveLength(2);
+    expect(mercLine?.every((pt) => pt.visible)).toBe(true);
+    expect(map.project).toHaveBeenLastCalledWith([190, 15]);
+
+    // 5. 销毁前抓取已注册的 dragstart 监听，验证销毁注销监听且内部 destroyed 守卫拦截迟到事件。
+    const dragListener = (map.on as ReturnType<typeof vi.fn>).mock.calls.find(
+      (call) => call[0] === "dragstart"
+    )?.[1] as ((event: unknown) => void) | undefined;
+    expect(dragListener).toBeTypeOf("function");
+
+    const callsBeforeDestroy = onUserInteract.mock.calls.length;
+    engine.destroy();
+    expect(map.off).toHaveBeenCalledWith("dragstart", dragListener);
+    expect(map.off).toHaveBeenCalledWith("zoomstart", dragListener);
+    dragListener?.({ originalEvent: new Event("mousedown") });
+    expect(onUserInteract).toHaveBeenCalledTimes(callsBeforeDestroy);
+    expect(engine.projectPolyline?.([{ longitude: 109, latitude: 34 }])).toEqual([]);
+  });
+
   it("在 jsdom 环境中安全检测无 WebGL 并在引擎初始化失败时平滑降级至 SVG 画布", async () => {
     expect(detectWebGLSupport()).toBe(false);
 

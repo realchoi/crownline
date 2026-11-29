@@ -169,22 +169,26 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     });
     return sections;
   }, [data.timelineSections]);
+  const filteredPolities = useMemo(
+    () => results.polities.map(({ entity }) => entity),
+    [results.polities]
+  );
   const mapSelection = useMemo(() => {
     if (geographyState.status !== "ready") return null;
     return selectMapSnapshots(
-      results.polities.map(({ entity }) => entity),
+      filteredPolities,
       geographyState.result.geography.geographicSnapshots,
       selectedYear
     );
-  }, [geographyState, results.polities, selectedYear]);
+  }, [filteredPolities, geographyState, selectedYear]);
   const boundarySelection = useMemo<BoundarySelection | null>(() => {
     if (boundaryState.status !== "ready") return null;
     return selectBoundarySnapshots(
-      results.polities.map(({ entity }) => entity),
+      filteredPolities,
       boundaryState.result.boundaries.boundarySnapshots,
       selectedYear
     );
-  }, [boundaryState, results.polities, selectedYear]);
+  }, [boundaryState, filteredPolities, selectedYear]);
   // 即使筛选状态变化，也要允许已打开的详情继续读取完整实体记录。
   const selectedEntity = browseState.detailEntityId
     ? entityById.get(browseState.detailEntityId)
@@ -512,6 +516,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
             boundaryState={boundaryState}
             boundarySelection={boundarySelection}
             polityCount={results.polities.length}
+            polities={filteredPolities}
             loadDetail={loadDetail}
             focusEntityId={mapFocusEntityId}
             onFocusEntityHandled={handleFocusEntityHandled}
@@ -527,6 +532,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
             onTimeRangeChange={handleTimeRangeChange}
             onOpenFullDetail={openDetail}
             onToggleComparison={toggleComparison}
+            onComparePair={handleComparePair}
           />
         </main>
       ) : (

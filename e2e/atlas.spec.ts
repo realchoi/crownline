@@ -884,4 +884,616 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(geoRetryBox!.height).toBeGreaterThanOrEqual(43.5);
     await expectNoSeriousA11yViolations(page);
   });
+
+  test("第二阶段：大圆关系弧线对比、迁都轨迹回放、共时君主字幕条与可首帧打断的历史切片镜头剧场", async ({
+    page,
+    isMobile
+  }, testInfo) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    // 使用常规动效模式验证剧场自动播放与首帧鼠标/触控打断。
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+    await page.goto("/?view=atlas&mode=point&year=751");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+
+    // 1. 等待防抖后的共时在位君主字幕条加载并按地区均衡展示 3–5 位代表君主（含唐玄宗与吐蕃赤德祖赞）。
+    const marquee = atlas.getByRole("group", { name: "共时在位君主字幕条" });
+    await expect(marquee).toBeVisible({ timeout: 5000 });
+    const rulerCount = await marquee.getByRole("button").count();
+    expect(rulerCount).toBeGreaterThanOrEqual(3);
+    expect(rulerCount).toBeLessThanOrEqual(5);
+    await expect(marquee).toContainText("唐玄宗");
+    await expect(marquee).toContainText("赤德祖赞");
+
+    // 2. 开启「全局关系网」大圆弧线，校验 SVG 弧线、含文化交流的图例、浮卡顶层防遮挡与无障碍对比度。
+    const relationSwitch = atlas.getByRole("group", { name: "政权关系弧线模式" });
+    await relationSwitch.getByRole("button", { name: "全局关系网" }).click();
+    const arcLegend = atlas.getByRole("complementary", { name: "政权关系弧线图例" });
+    await expect(arcLegend).toBeVisible();
+    await expect(atlas.locator(".atlas-arc-path").first()).toBeVisible({ timeout: 5000 });
+    await expect(arcLegend).toContainText("文化交流");
+    await page.waitForTimeout(350);
+
+    // 聚焦首条弧线，校验关系摘要浮卡提升至壳层顶层且不压盖顶部 HUD 或底部操控坞。
+    await atlas.locator(".atlas-arc-hit").first().focus();
+    const arcTooltip = atlas.locator(".atlas-arc-tooltip");
+    await expect(arcTooltip).toBeVisible();
+    const tooltipBounds = await page.evaluate(() => {
+      const tip = document.querySelector<HTMLElement>(".atlas-arc-tooltip");
+      const hud = document.querySelector<HTMLElement>(".atlas-top-hud")?.getBoundingClientRect();
+      const dock = document
+        .querySelector<HTMLElement>(".atlas-chrono-dock")
+        ?.getBoundingClientRect();
+      if (!tip || !hud || !dock) return null;
+      const tr = tip.getBoundingClientRect();
+      return {
+        parentIsShell: Boolean(tip.parentElement?.classList.contains("atlas-shell")),
+        zIndex: Number(getComputedStyle(tip).zIndex),
+        overlapsHud: tr.top < hud.bottom - 1,
+        overlapsDock: tr.bottom > dock.top + 1
+      };
+    });
+    expect(tooltipBounds).toEqual({
+      parentIsShell: true,
+      zIndex: 25,
+      overlapsHud: false,
+      overlapsDock: false
+    });
+    await atlas.locator(".atlas-arc-hit").first().blur();
+
+    await expectNoSeriousA11yViolations(page);
+    await page.screenshot({
+      path: testInfo.outputPath(
+        isMobile ? "atlas-p2-mobile-arcs-751.png" : "atlas-p2-desktop-arcs-751.png"
+      )
+    });
+
+    // 移动端验证新增第二阶段顶部控制与君主字幕条均满足 >= 44px 触控目标。
+    if (isMobile) {
+      const p2TargetIssues = await page.evaluate(() => {
+        const selectors = [
+          ".atlas-voyage-trigger",
+          ".atlas-relation-switch button",
+          ".atlas-ruler-chip"
+        ];
+        const issues: string[] = [];
+        for (const selector of selectors) {
+          for (const el of document.querySelectorAll<HTMLElement>(selector)) {
+            const rect = el.getBoundingClientRect();
+            if (rect.width < 43.5 || rect.height < 43.5) {
+              issues.push(
+                `${selector} (${el.textContent?.trim()}): ${Math.round(rect.width)}x${Math.round(rect.height)}`
+              );
+            }
+          }
+        }
+        return issues;
+      });
+      expect(p2TargetIssues).toEqual([]);
+    }
+
+    // 3. 点击君主字幕条中的“唐 · 唐玄宗”直接定位并打开唐朝情报卡，点亮「迁都轨迹」并校验序号徽标与 691—704 中断提示。
+    await marquee.getByRole("button", { name: /唐玄宗/ }).click();
+    const tangInspector = page.getByRole("complementary", { name: "时空情报卡：唐" });
+    await expect(tangInspector).toBeVisible();
+    await tangInspector.getByRole("button", { name: "迁都轨迹" }).click();
+    await expect(tangInspector).toContainText("中断期 691—704");
+    await expect(atlas.locator(".atlas-migration-badge").first()).toBeVisible();
+    await expect(atlas.locator(".atlas-migration-badge-resume")).toContainText("中断期 691—704");
+    await page.waitForTimeout(450);
+    const migrationBadgeOverlaps = await page.evaluate(() => {
+      const els = Array.from(
+        document.querySelectorAll<HTMLElement>(
+          ".atlas-migration-badge, .atlas-migration-interruption-tag"
+        )
+      );
+      let overlaps = 0;
+      for (let i = 0; i < els.length; i += 1) {
+        const a = els[i]!.getBoundingClientRect();
+        for (let j = i + 1; j < els.length; j += 1) {
+          const b = els[j]!.getBoundingClientRect();
+          if (!(
+            a.right <= b.left + 1 ||
+            b.right <= a.left + 1 ||
+            a.bottom <= b.top + 1 ||
+            b.bottom <= a.top + 1
+          )) {
+            overlaps += 1;
+          }
+        }
+      }
+      return overlaps;
+    });
+    expect(migrationBadgeOverlaps).toBe(0);
+    await expectNoSeriousA11yViolations(page);
+    if (!isMobile) {
+      await page.screenshot({
+        path: testInfo.outputPath("atlas-p2-desktop-migration-tang.png")
+      });
+    }
+    await tangInspector.getByRole("button", { name: "关闭情报卡" }).click();
+    await expect(tangInspector).toHaveCount(0);
+
+    // 4. 启动「历史剧场：帝国转折（1453）」，验证移动端影院态留白/零重叠、首帧拖拽/触控立即打断自动镜头，
+    //    飞越至第 2 站（明朝与印度洋）实机截屏审阅，点击弧线进入对比台并校验对比快捷栏零碰撞。
+    await atlas.getByRole("button", { name: "历史剧场" }).click();
+    const voyageMenu = page.getByRole("region", { name: "史诗历史切片镜头剧场列表" });
+    await expect(voyageMenu).toBeVisible();
+    await voyageMenu.getByRole("button", { name: /帝国转折/ }).click();
+
+    const voyageCard = page.getByRole("complementary", { name: "历史切片剧场：帝国转折" });
+    await expect(voyageCard).toBeVisible();
+    await expect(voyageCard).toContainText("第 1 / 3 站");
+    await expect(voyageCard).toContainText("自动导览中");
+    await expect(atlas).toContainText("公元 1453 年");
+
+    const measureMobileVoyageLayout = () =>
+      page.evaluate(() => {
+        const hud = document.querySelector<HTMLElement>(".atlas-top-hud");
+        const card = document.querySelector<HTMLElement>(".atlas-voyage-card");
+        const zoom = document.querySelector<HTMLElement>(".atlas-zoom-stack");
+        const secondaryHud = document.querySelector<HTMLElement>(".atlas-secondary-hud");
+        const watermark = document.querySelector<HTMLElement>(".atlas-watermark");
+        const dock = document.querySelector<HTMLElement>(".atlas-chrono-dock");
+        if (!hud || !card || !zoom) return null;
+        const hr = hud.getBoundingClientRect();
+        const cr = card.getBoundingClientRect();
+        const zr = zoom.getBoundingClientRect();
+        const overlaps = (a: DOMRect, b: DOMRect) =>
+          !(
+            a.right <= b.left + 1 ||
+            b.right <= a.left + 1 ||
+            a.bottom <= b.top + 1 ||
+            b.bottom <= a.top + 1
+          );
+        const clearTop = hr.bottom;
+        const clearBottom = cr.top;
+        const clearHeight = Math.round(clearBottom - clearTop);
+        const centerX = Math.round(window.innerWidth * 0.42);
+        const centerY = Math.round((clearTop + clearBottom) / 2);
+        const hitEl = document.elementFromPoint(centerX, centerY);
+        const stage = document.querySelector<HTMLElement>(".atlas-stage");
+        return {
+          vh: window.innerHeight,
+          clearTop: Math.round(clearTop),
+          clearBottom: Math.round(clearBottom),
+          clearHeight,
+          clearRatio: clearHeight / Math.max(1, window.innerHeight),
+          centerX,
+          centerY,
+          stageHitAtCenter: Boolean(hitEl && stage && stage.contains(hitEl)),
+          hudOverlapsCard: overlaps(hr, cr),
+          zoomOverlapsHud: overlaps(zr, hr),
+          zoomOverlapsCard: overlaps(zr, cr),
+          cardFitsViewport:
+            cr.top >= 0 &&
+            cr.bottom <= window.innerHeight + 1 &&
+            cr.left >= 0 &&
+            cr.right <= window.innerWidth + 1,
+          secondaryHudHidden: secondaryHud
+            ? getComputedStyle(secondaryHud).display === "none"
+            : true,
+          watermarkHidden: watermark ? getComputedStyle(watermark).visibility === "hidden" : true,
+          dockHidden: dock ? getComputedStyle(dock).visibility === "hidden" : true,
+          overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth
+        };
+      });
+
+    const measureDesktopVoyageLayout = () =>
+      page.evaluate(() => {
+        const hud = document.querySelector<HTMLElement>(".atlas-top-hud")?.getBoundingClientRect();
+        const card = document
+          .querySelector<HTMLElement>(".atlas-voyage-card")
+          ?.getBoundingClientRect();
+        const watermark = document
+          .querySelector<HTMLElement>(".atlas-watermark")
+          ?.getBoundingClientRect();
+        const dock = document
+          .querySelector<HTMLElement>(".atlas-chrono-dock")
+          ?.getBoundingClientRect();
+        const trayEl = document.querySelector<HTMLElement>(".comparison-tray-frame");
+        const trayVisible = trayEl ? getComputedStyle(trayEl).visibility === "visible" : false;
+        const tray = trayVisible ? trayEl!.getBoundingClientRect() : null;
+        if (!hud || !card || !watermark || !dock) return null;
+        return {
+          hudBottom: Math.round(hud.bottom),
+          cardTop: Math.round(card.top),
+          cardBottom: Math.round(card.bottom),
+          watermarkTop: Math.round(watermark.top),
+          watermarkBottom: Math.round(watermark.bottom),
+          trayTop: tray ? Math.round(tray.top) : null,
+          trayBottom: tray ? Math.round(tray.bottom) : null,
+          dockTop: Math.round(dock.top)
+        };
+      });
+
+    // 真实鼠标拖拽（或触摸）落在清晰可见的地图舞台中心，必须首帧立即打断自动导览并交还控制权。
+    if (isMobile) {
+      const mobileLayout = await measureMobileVoyageLayout();
+      expect(mobileLayout).not.toBeNull();
+      expect(mobileLayout!.secondaryHudHidden).toBe(true);
+      expect(mobileLayout!.watermarkHidden).toBe(true);
+      expect(mobileLayout!.dockHidden).toBe(true);
+      expect(mobileLayout!.hudOverlapsCard).toBe(false);
+      expect(mobileLayout!.zoomOverlapsHud).toBe(false);
+      expect(mobileLayout!.zoomOverlapsCard).toBe(false);
+      expect(mobileLayout!.cardFitsViewport).toBe(true);
+      expect(mobileLayout!.overflow).toBe(false);
+      expect(mobileLayout!.clearHeight).toBeGreaterThanOrEqual(450);
+      expect(mobileLayout!.clearRatio).toBeGreaterThanOrEqual(0.48);
+      expect(mobileLayout!.stageHitAtCenter).toBe(true);
+
+      // 校验移动端底部剧场导读卡内全部按钮与进度节点均满足 >= 44px 触控目标。
+      const voyageTargetIssues = await page.evaluate(() => {
+        const selectors = [".atlas-voyage-polity-chip", ".atlas-voyage-dot", ".atlas-voyage-btn"];
+        const issues: string[] = [];
+        for (const selector of selectors) {
+          for (const el of document.querySelectorAll<HTMLElement>(selector)) {
+            const rect = el.getBoundingClientRect();
+            if (rect.width < 43.5 || rect.height < 43.5) {
+              issues.push(
+                `${selector} (${el.getAttribute("aria-label") ?? el.textContent?.trim()}): ${Math.round(rect.width)}x${Math.round(rect.height)}`
+              );
+            }
+          }
+        }
+        return issues;
+      });
+      expect(voyageTargetIssues).toEqual([]);
+
+      // 浅色「宣纸」主题移动端剧场态无障碍校验与实机截屏，同时验证点选政权芯片→情报卡→关闭后焦点准确归还芯片且自动导览已暂停。
+      await expectNoSeriousA11yViolations(page);
+      await page.screenshot({ path: testInfo.outputPath("atlas-p2-mobile-voyage-light.png") });
+
+      const ottomanChip = voyageCard.getByRole("button", { name: "奥斯曼帝国" });
+      await ottomanChip.click();
+      const ottomanInspector = page.getByRole("complementary", { name: "时空情报卡：奥斯曼帝国" });
+      await expect(ottomanInspector).toBeVisible();
+      await ottomanInspector.getByRole("button", { name: "关闭情报卡" }).click();
+      await expect(ottomanInspector).toHaveCount(0);
+      await expect(ottomanChip).toBeFocused();
+      await expect(voyageCard).toContainText("已交还镜头控制权");
+
+      // 重新恢复自动导览以验证真实触摸落点在清晰可见的地图舞台中心首帧打断。
+      await voyageCard.getByRole("button", { name: "继续导览" }).click();
+      await expect(voyageCard).toContainText("自动导览中");
+
+      const cdp = await page.context().newCDPSession(page);
+      const touchX = mobileLayout!.centerX;
+      const touchY = mobileLayout!.centerY;
+      await cdp.send("Input.dispatchTouchEvent", {
+        type: "touchStart",
+        touchPoints: [{ x: touchX, y: touchY, id: 1 }]
+      });
+      await cdp.send("Input.dispatchTouchEvent", {
+        type: "touchMove",
+        touchPoints: [{ x: Math.max(40, touchX - 60), y: touchY, id: 1 }]
+      });
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    } else {
+      const desktopLayout = await measureDesktopVoyageLayout();
+      expect(desktopLayout).not.toBeNull();
+      expect(desktopLayout!.cardTop).toBeGreaterThanOrEqual(desktopLayout!.hudBottom - 1);
+      expect(desktopLayout!.cardBottom).toBeLessThanOrEqual(desktopLayout!.watermarkTop - 4);
+      expect(desktopLayout!.watermarkBottom).toBeLessThanOrEqual(desktopLayout!.dockTop + 1);
+
+      await page.mouse.move(760, 380);
+      await page.mouse.down();
+      await page.mouse.move(820, 380, { steps: 4 });
+      await page.mouse.up();
+    }
+    await expect(voyageCard).toContainText("已交还镜头控制权");
+
+    // 切暗木主题并手动推进至第 2 / 3 站（明朝与印度洋），待飞镜落稳后确认开放舞台内清晰可见政权与关系弧线。
+    await atlas
+      .getByRole("group", { name: "图册视觉主题" })
+      .getByRole("button", { name: "暗木" })
+      .click();
+    await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
+
+    await voyageCard.getByRole("button", { name: "下一站" }).click();
+    await expect(voyageCard).toContainText("第 2 / 3 站");
+
+    // 等待第 2 站飞镜落位且关系弧线与重点政权标点均渲染进入开放地图舞台。
+    const mingPin = atlas.locator('.atlas-pin-button[aria-label^="明，"]');
+    await expect(mingPin).toBeVisible({ timeout: 5000 });
+    await expect(atlas.locator(".atlas-arc-path").first()).toBeVisible({ timeout: 5000 });
+    const measureStageVisibility = () =>
+      page.evaluate((mobileMode) => {
+        const hud = document.querySelector<HTMLElement>(".atlas-top-hud")?.getBoundingClientRect();
+        const card = document
+          .querySelector<HTMLElement>(".atlas-voyage-card")
+          ?.getBoundingClientRect();
+        const dock = document
+          .querySelector<HTMLElement>(".atlas-chrono-dock")
+          ?.getBoundingClientRect();
+        if (!hud || !card) return { pinsInStage: 0, arcsInStage: 0 };
+        const topY = hud.bottom;
+        const bottomY = mobileMode ? card.top : (dock?.top ?? window.innerHeight);
+        const leftX = mobileMode ? 0 : card.right;
+        const pinsInStage = Array.from(
+          document.querySelectorAll<HTMLElement>(".atlas-pin-button, .atlas-cluster-button")
+        ).filter((el) => {
+          const r = el.getBoundingClientRect();
+          const cx = (r.left + r.right) / 2;
+          const cy = (r.top + r.bottom) / 2;
+          return (
+            r.width > 0 && cx >= leftX && cx <= window.innerWidth && cy >= topY && cy <= bottomY
+          );
+        }).length;
+        const arcsInStage = Array.from(
+          document.querySelectorAll<SVGPathElement>(".atlas-arc-path")
+        ).filter((el) => {
+          const r = el.getBoundingClientRect();
+          return (
+            r.width > 8 &&
+            r.height > 4 &&
+            r.right > leftX &&
+            r.left < window.innerWidth &&
+            r.bottom > topY &&
+            r.top < bottomY
+          );
+        }).length;
+        return { pinsInStage, arcsInStage };
+      }, isMobile);
+
+    await expect
+      .poll(
+        async () => {
+          const v = await measureStageVisibility();
+          return v.pinsInStage >= 2 && v.arcsInStage >= 1;
+        },
+        { timeout: 6000 }
+      )
+      .toBe(true);
+    // 等待 MapLibre flyTo 动效完全静止后再截屏审阅。
+    await page.waitForTimeout(1600);
+    const stageVisibility = await measureStageVisibility();
+    expect(stageVisibility.pinsInStage).toBeGreaterThanOrEqual(2);
+    expect(stageVisibility.arcsInStage).toBeGreaterThanOrEqual(1);
+
+    await expectNoSeriousA11yViolations(page);
+    await page.screenshot({
+      path: testInfo.outputPath(
+        isMobile ? "atlas-p2-mobile-voyage-dark.png" : "atlas-p2-desktop-voyage-dark.png"
+      )
+    });
+
+    // 移动端补测 390×844 与 375×667 较矮常见移动视口：确保剧场导读卡与顶部导航零碰撞且地图舞台留白充足。
+    if (isMobile) {
+      await page.setViewportSize({ width: 390, height: 844 });
+      await page.waitForTimeout(200);
+      const iphone14Layout = await measureMobileVoyageLayout();
+      expect(iphone14Layout).not.toBeNull();
+      expect(iphone14Layout!.hudOverlapsCard).toBe(false);
+      expect(iphone14Layout!.zoomOverlapsHud).toBe(false);
+      expect(iphone14Layout!.zoomOverlapsCard).toBe(false);
+      expect(iphone14Layout!.cardFitsViewport).toBe(true);
+      expect(iphone14Layout!.overflow).toBe(false);
+      expect(iphone14Layout!.clearHeight).toBeGreaterThanOrEqual(380);
+      expect(iphone14Layout!.stageHitAtCenter).toBe(true);
+
+      await page.setViewportSize({ width: 375, height: 667 });
+      await page.waitForTimeout(200);
+      const iphoneSeLayout = await measureMobileVoyageLayout();
+      expect(iphoneSeLayout).not.toBeNull();
+      expect(iphoneSeLayout!.hudOverlapsCard).toBe(false);
+      expect(iphoneSeLayout!.zoomOverlapsHud).toBe(false);
+      expect(iphoneSeLayout!.zoomOverlapsCard).toBe(false);
+      expect(iphoneSeLayout!.cardFitsViewport).toBe(true);
+      expect(iphoneSeLayout!.overflow).toBe(false);
+      expect(iphoneSeLayout!.clearHeight).toBeGreaterThanOrEqual(220);
+      expect(iphoneSeLayout!.stageHitAtCenter).toBe(true);
+      // 校验移动端剧场态右上角缩放条为横向排列且不遮挡重点政权「明」标点。
+      const seZoomClearance = await page.evaluate(() => {
+        const zoom = document
+          .querySelector<HTMLElement>(".atlas-zoom-stack")
+          ?.getBoundingClientRect();
+        const ming = document
+          .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="明，"]')
+          ?.getBoundingClientRect();
+        if (!zoom || !ming) return null;
+        const overlaps = !(
+          zoom.right <= ming.left + 1 ||
+          ming.right <= zoom.left + 1 ||
+          zoom.bottom <= ming.top + 1 ||
+          ming.bottom <= zoom.top + 1
+        );
+        return { horizontal: zoom.width > zoom.height, overlapsMing: overlaps };
+      });
+      expect(seZoomClearance).toEqual({ horizontal: true, overlapsMing: false });
+      await page.screenshot({ path: testInfo.outputPath("atlas-p2-mobile-voyage-se-dark.png") });
+
+      // 移动端横屏（667×375 与 568×320）与超窄竖屏（320×568）同样保持零碰撞与可见地图舞台。
+      for (const [vw, vh, minClear] of [
+        [320, 568, 170],
+        [667, 375, 110],
+        [568, 320, 85]
+      ] as const) {
+        await page.setViewportSize({ width: vw, height: vh });
+        await page.waitForTimeout(180);
+        const layout = await measureMobileVoyageLayout();
+        expect(layout, `${vw}x${vh}`).not.toBeNull();
+        expect(layout!.hudOverlapsCard, `${vw}x${vh}`).toBe(false);
+        expect(layout!.zoomOverlapsHud, `${vw}x${vh}`).toBe(false);
+        expect(layout!.zoomOverlapsCard, `${vw}x${vh}`).toBe(false);
+        expect(layout!.cardFitsViewport, `${vw}x${vh}`).toBe(true);
+        expect(layout!.overflow, `${vw}x${vh}`).toBe(false);
+        expect(layout!.clearHeight, `${vw}x${vh}`).toBeGreaterThanOrEqual(minClear);
+        expect(layout!.stageHitAtCenter, `${vw}x${vh}`).toBe(true);
+      }
+
+      await page.setViewportSize({ width: 412, height: 915 });
+      await page.waitForTimeout(200);
+    }
+
+    // 点击弧线打开双政权对比弹窗；关闭对比弹窗后，对比快捷栏与剧场同时存在，校验桌面零垂直碰撞与移动端安全退隐。
+    const firstArcHit = atlas.locator(".atlas-arc-hit").first();
+    await expect(firstArcHit).toBeVisible({ timeout: 5000 });
+    await firstArcHit.dispatchEvent("click");
+    const comparisonDialog = page.getByRole("dialog", { name: "政权时间对比" });
+    await expect(comparisonDialog).toBeVisible();
+    await comparisonDialog.getByRole("button", { name: "关闭对比" }).click();
+    await expect(comparisonDialog).toHaveCount(0);
+
+    if (!isMobile) {
+      await page.waitForTimeout(200);
+      const desktopTrayVoyage = await measureDesktopVoyageLayout();
+      expect(desktopTrayVoyage).not.toBeNull();
+      expect(desktopTrayVoyage!.trayTop).not.toBeNull();
+      expect(desktopTrayVoyage!.cardTop).toBeGreaterThanOrEqual(desktopTrayVoyage!.hudBottom - 1);
+      expect(desktopTrayVoyage!.cardBottom).toBeLessThanOrEqual(
+        desktopTrayVoyage!.watermarkTop - 4
+      );
+      expect(desktopTrayVoyage!.watermarkBottom).toBeLessThanOrEqual(
+        desktopTrayVoyage!.trayTop! + 1
+      );
+      expect(desktopTrayVoyage!.trayBottom!).toBeLessThanOrEqual(desktopTrayVoyage!.dockTop + 1);
+      await expectNoSeriousA11yViolations(page);
+      await page.screenshot({
+        path: testInfo.outputPath("atlas-p2-desktop-voyage-tray-dark.png")
+      });
+
+      // 中窄桌面（960×720，顶部 HUD 换行）同时开启剧场与对比快捷栏时同样零垂直碰撞。
+      await page.setViewportSize({ width: 960, height: 720 });
+      await page.waitForTimeout(250);
+      const midDesktopTrayVoyage = await measureDesktopVoyageLayout();
+      expect(midDesktopTrayVoyage).not.toBeNull();
+      expect(midDesktopTrayVoyage!.cardTop).toBeGreaterThanOrEqual(
+        midDesktopTrayVoyage!.hudBottom - 1
+      );
+      expect(midDesktopTrayVoyage!.cardBottom).toBeLessThanOrEqual(
+        midDesktopTrayVoyage!.watermarkTop - 4
+      );
+      expect(midDesktopTrayVoyage!.watermarkBottom).toBeLessThanOrEqual(
+        midDesktopTrayVoyage!.trayTop! + 1
+      );
+      expect(midDesktopTrayVoyage!.trayBottom!).toBeLessThanOrEqual(
+        midDesktopTrayVoyage!.dockTop + 1
+      );
+      // 桌面端最极端多面板叠加（剧场 + 政权名录 + 情报卡 + 对比快捷栏 + 关系图例）跨 1280/1121/960/840/1521 零碰撞且退隐元素不残留可聚焦态。
+      await atlas.getByRole("button", { name: /政权名录/ }).click();
+      await page
+        .getByRole("complementary", { name: "文明图谱政权名录" })
+        .getByRole("button", { name: /^明/ })
+        .click();
+      await page.waitForTimeout(200);
+
+      const assertDesktopPanelsClear = async (vw: number, vh: number) => {
+        await page.setViewportSize({ width: vw, height: vh });
+        await expect
+          .poll(
+            () =>
+              page.evaluate(() => {
+                const targets = [
+                  ["hud", ".atlas-top-hud"],
+                  ["voyage", ".atlas-voyage-card"],
+                  ["watermark", ".atlas-watermark"],
+                  ["dock", ".atlas-chrono-dock"],
+                  ["tray", ".comparison-tray-frame"],
+                  ["list", ".atlas-list-panel"],
+                  ["inspector", ".atlas-inspector"],
+                  ["legend", ".atlas-arc-legend"],
+                  ["zoom", ".atlas-zoom-stack"]
+                ] as const;
+                const visible: Array<[string, DOMRect]> = [];
+                const hiddenFocusableIssues: string[] = [];
+                for (const [name, selector] of targets) {
+                  const el = document.querySelector<HTMLElement>(selector);
+                  if (!el) continue;
+                  const cs = getComputedStyle(el);
+                  const rect = el.getBoundingClientRect();
+                  if (Number(cs.opacity) === 0 && cs.visibility !== "hidden") {
+                    hiddenFocusableIssues.push(`${name}: opacity=0 visibility=${cs.visibility}`);
+                  }
+                  if (
+                    cs.display !== "none" &&
+                    cs.visibility !== "hidden" &&
+                    Number(cs.opacity) > 0.05 &&
+                    rect.width > 0 &&
+                    rect.height > 0
+                  ) {
+                    visible.push([name, rect]);
+                  }
+                }
+                const collisions: string[] = [];
+                for (let i = 0; i < visible.length; i += 1) {
+                  for (let j = i + 1; j < visible.length; j += 1) {
+                    const [nameA, a] = visible[i]!;
+                    const [nameB, b] = visible[j]!;
+                    if (!(
+                      a.right <= b.left + 1 ||
+                      b.right <= a.left + 1 ||
+                      a.bottom <= b.top + 1 ||
+                      b.bottom <= a.top + 1
+                    )) {
+                      collisions.push(`${nameA} <-> ${nameB}`);
+                    }
+                  }
+                }
+                return { collisions, hiddenFocusableIssues };
+              }),
+            { timeout: 2500, message: `${vw}x${vh} panels clear` }
+          )
+          .toEqual({ collisions: [], hiddenFocusableIssues: [] });
+      };
+
+      for (const [vw, vh] of [
+        [1280, 720],
+        [1121, 720],
+        [960, 720],
+        [840, 720],
+        [1521, 800]
+      ] as const) {
+        await assertDesktopPanelsClear(vw, vh);
+      }
+
+      // 关闭双侧栏，校验横向手机宽度（844×390）极矮视口自动进入影院态且零碰撞。
+      await page.getByRole("button", { name: "关闭情报卡" }).click();
+      await page.getByRole("button", { name: "关闭政权名录" }).click();
+      await assertDesktopPanelsClear(844, 390);
+
+      await page.setViewportSize({ width: 1280, height: 720 });
+      await page.waitForTimeout(200);
+    } else {
+      const mobileTrayHiddenDuringVoyage = await page.evaluate(() => {
+        const tray = document.querySelector<HTMLElement>(".comparison-tray");
+        return tray ? getComputedStyle(tray).visibility === "hidden" : false;
+      });
+      expect(mobileTrayHiddenDuringVoyage).toBe(true);
+    }
+
+    await voyageCard.getByRole("button", { name: "退出剧场" }).click();
+    await expect(voyageCard).toHaveCount(0);
+    await expect(atlas.getByRole("button", { name: "历史剧场" })).toBeFocused();
+
+    if (isMobile) {
+      // 退出剧场后，次级 HUD、水印、对比快捷栏与底部时空操控坞应完整恢复且互不重叠。
+      const restored = await page.evaluate(() => {
+        const secondaryHud = document.querySelector<HTMLElement>(".atlas-secondary-hud");
+        const watermark = document.querySelector<HTMLElement>(".atlas-watermark");
+        const tray = document.querySelector<HTMLElement>(".comparison-tray-frame");
+        const dock = document.querySelector<HTMLElement>(".atlas-chrono-dock");
+        if (!secondaryHud || !watermark || !tray || !dock) return null;
+        return {
+          secondaryVisible: getComputedStyle(secondaryHud).display !== "none",
+          watermarkVisible: getComputedStyle(watermark).visibility === "visible",
+          trayVisible: getComputedStyle(tray).visibility === "visible",
+          trayBottom: Math.round(tray.getBoundingClientRect().bottom),
+          dockTop: Math.round(dock.getBoundingClientRect().top)
+        };
+      });
+      expect(restored).not.toBeNull();
+      expect(restored!.secondaryVisible).toBe(true);
+      expect(restored!.watermarkVisible).toBe(true);
+      expect(restored!.trayVisible).toBe(true);
+      expect(restored!.trayBottom).toBeLessThanOrEqual(restored!.dockTop + 1);
+    }
+
+    expect(pageErrors).toEqual([]);
+  });
 });

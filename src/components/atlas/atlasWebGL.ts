@@ -1,8 +1,9 @@
 import type { BoundaryMapShape } from "../../domain/boundarySnapshots";
-import type { AtlasCameraState } from "../../domain/atlasCamera";
+import type { AtlasCameraState, AtlasScreenPosition } from "../../domain/atlasCamera";
 import type { AtlasProjectedPoint } from "../../domain/atlasLabels";
 import type { AtlasProjection } from "../../domain/browseState";
 import type { MapPoint } from "../../domain/mapSnapshots";
+import type { GeographicCoordinates } from "../../domain/types";
 import type { AtlasTheme } from "./atlasMapStyle";
 
 export interface AtlasEngineInitOptions {
@@ -23,6 +24,11 @@ export interface AtlasEngineHandle {
   stopAnimation: () => void;
   setBoundaries: (boundaries: readonly BoundaryMapShape[]) => void;
   projectPoints: (points: readonly MapPoint[]) => AtlasProjectedPoint[];
+  /** 将大圆采样折线投影到当前屏幕坐标；2D 墨卡托自动按中心副本展开以连续跨越 ±180° 经线。 */
+  projectPolyline?: (
+    coordinates: readonly GeographicCoordinates[],
+    options?: { hemisphereMargin?: number }
+  ) => AtlasScreenPosition[];
   getCamera: () => AtlasCameraState;
   resize: () => void;
   destroy: () => void;

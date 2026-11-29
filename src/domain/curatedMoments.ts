@@ -1,6 +1,35 @@
-import type { BrowseState, HistoricalYearBounds, ViewMode } from "./browseState";
+import { clampAtlasCamera, type AtlasCameraState } from "./atlasCamera";
+import type { AtlasProjection, BrowseState, HistoricalYearBounds, ViewMode } from "./browseState";
 import { fromOrdinal, toOrdinal } from "./chronology";
 import type { RegionScope } from "./regionScope";
+
+/** 文明图谱历史切片剧场中的单个镜头机位与史料导读。 */
+export interface AtlasVoyageWaypoint {
+  id: string;
+  title: string;
+  caption: string;
+  /** 本机位重点点亮的已收录政权 ID（必须真实存在于对应年份）。 */
+  highlightEntityIds: readonly string[];
+  /** 机位基础镜头（3D 地球与 2D 平面由辅助函数自动校正仰角与边界）。 */
+  camera: {
+    longitude: number;
+    latitude: number;
+    zoom: number;
+    pitch?: number;
+    bearing?: number;
+  };
+  /** 是否在该机位自动点亮已校订政权关系弧线。 */
+  showRelationships?: boolean;
+  /** 自动导览在该机位的建议停留时长（毫秒）。 */
+  dwellMs?: number;
+}
+
+/** 文明图谱「史诗历史切片镜头剧场」脚本。 */
+export interface CuratedMomentVoyage {
+  kicker: string;
+  summary: string;
+  waypoints: readonly AtlasVoyageWaypoint[];
+}
 
 /** 预设的经典历史时间切片，用于一键进入特定年份、范围与视图。 */
 export interface CuratedMoment {
@@ -10,9 +39,10 @@ export interface CuratedMoment {
   subtitle: string;
   regionScope: RegionScope;
   viewMode: ViewMode;
+  voyage?: CuratedMomentVoyage;
 }
 
-/** 覆盖古代至近代关键历史节点的 6 个精选切片。 */
+/** 覆盖古代至近代关键历史节点的 6 个精选切片及其文明图谱镜头剧场编排。 */
 export const CURATED_MOMENTS: readonly CuratedMoment[] = [
   {
     id: "moment-qin-unification",
@@ -20,7 +50,40 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "秦统一与欧亚",
     subtitle: "秦始皇建制，同期已收录孔雀帝国与库施王国",
     regionScope: { mode: "global" },
-    viewMode: "timeline"
+    viewMode: "timeline",
+    voyage: {
+      kicker: "公元前 221 年 · 欧亚非共时切片",
+      summary: "从咸阳出发飞越恒河与尼罗河流域，观照前 221 年已收录的三座早期帝国中心。",
+      waypoints: [
+        {
+          id: "qin-xianyang",
+          title: "关中咸阳 · 秦朝建制",
+          caption: "公元前 221 年，秦并六国、定都咸阳，在全国推行郡县与皇帝制度。",
+          highlightEntityIds: ["polity-cn-qin"],
+          camera: { longitude: 108.7, latitude: 34.3, zoom: 4.1, pitch: 22, bearing: -4 },
+          showRelationships: false,
+          dwellMs: 5200
+        },
+        {
+          id: "qin-maurya",
+          title: "恒河华氏城 · 孔雀帝国",
+          caption: "同期南亚次大陆由孔雀帝国以华氏城为中心统治，与秦在欧亚东南部遥相并立。",
+          highlightEntityIds: ["polity-maurya-empire"],
+          camera: { longitude: 85.1, latitude: 25.6, zoom: 3.7, pitch: 18, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5200
+        },
+        {
+          id: "qin-kush",
+          title: "尼罗河麦罗埃 · 库施王国",
+          caption: "东非尼罗河中游的库施王国以麦罗埃为都，构成此时已收录的跨洲并存政权。",
+          highlightEntityIds: ["polity-kingdom-of-kush", "polity-cn-qin", "polity-maurya-empire"],
+          camera: { longitude: 52, latitude: 24, zoom: 2.35, pitch: 12, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5600
+        }
+      ]
+    }
   },
   {
     id: "moment-han-silk-road",
@@ -28,7 +91,41 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "汉与贵霜丝路",
     subtitle: "东汉、贵霜帝国与阿克苏姆、蒂卡尔同期并立",
     regionScope: { mode: "global" },
-    viewMode: "map"
+    viewMode: "map",
+    voyage: {
+      kicker: "公元 100 年 · 丝路与跨洋并立",
+      summary: "循洛阳与贝格拉姆之间的已校订丝路贸易弧线西望，再转向红海与中美洲古典早期。",
+      waypoints: [
+        {
+          id: "han-silk-corridor",
+          title: "洛阳至贝格拉姆 · 丝路通道",
+          caption:
+            "公元 100 年，东汉都洛阳、贵霜据贝格拉姆；经中亚—南亚通道形成已校订的丝路贸易往来。",
+          highlightEntityIds: ["polity-cn-eastern-han", "polity-kushan-empire"],
+          camera: { longitude: 91, latitude: 35, zoom: 3.05, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "han-red-sea",
+          title: "红海与尼罗河 · 阿克苏姆与库施",
+          caption: "东非高地的阿克苏姆王国与尼罗河中游库施王国在红海贸易带附近同期并存。",
+          highlightEntityIds: ["polity-aksumite-kingdom", "polity-kingdom-of-kush"],
+          camera: { longitude: 36.5, latitude: 15.5, zoom: 3.9, pitch: 18, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5200
+        },
+        {
+          id: "han-tikal",
+          title: "佩滕丛林 · 玛雅蒂卡尔",
+          caption: "大洋彼岸的中美洲低地，玛雅城邦蒂卡尔已在同一世纪步入古典期早期发展。",
+          highlightEntityIds: ["polity-maya-tikal"],
+          camera: { longitude: -89.6, latitude: 17.2, zoom: 3.55, pitch: 16, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5400
+        }
+      ]
+    }
   },
   {
     id: "moment-tang-abbasid",
@@ -36,7 +133,65 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "盛唐与阿拔斯",
     subtitle: "唐、吐蕃、阿拔斯哈里发与拜占庭东西并峙",
     regionScope: { mode: "global" },
-    viewMode: "map"
+    viewMode: "map",
+    voyage: {
+      kicker: "公元 751 年 · 欧亚盛世与交锋",
+      summary: "从天宝十年的长安启程，依次巡览东亚朝贡交流、西南吐蕃南诏格局及欧亚西端帝国。",
+      waypoints: [
+        {
+          id: "tang-east-asia",
+          title: "长安与东亚诸邦 · 礼乐与交锋",
+          caption: "751 年唐都长安，与渤海、统一新罗维持朝贡与文化交流，同年在西南与南诏爆发战事。",
+          highlightEntityIds: [
+            "polity-cn-tang",
+            "polity-balhae",
+            "polity-unified-silla",
+            "polity-nanzhao"
+          ],
+          camera: { longitude: 114, latitude: 35, zoom: 3.2, pitch: 20, bearing: -4 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "tang-tibet-southwest",
+          title: "青藏逻些 · 吐蕃与南诏结盟",
+          caption: "吐蕃以逻些为中心雄踞高原；西洱河战后南诏转臣吐蕃，西南边疆格局由此重塑。",
+          highlightEntityIds: ["polity-tibet-empire", "polity-nanzhao", "polity-cn-tang"],
+          camera: { longitude: 97, latitude: 29, zoom: 3.7, pitch: 20, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5400
+        },
+        {
+          id: "tang-west-eurasia",
+          title: "欧亚西端 · 拜占庭与阿拔斯",
+          caption:
+            "欧亚西部，阿拔斯王朝新立并于中亚与唐交锋；拜占庭守望君士坦丁堡，与第一保加利亚并立。",
+          highlightEntityIds: [
+            "polity-byzantine-empire",
+            "polity-abbasid-caliphate",
+            "polity-first-bulgarian-empire"
+          ],
+          camera: { longitude: 35, latitude: 37, zoom: 3.15, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5400
+        },
+        {
+          id: "tang-global-horizon",
+          title: "八世纪中叶 · 跨洲共时全览",
+          caption:
+            "放大至大洲尺度可见，南亚遮娄其、东非阿克苏姆与中美洲玛雅诸城邦均在同年并行演进。",
+          highlightEntityIds: [
+            "polity-cn-tang",
+            "polity-tibet-empire",
+            "polity-byzantine-empire",
+            "polity-chalukya-dynasty"
+          ],
+          camera: { longitude: 68, latitude: 25, zoom: 2.0, pitch: 10, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        }
+      ]
+    }
   },
   {
     id: "moment-eurasian-realignment",
@@ -44,7 +199,51 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "欧亚大变局",
     subtitle: "元朝建号，南宋、德里苏丹国与欧洲诸国同现",
     regionScope: { mode: "global" },
-    viewMode: "map"
+    viewMode: "map",
+    voyage: {
+      kicker: "公元 1271 年 · 陆海格局重构",
+      summary: "自草原上都与临安对峙出发，经德里与吴哥，远眺印度洋黄金贸易与欧洲诸国。",
+      waypoints: [
+        {
+          id: "yuan-east-asia",
+          title: "上都建号与临安对峙",
+          caption: "1271 年忽必烈建国号大元，以草原上都与江南南宋南北对峙，并和高丽确立宗藩关系。",
+          highlightEntityIds: ["polity-cn-yuan", "polity-cn-southern-song", "polity-goryeo"],
+          camera: { longitude: 120, latitude: 36, zoom: 3.45, pitch: 20, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "yuan-south-southeast-asia",
+          title: "德里至吴哥 · 南亚与中南半岛",
+          caption: "同期南亚与东南亚上，德里苏丹国、蒲甘、素可泰、高棉帝国与占婆各自鼎立。",
+          highlightEntityIds: [
+            "polity-delhi-sultanate",
+            "polity-pagan-kingdom",
+            "polity-sukhothai-kingdom",
+            "polity-khmer-empire"
+          ],
+          camera: { longitude: 92, latitude: 19, zoom: 3.1, pitch: 16, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5200
+        },
+        {
+          id: "yuan-indian-ocean-west",
+          title: "印度洋金贸与欧亚西缘",
+          caption:
+            "东南非的大津巴布韦与基尔瓦苏丹国展开黄金贸易；欧陆可见光复后的拜占庭与英格兰王国。",
+          highlightEntityIds: [
+            "polity-kilwa-sultanate",
+            "polity-great-zimbabwe",
+            "polity-byzantine-empire",
+            "polity-kingdom-of-england"
+          ],
+          camera: { longitude: 26, latitude: 10, zoom: 2.25, pitch: 12, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        }
+      ]
+    }
   },
   {
     id: "moment-empire-turning-point",
@@ -52,7 +251,50 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "帝国转折",
     subtitle: "明朝、奥斯曼与拜占庭共处历史转折年份",
     regionScope: { mode: "global" },
-    viewMode: "timeline"
+    viewMode: "timeline",
+    voyage: {
+      kicker: "公元 1453 年 · 东西帝国大转折",
+      summary: "聚焦君士坦丁堡陷落的历史节点，再望明朝东亚—印度洋网络与美洲本土帝国的崛起。",
+      waypoints: [
+        {
+          id: "turning-constantinople",
+          title: "博斯普鲁斯海峡 · 君士坦丁堡陷落",
+          caption: "1453 年奥斯曼苏丹穆罕默德二世攻破君士坦丁堡，延续千余年的拜占庭帝国终结。",
+          highlightEntityIds: ["polity-ottoman-empire", "polity-byzantine-empire"],
+          camera: { longitude: 29.0, latitude: 41.0, zoom: 4.35, pitch: 24, bearing: 8 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "turning-ming-ocean",
+          title: "紫禁城与印度洋 · 明朝对外网络",
+          caption:
+            "明朝定都北京，维系与朝鲜、琉球的朝贡体系；中国瓷器亦经印度洋网络远抵东非基尔瓦。",
+          highlightEntityIds: [
+            "polity-cn-ming",
+            "polity-joseon-dynasty",
+            "polity-ryukyu-kingdom",
+            "polity-kilwa-sultanate"
+          ],
+          camera: { longitude: 88, latitude: 18, zoom: 2.25, pitch: 14, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        },
+        {
+          id: "turning-americas",
+          title: "墨西哥谷地与安第斯 · 美洲帝国",
+          caption: "西半球同年见证阿兹特克与普雷佩查的边境贸易，以及印加帝国以库斯科为中心的扩张。",
+          highlightEntityIds: [
+            "polity-aztec-empire",
+            "polity-purepecha-empire",
+            "polity-inca-empire"
+          ],
+          camera: { longitude: -86, latitude: 4, zoom: 2.65, pitch: 14, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5600
+        }
+      ]
+    }
   },
   {
     id: "moment-ming-qing-transition",
@@ -60,9 +302,68 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "明清易代",
     subtitle: "明、清与南明交错的中国政权更迭切片",
     regionScope: { mode: "china" },
-    viewMode: "timeline"
+    viewMode: "timeline",
+    voyage: {
+      kicker: "公元 1644 年 · 鼎革之际与欧亚格局",
+      summary: "近观北京与南京的政权更迭，继而延展至东亚海陆外交网络与欧亚三大近代早期帝国。",
+      waypoints: [
+        {
+          id: "mq-beijing-nanjing",
+          title: "北京与南京 · 鼎革之年",
+          caption: "1644 年明亡于北京、清自盛京入关定都北京，南明弘光政权则于南京延续抗争。",
+          highlightEntityIds: ["polity-cn-ming", "polity-cn-qing", "polity-cn-southern-ming"],
+          camera: { longitude: 117.5, latitude: 35.8, zoom: 4.15, pitch: 22, bearing: -4 },
+          showRelationships: true,
+          dwellMs: 5400
+        },
+        {
+          id: "mq-east-asia-sea",
+          title: "东亚海陆格局 · 朝鲜、琉球与江户",
+          caption:
+            "易代之际，朝鲜与清结宗藩并与德川幕府维持通信使外交；琉球亦周旋于明清与江户之间。",
+          highlightEntityIds: [
+            "polity-cn-qing",
+            "polity-joseon-dynasty",
+            "polity-tokugawa-shogunate",
+            "polity-ryukyu-kingdom"
+          ],
+          camera: { longitude: 129, latitude: 33.5, zoom: 3.7, pitch: 18, bearing: 0 },
+          showRelationships: true,
+          dwellMs: 5400
+        },
+        {
+          id: "mq-eurasian-empires",
+          title: "十七世纪欧亚帝国 · 阿格拉至伊斯坦布尔",
+          caption:
+            "同期欧亚西中部的莫卧儿、萨法维与奥斯曼三大帝国正值阿格拉、伊斯法罕与伊斯坦布尔盛期。",
+          highlightEntityIds: [
+            "polity-mughal-empire",
+            "polity-safavid-iran",
+            "polity-ottoman-empire"
+          ],
+          camera: { longitude: 56, latitude: 31, zoom: 2.65, pitch: 15, bearing: 0 },
+          showRelationships: false,
+          dwellMs: 5600
+        }
+      ]
+    }
   }
 ];
+
+/** 将剧场机位参数安全转换为适配当前 3D 球面或 2D 平面的镜头状态。 */
+export function getVoyageWaypointCamera(
+  waypoint: AtlasVoyageWaypoint,
+  projection: AtlasProjection
+): AtlasCameraState {
+  return clampAtlasCamera({
+    longitude: waypoint.camera.longitude,
+    latitude: waypoint.camera.latitude,
+    zoom:
+      projection === "globe" ? waypoint.camera.zoom : Math.max(1.35, waypoint.camera.zoom - 0.15),
+    pitch: projection === "globe" ? (waypoint.camera.pitch ?? 18) : 0,
+    bearing: projection === "globe" ? (waypoint.camera.bearing ?? 0) : 0
+  });
+}
 
 /** 使用连续序数把历史年份夹紧到数据边界内，确保不会落到不存在的公元 0 年。 */
 export function clampHistoricalYear(year: number, bounds: HistoricalYearBounds): number {

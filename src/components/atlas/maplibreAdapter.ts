@@ -13,6 +13,7 @@ import {
   wrapLongitudeNear,
   type AtlasCameraState
 } from "../../domain/atlasCamera";
+import { unwrapPolylineNear } from "../../domain/atlasGeo";
 import type { AtlasProjectedPoint } from "../../domain/atlasLabels";
 import type { BoundaryMapShape } from "../../domain/boundarySnapshots";
 import type { AtlasProjection } from "../../domain/browseState";
@@ -208,9 +209,24 @@ export function createMapLibreAtlasEngine(
     options.onUserInteract?.();
   };
 
+  const handleUserGestureEvent = (event: unknown) => {
+    if (destroyed) return;
+    if (
+      event &&
+      typeof event === "object" &&
+      "originalEvent" in event &&
+      (event as { originalEvent?: unknown }).originalEvent
+    ) {
+      isProgrammaticFlight = false;
+      options.onUserInteract?.();
+    }
+  };
+
   map.on("style.load", handleStyleLoad);
   map.on("move", emitCamera);
   map.on("moveend", handleMoveEnd);
+  map.on("dragstart", handleUserGestureEvent);
+  map.on("zoomstart", handleUserGestureEvent);
   map.on("resize", emitCamera);
   map.on("error", handleMapError);
 
@@ -302,6 +318,37 @@ export function createMapLibreAtlasEngine(
       });
     },
 
+    projectPolyline(coordinates, polyOptions) {
+      if (destroyed || coordinates.length === 0) return [];
+      const rawCenterLng = map.getCenter().lng;
+      const camera = readCamera(map);
+      const margin = polyOptions?.hemisphereMargin ?? 0;
+
+      if (currentProjection === "mercator") {
+        const unwrapped = unwrapPolylineNear(coordinates, rawCenterLng);
+        return unwrapped.map((coord) => {
+          const screen = map.project([coord.longitude, coord.latitude]);
+          return {
+            x: screen.x,
+            y: screen.y,
+            visible: Number.isFinite(screen.x) && Number.isFinite(screen.y)
+          };
+        });
+      }
+
+      return coordinates.map((coord) => {
+        if (!isPointOnVisibleHemisphere(coord, camera, camera.zoom, margin)) {
+          return { x: -9999, y: -9999, visible: false };
+        }
+        const screen = map.project([coord.longitude, coord.latitude]);
+        return {
+          x: screen.x,
+          y: screen.y,
+          visible: Number.isFinite(screen.x) && Number.isFinite(screen.y)
+        };
+      });
+    },
+
     getCamera() {
       return readCamera(map);
     },
@@ -320,6 +367,8 @@ export function createMapLibreAtlasEngine(
       map.off("style.load", handleStyleLoad);
       map.off("move", emitCamera);
       map.off("moveend", handleMoveEnd);
+      map.off("dragstart", handleUserGestureEvent);
+      map.off("zoomstart", handleUserGestureEvent);
       map.off("resize", emitCamera);
       map.off("error", handleMapError);
       map.remove();

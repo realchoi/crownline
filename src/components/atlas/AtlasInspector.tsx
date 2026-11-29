@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
 
 import type { CrownlineDetailLoader } from "../../data/loadCrownlineDetail";
+import type { PolityMigrationTrajectory } from "../../domain/atlasMigration";
 import {
   getSheetDetentActions,
   getSheetDetentTranslateY,
@@ -36,6 +37,19 @@ export interface AtlasInspectorProps {
   loadDetail: CrownlineDetailLoader;
   hasDetailPackage: boolean;
   isMobile: boolean;
+  cachedDetail?: CrownlineDetail;
+  cachedError?: string;
+  onDetailLoaded?: (entityId: string, detail: CrownlineDetail) => void;
+  onClearDetailError?: (entityId: string) => void;
+  migrationTrajectory?: PolityMigrationTrajectory | null;
+  migrationRouteVisible?: boolean;
+  migrationReplaying?: boolean;
+  activeMigrationStopIndex?: number | null;
+  onToggleMigrationRoute?: () => void;
+  onToggleMigrationReplay?: () => void;
+  onStepMigrationStop?: (index: number) => void;
+  relationStarActive?: boolean;
+  onToggleRelationStar?: () => void;
   onFlyToPoint: (coordinates: GeographicCoordinates, snapshotId: string) => void;
   onToggleComparison: (entityId: string) => void;
   onOpenFullDetail: (entityId: string) => void;
@@ -63,6 +77,19 @@ export function AtlasInspector({
   loadDetail,
   hasDetailPackage,
   isMobile,
+  cachedDetail,
+  cachedError,
+  onDetailLoaded,
+  onClearDetailError,
+  migrationTrajectory = null,
+  migrationRouteVisible = false,
+  migrationReplaying = false,
+  activeMigrationStopIndex = null,
+  onToggleMigrationRoute,
+  onToggleMigrationReplay,
+  onStepMigrationStop,
+  relationStarActive = false,
+  onToggleRelationStar,
   onFlyToPoint,
   onToggleComparison,
   onOpenFullDetail,
@@ -80,7 +107,12 @@ export function AtlasInspector({
 
   const detailCacheRef = useRef<Map<string, CrownlineDetail>>(new Map());
   const loaderRef = useRef(loadDetail);
+  const onDetailLoadedRef = useRef(onDetailLoaded);
   const requestSeqRef = useRef(0);
+
+  useEffect(() => {
+    onDetailLoadedRef.current = onDetailLoaded;
+  }, [onDetailLoaded]);
 
   const dragSessionRef = useRef<{
     pointerId: number;
@@ -104,6 +136,7 @@ export function AtlasInspector({
   useEffect(() => {
     setDetent("half");
     setDragTranslateY(null);
+    setRetryCount(0);
     if (!document.querySelector("dialog[open]")) {
       closeButtonRef.current?.focus({ preventScroll: true });
     }
@@ -147,9 +180,15 @@ export function AtlasInspector({
       return;
     }
 
-    const cached = detailCacheRef.current.get(entity.id);
+    const cached = cachedDetail ?? detailCacheRef.current.get(entity.id);
     if (cached) {
+      detailCacheRef.current.set(entity.id, cached);
       setDetailState({ status: "ready", detail: cached });
+      return;
+    }
+
+    if (cachedError && retryCount === 0) {
+      setDetailState({ status: "error", message: cachedError });
       return;
     }
 
@@ -165,6 +204,7 @@ export function AtlasInspector({
           return;
         }
         detailCacheRef.current.set(entity.id, detail);
+        onDetailLoadedRef.current?.(entity.id, detail);
         setDetailState({ status: "ready", detail });
       },
       (error: unknown) => {
@@ -181,6 +221,8 @@ export function AtlasInspector({
       requestSeqRef.current += 1;
     };
   }, [
+    cachedDetail,
+    cachedError,
     entity.entityKind,
     entity.id,
     hasDetailPackage,
@@ -417,7 +459,13 @@ export function AtlasInspector({
                 {detailState.status === "error" && (
                   <div className="atlas-inspector-error" role="alert">
                     <p>{detailState.message}</p>
-                    <button type="button" onClick={() => setRetryCount((c) => c + 1)}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onClearDetailError?.(entity.id);
+                        setRetryCount((c) => c + 1);
+                      }}
+                    >
                       重试
                     </button>
                   </div>
@@ -471,6 +519,91 @@ export function AtlasInspector({
           </section>
         )}
 
+        {entity.entityKind === "polity" && onToggleRelationStar && (
+          <section className="atlas-inspector-section" aria-label="空间探索快捷开关">
+            <div className="atlas-inspector-quick-tools">
+              <button
+                type="button"
+                className={`atlas-inspector-tool-btn${relationStarActive ? " is-active" : ""}`}
+                aria-pressed={relationStarActive}
+                onClick={onToggleRelationStar}
+              >
+                {relationStarActive ? "已展开关系星图" : "聚焦关系星图"}
+              </button>
+              {migrationTrajectory?.hasTrajectory && onToggleMigrationRoute && (
+                <button
+                  type="button"
+                  className={`atlas-inspector-tool-btn${migrationRouteVisible ? " is-active" : ""}`}
+                  aria-pressed={migrationRouteVisible}
+                  onClick={onToggleMigrationRoute}
+                >
+                  迁都轨迹
+                </button>
+              )}
+              {migrationTrajectory?.hasTrajectory && onToggleMigrationReplay && (
+                <button
+                  type="button"
+                  className={`atlas-inspector-tool-btn is-gold${migrationReplaying ? " is-active" : ""}`}
+                  aria-pressed={migrationReplaying}
+                  onClick={onToggleMigrationReplay}
+                >
+                  {migrationReplaying ? "停止回放" : "回放迁都"}
+                </button>
+              )}
+            </div>
+
+            {migrationTrajectory?.hasTrajectory && migrationRouteVisible && (
+              <div className="atlas-migration-panel" role="region" aria-label="迁都轨迹与回放进度">
+                {migrationTrajectory.interruptions.length > 0 && (
+                  <p className="atlas-migration-interruption-note">
+                    {migrationTrajectory.interruptions.map((item) => item.label).join("；")}
+                    （中断期不绘制为连续存续）
+                  </p>
+                )}
+                {activeMigrationStopIndex !== null &&
+                  migrationTrajectory.stops[activeMigrationStopIndex] &&
+                  (() => {
+                    const activeStop = migrationTrajectory.stops[activeMigrationStopIndex]!;
+                    return (
+                      <div className="atlas-migration-stepper">
+                        <span className="atlas-migration-stepper-text">
+                          第 {activeMigrationStopIndex + 1} / {migrationTrajectory.stops.length} 站
+                          · <strong>{activeStop.snapshot.placeName}</strong> （
+                          {activeStop.periodLabel}）
+                          {activeStop.afterInterruption && (
+                            <span className="atlas-migration-stepper-resume">
+                              {activeStop.afterInterruption.label} 后复建
+                            </span>
+                          )}
+                        </span>
+                        {onStepMigrationStop && (
+                          <div className="atlas-migration-stepper-btns">
+                            <button
+                              type="button"
+                              disabled={activeMigrationStopIndex <= 0}
+                              onClick={() => onStepMigrationStop(activeMigrationStopIndex - 1)}
+                            >
+                              上一站
+                            </button>
+                            <button
+                              type="button"
+                              disabled={
+                                activeMigrationStopIndex >= migrationTrajectory.stops.length - 1
+                              }
+                              onClick={() => onStepMigrationStop(activeMigrationStopIndex + 1)}
+                            >
+                              下一站
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
+              </div>
+            )}
+          </section>
+        )}
+
         <section className="atlas-inspector-section" aria-label="已校订地理点位">
           <div className="atlas-section-heading">
             <h3>已校订地理点位</h3>
@@ -481,6 +614,12 @@ export function AtlasInspector({
               {sortedSnapshots.map((snapshot) => {
                 const isActiveInYear =
                   timeRange === "year" && isYearInPeriods(year, snapshot.periods);
+                const stopOrders =
+                  migrationRouteVisible && migrationTrajectory
+                    ? migrationTrajectory.stops
+                        .filter((stop) => stop.snapshot.id === snapshot.id)
+                        .map((stop) => stop.order)
+                    : [];
                 return (
                   <li key={snapshot.id}>
                     <button
@@ -489,6 +628,11 @@ export function AtlasInspector({
                       onClick={() => onFlyToPoint(snapshot.coordinates, snapshot.id)}
                     >
                       <span className="atlas-point-fly-main">
+                        {stopOrders.length > 0 && (
+                          <span className="atlas-point-order-badge" aria-hidden="true">
+                            {stopOrders.join("·")}
+                          </span>
+                        )}
                         <strong>{snapshot.placeName}</strong>
                         <span className="atlas-point-fly-role">
                           {GEOGRAPHIC_ROLE_NAMES[snapshot.role]}

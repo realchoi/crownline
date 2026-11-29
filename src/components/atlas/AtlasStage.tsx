@@ -11,11 +11,13 @@ import {
 import {
   MAX_ATLAS_ZOOM,
   MIN_ATLAS_ZOOM,
+  isPointOnVisibleHemisphere,
   projectPointForFallback,
   zoomAtlasCamera,
   type AtlasCameraState,
   type AtlasViewportSize
 } from "../../domain/atlasCamera";
+import type { AtlasPolylineProjector, AtlasRelationshipArc } from "../../domain/atlasArcs";
 import {
   layoutAtlasLabels,
   type AtlasOverlayItem,
@@ -23,6 +25,8 @@ import {
   type AtlasScreenCluster,
   type ScreenRect
 } from "../../domain/atlasLabels";
+import type { PolityLifecycleState } from "../../domain/atlasLifecycle";
+import type { MigrationPulse, PolityMigrationTrajectory } from "../../domain/atlasMigration";
 import type { BoundaryMapShape } from "../../domain/boundarySnapshots";
 import type { AtlasProjection } from "../../domain/browseState";
 import { GEOGRAPHIC_ROLE_NAMES, type MapPoint } from "../../domain/mapSnapshots";
@@ -30,6 +34,7 @@ import { formatEntityNameWithLocal } from "../../domain/entityNames";
 import { EntityLocalName } from "../EntityLocalName";
 import { AtlasFallbackCanvas } from "./AtlasFallbackCanvas";
 import type { AtlasTheme } from "./atlasMapStyle";
+import { AtlasVectorOverlay, type HoveredArcTooltipData } from "./AtlasVectorOverlay";
 import {
   detectWebGLSupport,
   loadMapLibreAtlasEngine,
@@ -50,6 +55,7 @@ export interface AtlasStageProps {
   theme: AtlasTheme;
   initialCamera: AtlasCameraState;
   cameraRequest: AtlasCameraRequest | null;
+  cameraStopSignal?: number;
   selectedEntityId: string | null;
   inspectedEntityId: string | null;
   highlightedPointId: string | null;
@@ -58,11 +64,25 @@ export interface AtlasStageProps {
   listOpen: boolean;
   isMobile: boolean;
   comparisonTrayVisible?: boolean;
+  relationshipArcs?: readonly AtlasRelationshipArc[];
+  activeMigration?: PolityMigrationTrajectory | null;
+  activeMigrationStopIndex?: number | null;
+  migrationPulses?: readonly MigrationPulse[];
+  lifecycleByEntityId?: ReadonlyMap<string, PolityLifecycleState>;
+  lifecycleEpoch?: number;
+  emphasizedEntityIds?: ReadonlySet<string>;
+  hasRulerMarquee?: boolean;
+  voyageCardVisible?: boolean;
+  hudBottomOffset?: number | null;
+  voyageCardHeight?: number | null;
   /** 允许测试注入 mock 引擎或强制降级渲染。 */
   webglSupported?: boolean;
   engineFactory?: AtlasEngineFactory;
   onCameraChange?: (camera: AtlasCameraState) => void;
   onUserCameraInteract?: () => void;
+  onVisibleEntitiesChange?: (entityIds: ReadonlySet<string>) => void;
+  onHoveredArcChange?: (data: HoveredArcTooltipData | null) => void;
+  onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
   onInspectEntity: (entityId: string, snapshotId?: string) => void;
 }
 
@@ -79,19 +99,42 @@ function computeHudExclusions(
   inspectorOpen: boolean,
   listOpen: boolean,
   isMobile: boolean,
-  comparisonTrayVisible: boolean
+  comparisonTrayVisible: boolean,
+  hasRulerMarquee: boolean,
+  voyageCardVisible: boolean,
+  hudBottomOffset: number | null,
+  voyageCardHeight: number | null
 ): ScreenRect[] {
-  const bottomReserved = isMobile
-    ? comparisonTrayVisible
-      ? 320
-      : 210
-    : comparisonTrayVisible
-      ? 224
-      : 152;
+  const mobileVoyageActive = isMobile && voyageCardVisible && !listOpen && !inspectorOpen;
+  const topBottom =
+    hudBottomOffset !== null && hudBottomOffset > 0
+      ? hudBottomOffset
+      : mobileVoyageActive
+        ? 124
+        : isMobile
+          ? 196
+          : 108;
+  const bottomReserved = mobileVoyageActive
+    ? Math.max(180, (voyageCardHeight ?? 258) + 16)
+    : isMobile
+      ? comparisonTrayVisible
+        ? 330
+        : hasRulerMarquee
+          ? 258
+          : 210
+      : comparisonTrayVisible
+        ? hasRulerMarquee
+          ? voyageCardVisible
+            ? 304
+            : 268
+          : 224
+        : hasRulerMarquee
+          ? 206
+          : 152;
   const rects: ScreenRect[] = [
-    // 顶部退隐导航条 + 大区飞镜预设条（移动端两排控件 + 预设条约 176px）
-    { left: 0, top: 0, right: viewport.width, bottom: isMobile ? 182 : 102 },
-    // 底部时空操控坞、对比快捷栏与左下年代水印区域
+    // 顶部退隐导航条 + 探索工具条/大区飞镜预设条（移动端剧场态自动收束为仅主导航条）
+    { left: 0, top: 0, right: viewport.width, bottom: topBottom },
+    // 底部时空操控坞、对比快捷栏、左下年代水印或移动端底部剧场导读卡区域
     {
       left: 0,
       top: Math.max(0, viewport.height - bottomReserved),
@@ -99,10 +142,19 @@ function computeHudExclusions(
       bottom: viewport.height
     }
   ];
+  if (mobileVoyageActive) {
+    // 移动端剧场态右上角横向缩放按钮组（约 98×52px）避让区
+    rects.push({
+      left: Math.max(0, viewport.width - 114),
+      top: topBottom,
+      right: viewport.width,
+      bottom: Math.min(viewport.height - bottomReserved, topBottom + 62)
+    });
+  }
   if (!isMobile && inspectorOpen) {
     rects.push({
       left: Math.max(0, viewport.width - 372),
-      top: 84,
+      top: topBottom,
       right: viewport.width,
       bottom: viewport.height
     });
@@ -110,9 +162,17 @@ function computeHudExclusions(
   if (!isMobile && listOpen) {
     rects.push({
       left: 0,
-      top: 84,
+      top: topBottom,
       right: 356,
       bottom: viewport.height
+    });
+  }
+  if (!isMobile && voyageCardVisible && !listOpen) {
+    rects.push({
+      left: 0,
+      top: topBottom,
+      right: Math.min(394, viewport.width * 0.44),
+      bottom: Math.min(viewport.height - bottomReserved, topBottom + (voyageCardHeight ?? 248) + 8)
     });
   }
   return rects;
@@ -135,6 +195,7 @@ export function AtlasStage({
   theme,
   initialCamera,
   cameraRequest,
+  cameraStopSignal = 0,
   selectedEntityId,
   inspectedEntityId,
   highlightedPointId,
@@ -143,15 +204,32 @@ export function AtlasStage({
   listOpen,
   isMobile,
   comparisonTrayVisible = false,
+  relationshipArcs = [],
+  activeMigration = null,
+  activeMigrationStopIndex = null,
+  migrationPulses = [],
+  lifecycleByEntityId,
+  lifecycleEpoch = 0,
+  emphasizedEntityIds,
+  hasRulerMarquee = false,
+  voyageCardVisible = false,
+  hudBottomOffset = null,
+  voyageCardHeight = null,
   webglSupported,
   engineFactory = loadMapLibreAtlasEngine,
   onCameraChange,
   onUserCameraInteract,
+  onVisibleEntitiesChange,
+  onHoveredArcChange,
+  onComparePair,
   onInspectEntity
 }: AtlasStageProps) {
   const stageRef = useRef<HTMLDivElement>(null);
   const mapHostRef = useRef<HTMLDivElement>(null);
   const overlayRef = useRef<HTMLDivElement>(null);
+  const vectorWrapRef = useRef<HTMLDivElement>(null);
+  const onVisibleEntitiesChangeRef = useRef(onVisibleEntitiesChange);
+  const lastVisibleKeyRef = useRef<string>("");
   const [engine, setEngine] = useState<AtlasEngineHandle | null>(null);
   const engineRef = useRef<AtlasEngineHandle | null>(null);
   const [rendererMode, setRendererMode] = useState<"webgl" | "fallback">(() => {
@@ -196,6 +274,10 @@ export function AtlasStage({
     onUserCameraInteractRef.current = onUserCameraInteract;
   }, [onUserCameraInteract]);
 
+  useEffect(() => {
+    onVisibleEntitiesChangeRef.current = onVisibleEntitiesChange;
+  }, [onVisibleEntitiesChange]);
+
   useLayoutEffect(() => {
     const node = stageRef.current;
     if (!node) return;
@@ -213,11 +295,21 @@ export function AtlasStage({
     return () => observer.disconnect();
   }, []);
 
-  // 鼠标悬停在标点或聚合徽章上滚轮缩放时，将滚轮事件透传至底图画布，确保光标指向城市/聚合时可直接滚轮放大。
+  // 在标点、聚合徽章或关系弧线上触发任意按下、触控或滚轮时，首帧立即停止程序飞镜并交还控制权；
+  // 滚轮事件同时透传至底图画布，确保悬停标点/弧线上方仍可顺滑缩放。
   useEffect(() => {
     const overlay = overlayRef.current;
-    if (!overlay) return;
+    const vectorWrap = vectorWrapRef.current;
+    if (!overlay && !vectorWrap) return;
+
+    const handleOverlayPointerOrTouch = () => {
+      engineRef.current?.stopAnimation();
+      onUserCameraInteractRef.current?.();
+    };
+
     const handleOverlayWheel = (event: WheelEvent) => {
+      engineRef.current?.stopAnimation();
+      onUserCameraInteractRef.current?.();
       const targetCanvas =
         rendererMode === "webgl"
           ? mapHostRef.current?.querySelector<HTMLElement>(".maplibregl-canvas")
@@ -241,8 +333,37 @@ export function AtlasStage({
         })
       );
     };
-    overlay.addEventListener("wheel", handleOverlayWheel, { passive: false });
-    return () => overlay.removeEventListener("wheel", handleOverlayWheel);
+
+    overlay?.addEventListener("pointerdown", handleOverlayPointerOrTouch, {
+      capture: true,
+      passive: true
+    });
+    overlay?.addEventListener("touchstart", handleOverlayPointerOrTouch, {
+      capture: true,
+      passive: true
+    });
+    vectorWrap?.addEventListener("pointerdown", handleOverlayPointerOrTouch, {
+      capture: true,
+      passive: true
+    });
+    vectorWrap?.addEventListener("touchstart", handleOverlayPointerOrTouch, {
+      capture: true,
+      passive: true
+    });
+    overlay?.addEventListener("wheel", handleOverlayWheel, { passive: false });
+    vectorWrap?.addEventListener("wheel", handleOverlayWheel, { passive: false });
+    return () => {
+      overlay?.removeEventListener("pointerdown", handleOverlayPointerOrTouch, { capture: true });
+      overlay?.removeEventListener("touchstart", handleOverlayPointerOrTouch, { capture: true });
+      vectorWrap?.removeEventListener("pointerdown", handleOverlayPointerOrTouch, {
+        capture: true
+      });
+      vectorWrap?.removeEventListener("touchstart", handleOverlayPointerOrTouch, {
+        capture: true
+      });
+      overlay?.removeEventListener("wheel", handleOverlayWheel);
+      vectorWrap?.removeEventListener("wheel", handleOverlayWheel);
+    };
   }, [rendererMode]);
 
   // 按需懒加载 MapLibre WebGL 引擎；任何初始化异常都平滑降级为 SVG 画布，绝不白屏。
@@ -329,6 +450,11 @@ export function AtlasStage({
     setCamera(cameraRequest.camera);
   }, [cameraRequest, engine, rendererMode]);
 
+  useEffect(() => {
+    if (cameraStopSignal <= 0) return;
+    engineRef.current?.stopAnimation();
+  }, [cameraStopSignal]);
+
   const projectedPoints = useMemo<AtlasProjectedPoint[]>(() => {
     void renderTick;
     if (rendererMode === "webgl" && engine) {
@@ -345,9 +471,84 @@ export function AtlasStage({
     });
   }, [camera, engine, points, projection, renderTick, rendererMode, viewport]);
 
+  // 同步当前真正落在屏幕视野内的政权集合，供全局关系网与共时在位君主字幕条优先抽样。
+  useEffect(() => {
+    const callback = onVisibleEntitiesChangeRef.current;
+    if (!callback) return;
+    const ids: string[] = [];
+    const seen = new Set<string>();
+    for (const candidate of projectedPoints) {
+      if (
+        !candidate.visible ||
+        candidate.x < 0 ||
+        candidate.x > viewport.width ||
+        candidate.y < 0 ||
+        candidate.y > viewport.height
+      ) {
+        continue;
+      }
+      if (!seen.has(candidate.point.entity.id)) {
+        seen.add(candidate.point.entity.id);
+        ids.push(candidate.point.entity.id);
+      }
+    }
+    ids.sort();
+    const key = ids.join("|");
+    if (key === lastVisibleKeyRef.current) return;
+    lastVisibleKeyRef.current = key;
+    callback(new Set(ids));
+  }, [projectedPoints, viewport.height, viewport.width]);
+
+  const projectPolyline = useCallback<AtlasPolylineProjector>(
+    (coordinates, polyOptions) => {
+      void renderTick;
+      if (rendererMode === "webgl" && engine?.projectPolyline) {
+        return engine.projectPolyline(coordinates, polyOptions);
+      }
+      const margin = polyOptions?.hemisphereMargin ?? 0;
+      return coordinates.map((coord) => {
+        const projected = projectPointForFallback(coord, camera, projection, viewport);
+        if (projection === "mercator") {
+          return {
+            x: projected.x,
+            y: projected.y,
+            visible: Number.isFinite(projected.x) && Number.isFinite(projected.y)
+          };
+        }
+        if (projection === "globe" && margin < 0 && !projected.visible) {
+          const relaxed = isPointOnVisibleHemisphere(coord, camera, camera.zoom, margin);
+          return { ...projected, visible: relaxed };
+        }
+        return projected;
+      });
+    },
+    [camera, engine, projection, renderTick, rendererMode, viewport]
+  );
+
   const exclusionRects = useMemo(
-    () => computeHudExclusions(viewport, inspectorOpen, listOpen, isMobile, comparisonTrayVisible),
-    [comparisonTrayVisible, inspectorOpen, isMobile, listOpen, viewport]
+    () =>
+      computeHudExclusions(
+        viewport,
+        inspectorOpen,
+        listOpen,
+        isMobile,
+        comparisonTrayVisible,
+        hasRulerMarquee,
+        voyageCardVisible,
+        hudBottomOffset,
+        voyageCardHeight
+      ),
+    [
+      comparisonTrayVisible,
+      hasRulerMarquee,
+      hudBottomOffset,
+      inspectorOpen,
+      isMobile,
+      listOpen,
+      viewport,
+      voyageCardHeight,
+      voyageCardVisible
+    ]
   );
 
   const layout = useMemo(
@@ -373,6 +574,23 @@ export function AtlasStage({
       viewport
     ]
   );
+
+  const occupiedPinRects = useMemo<ScreenRect[]>(() => {
+    const rects: ScreenRect[] = [];
+    for (const item of layout.items) {
+      const r = item.kind === "cluster" ? 16 : 11;
+      rects.push({
+        left: item.x - r,
+        top: item.y - r,
+        right: item.x + r,
+        bottom: item.y + r
+      });
+      if (item.labelVisible && item.labelRect) {
+        rects.push(item.labelRect);
+      }
+    }
+    return rects;
+  }, [layout.items]);
 
   const expandedCluster = useMemo<AtlasScreenCluster | null>(() => {
     if (!expandedClusterId) return null;
@@ -438,10 +656,17 @@ export function AtlasStage({
     if (item.kind === "cluster") {
       const isExpanded = expandedCluster?.id === item.id;
       const showLabel = item.labelVisible || hoveredId === item.id || isExpanded;
+      const clusterDimmed =
+        emphasizedEntityIds !== undefined &&
+        emphasizedEntityIds.size > 0 &&
+        !item.emphasized &&
+        !item.compared &&
+        !isExpanded &&
+        !item.points.some((pt) => emphasizedEntityIds.has(pt.entity.id));
       return (
         <div
           key={item.id}
-          className={`atlas-marker-anchor is-cluster${item.emphasized ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isExpanded ? " is-expanded" : ""}`}
+          className={`atlas-marker-anchor is-cluster${item.emphasized ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isExpanded ? " is-expanded" : ""}${clusterDimmed ? " is-focus-dimmed" : ""}`}
           style={positionStyle}
         >
           <button
@@ -478,13 +703,29 @@ export function AtlasStage({
 
     const { point } = item;
     const isHovered = hoveredId === item.id;
+    const lifecycle = lifecycleByEntityId?.get(point.entity.id);
+    const hasEmphasisFilter = emphasizedEntityIds !== undefined && emphasizedEntityIds.size > 0;
+    const isFocusHighlighted = hasEmphasisFilter && emphasizedEntityIds.has(point.entity.id);
+    const isFocusDimmed =
+      hasEmphasisFilter && !isFocusHighlighted && !item.emphasized && !item.compared && !isHovered;
+    const isWaning = lifecycle?.stage === "waning";
+    const isNascent = lifecycle?.stage === "nascent";
+    const justFounded = Boolean(lifecycle?.justFounded);
     const showLabel = item.labelVisible || isHovered;
     return (
       <div
         key={item.id}
-        className={`atlas-marker-anchor is-cat-${point.entity.displayCategory} is-role-${point.snapshot.role}${item.emphasized ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isHovered ? " is-hovered" : ""}`}
+        className={`atlas-marker-anchor is-cat-${point.entity.displayCategory} is-role-${point.snapshot.role}${item.emphasized || isFocusHighlighted ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isHovered ? " is-hovered" : ""}${isNascent ? " is-lifecycle-nascent" : ""}${isWaning ? " is-lifecycle-waning" : ""}${isFocusDimmed ? " is-focus-dimmed" : ""}`}
+        data-lifecycle={lifecycle?.stage ?? "steady"}
         style={positionStyle}
       >
+        {justFounded && (
+          <span
+            key={`ripple-${point.entity.id}-${lifecycleEpoch}`}
+            className="atlas-pin-ripple"
+            aria-hidden="true"
+          />
+        )}
         <button
           type="button"
           className="atlas-pin-button"
@@ -503,7 +744,7 @@ export function AtlasStage({
         </button>
         {showLabel && (
           <span
-            className={`atlas-pin-label is-pos-${item.labelPlacement}${item.emphasized ? " is-emphasized" : ""}`}
+            className={`atlas-pin-label is-pos-${item.labelPlacement}${item.emphasized || isFocusHighlighted ? " is-emphasized" : ""}`}
             aria-hidden="true"
           >
             <strong className="atlas-pin-name">{point.entity.names.primary}</strong>
@@ -536,6 +777,23 @@ export function AtlasStage({
           onUserInteract={handleFallbackUserInteract}
         />
       )}
+
+      <AtlasVectorOverlay
+        viewport={viewport}
+        projection={projection}
+        camera={camera}
+        projectPolyline={projectPolyline}
+        relationshipArcs={relationshipArcs}
+        activeMigration={activeMigration}
+        activeMigrationStopIndex={activeMigrationStopIndex}
+        migrationPulses={migrationPulses}
+        exclusionRects={exclusionRects}
+        occupiedRects={occupiedPinRects}
+        vectorWrapRef={vectorWrapRef}
+        {...(emphasizedEntityIds ? { emphasizedEntityIds } : {})}
+        {...(onHoveredArcChange ? { onHoveredArcChange } : {})}
+        {...(onComparePair ? { onComparePair } : {})}
+      />
 
       <div ref={overlayRef} className="atlas-label-overlay" role="group" aria-label="图谱政权标点">
         {layout.items.map(renderOverlayItem)}

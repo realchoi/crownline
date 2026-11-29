@@ -207,7 +207,8 @@ export function adaptCameraForProjection(
 export function isPointOnVisibleHemisphere(
   point: GeographicCoordinates,
   center: Pick<AtlasCameraState, "longitude" | "latitude">,
-  zoom: number
+  zoom: number,
+  margin = 0
 ): boolean {
   const lat1 = center.latitude * DEG_TO_RAD;
   const lat2 = point.latitude * DEG_TO_RAD;
@@ -215,7 +216,7 @@ export function isPointOnVisibleHemisphere(
   const cosAngle =
     Math.sin(lat1) * Math.sin(lat2) + Math.cos(lat1) * Math.cos(lat2) * Math.cos(dLng);
   // 缩放越高可视球面越靠近中心；全球视角下留出贴近球缘的安全余量。
-  const threshold = Math.max(0.06, Math.min(0.2, 0.08 + Math.max(0, zoom - 1.5) * 0.025));
+  const threshold = Math.max(0.06, Math.min(0.2, 0.08 + Math.max(0, zoom - 1.5) * 0.025)) + margin;
   return cosAngle > threshold;
 }
 

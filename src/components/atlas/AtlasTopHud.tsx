@@ -1,5 +1,10 @@
+import { useEffect, useRef, useState } from "react";
+
 import { ATLAS_CAMERA_PRESETS } from "../../domain/atlasCamera";
+import type { AtlasRelationMode } from "../../domain/atlasArcs";
 import type { AtlasProjection } from "../../domain/browseState";
+import { formatHistoricalYear } from "../../domain/chronology";
+import { CURATED_MOMENTS, type CuratedMoment } from "../../domain/curatedMoments";
 import type { MapViewportPresetId } from "../../domain/mapViewport";
 import type { RegionScope } from "../../domain/regionScope";
 import type { Region } from "../../domain/types";
@@ -15,8 +20,11 @@ export interface AtlasTopHudProps {
   listOpen: boolean;
   polityCount: number;
   activeFilterCount: number;
+  relationMode: AtlasRelationMode;
+  activeVoyageMomentId: string | null;
   hudRef?: React.Ref<HTMLElement>;
   listTriggerRef?: React.Ref<HTMLButtonElement>;
+  voyageTriggerRef?: React.RefObject<HTMLButtonElement | null>;
   onExitToTimeline: () => void;
   onOpenCommandPalette: () => void;
   onRegionScopeChange: (scope: RegionScope) => void;
@@ -24,9 +32,11 @@ export interface AtlasTopHudProps {
   onProjectionChange: (projection: AtlasProjection) => void;
   onThemeChange: (theme: AtlasTheme) => void;
   onToggleList: () => void;
+  onRelationModeChange: (mode: AtlasRelationMode) => void;
+  onStartVoyage: (moment: CuratedMoment) => void;
 }
 
-/** 文明图谱顶部退隐式毛玻璃导航栏：返回、搜索、地区、大区飞镜、3D/2D、主题与名录开关。 */
+/** 文明图谱顶部退隐式毛玻璃导航栏：返回、搜索、地区、关系弧线、史诗剧场、大区飞镜、3D/2D、主题与名录开关。 */
 export function AtlasTopHud({
   projection,
   theme,
@@ -36,16 +46,48 @@ export function AtlasTopHud({
   listOpen,
   polityCount,
   activeFilterCount,
+  relationMode,
+  activeVoyageMomentId,
   hudRef,
   listTriggerRef,
+  voyageTriggerRef: externalVoyageTriggerRef,
   onExitToTimeline,
   onOpenCommandPalette,
   onRegionScopeChange,
   onSelectPreset,
   onProjectionChange,
   onThemeChange,
-  onToggleList
+  onToggleList,
+  onRelationModeChange,
+  onStartVoyage
 }: AtlasTopHudProps) {
+  const [voyageMenuOpen, setVoyageMenuOpen] = useState(false);
+  const voyageMenuWrapRef = useRef<HTMLDivElement>(null);
+  const internalVoyageTriggerRef = useRef<HTMLButtonElement>(null);
+  const voyageTriggerRef = externalVoyageTriggerRef ?? internalVoyageTriggerRef;
+
+  useEffect(() => {
+    if (!voyageMenuOpen) return;
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null;
+      if (target && voyageMenuWrapRef.current?.contains(target)) return;
+      setVoyageMenuOpen(false);
+    };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      event.stopPropagation();
+      setVoyageMenuOpen(false);
+      voyageTriggerRef.current?.focus({ preventScroll: true });
+    };
+    document.addEventListener("pointerdown", handlePointerDown);
+    window.addEventListener("keydown", handleKeyDown, true);
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      window.removeEventListener("keydown", handleKeyDown, true);
+    };
+  }, [voyageMenuOpen, voyageTriggerRef]);
+
   return (
     <header ref={hudRef} className="atlas-top-hud" aria-label="文明图谱控制栏">
       <div className="atlas-hud-primary">
@@ -152,21 +194,102 @@ export function AtlasTopHud({
         </div>
       </div>
 
-      <nav className="atlas-preset-bar" aria-label="大区飞镜预设">
-        <div className="atlas-preset-list" role="group" aria-label="快捷区域视角">
-          {ATLAS_CAMERA_PRESETS.map((preset) => (
+      <div className="atlas-secondary-hud">
+        <div className="atlas-explore-bar">
+          <div className="atlas-voyage-menu-wrap" ref={voyageMenuWrapRef}>
             <button
-              key={preset.id}
+              ref={voyageTriggerRef}
               type="button"
-              className="atlas-preset-button"
-              aria-pressed={activePresetId === preset.id}
-              onClick={() => onSelectPreset(preset.id)}
+              className={`atlas-voyage-trigger${activeVoyageMomentId ? " is-active" : ""}`}
+              aria-expanded={voyageMenuOpen}
+              aria-controls="atlas-voyage-menu"
+              onClick={() => setVoyageMenuOpen((open) => !open)}
             >
-              {preset.shortLabel}
+              <span>历史剧场</span>
             </button>
-          ))}
+            {voyageMenuOpen && (
+              <section
+                id="atlas-voyage-menu"
+                className="atlas-voyage-menu"
+                aria-label="史诗历史切片镜头剧场列表"
+              >
+                <header className="atlas-voyage-menu-head">
+                  <span>选择经典历史切片镜头导览</span>
+                </header>
+                <ul>
+                  {CURATED_MOMENTS.filter((moment) => Boolean(moment.voyage)).map((moment) => {
+                    const isCurrent = activeVoyageMomentId === moment.id;
+                    const yearText = formatHistoricalYear({
+                      year: moment.year,
+                      precision: "exact"
+                    });
+                    return (
+                      <li key={moment.id}>
+                        <button
+                          type="button"
+                          className={`atlas-voyage-option${isCurrent ? " is-active" : ""}`}
+                          aria-pressed={isCurrent}
+                          onClick={() => {
+                            setVoyageMenuOpen(false);
+                            onStartVoyage(moment);
+                          }}
+                        >
+                          <span className="atlas-voyage-option-head">
+                            <strong>{moment.title}</strong>
+                            <span className="atlas-voyage-option-year">{yearText}</span>
+                          </span>
+                          <small>{moment.subtitle}</small>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            )}
+          </div>
+
+          <div className="atlas-relation-switch" role="group" aria-label="政权关系弧线模式">
+            <button
+              type="button"
+              aria-label="关闭关系弧线"
+              aria-pressed={relationMode === "off"}
+              onClick={() => onRelationModeChange("off")}
+            >
+              关系关
+            </button>
+            <button
+              type="button"
+              aria-pressed={relationMode === "global"}
+              onClick={() => onRelationModeChange("global")}
+            >
+              全局关系网
+            </button>
+            <button
+              type="button"
+              aria-pressed={relationMode === "focus"}
+              onClick={() => onRelationModeChange("focus")}
+            >
+              关系星图
+            </button>
+          </div>
         </div>
-      </nav>
+
+        <nav className="atlas-preset-bar" aria-label="大区飞镜预设">
+          <div className="atlas-preset-list" role="group" aria-label="快捷区域视角">
+            {ATLAS_CAMERA_PRESETS.map((preset) => (
+              <button
+                key={preset.id}
+                type="button"
+                className="atlas-preset-button"
+                aria-pressed={activePresetId === preset.id}
+                onClick={() => onSelectPreset(preset.id)}
+              >
+                {preset.shortLabel}
+              </button>
+            ))}
+          </div>
+        </nav>
+      </div>
     </header>
   );
 }
