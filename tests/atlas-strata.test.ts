@@ -392,4 +392,67 @@ describe("时间海拔地层（atlasStrata）纯函数", () => {
       prevSlice = val;
     }
   });
+
+  it("河中撒马尔罕（五朝叠柱）、布哈拉与八剌沙衮 2.5D 古都年轮柱自动聚柱、单调升序且精准切换激活环", () => {
+    const bounds = getHistoricalYearBounds(artifacts.index);
+    const polities = artifacts.index.entities.filter((entity) => entity.entityKind === "polity");
+    const allPoints = selectMapSnapshots(polities, artifacts.geography.geographicSnapshots).points;
+
+    const model1141 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 1141 });
+    const model1644 = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: 1644 });
+
+    // 1. 撒马尔罕五朝叠柱：萨曼 → 喀喇汗 → 花剌子模 → 帖木儿 → 布哈拉汗国（早期）。
+    const samarkand1141 = model1141.columns.find((col) => col.siteLabel === "Samarkand");
+    expect(samarkand1141).toBeDefined();
+    expect(samarkand1141!.isMultiLayer).toBe(true);
+    expect(samarkand1141!.polityCount).toBe(5);
+    expect(samarkand1141!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-samanid-empire",
+      "polity-karakhanid-khanate",
+      "polity-khwarazmian-empire",
+      "polity-timurid-empire",
+      "polity-bukhara-khanate"
+    ]);
+    expect(
+      samarkand1141!.rings.filter((r) => r.isActiveAtSliceYear).map((r) => r.entity.id)
+    ).toEqual(["polity-karakhanid-khanate"]);
+
+    // 2. 布哈拉双朝叠柱：萨曼（892..999）→ 布哈拉汗国（1533..1785），1644 年激活布哈拉汗国。
+    const bukhara1644 = model1644.columns.find((col) => col.siteLabel === "Bukhara");
+    expect(bukhara1644).toBeDefined();
+    expect(bukhara1644!.isMultiLayer).toBe(true);
+    expect(bukhara1644!.polityCount).toBe(2);
+    expect(bukhara1644!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-samanid-empire",
+      "polity-bukhara-khanate"
+    ]);
+    expect(bukhara1644!.rings.filter((r) => r.isActiveAtSliceYear).map((r) => r.entity.id)).toEqual(
+      ["polity-bukhara-khanate"]
+    );
+
+    // 3. 八剌沙衮双朝叠柱：喀喇汗（940..1134）→ 西辽（1134..1218），1141 年激活西辽。
+    const balasagun1141 = model1141.columns.find((col) => col.siteLabel === "Balasagun");
+    expect(balasagun1141).toBeDefined();
+    expect(balasagun1141!.isMultiLayer).toBe(true);
+    expect(balasagun1141!.polityCount).toBe(2);
+    expect(balasagun1141!.rings.map((r) => r.entity.id)).toEqual([
+      "polity-karakhanid-khanate",
+      "polity-qara-khitai"
+    ]);
+    expect(
+      balasagun1141!.rings.filter((r) => r.isActiveAtSliceYear).map((r) => r.entity.id)
+    ).toEqual(["polity-qara-khitai"]);
+
+    // 4. 撒马尔罕五朝叠柱与蒙特阿尔万跨公元前后切片高度严格单调非降。
+    const towerH = 112;
+    let prevSamSlice = Number.NEGATIVE_INFINITY;
+    for (const year of [800, 850, 1100, 1215, 1390, 1510, 1600]) {
+      const m = buildAtlasStrataColumns(allPoints, bounds, { sliceYear: year });
+      const col = m.columns.find((item) => item.siteLabel === "Samarkand")!;
+      const elevs = computeStrataRingElevations(col.rings, towerH, 9);
+      const val = computeStrataSliceElevation(col, elevs, m.sliceYear, m.sliceAltitude, towerH)!;
+      expect(val).toBeGreaterThanOrEqual(prevSamSlice);
+      prevSamSlice = val;
+    }
+  });
 });

@@ -142,7 +142,7 @@ function mappedTopLevelRegionIds(): Set<string> {
 describe("生产历史数据", () => {
   it("保留中国七个阶段和七十三个时间轴实体，并扩展全球总实体数量", () => {
     expect(data.timelineSections).toHaveLength(7);
-    expect(data.entities).toHaveLength(157);
+    expect(data.entities).toHaveLength(166);
     expect(data.timelineSections.flatMap((section) => section.entityIds)).toHaveLength(73);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([
@@ -158,7 +158,7 @@ describe("生产历史数据", () => {
   });
 
   it("收录全球均衡样本政权并为每条政权接入任期", () => {
-    expect(data.entities).toHaveLength(157);
+    expect(data.entities).toHaveLength(166);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([...GLOBAL_SAMPLE_POLITY_IDS])
     );
@@ -175,14 +175,14 @@ describe("生产历史数据", () => {
       return entityKind === "polity" && !historicalRegionIds.includes("region-china");
     });
 
-    expect(worldPolities).toHaveLength(83);
+    expect(worldPolities).toHaveLength(92);
     expect(worldPolities.every(({ displayCategory }) => displayCategory === "regional")).toBe(true);
   });
 
   it("有本地名称的实体均携带有效语言标签", () => {
     const localizedEntities = data.entities.filter(({ names }) => names.local !== undefined);
 
-    expect(localizedEntities).toHaveLength(63);
+    expect(localizedEntities).toHaveLength(65);
     for (const entity of localizedEntities) {
       expect(entity.names.localLanguageTag, entity.id).toBeTruthy();
       expect(
@@ -192,12 +192,12 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为八十三个世界样本政权提供一百二十九条可追溯地理快照", () => {
+  it("为九十二个世界样本政权提供一百四十二条可追溯地理快照", () => {
     const worldSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return WORLD_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(worldSnapshots).toHaveLength(129);
+    expect(worldSnapshots).toHaveLength(142);
     expect(worldSnapshots.every(({ sourceRefs }) => sourceRefs.length > 0)).toBe(true);
     for (const polityId of WORLD_MAP_POLITY_IDS) {
       expect(
@@ -213,7 +213,7 @@ describe("生产历史数据", () => {
     });
 
     expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(228);
+    expect(data.geographicSnapshots).toHaveLength(241);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -436,16 +436,16 @@ describe("生产历史数据", () => {
 
   it("通过结构和跨记录校验", () => {
     expect(validateCrownlineData(data)).toEqual({ valid: true, issues: [] });
-    expect(data.entities).toHaveLength(157);
+    expect(data.entities).toHaveLength(166);
   });
 
   it("结构化关系覆盖七种类型并保持事件与来源闭合", () => {
     expect(new Set(data.relationships.map(({ type }) => type))).toEqual(
       new Set(RELATIONSHIP_TYPES)
     );
-    expect(data.relationships).toHaveLength(166);
-    expect(data.events).toHaveLength(49);
-    expect(data.sources).toHaveLength(464);
+    expect(data.relationships).toHaveLength(182);
+    expect(data.events).toHaveLength(55);
+    expect(data.sources).toHaveLength(528);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -680,7 +680,7 @@ describe("生产历史数据", () => {
     ).toBe(true);
   });
 
-  it("固定四个统治者缺口的正式审查状态而不制造任期", async () => {
+  it("固定七个统治者缺口的正式审查状态而不制造任期", async () => {
     const { loadCoverageReviewData } = await import("../scripts/coverage-review");
     const review = await loadCoverageReviewData(undefined, data);
     expect(review.entries.filter(({ dimension }) => dimension === "rulerDetails")).toEqual([
@@ -699,20 +699,41 @@ describe("生产历史数据", () => {
       expect.objectContaining({
         entityId: "polity-mapungubwe-kingdom",
         status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-zapotec-monte-alban",
+        status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-tiwanaku-state",
+        status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-wari-empire",
+        status: "reviewed-unavailable"
       })
     ]);
     for (const id of [
       "polity-great-zimbabwe",
       "polity-teotihuacan-state",
       "polity-dmt-kingdom",
-      "polity-mapungubwe-kingdom"
+      "polity-mapungubwe-kingdom",
+      "polity-zapotec-monte-alban",
+      "polity-tiwanaku-state",
+      "polity-wari-empire"
     ]) {
       expect(
         data.reigns.some(({ polityId }) => polityId === id),
         id
       ).toBe(false);
     }
-    for (const id of ["polity-dmt-kingdom", "polity-mapungubwe-kingdom"]) {
+    for (const id of [
+      "polity-dmt-kingdom",
+      "polity-mapungubwe-kingdom",
+      "polity-zapotec-monte-alban",
+      "polity-tiwanaku-state",
+      "polity-wari-empire"
+    ]) {
       expect(
         data.reignVacancies.some(({ polityId }) => polityId === id),
         id
@@ -2109,6 +2130,333 @@ describe("生产历史数据", () => {
     );
     expect(data.sources.some(({ title }) => /^Review:/i.test(title))).toBe(false);
     expect(data.sources.some(({ url }) => url?.includes("/toah/hd/"))).toBe(false);
+  });
+
+  it("固定阶段 6 东南亚、中亚与美洲前后阶段衔接脉络九个政权、代表君主、地理快照与关系事件边界", async () => {
+    const corridorPolityIds = [
+      "polity-funan-kingdom",
+      "polity-srivijaya-empire",
+      "polity-malacca-sultanate",
+      "polity-greco-bactrian-kingdom",
+      "polity-karakhanid-khanate",
+      "polity-bukhara-khanate",
+      "polity-zapotec-monte-alban",
+      "polity-tiwanaku-state",
+      "polity-wari-empire"
+    ] as const;
+
+    const entityById = new Map(data.entities.map((entity) => [entity.id, entity]));
+    for (const polityId of corridorPolityIds) {
+      const entity = entityById.get(polityId);
+      expect(entity, polityId).toBeDefined();
+      expect(entity!.description.length, polityId).toBeGreaterThanOrEqual(80);
+      expect(entity!.sourceRefs.length, polityId).toBeGreaterThanOrEqual(3);
+      expect(
+        entity!.sourceRefs.every(({ locator }) => Boolean(locator?.trim())),
+        polityId
+      ).toBe(true);
+      expect(entity!.alternativeChronologies?.length, polityId).toBeGreaterThanOrEqual(1);
+      // 用户可见文案严禁泄漏内部覆盖审查键名。
+      expect(`${entity!.description} ${entity!.chronologyNote ?? ""}`, polityId).not.toMatch(
+        /rulerDetails|localNames|reviewed-unavailable/
+      );
+    }
+
+    // 本地原名与 BCP 47 严格校验：有可靠同期表记者成对提供；缺乏统一同期国号者保持缺省并登记 reviewed-unavailable。
+    expect(entityById.get("polity-srivijaya-empire")!.names).toMatchObject({
+      local: "Śrīvijaya",
+      localLanguageTag: "sa-Latn"
+    });
+    expect(entityById.get("polity-malacca-sultanate")!.names).toMatchObject({
+      local: "ملاك",
+      localLanguageTag: "ms-Arab"
+    });
+    for (const noLocalId of [
+      "polity-funan-kingdom",
+      "polity-greco-bactrian-kingdom",
+      "polity-karakhanid-khanate",
+      "polity-bukhara-khanate",
+      "polity-zapotec-monte-alban",
+      "polity-tiwanaku-state",
+      "polity-wari-empire"
+    ]) {
+      expect(entityById.get(noLocalId)!.names.local, noLocalId).toBeUndefined();
+    }
+
+    // 代表君主与诚实未校订缺口（绝不倒推无文献早期王表或虚构非文字政权君主）。
+    expect(rulerSnapshot("polity-zapotec-monte-alban", -221).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-tiwanaku-state", 751).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-wari-empire", 751).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-funan-kingdom", 150).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-funan-kingdom", 243).entries.map((e) => e.person.id)).toEqual([
+      "person-funan-fan-zhan"
+    ]);
+    expect(rulerSnapshot("polity-funan-kingdom", 514).entries.map((e) => e.person.id)).toEqual([
+      "person-funan-kaundinya-jayavarman",
+      "person-funan-rudravarman"
+    ]);
+    expect(rulerSnapshot("polity-srivijaya-empire", 751).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-srivijaya-empire", 683).entries.map((e) => e.person.id)).toEqual([
+      "person-srivijaya-jayanasa"
+    ]);
+    expect(rulerSnapshot("polity-srivijaya-empire", 1025).entries.map((e) => e.person.id)).toEqual([
+      "person-srivijaya-sangrama-vijayottungavarman"
+    ]);
+    expect(rulerSnapshot("polity-malacca-sultanate", 1411).entries.map((e) => e.person.id)).toEqual(
+      ["person-malacca-parameswara"]
+    );
+    expect(rulerSnapshot("polity-malacca-sultanate", 1453).entries.map((e) => e.person.id)).toEqual(
+      ["person-malacca-muzaffar-shah"]
+    );
+    expect(
+      rulerSnapshot("polity-greco-bactrian-kingdom", -208).entries.map((e) => e.person.id)
+    ).toEqual(["person-greco-bactrian-euthydemus-i"]);
+    expect(rulerSnapshot("polity-greco-bactrian-kingdom", -175).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-karakhanid-khanate", 900).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-karakhanid-khanate", 999).entries.map((e) => e.person.id)).toEqual(
+      ["person-karakhanid-nasr-ibn-ali"]
+    );
+    expect(rulerSnapshot("polity-bukhara-khanate", 1507).entries.map((e) => e.person.id)).toEqual([
+      "person-bukhara-muhammad-shaybani"
+    ]);
+    expect(rulerSnapshot("polity-bukhara-khanate", 1644).entries.map((e) => e.person.id)).toEqual([
+      "person-bukhara-nadir-muhammad"
+    ]);
+
+    // 13 条新增实测核验地理快照坐标校验。
+    const geoById = new Map(data.geographicSnapshots.map((snapshot) => [snapshot.id, snapshot]));
+    expect(geoById.get("geo-funan-angkor-borei")?.coordinates).toEqual({
+      latitude: 10.9958,
+      longitude: 104.9753
+    });
+    expect(geoById.get("geo-srivijaya-palembang")?.coordinates).toEqual({
+      latitude: -2.9888,
+      longitude: 104.7569
+    });
+    expect(geoById.get("geo-srivijaya-muaro-jambi")?.coordinates).toEqual({
+      latitude: -1.4782,
+      longitude: 103.6669
+    });
+    expect(geoById.get("geo-malacca-melaka")?.coordinates).toEqual({
+      latitude: 2.1917,
+      longitude: 102.2625
+    });
+    expect(geoById.get("geo-greco-bactrian-bactra")?.coordinates).toEqual({
+      latitude: 36.7679,
+      longitude: 66.9011
+    });
+    expect(geoById.get("geo-greco-bactrian-ai-khanoum")?.coordinates).toEqual({
+      latitude: 37.1659,
+      longitude: 69.4121
+    });
+    expect(geoById.get("geo-karakhanid-balasagun")?.coordinates).toEqual({
+      latitude: 42.7464,
+      longitude: 75.2501
+    });
+    expect(geoById.get("geo-karakhanid-samarkand")?.coordinates).toEqual({
+      latitude: 39.655,
+      longitude: 66.9757
+    });
+    expect(geoById.get("geo-bukhara-samarkand")?.coordinates).toEqual({
+      latitude: 39.655,
+      longitude: 66.9757
+    });
+    expect(geoById.get("geo-bukhara-bukhara")?.coordinates).toEqual({
+      latitude: 39.7747,
+      longitude: 64.4286
+    });
+    expect(geoById.get("geo-zapotec-monte-alban")?.coordinates).toEqual({
+      latitude: 17.0463,
+      longitude: -96.7681
+    });
+    expect(geoById.get("geo-tiwanaku-city")?.coordinates).toEqual({
+      latitude: -16.555,
+      longitude: -68.6733
+    });
+    expect(geoById.get("geo-wari-huari")?.coordinates).toEqual({
+      latitude: -13.0613,
+      longitude: -74.198
+    });
+
+    // 16 条结构化关系与 6 个事件全部闭合且严守朝贡/宗藩/考古交流证据边界。
+    const corridorRelationshipIds = [
+      "relationship-funan-eastern-wu-diplomacy",
+      "relationship-funan-liang-tribute",
+      "relationship-srivijaya-northern-song-tribute",
+      "relationship-chola-srivijaya-naval-war-1025",
+      "relationship-malacca-ming-tribute",
+      "relationship-malacca-ayutthaya-rivalry",
+      "relationship-greco-bactrian-seleucid-war",
+      "relationship-greco-bactrian-maurya-exchange",
+      "relationship-karakhanid-samanid-conquest",
+      "relationship-qara-khitai-karakhanid-vassalage",
+      "relationship-khwarazm-karakhanid-war-1212",
+      "relationship-bukhara-timurid-war",
+      "relationship-bukhara-safavid-war",
+      "relationship-bukhara-mughal-diplomacy",
+      "relationship-zapotec-teotihuacan-exchange",
+      "relationship-wari-tiwanaku-moquegua-exchange"
+    ] as const;
+    const corridorEventIds = [
+      "event-siege-of-bactra-208",
+      "event-funan-embassy-eastern-wu-243",
+      "event-karakhanid-capture-bukhara-999",
+      "event-chola-naval-raid-srivijaya-1025",
+      "event-parameswara-ming-embassy-1411",
+      "event-shaybani-capture-herat-1507"
+    ] as const;
+    expect(data.relationships.map(({ id }) => id)).toEqual(
+      expect.arrayContaining([...corridorRelationshipIds])
+    );
+    expect(data.events.map(({ id }) => id)).toEqual(expect.arrayContaining([...corridorEventIds]));
+
+    const relById = new Map(data.relationships.map((rel) => [rel.id, rel]));
+    for (const exchangeId of [
+      "relationship-greco-bactrian-maurya-exchange",
+      "relationship-zapotec-teotihuacan-exchange",
+      "relationship-wari-tiwanaku-moquegua-exchange"
+    ]) {
+      const rel = relById.get(exchangeId)!;
+      expect(rel.type, exchangeId).toBe("cultural-exchange");
+      expect(rel.summary, exchangeId).toMatch(/不代表|并非|而非|不推断/);
+    }
+    for (const tributeId of [
+      "relationship-funan-liang-tribute",
+      "relationship-srivijaya-northern-song-tribute",
+      "relationship-malacca-ming-tribute"
+    ]) {
+      const rel = relById.get(tributeId)!;
+      expect(rel.type, tributeId).toBe("tribute");
+      expect(rel.summary, tributeId).toMatch(/不等同于政治臣属|绝不代表|保持独立主权/);
+    }
+
+    // 关键 Crossref 实测核验 DOI 与 Pleiades / UNESCO / OSM 权威 URL 固定。
+    const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+    expect(sourceById.get("source-stark-early-mainland-sea-2006")?.url).toBe(
+      "https://doi.org/10.1146/annurev.anthro.35.081705.123157"
+    );
+    expect(sourceById.get("source-manguin-srivijaya-2021")?.url).toBe(
+      "https://doi.org/10.1484/J.JUA.5.123677"
+    );
+    expect(sourceById.get("source-sen-chola-srivijaya-2009")?.url).toBe(
+      "https://doi.org/10.1355/9789812309389-008"
+    );
+    expect(sourceById.get("source-borschberg-melaka-2022")?.url).toBe(
+      "https://doi.org/10.1163/15685209-12341570"
+    );
+    expect(sourceById.get("source-mairs-graeco-bactrian-2020")?.url).toBe(
+      "https://doi.org/10.4324/9781315108513"
+    );
+    expect(sourceById.get("source-golden-karakhanids-1990")?.url).toBe(
+      "https://doi.org/10.1017/CHOL9780521243049.014"
+    );
+    expect(sourceById.get("source-burton-bukharans-2020")?.url).toBe(
+      "https://doi.org/10.4324/9781315026527"
+    );
+    expect(sourceById.get("source-spencer-redmond-mesoamerica-2004")?.url).toBe(
+      "https://doi.org/10.1146/annurev.anthro.33.070203.143823"
+    );
+    expect(sourceById.get("source-white-spence-tlailotlacan-2004")?.url).toBe(
+      "https://doi.org/10.1016/j.jaa.2004.08.002"
+    );
+    expect(sourceById.get("source-moseley-williams-cerro-baul-2005")?.url).toBe(
+      "https://doi.org/10.1073/pnas.0508673102"
+    );
+    expect(sourceById.get("source-pleiades-bactra")?.url).toBe(
+      "https://pleiades.stoa.org/places/961886"
+    );
+    expect(sourceById.get("source-pleiades-ai-khanoum")?.url).toBe(
+      "https://pleiades.stoa.org/places/971693"
+    );
+    expect(sourceById.get("source-unesco-monte-alban-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/415/maps/"
+    );
+    expect(sourceById.get("source-unesco-tiwanaku-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/567/maps/"
+    );
+    expect(sourceById.get("source-unesco-bukhara-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/602/maps/"
+    );
+    expect(sourceById.get("source-unesco-melaka-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/1223/maps/"
+    );
+    expect(sourceById.get("source-osm-wari-ayacucho")?.url).toBe(
+      "https://www.openstreetmap.org/node/411300528"
+    );
+
+    // 回归防呆：复用既有 Biran 西辽牛津百科来源而不制造重复 DOI，并确保本批次核心来源均已被实际引用。
+    expect(sourceById.has("source-oxfordre-qara-khitai")).toBe(false);
+    expect(
+      data.sources.filter(
+        ({ url }) => url === "https://doi.org/10.1093/acrefore/9780190277727.013.59"
+      )
+    ).toHaveLength(1);
+    const referencedSourceIds = new Set<string>([
+      ...data.entities.flatMap((entity) => [
+        ...entity.sourceRefs.map((ref) => ref.sourceId),
+        ...(entity.alternativeChronologies ?? []).flatMap((alt) =>
+          alt.sourceRefs.map((ref) => ref.sourceId)
+        )
+      ]),
+      ...data.persons.flatMap((person) => person.sourceRefs.map((ref) => ref.sourceId)),
+      ...data.reigns.flatMap((reign) => reign.sourceRefs.map((ref) => ref.sourceId)),
+      ...data.relationships.flatMap((rel) => rel.sourceRefs.map((ref) => ref.sourceId)),
+      ...data.events.flatMap((event) => event.sourceRefs.map((ref) => ref.sourceId)),
+      ...data.geographicSnapshots.flatMap((snap) => snap.sourceRefs.map((ref) => ref.sourceId))
+    ]);
+    for (const requiredRef of [
+      "source-unesco-oc-eo",
+      "source-britannica-monte-alban",
+      "source-britannica-tiwanaku",
+      "source-biran-qara-khitai-orea"
+    ]) {
+      expect(referencedSourceIds.has(requiredRef), requiredRef).toBe(true);
+    }
+
+    // 正史核对回归：西晋「泰始」年号、《梁书》释云宝迎佛发不误归曼陀罗仙、《宋史》北宋确年延至1091、《明史》满剌加永乐六年与1481/1488纪年分歧披露。
+    const fanXun = data.persons.find(({ id }) => id === "person-funan-fan-xun")!;
+    const fanXunReign = data.reigns.find(({ id }) => id === "reign-funan-fan-xun")!;
+    expect(fanXun.description).toContain("泰始");
+    expect(fanXun.description).not.toContain("太始");
+    expect(fanXunReign.note).toContain("泰始");
+    expect(fanXunReign.note).not.toContain("太始");
+
+    const funanLiang = relById.get("relationship-funan-liang-tribute")!;
+    expect(funanLiang.summary).toContain("释云宝");
+    expect(funanLiang.summary).not.toContain("曼陀罗仙");
+
+    const srivijayaSong = relById.get("relationship-srivijaya-northern-song-tribute")!;
+    expect(srivijayaSong.periods[0]?.end.year).toBe(1091);
+
+    const malaccaMing = relById.get("relationship-malacca-ming-tribute")!;
+    expect(malaccaMing.summary).toContain("永乐六年");
+    expect(malaccaMing.summary).not.toContain("永乐七年郑和奉使至国");
+
+    const alauddin = data.persons.find(({ id }) => id === "person-malacca-alauddin-riayat-shah")!;
+    const alauddinReign = data.reigns.find(
+      ({ id }) => id === "reign-malacca-alauddin-riayat-shah"
+    )!;
+    const mahmudReign = data.reigns.find(({ id }) => id === "reign-malacca-mahmud-shah")!;
+    expect(alauddin.description).toContain("约1488年");
+    expect(alauddinReign.chronologyStatus).toBe("disputed");
+    expect(alauddinReign.note).toContain("1481");
+    expect(mahmudReign.chronologyStatus).toBe("disputed");
+    expect(mahmudReign.note).toContain("1481");
+
+    // 喀喇汗人物描述/定位与约年任期口径一致，且修正后的外部书目元信息保持准确。
+    const satuk = data.persons.find(({ id }) => id === "person-karakhanid-satuk-bughra")!;
+    const nasr = data.persons.find(({ id }) => id === "person-karakhanid-nasr-ibn-ali")!;
+    const nasrReign = data.reigns.find(({ id }) => id === "reign-karakhanid-nasr-ibn-ali")!;
+    const ibrahim = data.persons.find(({ id }) => id === "person-karakhanid-ibrahim-tamghach")!;
+    const uthman = data.persons.find(({ id }) => id === "person-karakhanid-uthman-ibn-ibrahim")!;
+    expect(satuk.description).toContain("卒于伊历344年");
+    expect(satuk.description).not.toContain("约卒于伊历344年");
+    expect(nasr.sourceRefs[1]?.locator).toContain("c. 992–1012");
+    expect(nasrReign.sourceRefs[0]?.locator).toContain("c. 992–1012");
+    expect(ibrahim.description).toContain("约1040—1068年");
+    expect(uthman.description).toContain("约1202—1212年");
+    expect(sourceById.get("source-carter-stark-angkor-borei-2020")?.citation).toContain("2021");
+    expect(sourceById.get("source-unesco-muaro-jambi")?.title).toBe("Muarajambi Temple Compound");
   });
 
   it("为全部七十一个中国政权提供统治者详情", () => {

@@ -1,0 +1,427 @@
+{
+  "order": 1250,
+  "entities": [
+    {
+      "id": "polity-malacca-sultanate",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "马六甲苏丹国",
+        "aliases": [
+          "满剌加",
+          "满剌加国",
+          "马六甲王朝",
+          "Malacca Sultanate",
+          "Sultanate of Malacca",
+          "Kesultanan Melaka"
+        ],
+        "local": "ملاك",
+        "localLanguageTag": "ms-Arab"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1400, "precision": "circa" },
+          "end": { "year": 1511, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用学界通行的约1400年拜里迷苏剌（帕拉梅斯瓦拉）建城立国至1511年8月葡萄牙阿方索·德·阿尔布克尔克攻陷马六甲城口径。同期爪夷文马来文献（《马六甲法典》《马来纪年》）以城邦与王廷名「马六甲」（Melaka）自称，原名栏采爪夷文 ms-Arab 表记。早期建城精确年份存在1400年与1402年（永乐元年明使尹庆首至前夕）等微差；另据 Peter Borschberg (2022) 等研究，末代苏丹马哈茂德·沙失城后退据彭亨、民丹与甘巴延续流亡王廷直至1528年去世（后由其子肇建柔佛与霹雳苏丹国），已列为替代口径。本王表综合《明实录》《明史·满剌加传》、葡萄牙托梅·皮雷斯《东方志》与《马来纪年》收录马六甲建城至1511年陷落间八代君主；关于首代拜里迷苏剌与次代梅加特·伊斯干达·沙是否系同一人改名，以及《明史》成化十七年（1481年）径载册封王子「马哈木沙」而未见《马来纪年》所载阿拉乌丁·利亚特·沙（约1477—1488年）之纪年差异，均已在相应任期说明中披露。",
+      "alternativeChronologies": [
+        {
+          "label": "含马哈茂德·沙流亡王廷延展口径（至1528年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1400, "precision": "circa" },
+              "end": { "year": 1528, "precision": "exact" }
+            }
+          ],
+          "note": "将1511年马六甲城陷落后苏丹马哈茂德·沙流亡彭亨、民丹岛与甘巴维持宫廷直至1528年去世的阶段计入苏丹国延续期。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-borschberg-melaka-2022",
+              "locator": "pp. 344–377：Melaka Sultanate c. 1400–1528 including post-1511 Bintan/Kampar exile court"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-southeast-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "15世纪至16世纪初雄踞马来半岛西岸的伊斯兰海上贸易苏丹国，明代汉籍称「满剌加」，上承室利佛逝与淡马锡海上传统，下启近代早期柔佛与马来诸苏丹国。约1400年由流亡的巨港王子拜里迷苏剌建立，随即借明朝郑和下西洋与朝贡册封体系抵御北方暹罗（阿瑜陀耶）压力，并依托季风中转优势、港务官（沙班达尔）制度及《马六甲法典》《马六甲海商法》，迅速成长为连接中国、香料群岛、印度、阿拉伯与东非印度洋的国际转口中心，同时推动伊斯兰教与马来语在群岛东南亚的广泛传播。1511年8月遭葡萄牙舰队攻占，成为东南亚步入欧洲殖民干预时代的关键转折点。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 344–377：foundation, sultanate institutions, Ming diplomacy, Siamese rivalry, and 1511 Portuguese conquest"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：c. 1400–1511 Sultanate of Malacca entrepôt and Islamization"
+        },
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐元年至正德年间册封、入朝与佛郎机攻占"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-malacca-parameswara",
+      "names": {
+        "primary": "拜里迷苏剌（帕拉梅斯瓦拉）",
+        "aliases": ["Parameswara", "拜里迷苏剌", "Iskandar Shah", "伊斯干达·沙"]
+      },
+      "description": "马六甲苏丹国缔造者，原系巨港与淡马锡（今新加坡）王子，约1400年建马六甲城。永乐三年（1405年）获明成祖册封为满剌加国王并赐镇国山碑文，永乐九年（1411年）亲率妻子陪臣五百四十余人入朝南京奉天殿，卒于1414年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐三年封拜里迷苏剌为满剌加国王、永乐九年亲朝南京、永乐十二年告父讣"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 346–354：Parameswara founding Melaka c. 1400 and 1411 mission to Nanjing"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-megat-iskandar-shah",
+      "names": {
+        "primary": "梅加特·伊斯干达·沙",
+        "aliases": ["Megat Iskandar Shah", "母干撒于的儿沙"]
+      },
+      "description": "马六甲第二任统治者（《明史》作母干撒于的儿沙），永乐十二年（1414年）入朝明廷告父讣并袭封满剌加国王，永乐十七年（1419年）再亲朝明廷诉暹罗见侵，卒于1424年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐十二年（1414年）母干撒于的儿沙袭封，永乐十七年亲朝，永乐二十二年父没"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 352–356：Megat Iskandar Shah (1414–1424) and historiographical debate with Parameswara/Iskandar Shah"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-muhammad-shah",
+      "names": {
+        "primary": "穆罕默德·沙（室利·马哈拉惹）",
+        "aliases": ["Muhammad Shah of Malacca", "Sri Maharaja", "西里麻哈剌"]
+      },
+      "description": "马六甲第三任统治者（《明史》作西里麻哈剌），1424年继位并亲朝明廷，宣德八年（1433年）再度率使团入明，任内确立宫廷礼制与伊斯兰化王权框架，卒于1444年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐二十二年（1424年）西里麻哈剌嗣位及宣德八年（1433年）亲朝"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Sri Maharaja / Muhammad Shah (1424–1444)"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-abu-syahid-shah",
+      "names": {
+        "primary": "阿布·沙希德·沙",
+        "aliases": ["Abu Syahid Shah", "Sri Parameswara Dewa Shah", "息力八密息瓦儿丢八沙"]
+      },
+      "description": "马六甲第四任统治者（《明史》作息力八密息瓦儿丢八沙），1444年继位，正统十年（1445年）遣使向明廷请护国敕书，1446年于宫廷政变中遇弑。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：正统十年（1445年）息力八密息瓦儿丢八沙遣使请敕"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Abu Syahid (1444–1446)"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-muzaffar-shah",
+      "names": {
+        "primary": "穆扎法尔·沙",
+        "aliases": ["Muzaffar Shah of Malacca", "速鲁檀无答佛哪沙"]
+      },
+      "description": "马六甲第五任君主（1446—1459年），首位在《明史》中被稳定冠以阿拉伯「苏丹」（速鲁檀）尊号并正式确立伊斯兰法典《马六甲法典》的统治者，在宰相敦霹雳辅佐下两次击退阿瑜陀耶暹罗大军。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：景泰六年（1455年）速鲁檀无答佛哪沙请封"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 356–360：Sultan Muzaffar Shah (1446–1459), Islamic titulature, and repelling Siamese attacks"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-mansur-shah",
+      "names": {
+        "primary": "曼苏尔·沙",
+        "aliases": ["Mansur Shah of Malacca", "苏丹芒速沙"]
+      },
+      "description": "马六甲第六任苏丹（1459—1477年），在位期间马六甲步入黄金时代，势力拓展至彭亨、吉打、登嘉楼及苏门答腊东岸诸邦，与明朝保持密切朝贡与商贸往来。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：天顺三年（1459年）王子苏丹芒速沙遣使入贡请封"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Mansur Shah (1459–1477) zenith of Malacca power"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-alauddin-riayat-shah",
+      "names": {
+        "primary": "阿拉乌丁·利亚特·沙",
+        "aliases": ["Alauddin Riayat Shah of Malacca"]
+      },
+      "description": "马六甲第七任苏丹（约1477—1488年，见《马来纪年》与葡萄牙文献），整顿都城治安与海港税制，维持海峡商业繁盛，约1488年壮年去世；《明实录》与《明史·满剌加传》未载其名号，径于成化十七年（1481年）记册封王子「马哈木沙」。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Alauddin Riayat Shah (1477–1488)"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 360–362：Alauddin Riayat Shah reign and succession"
+        }
+      ]
+    },
+    {
+      "id": "person-malacca-mahmud-shah",
+      "names": {
+        "primary": "马哈茂德·沙",
+        "aliases": ["Mahmud Shah of Malacca", "苏端妈末", "马哈木沙"]
+      },
+      "description": "马六甲苏丹国末代在城苏丹（依《马来纪年》与学界通行口径约1488—1511年在位，流亡至1528年；《明史·满剌加传》则径于成化十七年即1481年记册封王子「马哈木沙」，与马来编年史存在纪年分歧）。1511年8月葡萄牙舰队攻陷马六甲城后率王室退据彭亨、民丹与甘巴，《明史》记「王苏端妈末出奔告难」，其子嗣后另建柔佛与霹雳苏丹国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：成化十七年（1481年）册封王子马哈木沙（与《马来纪年》1488年即位口径存在分歧），正德后佛郎机侵夺其地、王苏端妈末出奔告难"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 362–373：Mahmud Shah (1488–1511 in Melaka; exile until 1528)"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-malacca-parameswara",
+      "personId": "person-malacca-parameswara",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲国王"],
+      "localTitles": ["Raja"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1400, "precision": "circa" },
+          "end": { "year": 1414, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "据《明史·满剌加传》永乐十二年（1414年）子母干撒于的儿沙告父讣，确证拜里迷苏剌卒于1414年；建城起年采约1400年口径。部分学者曾讨论《马来纪年》伊斯干达·沙是否为其本人改宗后名号，现代多依《明实录》区分两代。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐元年至十二年（1403–1414年）"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 346–354：Parameswara c. 1400–1414"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-megat-iskandar-shah",
+      "personId": "person-malacca-megat-iskandar-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲国王"],
+      "localTitles": ["Raja / Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1414, "precision": "exact" },
+          "end": { "year": 1424, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "《明史》确记永乐十二年（1414年）袭封、永乐二十二年（1424年）卒。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐十二年袭封至永乐二十二年父没"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-muhammad-shah",
+      "personId": "person-malacca-muhammad-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹", "马六甲国王"],
+      "localTitles": ["Sri Maharaja / Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1424, "precision": "exact" },
+          "end": { "year": 1444, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：永乐二十二年（1424年）西里麻哈剌嗣位"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：1424–1444 reign"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-abu-syahid-shah",
+      "personId": "person-malacca-abu-syahid-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹"],
+      "localTitles": ["Raja / Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1444, "precision": "exact" },
+          "end": { "year": 1446, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：正统十年（1445年）在位"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：1444–1446 reign"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-muzaffar-shah",
+      "personId": "person-malacca-muzaffar-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1446, "precision": "exact" },
+          "end": { "year": 1459, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：景泰六年（1455年）速鲁檀无答佛哪沙请封至天顺三年（1459年）子嗣位"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 356–360：Muzaffar Shah (1446–1459)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-mansur-shah",
+      "personId": "person-malacca-mansur-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1459, "precision": "exact" },
+          "end": { "year": 1477, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：天顺三年（1459年）苏丹芒速沙入贡受封"
+        },
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Mansur Shah (1459–1477)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-malacca-alauddin-riayat-shah",
+      "personId": "person-malacca-alauddin-riayat-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1477, "precision": "circa" },
+          "end": { "year": 1488, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "依《马来纪年》与学界通行王表取约1477—1488年；需注意《明实录》与《明史·满剌加传》未收录阿拉乌丁·利亚特·沙，而径于成化十七年（1481年）记册封王子「马哈木沙」，中马史源对15世纪末继位纪年存在分歧。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-malacca-sultanate",
+          "locator": "正文：Alauddin Riayat Shah (1477–1488)"
+        },
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 360–362：Alauddin Riayat Shah reign and succession chronology"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "在位年代主要据《马来纪年》与葡萄牙史料重建，未见于明朝册封记录。"
+    },
+    {
+      "id": "reign-malacca-mahmud-shah",
+      "personId": "person-malacca-mahmud-shah",
+      "polityId": "polity-malacca-sultanate",
+      "titles": ["马六甲苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1488, "precision": "circa" },
+          "end": { "year": 1511, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "即位起年依《马来纪年》与学界通行口径取约1488年（《明史》则于成化十七年即1481年记册封王子马哈木沙，存在中马史源分歧）；1511年8月葡萄牙攻占马六甲城后，马哈茂德·沙流亡民丹与甘巴直至1528年去世，本任期依实体1511年止年截断，流亡阶段于替代口径与传记中说明。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-borschberg-melaka-2022",
+          "locator": "pp. 362–373：Mahmud Shah (1488–1511 in Melaka)"
+        },
+        {
+          "sourceId": "source-wikisource-mingshi-325",
+          "locator": "外国六·满剌加：成化十七年册封马哈木沙（纪年分歧）及正德后佛郎机攻占、苏端妈末出奔"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

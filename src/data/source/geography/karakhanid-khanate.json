@@ -1,0 +1,54 @@
+[
+  {
+    "id": "geo-karakhanid-balasagun",
+    "polityId": "polity-karakhanid-khanate",
+    "periods": [
+      {
+        "start": { "year": 940, "precision": "circa" },
+        "end": { "year": 1134, "precision": "exact" }
+      }
+    ],
+    "placeName": "Balasagun",
+    "role": "capital",
+    "coordinates": { "latitude": 42.7464, "longitude": 75.2501 },
+    "positionPrecision": "approximate",
+    "positionNote": "八剌沙衮（Balasagun，今吉尔吉斯斯坦楚河谷布拉纳塔遗址）为10世纪中叶至1134年间喀喇汗王朝与东喀喇汗汗国重要都城，《福乐智慧》作者玉素甫·哈斯·哈吉甫即生于此地；1134年由西辽耶律大石接管改称虎思斡耳朵。840—939年早期草原大帐流动时段保持地理未知。坐标取 OSM Way 163524875（布拉纳塔遗址），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-ilak-khanids",
+        "locator": "Capitals and Dual Rule：Balasagun as Eastern Qarakhanid capital until 1134 Qara Khitai takeover"
+      },
+      {
+        "sourceId": "source-osm-burana-balasagun",
+        "locator": "OSM Way 163524875 (Burana Tower / Balasagun)：42.7464284, 75.2500795"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-karakhanid-samarkand",
+    "polityId": "polity-karakhanid-khanate",
+    "periods": [
+      {
+        "start": { "year": 1042, "precision": "circa" },
+        "end": { "year": 1212, "precision": "exact" }
+      }
+    ],
+    "placeName": "Samarkand",
+    "role": "capital",
+    "coordinates": { "latitude": 39.6550, "longitude": 66.9757 },
+    "positionPrecision": "approximate",
+    "positionNote": "撒马尔罕自11世纪40年代（伊卜拉欣·桃花石·博格拉汗确立西喀喇汗国起）成为西喀喇汗国河中常都，直至1212年花剌子模沙阿阿拉丁·穆罕默德二世攻破并处决末代汗奥斯曼·伊本·伊卜拉欣。坐标取 OSM Relation 15589846（撒马尔罕城，经 GeoNames 1216265 核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-golden-karakhanids-1990",
+        "locator": "pp. 363–365：Samarkand as Western Karakhanid capital from Ibrahim Tamghach Khan to 1212"
+      },
+      {
+        "sourceId": "source-osm-samarkand",
+        "locator": "OSM Relation 15589846 (Samarkand City)：39.6550017, 66.9756954"
+      }
+    ],
+    "confidence": "high"
+  }
+]

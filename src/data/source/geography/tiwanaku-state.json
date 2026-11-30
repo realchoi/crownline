@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-tiwanaku-city",
+    "polityId": "polity-tiwanaku-state",
+    "periods": [
+      {
+        "start": { "year": 500, "precision": "circa" },
+        "end": { "year": 1000, "precision": "circa" }
+      }
+    ],
+    "placeName": "Tiwanaku",
+    "role": "capital",
+    "coordinates": { "latitude": -16.5550, "longitude": -68.6733 },
+    "positionPrecision": "exact",
+    "positionNote": "蒂瓦纳库遗址位于玻利维亚拉巴斯省的的喀喀湖南岸约十五公里、海拔约三千八百五十米的阿尔蒂普拉诺高原，包含卡拉萨萨亚神庙、阿卡帕纳平台与太阳门，是约公元500—1000年蒂瓦纳库国家的都城与宗教核心。坐标采用 UNESCO 第 567 号世界遗产官方登记点（S16 33 18.011 W68 40 23.801，并经 OSM Way 74154888 与 GeoNames 3903046 核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-tiwanaku",
+        "locator": "Ref. 567 Description：Tiwanaku monumental spiritual and political centre"
+      },
+      {
+        "sourceId": "source-unesco-tiwanaku-maps",
+        "locator": "Ref. 567 Maps：Tiwanaku (S16 33 18.011 W68 40 23.801)"
+      },
+      {
+        "sourceId": "source-janusek-tiwanaku-2006",
+        "locator": "pp. 469–492：Tiwanaku urban core and state florescence (500–1000 CE)"
+      }
+    ],
+    "confidence": "high"
+  }
+]

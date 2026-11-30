@@ -415,4 +415,48 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       })
     ).not.toBeInTheDocument();
   });
+
+  it("1025 年朱罗突袭室利佛逝巨港与 1507 年昔班尼攻陷赫拉特事件信标按需加载、点击展开精确来源且可切入对比", async () => {
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1025");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const raidBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：朱罗罗贞陀罗一世跨海突袭室利佛逝巨港与诸港/
+    });
+    await user.click(raidBeacon);
+
+    const raidPanel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：朱罗罗贞陀罗一世跨海突袭室利佛逝巨港与诸港"
+    });
+    expect(raidPanel).toHaveTextContent("Palembang");
+    expect(raidPanel).toHaveTextContent("朱罗帝国");
+    expect(raidPanel).toHaveTextContent("室利佛逝");
+    expect(raidPanel).toHaveTextContent("1025 CE Rajendra Chola naval raid");
+
+    // 回到全球视角并滑至 1507 年，验证昔班尼汗攻陷赫拉特事件信标按需加载、复用 geo-timurid-herat 且可切入对比。
+    await user.keyboard("{Escape}");
+    await user.click(
+      within(within(atlas).getByRole("navigation", { name: "大区飞镜预设" })).getByRole("button", {
+        name: "全球"
+      })
+    );
+    const slider = within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" });
+    fireEvent.change(slider, { target: { value: "1507" } });
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 1507 年"));
+
+    const heratBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：昔班尼汗攻陷赫拉特与帖木儿王朝终结/
+    });
+    await user.click(heratBeacon);
+    const heratPanel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：昔班尼汗攻陷赫拉特与帖木儿王朝终结"
+    });
+    expect(heratPanel).toHaveTextContent("Herat");
+    expect(heratPanel).toHaveTextContent("布哈拉汗国");
+    expect(heratPanel).toHaveTextContent("帖木儿帝国");
+    await user.click(within(heratPanel).getByRole("button", { name: "对比参与政权" }));
+    expect(screen.getByRole("dialog", { name: /对比/ })).toBeInTheDocument();
+  });
 });

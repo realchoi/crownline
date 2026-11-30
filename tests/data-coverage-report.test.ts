@@ -89,9 +89,9 @@ describe("数据覆盖报告 v4", () => {
   it("报告年份覆盖、明确空位、来源定位并保持全输入顺序不变", () => {
     const report = buildDataCoverageReport(data, coverageReview);
     expect(report.temporalCoverage.summary).toMatchObject({
-      polities: 154,
-      politiesWithYearsWithoutReignRecords: 60,
-      politiesWithUnknownGeographyYears: 27
+      polities: 163,
+      politiesWithYearsWithoutReignRecords: 68,
+      politiesWithUnknownGeographyYears: 28
     });
     const hre = report.temporalCoverage.polities.find(
       ({ entityId }) => entityId === "polity-holy-roman-empire"
@@ -123,45 +123,45 @@ describe("数据覆盖报告 v4", () => {
       reportVersion: DATA_COVERAGE_REPORT_VERSION,
       dataSchemaVersion: 5,
       totals: {
-        entities: 157,
-        polities: 154,
+        entities: 166,
+        polities: 163,
         historicalPeriods: 3,
-        persons: 1534,
-        reigns: 1573,
-        relationships: 166,
-        events: 49,
-        geographicSnapshots: 228,
-        sources: 464
+        persons: 1569,
+        reigns: 1608,
+        relationships: 182,
+        events: 55,
+        geographicSnapshots: 241,
+        sources: 528
       },
       polityCoverage: {
         rulerDetails: {
-          total: 154,
-          available: 150,
-          reviewedUnavailable: 4,
+          total: 163,
+          available: 156,
+          reviewedUnavailable: 7,
           notApplicable: 0,
           pendingReview: 0,
-          applicableTotal: 154,
-          availablePercentage: 97.4,
+          applicableTotal: 163,
+          availablePercentage: 95.71,
           reviewedPercentage: 100
         },
         localNames: {
-          total: 154,
-          available: 63,
-          reviewedUnavailable: 5,
+          total: 163,
+          available: 65,
+          reviewedUnavailable: 12,
           notApplicable: 0,
           pendingReview: 86,
-          applicableTotal: 154,
-          availablePercentage: 40.91,
-          reviewedPercentage: 44.16
+          applicableTotal: 163,
+          availablePercentage: 39.88,
+          reviewedPercentage: 47.24
         },
         geography: {
-          total: 154,
+          total: 163,
           reviewedUnavailable: 1,
           notApplicable: 0,
-          available: 153,
+          available: 162,
           pendingReview: 0,
-          applicableTotal: 154,
-          availablePercentage: 99.35,
+          applicableTotal: 163,
+          availablePercentage: 99.39,
           reviewedPercentage: 100
         }
       }
@@ -170,14 +170,24 @@ describe("数据覆盖报告 v4", () => {
       "polity-dmt-kingdom",
       "polity-great-zimbabwe",
       "polity-mapungubwe-kingdom",
-      "polity-teotihuacan-state"
+      "polity-teotihuacan-state",
+      "polity-tiwanaku-state",
+      "polity-wari-empire",
+      "polity-zapotec-monte-alban"
     ]);
     expect(report.reviewableGaps.localNames.reviewedUnavailable).toEqual([
+      "polity-bukhara-khanate",
       "polity-egypt-old-kingdom",
+      "polity-funan-kingdom",
       "polity-gao-kingdom",
+      "polity-greco-bactrian-kingdom",
+      "polity-karakhanid-khanate",
       "polity-mapungubwe-kingdom",
       "polity-parthian-empire",
-      "polity-zagwe-dynasty"
+      "polity-tiwanaku-state",
+      "polity-wari-empire",
+      "polity-zagwe-dynasty",
+      "polity-zapotec-monte-alban"
     ]);
     expect(report.reviewableGaps.localNames.pendingReview).toHaveLength(86);
     expect(report.reviewableGaps.geography.reviewedUnavailable).toEqual(["polity-cn-xia"]);
@@ -188,27 +198,27 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 464,
-      byType: { primary: 18, secondary: 82, tertiary: 73, dataset: 46, institutional: 245 },
-      withUrl: 463,
+      total: 528,
+      byType: { primary: 22, secondary: 110, tertiary: 73, dataset: 62, institutional: 261 },
+      withUrl: 527,
       withoutUrl: 1,
-      withAccessedAt: 463,
+      withAccessedAt: 527,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
       entities: {
-        records: 157,
-        recordsWithLocatedSourceRefs: 55,
+        records: 166,
+        recordsWithLocatedSourceRefs: 64,
         recordsWithoutLocatedSourceRefs: 102
       },
       persons: {
-        records: 1534,
-        recordsWithLocatedSourceRefs: 467,
+        records: 1569,
+        recordsWithLocatedSourceRefs: 502,
         recordsWithoutLocatedSourceRefs: 1067
       },
       reigns: {
-        records: 1573,
-        recordsWithLocatedSourceRefs: 470,
+        records: 1608,
+        recordsWithLocatedSourceRefs: 505,
         recordsWithoutLocatedSourceRefs: 1103
       },
       reignVacancies: {
@@ -222,21 +232,21 @@ describe("数据覆盖报告 v4", () => {
         recordsWithoutLocatedSourceRefs: 12
       },
       relationships: {
-        records: 166,
-        recordsWithSourceRefs: 166,
-        recordsWithLocatedSourceRefs: 166,
+        records: 182,
+        recordsWithSourceRefs: 182,
+        recordsWithLocatedSourceRefs: 182,
         recordsWithoutLocatedSourceRefs: 0
       },
       events: {
-        records: 49,
-        recordsWithSourceRefs: 49,
-        recordsWithLocatedSourceRefs: 49,
+        records: 55,
+        recordsWithSourceRefs: 55,
+        recordsWithLocatedSourceRefs: 55,
         recordsWithoutLocatedSourceRefs: 0
       },
       geographicSnapshots: {
-        records: 228,
-        recordsWithSourceRefs: 228,
-        recordsWithLocatedSourceRefs: 170,
+        records: 241,
+        recordsWithSourceRefs: 241,
+        recordsWithLocatedSourceRefs: 183,
         recordsWithoutLocatedSourceRefs: 58
       }
     });
@@ -314,6 +324,34 @@ describe("数据覆盖报告 v4", () => {
       expect.objectContaining({ eraId: "1000-to-1499", polityCount: 3 }),
       expect.objectContaining({ eraId: "1500-and-later", polityCount: 3 })
     ]);
+    expect(
+      matrix.regions.find(({ regionId }) => regionId === "region-southeast-asia")?.cells
+    ).toEqual([
+      expect.objectContaining({ eraId: "before-1000-bce", polityCount: 0 }),
+      expect.objectContaining({ eraId: "1000-bce-to-1-bce", polityCount: 0 }),
+      expect.objectContaining({ eraId: "1-to-499", polityCount: 2 }),
+      expect.objectContaining({ eraId: "500-to-999", polityCount: 4 }),
+      expect.objectContaining({ eraId: "1000-to-1499", polityCount: 8 }),
+      expect.objectContaining({ eraId: "1500-and-later", polityCount: 3 })
+    ]);
+    expect(
+      matrix.regions.find(({ regionId }) => regionId === "region-central-asia")?.cells
+    ).toEqual([
+      expect.objectContaining({ eraId: "before-1000-bce", polityCount: 0 }),
+      expect.objectContaining({ eraId: "1000-bce-to-1-bce", polityCount: 1 }),
+      expect.objectContaining({ eraId: "1-to-499", polityCount: 1 }),
+      expect.objectContaining({ eraId: "500-to-999", polityCount: 2 }),
+      expect.objectContaining({ eraId: "1000-to-1499", polityCount: 4 }),
+      expect.objectContaining({ eraId: "1500-and-later", polityCount: 2 })
+    ]);
+    expect(matrix.regions.find(({ regionId }) => regionId === "region-americas")?.cells).toEqual([
+      expect.objectContaining({ eraId: "before-1000-bce", polityCount: 0 }),
+      expect.objectContaining({ eraId: "1000-bce-to-1-bce", polityCount: 1 }),
+      expect.objectContaining({ eraId: "1-to-499", polityCount: 5 }),
+      expect.objectContaining({ eraId: "500-to-999", polityCount: 9 }),
+      expect.objectContaining({ eraId: "1000-to-1499", polityCount: 7 }),
+      expect.objectContaining({ eraId: "1500-and-later", polityCount: 3 })
+    ]);
   });
 
   it("四种状态使用明确分母，且不适用不进入适用分母", () => {
@@ -329,15 +367,15 @@ describe("数据覆盖报告 v4", () => {
     const metric = report.polityCoverage.localNames;
 
     expect(metric).toMatchObject({
-      total: 154,
-      available: 63,
+      total: 163,
+      available: 65,
       reviewedUnavailable: 1,
       notApplicable: 1,
-      pendingReview: 89,
-      applicableTotal: 153,
-      reviewedPercentage: 42.21
+      pendingReview: 96,
+      applicableTotal: 162,
+      reviewedPercentage: 41.1
     });
-    expect(metric.availablePercentage).toBe(41.18);
+    expect(metric.availablePercentage).toBe(40.12);
     expect(report.reviewableGaps.localNames.notApplicable).toEqual([missingLocal[1]]);
     expect(report.reviewableGaps.localNames.reviewedUnavailable).toEqual([missingLocal[0]]);
   });
@@ -396,11 +434,17 @@ describe("数据覆盖报告 v4", () => {
       polityCountIncludingDescendants: 77
     });
     expect(centralAsia).toMatchObject({
-      directPolityCount: 5,
+      directPolityCount: 8,
       coverage: {
-        rulerDetails: { available: 5, total: 5, availablePercentage: 100 },
-        localNames: { available: 5, total: 5, availablePercentage: 100 },
-        geography: { available: 5, total: 5, availablePercentage: 100 }
+        rulerDetails: { available: 8, total: 8, availablePercentage: 100 },
+        localNames: {
+          available: 5,
+          reviewedUnavailable: 3,
+          total: 8,
+          availablePercentage: 62.5,
+          reviewedPercentage: 100
+        },
+        geography: { available: 8, total: 8, availablePercentage: 100 }
       }
     });
     expect(southAsia?.coverage.localNames.available).toBeGreaterThan(0);
@@ -429,9 +473,9 @@ describe("关系分布和来源质量", () => {
 
     expect(Object.keys(summary.byType)).toEqual([...RELATIONSHIP_TYPES]);
     expect(Object.keys(summary.byConfidence)).toEqual([...CONFIDENCE_LEVELS]);
-    expect(summary.records).toBe(166);
-    expect(summary.participantPolities).toBe(128);
-    expect(summary.participantPercentage).toBe(83.12);
+    expect(summary.records).toBe(182);
+    expect(summary.participantPolities).toBe(137);
+    expect(summary.participantPercentage).toBe(84.05);
     expect(summary.participantPolities).toBeLessThanOrEqual(summary.totalPolities);
     expect(summary.regionsWithRecords.length + summary.regionsWithoutRecords.length).toBe(11);
     expect(summary.regionsWithRecords).not.toEqual([]);
@@ -444,13 +488,13 @@ describe("关系分布和来源质量", () => {
   it("记录本批次关系的地区、类型和来源定位改善", () => {
     const report = buildDataCoverageReport(data, coverageReview);
     expect(report.relationshipSummary.byType).toEqual({
-      war: 95,
+      war: 102,
       alliance: 6,
-      diplomacy: 28,
-      tribute: 9,
-      vassalage: 6,
+      diplomacy: 30,
+      tribute: 12,
+      vassalage: 7,
       trade: 16,
-      "cultural-exchange": 6
+      "cultural-exchange": 9
     });
     expect(report.relationshipSummary.regionsWithRecords).toEqual([
       "region-east-asia",
@@ -466,17 +510,17 @@ describe("关系分布和来源质量", () => {
       "region-southern-africa"
     ]);
     expect(report.polityCoverage.geography).toMatchObject({
-      total: 154,
-      available: 153,
+      total: 163,
+      available: 162,
       reviewedUnavailable: 1,
       pendingReview: 0,
-      availablePercentage: 99.35,
+      availablePercentage: 99.39,
       reviewedPercentage: 100
     });
     expect(report.sourceReferenceQuality).toMatchObject({
-      relationships: { records: 166, recordsWithLocatedSourceRefs: 166 },
-      events: { records: 49, recordsWithLocatedSourceRefs: 49 },
-      geographicSnapshots: { records: 228, recordsWithLocatedSourceRefs: 170 }
+      relationships: { records: 182, recordsWithLocatedSourceRefs: 182 },
+      events: { records: 55, recordsWithLocatedSourceRefs: 55 },
+      geographicSnapshots: { records: 241, recordsWithLocatedSourceRefs: 183 }
     });
   });
 

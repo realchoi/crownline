@@ -1,0 +1,67 @@
+[
+  {
+    "id": "geo-srivijaya-palembang",
+    "polityId": "polity-srivijaya-empire",
+    "periods": [
+      {
+        "start": { "year": 671, "precision": "circa" },
+        "end": { "year": 1079, "precision": "circa" }
+      }
+    ],
+    "placeName": "Palembang",
+    "role": "political-center",
+    "coordinates": { "latitude": -2.9888, "longitude": 104.7569 },
+    "positionPrecision": "approximate",
+    "positionNote": "巨港位于印尼南苏门答腊穆西河下游，集中出土682—686年格度甘武吉、塔朗图沃等室利佛逝开国古马来语碑铭及大量唐宋外销瓷，是7至11世纪室利佛逝核心王廷港市（1025年遭朱罗海军突袭）。坐标取 OSM Relation 10713145（并经 GeoNames 1633070 交叉核对）作城市区域锚点，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-manguin-srivijaya-2021",
+        "locator": "pp. 87–95：Palembang Musi River basin as 7th–11th century core of Srivijaya"
+      },
+      {
+        "sourceId": "source-kulke-kadatuan-srivijaya-1993",
+        "locator": "pp. 160–170：Palembang inscriptions (Kedukan Bukit 682/683 CE, Talang Tuwo 684 CE)"
+      },
+      {
+        "sourceId": "source-osm-palembang",
+        "locator": "OSM Relation 10713145 (Palembang)：-2.9888243, 104.7568507"
+      },
+      {
+        "sourceId": "source-geonames-palembang",
+        "locator": "GeoNames ID 1633070 (Palembang, South Sumatra)"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-srivijaya-muaro-jambi",
+    "polityId": "polity-srivijaya-empire",
+    "periods": [
+      {
+        "start": { "year": 1080, "precision": "circa" },
+        "end": { "year": 1275, "precision": "circa" }
+      }
+    ],
+    "placeName": "Muaro Jambi",
+    "role": "political-center",
+    "coordinates": { "latitude": -1.4782, "longitude": 103.6669 },
+    "positionPrecision": "approximate",
+    "positionNote": "穆阿罗占碑位于苏门答腊巴塘哈里河畔，保存广阔的砖构佛教寺院群；1025年朱罗远征后至11世纪后期（1079—1082年北宋史籍所见「詹卑」兴起），三佛齐—末罗瑜海上政治与宗教中心由巨港北移至占碑一带直至13世纪后期。坐标取 OSM Node 6164958286（并经 UNESCO 预备名单第 5465 号核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-manguin-srivijaya-2021",
+        "locator": "pp. 95–98：late 11th-century political shift from Palembang to Malayu/Muaro Jambi"
+      },
+      {
+        "sourceId": "source-unesco-muaro-jambi",
+        "locator": "Tentative List Ref. 5465：Muarajambi Temple Compound as 11th–13th century Sumatran Buddhist and political centre"
+      },
+      {
+        "sourceId": "source-osm-muaro-jambi",
+        "locator": "OSM Node 6164958286 (Muaro Jambi)：-1.4781958, 103.6669021"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "11世纪末重心由巨港移向占碑为现代学界主流认识，具体过渡单年属约年口径。"
+  }
+]

@@ -1,0 +1,306 @@
+{
+  "order": 1240,
+  "entities": [
+    {
+      "id": "polity-srivijaya-empire",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "empire", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "室利佛逝",
+        "aliases": [
+          "三佛齐",
+          "室利佛逝帝国",
+          "室利佛逝王国",
+          "Srivijaya",
+          "Śrīvijaya",
+          "Sanfoqi",
+          "Kadatuan Srivijaya"
+        ],
+        "local": "Śrīvijaya",
+        "localLanguageTag": "sa-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 671, "precision": "circa" },
+          "end": { "year": 1275, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用唐僧义净671年抵苏门答腊首记「室利佛逝」至13世纪后期（约1275年爪哇信诃沙里帕马拉尤远征前后）苏门答腊海上曼陀罗体系解体之宽口径。682—686年巨港格度甘武吉、塔朗图沃等古马来语碑铭自称 kadātuan Śrīvijaya（梵语借词，原名栏采用梵语拉丁转写 Śrīvijaya）。1025年南印度朱罗帝国罗贞陀罗一世跨海突袭巨港与吉打等港口后，王权中心于11世纪末自巨港北移至占碑（穆阿罗占碑，汉籍称「三佛齐」并记「其王号詹卑」），直至13世纪末方彻底衰落；因仅存零星古马来语、梵语、泰米尔语碑铭及宋史入贡记录，不存在连续王表，故本条目仅收录有同期碑铭或正史明确纪年锚点的五位代表君主，其余时段保持「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "巨港经典室利佛逝盛期口径（至1025年朱罗远征）",
+          "existencePeriods": [
+            {
+              "start": { "year": 671, "precision": "circa" },
+              "end": { "year": 1025, "precision": "exact" }
+            }
+          ],
+          "note": "以义净671年记载至1025年朱罗海军突袭巨港、重创其海峡霸权作为经典巨港中心阶段。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-sen-chola-srivijaya-2009",
+              "locator": "pp. 61–75：1025 CE Chola naval expedition as decisive turning point in Srivijaya's maritime hegemony"
+            }
+          ]
+        },
+        {
+          "label": "巨港碑铭起算至重心移占碑口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 682, "precision": "exact" },
+              "end": { "year": 1079, "precision": "circa" }
+            }
+          ],
+          "note": "以682/683年格度甘武吉碑铭为确切铭文起点，至1079—1082年北宋史籍所见占碑（末罗瑜）主导三佛齐格局。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-manguin-srivijaya-2021",
+              "locator": "pp. 88–97：Palembang core (late 7th–late 11th c.) and late 11th-century shift toward Muaro Jambi"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-southeast-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "7至13世纪以苏门答腊东南部巨港（穆西河流域）及后期占碑为核心的东南亚海上佛教王国，汉籍初称「室利佛逝」、宋元时期多称「三佛齐」。凭借扼守马六甲与巽他海峡的地理咽喉，室利佛逝成为连接唐宋中国、印度洋、阿拉伯世界与爪哇香料群岛的海上转口枢轴，也是大乘佛教高僧义净与阿底峡求法讲学的重要中心。当代碑铭与考古学（Kulke、Manguin）强调室利佛逝属于以王廷港市与河海盟约维系的柔性「曼陀罗」（kadātuan）海上网络，而非严格封闭的领土帝国；1025年遭朱罗海军突袭后重心渐移占碑，13世纪末为爪哇新兴势力（信诃沙里及随后之满者伯夷）所取代。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-manguin-srivijaya-2021",
+          "locator": "pp. 87–100：Palembang and Jambi archaeology, riverine port-polity network, and maritime connectivity"
+        },
+        {
+          "sourceId": "source-kulke-kadatuan-srivijaya-1993",
+          "locator": "pp. 159–180：epigraphical analysis of Kadātuan Śrīvijaya political structure"
+        },
+        {
+          "sourceId": "source-britannica-srivijaya",
+          "locator": "正文：7th–13th century Buddhist maritime empire controlling Strait of Malacca and Sunda Strait"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "巨港古马来语碑铭、唐宋汉籍与南印度朱罗铭文确证室利佛逝长期主导海峡航运，但早期立国上限、11世纪后巨港与占碑权柄交替及末期解体时间均有学术讨论。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-srivijaya-jayanasa",
+      "names": {
+        "primary": "室利·阇耶那舍",
+        "aliases": ["Sri Jayanasa", "Dapunta Hiyang Sri Jayanasa", "Śrī Jayanāśa"]
+      },
+      "description": "7世纪后期室利佛逝奠基君主。682/683年巨港格度甘武吉碑铭与684年塔朗图沃古马来语碑铭记其号 Dapunta Hiyang Śrī Jayanāśa，率舟师行「成道远征」（siddhayātra）建立室利佛逝王廷并营建佛寺园林。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kulke-kadatuan-srivijaya-1993",
+          "locator": "pp. 160–170：Dapunta Hiyang Śrī Jayanāśa in Kedukan Bukit (682/683 CE) and Talang Tuwo (684 CE) inscriptions"
+        }
+      ]
+    },
+    {
+      "id": "person-srivijaya-balaputradeva",
+      "names": {
+        "primary": "巴拉普特拉德瓦",
+        "aliases": ["Balaputradeva", "Śrī Bālaputradeva"]
+      },
+      "description": "9世纪中叶室利佛逝（金洲 Suvarṇadvīpa）大王，出身爪哇夏连特拉王室。约860年印度波罗王朝提婆波罗《那烂陀铜板铭文》确载其获赐五个村落以供养那烂陀寺中室利佛逝所建僧院。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-srivijaya",
+          "locator": "正文：Balaputradeva and the c. 860 Nalanda copperplate endowment under Pala king Devapala"
+        },
+        {
+          "sourceId": "source-kulke-nagapattinam-2009",
+          "locator": "Introduction：Balaputradeva's Nalanda monastery endowment demonstrating 9th-century Sumatra–India Buddhist ties"
+        }
+      ]
+    },
+    {
+      "id": "person-srivijaya-cudamanivarmadeva",
+      "names": {
+        "primary": "室利·朱拉玛尼瓦尔马德瓦",
+        "aliases": ["Sri Cudamanivarmadeva", "思离咮啰无尼佛麻调华", "Cūḍāmaṇivarmadeva"]
+      },
+      "description": "11世纪初室利佛逝国王。北宋咸平六年（1003年）遣使入贡并奏请宋真宗为本国所建佛寺赐额「承天万寿」与铜钟；同时亦获南印度朱罗王罗茶罗茶一世许可于纳加帕蒂南营建朱拉玛尼佛寺。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-songshi-489",
+          "locator": "外国五·三佛齐国·咸平六年（1003年）：王思离咮啰无尼佛麻调华遣使贡方物并请赐寺额与钟"
+        },
+        {
+          "sourceId": "source-kulke-nagapattinam-2009",
+          "locator": "Larger Leiden Grant (1005–1006 CE)：Sri Cudamanivarmadeva building the Cudamanivarma Vihara at Nagapattinam"
+        }
+      ]
+    },
+    {
+      "id": "person-srivijaya-maravijayottungavarman",
+      "names": {
+        "primary": "室利·马拉维杰约通加瓦尔曼",
+        "aliases": ["Sri Maravijayottungavarman", "思离麻啰皮", "Māravijayottuṅgavarman"]
+      },
+      "description": "朱拉玛尼瓦尔马德瓦之子，11世纪初继位为室利佛逝与吉打（卡达拉姆）国王。1006年莱顿大铜板铭文确载其完成父王在朱罗港城纳加帕蒂南兴建佛寺之愿，大中祥符元年（1008年）又遣使朝贡北宋并获许陪位泰山朝觐坛。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-songshi-489",
+          "locator": "外国五·三佛齐国·大中祥符元年（1008年）：王思离麻啰皮遣使来贡并许赴泰山陪位"
+        },
+        {
+          "sourceId": "source-sen-chola-srivijaya-2009",
+          "locator": "pp. 62–65：Maravijayottungavarman in the 1006 Larger Leiden Grant and 1008 Song court mission"
+        }
+      ]
+    },
+    {
+      "id": "person-srivijaya-sangrama-vijayottungavarman",
+      "names": {
+        "primary": "桑格拉玛·维杰约通加瓦尔曼",
+        "aliases": ["Sangrama Vijayottungavarman", "Saṅgrāmavijayottuṅgavarman"]
+      },
+      "description": "1025年南印度朱罗海军突袭室利佛逝时的国王。罗贞陀罗朱罗一世坦焦尔泰米尔语碑铭明确记载朱罗舰队攻入巨港与马来半岛诸港并俘获桑格拉玛·维杰约通加瓦尔曼及其宝库象队。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-sen-chola-srivijaya-2009",
+          "locator": "pp. 61–69：capture of Sangrama Vijayottungavarman during Rajendra Chola's 1025 naval expedition"
+        },
+        {
+          "sourceId": "source-kulke-nagapattinam-2009",
+          "locator": "Tanjore Inscription commentary：Sangrama Vijayottungavarman as king of Kadaram/Srivijaya in 1025"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-srivijaya-jayanasa",
+      "personId": "person-srivijaya-jayanasa",
+      "polityId": "polity-srivijaya-empire",
+      "titles": ["室利佛逝王"],
+      "localTitles": ["Dapunta Hiyang"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 682, "precision": "circa" },
+          "end": { "year": 684, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "仅锚定格度甘武吉（682/683年）与塔朗图沃（684年）两通同期纪年碑铭所证在位时段，不虚构未见史载的即位与卒年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kulke-kadatuan-srivijaya-1993",
+          "locator": "pp. 160–170：dated epigraphic attestations of Śrī Jayanāśa in 682/683–684 CE"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "碑铭纪年精确，但总在位年数无文献记载。"
+    },
+    {
+      "id": "reign-srivijaya-balaputradeva",
+      "personId": "person-srivijaya-balaputradeva",
+      "polityId": "polity-srivijaya-empire",
+      "titles": ["室利佛逝大王"],
+      "localTitles": ["Mahārāja"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 860, "precision": "circa" },
+          "end": { "year": 860, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "依据波罗王提婆波罗约860年《那烂陀铜板铭文》单点锚定其在位时代，绝不倒推或拉长无证据支撑的起讫年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-britannica-srivijaya",
+          "locator": "正文：Nalanda copperplate of c. 860 CE attesting Balaputradeva"
+        }
+      ],
+      "confidence": "low",
+      "confidenceNote": "仅存约860年那烂陀铜板铭文单一在位年代锚点，即位与卒年均不可考。"
+    },
+    {
+      "id": "reign-srivijaya-cudamanivarmadeva",
+      "personId": "person-srivijaya-cudamanivarmadeva",
+      "polityId": "polity-srivijaya-empire",
+      "titles": ["室利佛逝王"],
+      "localTitles": ["Mahārāja"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1003, "precision": "exact" },
+          "end": { "year": 1005, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "北宋《宋史》确记1003年在位，1005—1006年莱顿大铜板铭文显示其始建纳加帕蒂南佛寺并于1006年前后由子继位；早年即位年份无记载，保守取1003—1005年区间。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-songshi-489",
+          "locator": "外国五·三佛齐国·咸平六年（1003年）"
+        },
+        {
+          "sourceId": "source-kulke-nagapattinam-2009",
+          "locator": "Larger Leiden Grant：1005–1006 transition from Cudamanivarmadeva to Maravijayottungavarman"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "1003年入贡与1005/1006年交替有中印双源互证，即位起年未载。"
+    },
+    {
+      "id": "reign-srivijaya-maravijayottungavarman",
+      "personId": "person-srivijaya-maravijayottungavarman",
+      "polityId": "polity-srivijaya-empire",
+      "titles": ["室利佛逝王"],
+      "localTitles": ["Mahārāja"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1006, "precision": "circa" },
+          "end": { "year": 1008, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "1006年莱顿大铜板铭文与1008年《宋史》大中祥符元年入贡互证其在位，卒年缺乏确切文献，保守止于1008年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-songshi-489",
+          "locator": "外国五·三佛齐国·大中祥符元年（1008年）"
+        },
+        {
+          "sourceId": "source-sen-chola-srivijaya-2009",
+          "locator": "pp. 62–65：1006 Leiden Grant and 1008 Song embassy"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "1006与1008年有双源互证，退位或卒年缺乏同期记载。"
+    },
+    {
+      "id": "reign-srivijaya-sangrama-vijayottungavarman",
+      "personId": "person-srivijaya-sangrama-vijayottungavarman",
+      "polityId": "polity-srivijaya-empire",
+      "titles": ["室利佛逝王"],
+      "localTitles": ["Mahārāja"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1025, "precision": "circa" },
+          "end": { "year": 1025, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "仅锚定坦焦尔碑铭确载之1025年朱罗跨海突袭被俘之年，不虚构无史源支撑的即位起年或被俘后下落。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-sen-chola-srivijaya-2009",
+          "locator": "pp. 61–69：1025 CE capture of Sangrama Vijayottungavarman"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "1025年被俘有朱罗坦焦尔碑铭直证，即位起年未载。"
+    }
+  ],
+  "reignVacancies": []
+}

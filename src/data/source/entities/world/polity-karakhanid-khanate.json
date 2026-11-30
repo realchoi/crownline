@@ -1,0 +1,290 @@
+{
+  "order": 1270,
+  "entities": [
+    {
+      "id": "polity-karakhanid-khanate",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "khanate"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "喀喇汗王朝",
+        "aliases": [
+          "黑汗王朝",
+          "喀喇汗国",
+          "伊列克汗王朝",
+          "Kara-Khanid Khanate",
+          "Qarakhanid Dynasty",
+          "Ilak-Khanids"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 840, "precision": "circa" },
+          "end": { "year": 1212, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用中亚史通行的约840—1212年喀喇汗王朝口径：840年回鹘汗国瓦解后葛逻禄等突厥部落在七河流域与喀什噶尔称汗立国；10世纪中叶萨图克·博格拉汗改宗伊斯兰教后进入史料明晰期，999年纳斯尔·伊本·阿里攻占布哈拉灭萨曼帝国；1040年代分裂为东喀喇汗（八剌沙衮、喀什噶尔）与西喀喇汗（撒马尔罕、布哈拉），1134—1141年起臣属西辽并保留本国王统与铸币，东喀喇汗约1211年为屈出律所灭，西喀喇汗于1212年因末代汗奥斯曼·伊本·伊卜拉欣为花剌子模沙阿阿拉丁·穆罕默德二世处决而终结。学界亦有以约940年改宗伊斯兰教或999年入主河中为起点之口径，均已列为替代口径。「喀喇汗」「伊列克汗」均系19世纪现代史学家据王衔 Qara Khaqan / Ilek Khan 拟定之称谓，同期伊斯兰文献多称阿弗拉西亚卜王室（Al-i Afrasiyab）或可汗王室（al-Khaqaniyya），缺乏统一规范的突厥语领土国号，故原名栏保持缺省。因王朝实行双汗制与东西分立、早期谱系无同期文字记载，本表仅收录有钱币与阿拉伯—波斯史料明确支撑的五位代表大汗，其余时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "伊斯兰化文献确证口径（约940—1212年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 940, "precision": "circa" },
+              "end": { "year": 1212, "precision": "exact" }
+            }
+          ],
+          "note": "自萨图克·博格拉汗改宗伊斯兰教并见于阿拉伯—波斯史料起算，避开840—940年早期部落起源争议。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-iranica-ilak-khanids",
+              "locator": "Origins and Islamization：9th-century Qarluq roots vs. mid-10th-century documented Islamic Qarakhanids"
+            }
+          ]
+        },
+        {
+          "label": "河中统治期口径（999—1212年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 999, "precision": "exact" },
+              "end": { "year": 1212, "precision": "exact" }
+            }
+          ],
+          "note": "以999年攻取布哈拉取代萨曼帝国为起点，至1212年花剌子模灭西喀喇汗止。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-britannica-qarakhanid",
+              "locator": "正文：999–1211/1212 Qarakhanid rule in Transoxania"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-central-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "9至13世纪初统治中亚七河流域、塔里木盆地西部与河中地区的突厥伊斯兰王朝，上承萨曼帝国波斯—伊斯兰城市文明，下启西辽与花剌子模时代，是中亚历史上首个大规模皈依伊斯兰教的突厥王朝。王朝实行草原双汗分治与分封传统，11世纪分裂为以八剌沙衮、喀什噶尔为核心的东喀喇汗和以撒马尔罕、布哈拉为核心的西喀喇汗；其治下涌现《突厥语大词典》（马赫穆德·喀什噶里）与《福乐智慧》（玉素甫·哈斯·哈吉甫）等早期伊斯兰突厥语文学经典，并兴建布哈拉卡扬宣礼塔等建筑杰作。1134与1141年后相继臣属于西辽，最终于1211—1212年间在屈出律与花剌子模的夹击下退出历史舞台。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 343–370：Qarakhanid origins, Islamization, 999 conquest of Transoxania, and dual-khanate evolution"
+        },
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "正文：Qarakhanids (Ilak-Khanids), coinage-based chronology, Qara Khitai vassalage, and 1212 end"
+        },
+        {
+          "sourceId": "source-britannica-qarakhanid",
+          "locator": "正文：Qarakhanid dynasty in Central Asia"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "999—1212年河中与塔里木西部历史有大量钱币与伊斯兰编年史确证，但9世纪建国起源与早期汗位谱系仍存在学术争论。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-karakhanid-satuk-bughra",
+      "names": {
+        "primary": "萨图克·博格拉汗",
+        "aliases": ["Satuk Bughra Khan", "Satuq Bughra Khan", "Abd al-Karim Satuk"]
+      },
+      "description": "10世纪中叶喀喇汗王朝关键君主，在萨曼朝流亡者与布哈拉学者影响下皈依伊斯兰教（教名阿卜杜勒·卡里姆），奠定喀喇汗王朝突厥伊斯兰化基石，卒于伊历344年（公元955年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 354–358：Satuk Bughra Khan conversion to Islam and death in AH 344 / 955 CE"
+        },
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Islamization：Satuq Boḡrā Khan (d. 955)"
+        }
+      ]
+    },
+    {
+      "id": "person-karakhanid-harun-bughra",
+      "names": {
+        "primary": "哈桑（哈伦）·博格拉汗",
+        "aliases": ["Harun Bughra Khan", "Hasan ibn Sulayman", "Boḡrā Khan"]
+      },
+      "description": "萨图克·博格拉汗之孙，率喀喇汗军西进河中，992年一度攻占萨曼都城布哈拉，旋因病北返途卒，开启喀喇汗取代萨曼帝国之序幕。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Conquest of Transoxania：Hārūn/Ḥasan Boḡrā Khan occupying Bukhara in 992 CE"
+        }
+      ]
+    },
+    {
+      "id": "person-karakhanid-nasr-ibn-ali",
+      "names": {
+        "primary": "纳斯尔·伊本·阿里（阿尔斯兰·伊列克）",
+        "aliases": ["Nasr ibn Ali", "Arslan Ilek", "Ilig Nasr"]
+      },
+      "description": "10世纪末至11世纪初喀喇汗西征统帅与河中统治者，于999年10月率军进占布哈拉并终结萨曼王朝统治，与伽色尼马哈茂德以阿姆河为界划分中亚与呼罗珊。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 358–361：Ilek Nasr b. Ali conquering Bukhara in October 999 and governing Transoxania until 1012"
+        },
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Conquest of Transoxania：Nasr b. Ali (c. 992–1012) and the 999 fall of the Samanids"
+        }
+      ]
+    },
+    {
+      "id": "person-karakhanid-ibrahim-tamghach",
+      "names": {
+        "primary": "伊卜拉欣·桃花石·博格拉汗",
+        "aliases": ["Ibrahim Tamghach Khan", "Ibrahim ibn Nasr", "Tamghach Bughra Khan"]
+      },
+      "description": "11世纪中叶西喀喇汗国奠基与鼎盛君主（约1040—1068年），定都撒马尔罕并统一河中，整饬币制、兴办医院与宗教学校，以公正治国著称于波斯—阿拉伯史籍。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 363–365：Ibrahim Tamghach Khan (c. 1040–1068) consolidating the Western Karakhanid Khanate at Samarkand"
+        },
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Western Qarakhanids：Ibrahim b. Nasr (Tamḡāč Boḡrā Khan, r. c. 1040–1068)"
+        }
+      ]
+    },
+    {
+      "id": "person-karakhanid-uthman-ibn-ibrahim",
+      "names": {
+        "primary": "奥斯曼·伊本·伊卜拉欣",
+        "aliases": ["Uthman ibn Ibrahim", "Othman ibn Ibrahim"]
+      },
+      "description": "西喀喇汗国末代大汗（约1202—1212年），周旋于西辽与花剌子模之间；1212年于撒马尔罕起兵反抗花剌子模驻军失败，城破后遭花剌子模沙阿阿拉丁·穆罕默德二世处决，喀喇汗王朝由此终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "End of the Dynasty：Uthman b. Ibrahim (c. 1202–1212) executed by Khwarazmshah Muhammad II at Samarkand"
+        },
+        {
+          "sourceId": "source-biran-qara-khitai-orea",
+          "locator": "Collapse of the Qara Khitai：1212 Samarkand uprising and execution of last Western Qarakhanid khan Uthman"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-karakhanid-satuk-bughra",
+      "personId": "person-karakhanid-satuk-bughra",
+      "polityId": "polity-karakhanid-khanate",
+      "titles": ["喀喇汗大汗"],
+      "localTitles": ["Bughra Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 942, "precision": "circa" },
+          "end": { "year": 955, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 354–358：Satuk Bughra Khan c. 942–955 CE"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "955年（AH 344）卒年见于伊斯兰文献，即位起年属约年估算。"
+    },
+    {
+      "id": "reign-karakhanid-harun-bughra",
+      "personId": "person-karakhanid-harun-bughra",
+      "polityId": "polity-karakhanid-khanate",
+      "titles": ["博格拉汗"],
+      "localTitles": ["Bughra Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 982, "precision": "circa" },
+          "end": { "year": 992, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Conquest of Transoxania：Harun/Hasan Bughra Khan (d. 992)"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "992年入布哈拉及卒年确凿，即位起年系钱币与史料推算。"
+    },
+    {
+      "id": "reign-karakhanid-nasr-ibn-ali",
+      "personId": "person-karakhanid-nasr-ibn-ali",
+      "polityId": "polity-karakhanid-khanate",
+      "titles": ["伊列克汗（河中统治者）"],
+      "localTitles": ["Arslan Ilek"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 992, "precision": "circa" },
+          "end": { "year": 1012, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "约992年起在双汗体系下主政河中（999年灭萨曼帝国），1012年（AH 403）卒，钱币铭文连续可考。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-golden-karakhanids-1990",
+          "locator": "pp. 358–361：Nasr b. Ali (c. 992–1012)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-karakhanid-ibrahim-tamghach",
+      "personId": "person-karakhanid-ibrahim-tamghach",
+      "polityId": "polity-karakhanid-khanate",
+      "titles": ["西喀喇汗大汗"],
+      "localTitles": ["Tamghach Bughra Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1040, "precision": "circa" },
+          "end": { "year": 1068, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "伊卜拉欣·伊本·纳斯尔约1038—1040年间起兵争夺河中并于约1041—1042年以撒马尔罕确立西喀喇汗国独立汗统（1052年全据河中），1068年卒；起年按学界通行约1040年计。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "Western Qarakhanids：Ibrahim b. Nasr (c. 1040–1068)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-karakhanid-uthman-ibn-ibrahim",
+      "personId": "person-karakhanid-uthman-ibn-ibrahim",
+      "polityId": "polity-karakhanid-khanate",
+      "titles": ["西喀喇汗大汗"],
+      "localTitles": ["Ulugh Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1202, "precision": "circa" },
+          "end": { "year": 1212, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "撒马尔罕即位年份在史籍与钱币考订中存在1202与1204年微差，1212年城破遇害于花剌子模沙阿之手确凿可考。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ilak-khanids",
+          "locator": "End of the Dynasty：Uthman b. Ibrahim (c. 1202–1212)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

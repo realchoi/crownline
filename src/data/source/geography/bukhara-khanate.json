@@ -1,0 +1,58 @@
+[
+  {
+    "id": "geo-bukhara-samarkand",
+    "polityId": "polity-bukhara-khanate",
+    "periods": [
+      {
+        "start": { "year": 1500, "precision": "exact" },
+        "end": { "year": 1532, "precision": "exact" }
+      }
+    ],
+    "placeName": "Samarkand",
+    "role": "capital",
+    "coordinates": { "latitude": 39.6550, "longitude": 66.9757 },
+    "positionPrecision": "approximate",
+    "positionNote": "1500年穆罕默德·昔班尼汗自帖木儿后裔手中夺取撒马尔罕，至1533年乌拜杜拉汗登基大汗将中心转往布哈拉前，撒马尔罕为昔班尼早期大汗驻节与宗室核心都城（1511—1512年间巴布尔曾短暂复夺）。坐标取 OSM Relation 15589846（撒马尔罕城），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-abul-khayrids",
+        "locator": "Early Shaybanid Rule：Samarkand as chief capital (1500–1533) prior to Ubaydullah Khan's shift to Bukhara"
+      },
+      {
+        "sourceId": "source-osm-samarkand",
+        "locator": "OSM Relation 15589846 (Samarkand City)：39.6550017, 66.9756954"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-bukhara-bukhara",
+    "polityId": "polity-bukhara-khanate",
+    "periods": [
+      {
+        "start": { "year": 1533, "precision": "exact" },
+        "end": { "year": 1785, "precision": "exact" }
+      }
+    ],
+    "placeName": "Bukhara",
+    "role": "capital",
+    "coordinates": { "latitude": 39.7747, "longitude": 64.4286 },
+    "positionPrecision": "approximate",
+    "positionNote": "1533年乌拜杜拉汗继任最高大汗后以布哈拉为主要驻都，1560年代起阿卜杜拉汗二世正式将布哈拉确立为昔班尼及后续阿斯特拉罕王朝布哈拉汗国永久都城，直至1785年改制为布哈拉埃米尔国。坐标取 UNESCO 第 602 号世界遗产「布哈拉历史城区」官方登记点（N39 46 28.992 E64 25 42.996，并经 OSM Relation 13070474 核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-bukhara",
+        "locator": "Ref. 602 Description：Historic Centre of Bukhara and 16th-century Shaybanid urban transformation"
+      },
+      {
+        "sourceId": "source-unesco-bukhara-maps",
+        "locator": "Ref. 602 Maps：Historic Centre of Bukhara (N39 46 28.992 E64 25 42.996)"
+      },
+      {
+        "sourceId": "source-osm-bukhara",
+        "locator": "OSM Relation 13070474 (Bukhara)：39.7759835, 64.4151530"
+      }
+    ],
+    "confidence": "high"
+  }
+]

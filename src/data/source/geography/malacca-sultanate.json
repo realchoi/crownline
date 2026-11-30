@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-malacca-melaka",
+    "polityId": "polity-malacca-sultanate",
+    "periods": [
+      {
+        "start": { "year": 1400, "precision": "circa" },
+        "end": { "year": 1511, "precision": "exact" }
+      }
+    ],
+    "placeName": "Melaka",
+    "role": "capital",
+    "coordinates": { "latitude": 2.1917, "longitude": 102.2625 },
+    "positionPrecision": "approximate",
+    "positionNote": "马六甲城（Melaka）位于马来半岛西岸马六甲河口，约1400年由拜里迷苏剌肇建为苏丹国王宫与国际转口港，直至1511年8月为葡萄牙占领。坐标采用 UNESCO 第 1223-001 号世界遗产「马六甲历史城区」官方登记点（N2 11 30.00 E102 15 45.00，并经 OSM Node 321322622 交叉核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-melaka",
+        "locator": "Ref. 1223 Description：15th-century Malay Sultanate historic port city of Melaka"
+      },
+      {
+        "sourceId": "source-unesco-melaka-maps",
+        "locator": "Ref. 1223-001 Maps：The Historic City of Melaka (N2 11 30.00 E102 15 45.00)"
+      },
+      {
+        "sourceId": "source-osm-melaka",
+        "locator": "OSM Node 321322622 (Malacca City)：2.1942647, 102.2486651"
+      }
+    ],
+    "confidence": "high"
+  }
+]

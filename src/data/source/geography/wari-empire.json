@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-wari-huari",
+    "polityId": "polity-wari-empire",
+    "periods": [
+      {
+        "start": { "year": 600, "precision": "circa" },
+        "end": { "year": 1000, "precision": "circa" }
+      }
+    ],
+    "placeName": "Huari",
+    "role": "capital",
+    "coordinates": { "latitude": -13.0613, "longitude": -74.1980 },
+    "positionPrecision": "exact",
+    "positionNote": "华里（Huari / Complejo Arqueológico Wari）遗址位于秘鲁南部阿亚库乔省阿亚库乔市东北约二十二公里高原台地，占地广阔并保存大型巨石地室墓葬与围墙街区，为约公元600—1000年瓦里帝国都城。坐标直接取 OSM Node 411300528（Complejo Arqueológico Wari：-13.0613056, -74.1980323），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-schreiber-wari-1992",
+        "locator": "Ch. 3：Huari in the Ayacucho Basin as capital of the Middle Horizon Wari state"
+      },
+      {
+        "sourceId": "source-jennings-wari-2024",
+        "locator": "pp. 251–258：Huari urban core chronology (c. 600–1000 CE)"
+      },
+      {
+        "sourceId": "source-osm-wari-ayacucho",
+        "locator": "OSM Node 411300528 (Complejo Arqueológico Wari)：-13.0613056, -74.1980323"
+      }
+    ],
+    "confidence": "high"
+  }
+]

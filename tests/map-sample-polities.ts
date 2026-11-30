@@ -81,7 +81,16 @@ export const WORLD_MAP_POLITY_IDS = [
   "polity-dmt-kingdom",
   "polity-makuria-kingdom",
   "polity-zagwe-dynasty",
-  "polity-mapungubwe-kingdom"
+  "polity-mapungubwe-kingdom",
+  "polity-funan-kingdom",
+  "polity-srivijaya-empire",
+  "polity-malacca-sultanate",
+  "polity-greco-bactrian-kingdom",
+  "polity-karakhanid-khanate",
+  "polity-bukhara-khanate",
+  "polity-zapotec-monte-alban",
+  "polity-tiwanaku-state",
+  "polity-wari-empire"
 ] as const;
 
 export const CHINA_MAP_POLITY_IDS = [

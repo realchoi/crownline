@@ -59,8 +59,8 @@ export const ATLAS_CAMERA_PRESETS: readonly AtlasCameraPreset[] = [
     id: "south-southeast-asia",
     label: "南亚与东南亚",
     shortLabel: "南亚东南亚",
-    globe: { longitude: 92, latitude: 17, zoom: 3.1, pitch: 16, bearing: 0 },
-    mercator: { longitude: 92, latitude: 17, zoom: 3.1, pitch: 0, bearing: 0 }
+    globe: { longitude: 93.5, latitude: 7, zoom: 2.45, pitch: 14, bearing: 0 },
+    mercator: { longitude: 93.5, latitude: 7, zoom: 2.4, pitch: 0, bearing: 0 }
   },
   {
     id: "west-asia-mediterranean",

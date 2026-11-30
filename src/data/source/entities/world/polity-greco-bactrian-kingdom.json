@@ -1,0 +1,330 @@
+{
+  "order": 1260,
+  "entities": [
+    {
+      "id": "polity-greco-bactrian-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "希腊-巴克特里亚王国",
+        "aliases": [
+          "巴克特里亚王国",
+          "大夏（希腊化）",
+          "Greco-Bactrian Kingdom",
+          "Graeco-Bactrian Kingdom",
+          "Bactrian Kingdom"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -250, "precision": "circa" },
+          "end": { "year": -125, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用学界通行的约公元前250—前125年希腊-巴克特里亚王国口径：前3世纪中叶塞琉古帝国巴克特里亚总督狄奥多特一世趁塞琉古内乱逐步独立称王，历欧西德莫斯系与欧克拉提德系两脉；前145年前后阿伊哈努姆遗址遭游牧势力摧毁，至约前130—前125年大月氏等游牧部族入主阿姆河流域，兴都库什山以北之希腊化王权终结（张骞于前129—前128年抵大夏时已见大月氏臣服之）。兴都库什山以南由德米特里一世与米南德一世等开辟的印度-希腊诸王国延续至公元10年前后，学界通常另立范畴而不并入本条目。「希腊-巴克特里亚王国」系现代史学称谓，同期钱币与阿伊哈努姆铭文仅见希腊语个人王号（Basileus）与地名 Baktriane，缺乏统一官方领土国号，故原名栏保持缺省。钱币王表中前179—前171年诸共治/争位君主及末期残局纪年争议较大，仅收录有古典文献与钱币铭文双重支撑的六位核心君主，其余时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "高年代学起点口径（前256年钱币分期）",
+          "existencePeriods": [
+            {
+              "start": { "year": -256, "precision": "circa" },
+              "end": { "year": -125, "precision": "circa" }
+            }
+          ],
+          "note": "部分钱币学研究将狄奥多特一世逐步脱离塞琉古安条克二世的起点推至约前256年。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-holt-thundering-zeus-1999",
+              "locator": "Ch. 4–5：numismatic gradual secession of Diodotus I c. 256–246 BCE"
+            }
+          ]
+        },
+        {
+          "label": "阿伊哈努姆毁弃下限口径（止于约前145年）",
+          "existencePeriods": [
+            {
+              "start": { "year": -250, "precision": "circa" },
+              "end": { "year": -145, "precision": "circa" }
+            }
+          ],
+          "note": "阿伊哈努姆国库陶罐纪年止于欧克拉提德一世第24年（约前145年），此后东部巴克特里亚希腊化城市体系瓦解。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-iranica-ay-kanom",
+              "locator": "End of the City：destruction of Ai-Khanoum c. 145 BCE shortly after Eucratides I year 24"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-central-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元前3至前2世纪雄踞阿姆河流域与兴都库什山北麓的希腊化王国，由原塞琉古帝国巴克特里亚总督狄奥多特一世建立，填补了阿契美尼德/塞琉古与后来贵霜帝国之间的中亚古典脉络。王国以古都巴克特拉（今阿富汗巴尔赫）和阿姆河与科克恰河汇流处的阿伊哈努姆（Ai-Khanoum）为城市核心，既兴建希腊剧场、体育馆、德尔斐格言碑与精细希腊语银币金币，又融合伊朗中亚泥砖宫殿与阿姆河神庙传统。前208—前206年欧西德莫斯一世顶住塞琉古安条克三世两年围攻并获承认王号；其子德米特里一世与欧克拉提德一世相继越过兴都库什山影响印度西北部，终在约前145—前125年间因内战及塞人、大月氏南下而覆亡。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Introduction & Bactria chapters：c. 250–125 BCE Greco-Bactrian political history, Ai-Khanoum, and coinage"
+        },
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "The Greco-Bactrian Kingdom：Diodotus I secession, Antiochus III siege of Bactra, and nomadic collapse"
+        },
+        {
+          "sourceId": "source-britannica-bactria",
+          "locator": "正文：Hellenistic kingdom of Bactria (c. 250–125 BCE)"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "巴克特里亚钱币铭文、阿伊哈努姆考古与波利比乌斯、查士丁、斯特拉波记载确证该王国存在，但多位国王在位起讫年与末期解体过程均属约年重建。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-greco-bactrian-diodotus-i",
+      "names": {
+        "primary": "狄奥多特一世",
+        "aliases": ["Diodotus I", "Diodotus I Soter"]
+      },
+      "description": "原塞琉古帝国巴克特里亚总督，约前250年前后脱离塞琉古中央独立称王，开创希腊-巴克特里亚王国，钱币以投掷雷霆的宙斯像著称。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-holt-thundering-zeus-1999",
+          "locator": "Ch. 5 (pp. 87–106)：Diodotus I coinage and independence from Seleucid authority"
+        },
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "The Greco-Bactrian Kingdom：Diodotus I secession c. 250 BCE"
+        }
+      ]
+    },
+    {
+      "id": "person-greco-bactrian-diodotus-ii",
+      "names": {
+        "primary": "狄奥多特二世",
+        "aliases": ["Diodotus II"]
+      },
+      "description": "狄奥多特一世之子，约前235—前230年在位，曾与新兴帕提亚（安息）阿萨息斯一世结盟以抗衡塞琉古，后为欧西德莫斯一世推翻。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-holt-thundering-zeus-1999",
+          "locator": "Ch. 6：Diodotus II alliance with Arsaces I and overthrow by Euthydemus I"
+        }
+      ]
+    },
+    {
+      "id": "person-greco-bactrian-euthydemus-i",
+      "names": {
+        "primary": "欧西德莫斯一世",
+        "aliases": ["Euthydemus I"]
+      },
+      "description": "约前230—前200年巴克特里亚国王，推翻狄奥多特二世建立欧西德莫斯王朝。前208—前206年在巴克特拉成功抵御塞琉古安条克三世两年围城，并迫使对方以和约承认其巴克特里亚王号。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "The Greco-Bactrian Kingdom：Euthydemus I defending Bactra against Antiochus III (208–206 BCE)"
+        },
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Euthydemus I：Polybius Books 10–11 siege of Bactra and 206 BCE settlement"
+        }
+      ]
+    },
+    {
+      "id": "person-greco-bactrian-demetrius-i",
+      "names": {
+        "primary": "德米特里一世",
+        "aliases": ["Demetrius I of Bactria", "Demetrius I Aniketos"]
+      },
+      "description": "欧西德莫斯一世之子，约前200—前180年在位，早年代表父王与安条克三世议和，即位后率军越过兴都库什山拓展至阿拉霍西亚与印度西北，其银币以象首头盔肖像闻名。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "The Greco-Bactrian Kingdom：Demetrius I expansion south of the Hindu Kush"
+        },
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Demetrius I：elephant-scalp coinage and post-Mauryan southward expansion"
+        }
+      ]
+    },
+    {
+      "id": "person-greco-bactrian-eucratides-i",
+      "names": {
+        "primary": "欧克拉提德一世",
+        "aliases": ["Eucratides I", "Eucratides the Great"]
+      },
+      "description": "约前170—前145年巴克特里亚国王，通过政变夺取巴克特里亚并自号「大王」，曾铸造古代世界最大的20斯塔特金币；阿伊哈努姆国库陶铭保留其第24年纪年，约前145年返师途中遇弑。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ay-kanom",
+          "locator": "Treasury Inscriptions：year 24 of Eucratides I (c. 145 BCE) shortly before Ai-Khanoum fell"
+        },
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Eucratides I：c. 170–145 BCE coup, monumental coinage, and assassination"
+        }
+      ]
+    },
+    {
+      "id": "person-greco-bactrian-heliocles-i",
+      "names": {
+        "primary": "赫利奥克勒斯一世",
+        "aliases": ["Heliocles I", "Heliocles Dikaios"]
+      },
+      "description": "约前145—前130年巴克特里亚末期主要国王，钱币学与考古证据显示其为兴都库什山以北最后一位大规模铸币的希腊化君主，治下巴克特里亚终为大月氏等游牧势力所夺。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "End of Greco-Bactrian Rule：Heliocles I (c. 145–130 BCE) as last major Greek king north of Hindu Kush"
+        },
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Heliocles I：final Bactrian coinage and Yuezhi imitations"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-greco-bactrian-diodotus-i",
+      "personId": "person-greco-bactrian-diodotus-i",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -250, "precision": "circa" },
+          "end": { "year": -235, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-holt-thundering-zeus-1999",
+          "locator": "Ch. 5：Diodotus I reign c. 250–235 BCE"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "依钱币分期与查士丁记载重建之约年区间。"
+    },
+    {
+      "id": "reign-greco-bactrian-diodotus-ii",
+      "personId": "person-greco-bactrian-diodotus-ii",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -235, "precision": "circa" },
+          "end": { "year": -230, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-holt-thundering-zeus-1999",
+          "locator": "Ch. 6：Diodotus II c. 235–230 BCE"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "依古典史料与钱币串联估算之约年区间。"
+    },
+    {
+      "id": "reign-greco-bactrian-euthydemus-i",
+      "personId": "person-greco-bactrian-euthydemus-i",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -230, "precision": "circa" },
+          "end": { "year": -200, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "前208—前206年巴克特拉围城与和约有波利比乌斯《历史》卷十、十一确凿纪年支撑，前后起讫取通行约年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "The Greco-Bactrian Kingdom：Euthydemus I c. 230–200 BCE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-greco-bactrian-demetrius-i",
+      "personId": "person-greco-bactrian-demetrius-i",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚国王"],
+      "localTitles": ["Basileus"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -200, "precision": "circa" },
+          "end": { "year": -180, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-mairs-graeco-bactrian-2020",
+          "locator": "Demetrius I：c. 200–180 BCE chronology"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "在位起讫依据钱币学与南下兴都库什时间推算。"
+    },
+    {
+      "id": "reign-greco-bactrian-eucratides-i",
+      "personId": "person-greco-bactrian-eucratides-i",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚大王"],
+      "localTitles": ["Basileus Megas"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -170, "precision": "circa" },
+          "end": { "year": -145, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "查士丁《腓力史概要》卷四十一记其与帕提亚米特拉达梯一世同期即位（约前171/170年），阿伊哈努姆国库陶铭确证其至少在位24年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-ay-kanom",
+          "locator": "Treasury Inscriptions：Eucratides I c. 170–145 BCE (24 regnal years)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-greco-bactrian-heliocles-i",
+      "personId": "person-greco-bactrian-heliocles-i",
+      "polityId": "polity-greco-bactrian-kingdom",
+      "titles": ["巴克特里亚国王"],
+      "localTitles": ["Basileus Dikaios"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": -145, "precision": "circa" },
+          "end": { "year": -130, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-bactria-i",
+          "locator": "End of Greco-Bactrian Rule：Heliocles I c. 145–130 BCE"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "钱币模联与游牧仿铸序列支持其为前145—前130年间末代主要国王，确切卒年无载。"
+    }
+  ],
+  "reignVacancies": []
+}

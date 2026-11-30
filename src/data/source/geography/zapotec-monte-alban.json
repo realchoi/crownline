@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-zapotec-monte-alban",
+    "polityId": "polity-zapotec-monte-alban",
+    "periods": [
+      {
+        "start": { "year": -500, "precision": "circa" },
+        "end": { "year": 750, "precision": "circa" }
+      }
+    ],
+    "placeName": "Monte Albán",
+    "role": "capital",
+    "coordinates": { "latitude": 17.0463, "longitude": -96.7681 },
+    "positionPrecision": "exact",
+    "positionNote": "蒙特阿尔万位于墨西哥瓦哈卡谷地三岔交汇处的削平山脊，自约公元前500年建城至约公元750年弃置前一直为萨波特克早期城市国家政治与仪式都城。坐标直接采用 UNESCO 第 415-002 号世界遗产「蒙特阿尔万考古遗址」官方登记点（N17 2 46.763 W96 46 5.279，并经 GeoNames 3523047 与 OSM Node 14330449487 核对），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-monte-alban",
+        "locator": "Ref. 415 Description：Archaeological Site of Monte Albán as Zapotec hilltop capital"
+      },
+      {
+        "sourceId": "source-unesco-monte-alban-maps",
+        "locator": "Ref. 415-002 Maps：Archaeological Site of Monte Albán (N17 2 46.763 W96 46 5.279)"
+      },
+      {
+        "sourceId": "source-geonames-monte-alban",
+        "locator": "GeoNames ID 3523047 (Monte Albán, Oaxaca, Mexico)"
+      }
+    ],
+    "confidence": "high"
+  }
+]

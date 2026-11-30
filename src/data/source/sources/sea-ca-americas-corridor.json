@@ -1,0 +1,617 @@
+[
+  {
+    "id": "source-stark-early-mainland-sea-2006",
+    "title": "Early Mainland Southeast Asian Landscapes in the First Millennium A.D.",
+    "sourceType": "secondary",
+    "citation": "Miriam T. Stark, 'Early Mainland Southeast Asian Landscapes in the First Millennium A.D.', Annual Review of Anthropology 35 (2006), pp. 407–432；用于核对公元1千纪湄公河三角洲扶南考古分期、吴哥博雷与俄厄聚落体系及前吴哥早期国家演化口径。",
+    "authors": ["Miriam T. Stark"],
+    "publisher": "Annual Reviews",
+    "url": "https://doi.org/10.1146/annurev.anthro.35.081705.123157",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-carter-stark-angkor-borei-2020",
+    "title": "Angkor Borei and Protohistoric Trade Networks: A View from the Glass and Stone Bead Assemblage",
+    "sourceType": "secondary",
+    "citation": "Alison Kyra Carter, Laure Dussubieux, Miriam T. Stark, and H. Albert Gilg, 'Angkor Borei and Protohistoric Trade Networks: A View from the Glass and Stone Bead Assemblage', Asian Perspectives 60(1) (2021 [DOI 2020]), pp. 32–70；用于核对吴哥博雷与俄厄（Oc Eo）运河体系在扶南时期连接南亚、南海与中南半岛跨海贸易网络的考古实证。",
+    "authors": ["Alison Kyra Carter", "Laure Dussubieux", "Miriam T. Stark", "H. Albert Gilg"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1353/asi.2020.0036",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-vickery-funan-reviewed-2003",
+    "title": "Funan Reviewed: Deconstructing the Ancients",
+    "sourceType": "secondary",
+    "citation": "Michael Vickery, 'Funan Reviewed: Deconstructing the Ancients', Bulletin de l'École française d'Extrême-Orient 90–91 (2003), pp. 101–143；用于核对扶南名号系汉文音译（可能源自古高棉语 bnaṃ）而非统一本土国号、南朝史料与早期梵文碑铭互证边界及扶南向真腊过渡的学术争议。",
+    "authors": ["Michael Vickery"],
+    "publisher": "École française d'Extrême-Orient",
+    "url": "https://doi.org/10.3406/befeo.2003.3609",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-goodall-revire-funan-inscriptions-2021",
+    "title": "East and West — New Inscriptions from Funan, Zhenla and Dvāravatī",
+    "sourceType": "secondary",
+    "citation": "Dominic Goodall and Nicolas Revire, 'East and West — New Inscriptions from Funan, Zhenla and Dvāravatī', Bulletin de l'École française d'Extrême-Orient 107 (2021), pp. 257–301；用于核对扶南晚期梵文碑铭（含憍陈如·阇耶跋摩与留陀跋摩相关铭刻）的文字与年代学边界。",
+    "authors": ["Dominic Goodall", "Nicolas Revire"],
+    "publisher": "École française d'Extrême-Orient",
+    "url": "https://doi.org/10.3406/befeo.2021.6376",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-funan",
+    "title": "Funan",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Funan；用于核对扶南王国公元1—6世纪湄公河下游兴起、印度化礼制与6世纪中叶渐为真腊取代的通史口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Funan",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-angkor-borei",
+    "title": "The Site of Angkor Borei and Phnom Da",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 6455): The Site of Angkor Borei and Phnom Da (Cambodia)；说明吴哥博雷围墙遗址、古运河网及作为扶南内陆政治中心与前吴哥遗址的考古地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/6455/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-oc-eo",
+    "title": "Oc Eo - Ba The archaeological site",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 6572): Oc Eo - Ba The archaeological site (Viet Nam)；说明俄厄—巴栖遗址群作为扶南湄公河三角洲海港与商贸枢纽的考古证据。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/6572/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-angkor-borei",
+    "title": "OpenStreetMap Node 3712549925: Angkor Borei",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 3712549925 (Angkor Borei, Takeo Province, Cambodia)；提供吴哥博雷历史中心 WGS 84 实测坐标锚点（并经 Relation 17024571 交叉核对）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3712549925",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-sanguozhi-47",
+    "title": "三国志·卷四十七·吴主传",
+    "sourceType": "primary",
+    "citation": "陈寿《三国志》卷四十七《吴书二·吴主传》（维基文库点校本）；赤乌六年（243年）十二月载「扶南王范旃遣使献乐人及方物」。",
+    "authors": ["陈寿"],
+    "publisher": "维基文库（中华书局点校本底本）",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-liangshu-54",
+    "title": "梁书·卷五十四·诸夷传（扶南国）",
+    "sourceType": "primary",
+    "citation": "姚思廉《梁书》卷五十四《列传第四十八·诸夷·扶南国》（维基文库点校本）；用于核对孙吴遣康泰、朱应使扶南王范寻，以及憍陈如·阇耶跋摩（天监二年封扶南王、天监十三年卒）与留陀跋摩（514年嗣立至539年通使）之同期纪年记载。",
+    "authors": ["姚思廉"],
+    "publisher": "维基文库（中华书局点校本底本）",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%81%E6%9B%B8/%E5%8D%B754",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-manguin-srivijaya-2021",
+    "title": "Srivijaya: Trade and Connectivity in the Pre-modern Malay World",
+    "sourceType": "secondary",
+    "citation": "Pierre-Yves Manguin, 'Srivijaya: Trade and Connectivity in the Pre-modern Malay World', Journal of Urban Archaeology 3 (2021), pp. 87–100；用于核对室利佛逝以巨港穆西河流域为核心、11世纪末重心转向占碑（穆阿罗占碑）的港市网络与考古分期。",
+    "authors": ["Pierre-Yves Manguin"],
+    "publisher": "Brepols",
+    "url": "https://doi.org/10.1484/J.JUA.5.123677",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-kulke-kadatuan-srivijaya-1993",
+    "title": "\"Kadātuan Śrīvijaya\" - Empire or kraton of Śrīvijaya? A Reassessment of the Epigraphical Evidence",
+    "sourceType": "secondary",
+    "citation": "Hermann Kulke, '\"Kadātuan Śrīvijaya\" - Empire or kraton of Śrīvijaya? A Reassessment of the Epigraphical Evidence', Bulletin de l'École française d'Extrême-Orient 80 (1993), pp. 159–180；用于核对682—686年古马来语碑铭（格度甘武吉、塔朗图沃、哥打卡普尔碑）中的室利佛逝王权结构与地名自称 Śrīvijaya。",
+    "authors": ["Hermann Kulke"],
+    "publisher": "École française d'Extrême-Orient",
+    "url": "https://doi.org/10.3406/befeo.1993.2193",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-kulke-nagapattinam-2009",
+    "title": "Nagapattinam to Suvarnadwipa: Reflections on the Chola Naval Expeditions to Southeast Asia",
+    "sourceType": "secondary",
+    "citation": "Hermann Kulke, K. Kesavapany, and Vijay Sakhuja (eds.), Nagapattinam to Suvarnadwipa: Reflections on the Chola Naval Expeditions to Southeast Asia (ISEAS Publishing, 2009)；用于核对1005—1006年莱顿大铜板铭文与1025年罗贞陀罗朱罗一世跨海突袭室利佛逝的历史背景。",
+    "authors": ["Hermann Kulke", "K. Kesavapany", "Vijay Sakhuja"],
+    "publisher": "ISEAS Publishing",
+    "url": "https://doi.org/10.1355/9789812309389",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-sen-chola-srivijaya-2009",
+    "title": "The Military Campaigns of Rajendra Chola and the Chola-Srivijaya-China Triangle",
+    "sourceType": "secondary",
+    "citation": "Tansen Sen, 'The Military Campaigns of Rajendra Chola and the Chola-Srivijaya-China Triangle', in Nagapattinam to Suvarnadwipa (ISEAS Publishing, 2009), pp. 61–75；用于核对1025年朱罗远征室利佛逝（巨港、吉打等港）、俘获桑格拉玛·维杰约通加瓦尔曼及其与北宋海上商贸三角格局。",
+    "authors": ["Tansen Sen"],
+    "publisher": "ISEAS Publishing",
+    "url": "https://doi.org/10.1355/9789812309389-008",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-srivijaya",
+    "title": "Srivijaya empire",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Srivijaya empire；用于核对室利佛逝7—13世纪扼守马六甲与巽他海峡的佛教海上王国兴衰、义净671年记述及那烂陀巴拉普特拉德瓦碑铭口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Srivijaya-empire",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-songshi-489",
+    "title": "宋史·卷四百八十九·外国传五（三佛齐国）",
+    "sourceType": "primary",
+    "citation": "脱脱等《宋史》卷四百八十九《列传第二百四十八·外国五·三佛齐国》（维基文库点校本）；用于核对建隆元年（960年）至元祐六年（1091年）及绍圣年间（1094—1097年）三佛齐遣使北宋、咸平六年（1003年）赐承天万寿寺额与钟、大中祥符元年（1008年）思离麻啰皮入贡及南宋绍兴、淳熙年间通使史料。",
+    "authors": ["脱脱"],
+    "publisher": "维基文库（中华书局点校本底本）",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7489",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-palembang",
+    "title": "OpenStreetMap Relation 10713145: Palembang",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 10713145 (Palembang, South Sumatra, Indonesia)；提供巨港城市级 WGS 84 实测坐标锚点。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/10713145",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-palembang",
+    "title": "GeoNames Feature 1633070: Palembang",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 1633070 (Palembang, South Sumatra, Indonesia)；交叉核对巨港 WGS 84 坐标。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/1633070/palembang.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-muaro-jambi",
+    "title": "Muarajambi Temple Compound",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 5465): Muarajambi Temple Compound (Indonesia)；说明穆阿罗占碑大型砖构佛教寺院建筑群及11—13世纪苏门答腊海上政治宗教中心遗存。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/5465/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-muaro-jambi",
+    "title": "OpenStreetMap Node 6164958286: Muaro Jambi",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 6164958286 (Muaro Jambi, Jambi, Indonesia)；提供穆阿罗占碑遗址群 WGS 84 实测坐标锚点。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/6164958286",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-borschberg-melaka-2022",
+    "title": "The Melaka Sultanate, c.1400–1528",
+    "sourceType": "secondary",
+    "citation": "Peter Borschberg, 'The Melaka Sultanate, c.1400–1528', Journal of the Economic and Social History of the Orient 65(3) (2022), pp. 344–377；用于核对马六甲苏丹国立国、诸苏丹王系、与阿瑜陀耶暹罗角逐及1511年葡萄牙攻陷马六甲后的流亡延展口径。",
+    "authors": ["Peter Borschberg"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/15685209-12341570",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-sen-zheng-he-2016",
+    "title": "The impact of Zheng He's expeditions on Indian Ocean interactions",
+    "sourceType": "secondary",
+    "citation": "Tansen Sen, 'The impact of Zheng He's expeditions on Indian Ocean interactions', Bulletin of the School of Oriental and African Studies 79(3) (2016), pp. 609–636；用于核对明朝郑和船队以马六甲为南海—印度洋转运与补给枢纽及朝贡体系互动。",
+    "authors": ["Tansen Sen"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0041977X16001038",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-malacca-sultanate",
+    "title": "Sultanate of Malacca",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Sultanate of Malacca；用于核对拜里迷苏剌约1400年立国、苏丹王表、海上转口贸易法规及1511年葡萄牙占领马六甲的通史口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/sultanate-of-Malacca",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-wikisource-mingshi-325",
+    "title": "明史·卷三百二十五·外国传六（满剌加）",
+    "sourceType": "primary",
+    "citation": "张廷玉等《明史》卷三百二十五《列传第二百一十三·外国六·满剌加》（维基文库点校本）；用于核对永乐三年（1405年）封拜里迷苏剌为满剌加国王、永乐九年（1411年）国王亲率五百四十余人入朝南京奉天殿、诸王袭封及正德年间佛郎机侵夺满剌加等史实。",
+    "authors": ["张廷玉"],
+    "publisher": "维基文库（中华书局点校本底本）",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7325",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-melaka",
+    "title": "Melaka and George Town, Historic Cities of the Straits of Malacca",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 1223): Melaka and George Town, Historic Cities of the Straits of Malacca (Malaysia)；说明马六甲历史城区自15世纪马来苏丹国以来作为东西海上贸易枢纽的世界遗产价值。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1223",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-melaka-maps",
+    "title": "Melaka and George Town, Historic Cities of the Straits of Malacca - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Maps (Ref. 1223-001): The Historic City of Melaka；提供马六甲历史城区官方登记坐标（N2 11 30.00 E102 15 45.00）。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1223/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-melaka",
+    "title": "OpenStreetMap Node 321322622: Malacca City",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 321322622 (Bandaraya Melaka / Malacca City, Malaysia)；交叉核对马六甲城 WGS 84 坐标（并经 GeoNames 1734759 核对）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/321322622",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-mairs-graeco-bactrian-2020",
+    "title": "The Graeco-Bactrian and Indo-Greek World",
+    "sourceType": "secondary",
+    "citation": "Rachel Mairs (ed.), The Graeco-Bactrian and Indo-Greek World (Routledge, 2020/2021)；用于核对希腊-巴克特里亚王国独立建国、阿伊哈努姆遗址考古、钱币铭文王表及兴都库什南北文化交流。",
+    "authors": ["Rachel Mairs"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315108513",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-holt-thundering-zeus-1999",
+    "title": "Thundering Zeus: The Making of Hellenistic Bactria",
+    "sourceType": "secondary",
+    "citation": "Frank L. Holt, Thundering Zeus: The Making of Hellenistic Bactria (University of California Press, 1999)；用于核对狄奥多特一世、狄奥多特二世与欧西德莫斯一世脱离塞琉古帝国及巴克特里亚钱币年代学。",
+    "authors": ["Frank L. Holt"],
+    "publisher": "University of California Press",
+    "url": "https://doi.org/10.1525/9780520920095",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-bactria-i",
+    "title": "BACTRIA i. Pre-Islamic period",
+    "sourceType": "secondary",
+    "citation": "Pierre Leriche, 'BACTRIA i. Pre-Islamic period', Encyclopaedia Iranica；用于核对巴克特拉（今巴尔赫）都城地位、希腊-巴克特里亚王国与塞琉古安条克三世前208—前206年巴克特拉围城及前2世纪后期游牧南下终结口径。",
+    "authors": ["Pierre Leriche"],
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/bactria-1",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-ay-kanom",
+    "title": "ĀY ḴĀNOM",
+    "sourceType": "secondary",
+    "citation": "Paul Bernard, 'ĀY ḴĀNOM', Encyclopaedia Iranica；用于核对阿姆河与科克恰河汇流处阿伊哈努姆（Ai-Khanoum）希腊化城市发掘、欧克拉提德一世国库器铭与约前145年废弃年代。",
+    "authors": ["Paul Bernard"],
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/ay-kanom",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-bactria",
+    "title": "Bactria",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Bactria；用于核对巴克特里亚地区与希腊-巴克特里亚王国前250—前125年兴亡通史概述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Bactria",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-bactra",
+    "title": "Pleiades 961886: Bactra/Zariaspa",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places (ID 961886): Bactra/Zariaspa；提供古巴克特拉都城 reprPoint WGS 84 实测坐标（36.7679, 66.9011）。",
+    "publisher": "Pleiades / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/961886",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-pleiades-ai-khanoum",
+    "title": "Pleiades 971693: Ai Khanoum (Alexandria Oxiana?)",
+    "sourceType": "dataset",
+    "citation": "Pleiades Gazetteer of Ancient Places (ID 971693): Ai Khanoum (Alexandria Oxiana?)；提供阿伊哈努姆希腊化遗址 reprPoint WGS 84 实测坐标（37.1659, 69.4121）。",
+    "publisher": "Pleiades / Institute for the Study of the Ancient World",
+    "url": "https://pleiades.stoa.org/places/971693",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-golden-karakhanids-1990",
+    "title": "The Karakhanids and early Islam",
+    "sourceType": "secondary",
+    "citation": "Peter B. Golden, 'The Karakhanids and early Islam', in Denis Sinor (ed.), The Cambridge History of Early Inner Asia (Cambridge University Press, 1990), pp. 343–370；用于核对喀喇汗王朝起源、萨图克·博格拉汗伊斯兰化、999年攻灭萨曼帝国、东西分立及1212年花剌子模灭西喀喇汗之历史脉络。",
+    "authors": ["Peter B. Golden"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521243049.014",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-ilak-khanids",
+    "title": "ILAK-KHANIDS (Qarakhanids)",
+    "sourceType": "secondary",
+    "citation": "Michal Biran, 'ILAK-KHANIDS', Encyclopaedia Iranica；用于核对喀喇汗王朝现代史学命名来源、八剌沙衮与撒马尔罕双都格局、钱币王表及西辽宗藩与1212年终结口径。",
+    "authors": ["Michal Biran"],
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/ilak-khanids",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-qarakhanid",
+    "title": "Qarakhanid dynasty",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Qarakhanid dynasty；用于核对喀喇汗王朝999年入主河中、撒马尔罕与喀什噶尔中心及1212年西喀喇汗覆亡概述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Qarakhanid-dynasty",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-burana-balasagun",
+    "title": "OpenStreetMap Way 163524875: Burana Tower (Balasagun)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 163524875 (Burana Tower, Chuy Valley, Kyrgyzstan)；提供喀喇汗王朝东都八剌沙衮（今布拉纳遗址）WGS 84 实测坐标锚点。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/163524875",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-samarkand",
+    "title": "OpenStreetMap Relation 15589846: Samarkand City",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 15589846 (Samarqand, Uzbekistan)；提供撒马尔罕历史都会 WGS 84 实测坐标锚点（并经 GeoNames 1216265 核对）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/15589846",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-iranica-abul-khayrids",
+    "title": "ABU'L-KHAYRIDS (Shaybanids)",
+    "sourceType": "secondary",
+    "citation": "Yuri Bregel, 'ABU'L-KHAYRIDS', Encyclopaedia Iranica；用于核对1500年穆罕默德·昔班尼征服撒马尔罕、1507年攻陷赫拉特终结帖木儿王朝、乌拜杜拉汗移重心至布哈拉及阿卜杜拉汗二世统合河中史实。",
+    "authors": ["Yuri Bregel"],
+    "publisher": "Encyclopaedia Iranica Foundation",
+    "url": "https://www.iranicaonline.org/articles/abu-l-khayrids",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-burton-bukharans-2020",
+    "title": "The Bukharans: A Dynastic, Diplomatic and Commercial History, 1550–1702",
+    "sourceType": "secondary",
+    "citation": "Audrey Burton, The Bukharans: A Dynastic, Diplomatic and Commercial History, 1550–1702 (Routledge, 2020 [1997])；用于核对布哈拉汗国昔班尼与阿斯特拉罕（扎尼）王朝诸汗在位年代、与萨法维伊朗呼罗珊战事及与莫卧儿阿克巴外交协定。",
+    "authors": ["Audrey Burton"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315026527",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-levi-bukharan-crisis-2020",
+    "title": "The Bukharan Crisis: A Connected History of 18th-Century Central Asia",
+    "sourceType": "secondary",
+    "citation": "Scott C. Levi, The Bukharan Crisis: A Connected History of 18th-Century Central Asia (University of Pittsburgh Press, 2020)；用于核对18世纪布哈拉阿斯特拉罕王朝衰落、1740年纳迪尔沙阿入主及1785年曼吉特王朝改称布哈拉埃米尔国的转型口径。",
+    "authors": ["Scott C. Levi"],
+    "publisher": "University of Pittsburgh Press",
+    "url": "https://doi.org/10.2307/j.ctv1131hm6",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-subtelny-timurids-2007",
+    "title": "Timurids in Transition: Turko-Persian Politics and Acculturation in Medieval Iran",
+    "sourceType": "secondary",
+    "citation": "Maria E. Subtelny, Timurids in Transition: Turko-Persian Politics and Acculturation in Medieval Iran (Brill, 2007)；用于核对1500—1507年乌兹别克昔班尼汗攻占撒马尔罕与赫拉特、终结帖木儿王朝统治的过渡史实。",
+    "authors": ["Maria E. Subtelny"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/ej.9789004160316.i-422",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-shaybanid",
+    "title": "Shaybanid dynasty",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Shaybanid dynasty；用于核对昔班尼王朝1500年立国、1510年梅尔夫之战阵亡与1598年阿卜杜拉汗二世卒后王系更替之通史口径。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Shaybanid-dynasty",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-bukhara",
+    "title": "Historic Centre of Bukhara",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 602): Historic Centre of Bukhara (Uzbekistan)；说明布哈拉历史城区作为萨曼王朝与16世纪昔班尼布哈拉汗国都城的城市建筑群遗存。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/602",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-bukhara-maps",
+    "title": "Historic Centre of Bukhara - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Maps (Ref. 602): Historic Centre of Bukhara；提供布哈拉历史城区官方登记坐标（N39 46 28.992 E64 25 42.996）。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/602/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-bukhara",
+    "title": "OpenStreetMap Relation 13070474: Bukhara",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 13070474 (Buxoro / Bukhara, Uzbekistan)；交叉核对布哈拉城 WGS 84 坐标（并经 GeoNames 1217662 核对）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/13070474",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-spencer-redmond-mesoamerica-2004",
+    "title": "Primary State Formation in Mesoamerica",
+    "sourceType": "secondary",
+    "citation": "Charles S. Spencer and Elsa M. Redmond, 'Primary State Formation in Mesoamerica', Annual Review of Anthropology 33 (2004), pp. 173–199；用于核对瓦哈卡谷地蒙特阿尔万前500年建城、国家政体制度化及古典期演化口径。",
+    "authors": ["Charles S. Spencer", "Elsa M. Redmond"],
+    "publisher": "Annual Reviews",
+    "url": "https://doi.org/10.1146/annurev.anthro.33.070203.143823",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-spencer-territorial-expansion-2010",
+    "title": "Territorial expansion and primary state formation",
+    "sourceType": "secondary",
+    "citation": "Charles S. Spencer, 'Territorial expansion and primary state formation', Proceedings of the National Academy of Sciences 107(16) (2010), pp. 7119–7126；用于核对萨波特克蒙特阿尔万在前古典晚期向外扩张与中美洲早期国家形成的考古证据。",
+    "authors": ["Charles S. Spencer"],
+    "publisher": "National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1002470107",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-white-spence-tlailotlacan-2004",
+    "title": "Demography and ethnic continuity in the Tlailotlacan enclave of Teotihuacan: the evidence from stable oxygen isotopes",
+    "sourceType": "secondary",
+    "citation": "Christine D. White, Michael W. Spence, Fred J. Longstaffe, and Kimberley R. Law, 'Demography and ethnic continuity in the Tlailotlacan enclave of Teotihuacan: the evidence from stable oxygen isotopes', Journal of Anthropological Archaeology 23(4) (2004), pp. 385–403；用于核对特奥蒂瓦坎城内瓦哈卡坊（Tlailotlacan）多代萨波特克移民聚居与跨区域文化交流的稳定同位素实证。",
+    "authors": ["Christine D. White", "Michael W. Spence", "Fred J. Longstaffe", "Kimberley R. Law"],
+    "publisher": "Elsevier",
+    "url": "https://doi.org/10.1016/j.jaa.2004.08.002",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-monte-alban",
+    "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 415): Historic Centre of Oaxaca and Archaeological Site of Monte Albán (Mexico)；说明蒙特阿尔万山顶人工台地建筑群、萨波特克早期象形文字碑铭与约前500—公元750年区域都城地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/415",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-monte-alban-maps",
+    "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Maps (Ref. 415-002): Archaeological Site of Monte Albán；提供蒙特阿尔万考古遗址官方登记坐标（N17 2 46.763 W96 46 5.279）。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/415/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-geonames-monte-alban",
+    "title": "GeoNames Feature 3523047: Monte Albán",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature 3523047 (Monte Albán, Oaxaca, Mexico)；交叉核对蒙特阿尔万遗址坐标（并经 OSM Node 14330449487 核对）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/3523047/monte-alban.html",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-monte-alban",
+    "title": "Monte Albán",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Monte Albán；用于核对蒙特阿尔万萨波特克都城分期、文字碑铭尚未构成完整王表及公元8世纪衰落概述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Monte-Alban",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-janusek-tiwanaku-2006",
+    "title": "The changing 'nature' of Tiwanaku religion and the rise of an Andean state",
+    "sourceType": "secondary",
+    "citation": "John Wayne Janusek, 'The changing \"nature\" of Tiwanaku religion and the rise of an Andean state', World Archaeology 38(3) (2006), pp. 469–492；用于核对的的喀喀湖南岸蒂瓦纳库约公元500—1000年高原国家形成、宗教仪轨中心与城市结构。",
+    "authors": ["John Wayne Janusek"],
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/00438240600813541",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-goldstein-tiwanaku-2015",
+    "title": "Multiethnicity, pluralism, and migration in the south central Andes: An alternate path to state expansion",
+    "sourceType": "secondary",
+    "citation": "Paul S. Goldstein, 'Multiethnicity, pluralism, and migration in the south central Andes: An alternate path to state expansion', Proceedings of the National Academy of Sciences 112(30) (2015), pp. 9202–9209；用于核对蒂瓦纳库在莫克瓜河谷等地的移民聚落网络及与瓦里帝国前沿共存模式。",
+    "authors": ["Paul S. Goldstein"],
+    "publisher": "National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1500487112",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-tiwanaku",
+    "title": "Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 567): Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture (Bolivia)；说明蒂瓦纳库太阳门、阿卡帕纳金字塔与卡拉萨萨亚神庙遗址及前印加安第斯高原政治宗教中心地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/567",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-unesco-tiwanaku-maps",
+    "title": "Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Maps (Ref. 567): Tiwanaku；提供蒂瓦纳库遗址官方登记坐标（S16 33 18.011 W68 40 23.801，并经 OSM Way 74154888 与 GeoNames 3903046 核对）。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/567/maps/",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-tiwanaku",
+    "title": "Tiwanaku",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Tiwanaku；用于核对蒂瓦纳库安第斯中期视域（约500—1000年）兴衰与印加神圣起源记忆概述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Tiwanaku",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-schreiber-wari-1992",
+    "title": "Wari Imperialism in Middle Horizon Peru",
+    "sourceType": "secondary",
+    "citation": "Katharina J. Schreiber, Wari Imperialism in Middle Horizon Peru (University of Michigan Museum of Anthropological Archaeology, 1992)；用于核对秘鲁阿亚库乔盆地瓦里帝国约600—1000年行政中心体系、梯田道路建设与「马赛克式」治理结构。",
+    "authors": ["Katharina J. Schreiber"],
+    "publisher": "University of Michigan Press",
+    "url": "https://doi.org/10.3998/mpub.11396257",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-jennings-wari-2024",
+    "title": "Wari: Imperialism, Low Power, and Globalization in the Middle Horizon Central Andes",
+    "sourceType": "secondary",
+    "citation": "Justin Jennings, 'Wari: Imperialism, Low Power, and Globalization in the Middle Horizon Central Andes', Journal of Archaeological Research 33 (2024/2025), pp. 249–296；用于核对瓦里帝国治理强度与地方精英网络互动的当代考古学术讨论。",
+    "authors": ["Justin Jennings"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1007/s10814-024-09199-1",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-moseley-williams-cerro-baul-2005",
+    "title": "Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru",
+    "sourceType": "secondary",
+    "citation": "Michael E. Moseley, Donna J. Nash, Patrick Ryan Williams, Susan D. deFrance, Ana Miranda, and Mario Ruales, 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru', Proceedings of the National Academy of Sciences 102(48) (2005), pp. 17264–17271；用于核对约600—1000年莫克瓜河谷塞罗巴乌尔遗址中瓦里帝国飞地与蒂瓦纳库聚落近距离接触、礼仪宴饮与有序撤离实证。",
+    "authors": [
+      "Michael E. Moseley",
+      "Donna J. Nash",
+      "Patrick Ryan Williams",
+      "Susan D. deFrance",
+      "Ana Miranda",
+      "Mario Ruales"
+    ],
+    "publisher": "National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.0508673102",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-britannica-huari",
+    "title": "Huari",
+    "sourceType": "institutional",
+    "citation": "Encyclopaedia Britannica: Huari；用于核对瓦里（华里）作为印加之前安第斯中部高原主要扩张国家及首都遗址概述。",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/Huari",
+    "accessedAt": "2026-11-29"
+  },
+  {
+    "id": "source-osm-wari-ayacucho",
+    "title": "OpenStreetMap Node 411300528: Complejo Arqueológico Wari",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 411300528 (Complejo Arqueológico Wari, Ayacucho, Peru)；提供瓦里古城遗址 WGS 84 实测坐标锚点（-13.0613056, -74.1980323）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/411300528",
+    "accessedAt": "2026-11-29"
+  }
+]

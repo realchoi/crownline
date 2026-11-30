@@ -1,0 +1,54 @@
+[
+  {
+    "id": "geo-greco-bactrian-bactra",
+    "polityId": "polity-greco-bactrian-kingdom",
+    "periods": [
+      {
+        "start": { "year": -250, "precision": "circa" },
+        "end": { "year": -125, "precision": "circa" }
+      }
+    ],
+    "placeName": "Bactra",
+    "role": "capital",
+    "coordinates": { "latitude": 36.7679, "longitude": 66.9011 },
+    "positionPrecision": "approximate",
+    "positionNote": "古巴克特拉（Bactra / Zariaspa，今阿富汗北部巴尔赫）为阿契美尼德、塞琉古及希腊-巴克特里亚王国核心都城；前208—前206年欧西德莫斯一世即在此城顶住塞琉古安条克三世两年围城。坐标直接采用 Pleiades 第 961886 号 reprPoint 实测值（36.7679409, 66.9010968），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-bactria-i",
+        "locator": "The Greco-Bactrian Kingdom：Bactra (modern Balkh) as capital and 208–206 BCE siege site"
+      },
+      {
+        "sourceId": "source-pleiades-bactra",
+        "locator": "Pleiades 961886 (Bactra/Zariaspa) reprPoint：36.7679409, 66.9010968"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-greco-bactrian-ai-khanoum",
+    "polityId": "polity-greco-bactrian-kingdom",
+    "periods": [
+      {
+        "start": { "year": -250, "precision": "circa" },
+        "end": { "year": -145, "precision": "circa" }
+      }
+    ],
+    "placeName": "Ai-Khanoum",
+    "role": "political-center",
+    "coordinates": { "latitude": 37.1659, "longitude": 69.4121 },
+    "positionPrecision": "exact",
+    "positionNote": "阿伊哈努姆（Ai-Khanoum，或即「阿姆河畔亚历山大里亚」）位于阿姆河与科克恰河汇流处，法国考古队（DAFA）发掘出希腊剧场、体育馆、王宫国库与欧克拉提德一世第24年纪年陶铭，约前145年前后遭游牧入侵摧毁废弃。坐标直接采用 Pleiades 第 971693 号 reprPoint 实测值（37.1658516, 69.4121365），不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-ay-kanom",
+        "locator": "History & Excavations：Hellenistic royal/administrative city destroyed c. 145 BCE"
+      },
+      {
+        "sourceId": "source-pleiades-ai-khanoum",
+        "locator": "Pleiades 971693 (Ai Khanoum / Alexandria Oxiana?) reprPoint：37.1658516, 69.4121365"
+      }
+    ],
+    "confidence": "high"
+  }
+]

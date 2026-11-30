@@ -2820,4 +2820,147 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(overflow).toBe(false);
     expect(pageErrors).toEqual([]);
   });
+
+  test("阶段 6 · 东南亚、中亚与美洲前后阶段衔接脉络：1025巨港/1507赫拉特信标、河中/马六甲/安第斯钻芯、撒马尔罕五朝年轮柱与无文字政权详情无障碍", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    // 1. 1025 年朱罗跨海突袭室利佛逝（巨港）事件信标与无障碍扫描。
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=1025");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 1025 年");
+
+    if (isMobile) {
+      await atlas
+        .getByRole("navigation", { name: "大区飞镜预设" })
+        .getByRole("button", { name: /南亚/ })
+        .click();
+    }
+
+    const cholaSrivijayaBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：朱罗罗贞陀罗一世跨海突袭室利佛逝巨港与诸港/
+    });
+    await expect(cholaSrivijayaBeacon).toBeVisible({ timeout: 5000 });
+    await cholaSrivijayaBeacon.click();
+
+    const raidPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：朱罗罗贞陀罗一世跨海突袭室利佛逝巨港与诸港"
+    });
+    await expect(raidPanel).toBeVisible();
+    await expect(raidPanel).toContainText("Palembang");
+    await expect(raidPanel).toContainText("朱罗帝国");
+    await expect(raidPanel).toContainText("室利佛逝");
+    await expectNoSeriousA11yViolations(page);
+
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(raidPanel).toHaveCount(0);
+    }
+
+    // 2. 验证河中—阿姆河走廊（39.7°N, 65.7°E，400 km）地理历史钻芯：希腊-巴克特里亚 → 萨曼 → 喀喇汗 → 花剌子模 → 帖木儿 → 布哈拉汗国，并叠加 1507 年全局关系弧线与赫拉特事件信标。
+    await page.goto("/?view=atlas&mode=point&year=1507&core=39.70,65.70,400&rel=global");
+    const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(corePanel).toBeVisible();
+    await expect(corePanel).toContainText("希腊-巴克特里亚王国");
+    await expect(corePanel).toContainText("喀喇汗王朝");
+    await expect(corePanel).toContainText("布哈拉汗国");
+    await expect(corePanel).toContainText("帖木儿帝国");
+    await expect(
+      atlas.getByRole("button", { name: /对比布哈拉汗国与帖木儿帝国：战争/ })
+    ).toBeVisible();
+    await corePanel.getByRole("button", { name: "关闭时空探针" }).click();
+    await expect(corePanel).toHaveCount(0);
+    await atlas
+      .getByRole("navigation", { name: "大区飞镜预设" })
+      .getByRole("button", { name: "全球" })
+      .click();
+
+    const heratBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：昔班尼汗攻陷赫拉特与帖木儿王朝终结/
+    });
+    await expect(heratBeacon).toBeVisible({ timeout: 5000 });
+    await heratBeacon.click();
+    const heratPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：昔班尼汗攻陷赫拉特与帖木儿王朝终结"
+    });
+    await expect(heratPanel).toBeVisible();
+    await expect(heratPanel).toContainText("Herat");
+    await expect(heratPanel).toContainText("布哈拉汗国");
+    await expectNoSeriousA11yViolations(page);
+
+    // 3. 验证马六甲海峡—苏门答腊（1.50°N, 103.50°E，800 km）地理钻芯与明—马六甲朝贡关系弧线。
+    await page.goto("/?view=atlas&mode=point&year=1453&core=1.50,103.50,800&rel=global");
+    const malaccaCorePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(malaccaCorePanel).toBeVisible();
+    await expect(malaccaCorePanel).toContainText("室利佛逝");
+    await expect(malaccaCorePanel).toContainText("马六甲苏丹国");
+    await expect(malaccaCorePanel).toContainText("1276—1399");
+    await expect(
+      atlas.getByRole("button", { name: /对比马六甲苏丹国与明：朝贡|对比明与马六甲苏丹国：朝贡/ })
+    ).toBeVisible();
+
+    // 4. 验证安第斯（-11.90°S, -73.80°W，800 km）地理钻芯与瓦里—蒂瓦纳库交流弧线：蒂瓦纳库、瓦里帝国、奇穆帝国与印加帝国完整贯通安第斯中期至晚期。
+    await page.goto("/?view=atlas&mode=point&year=751&core=-11.90,-73.80,800&rel=global");
+    const andesCorePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(andesCorePanel).toBeVisible();
+    await expect(andesCorePanel).toContainText("4 个政权");
+    await expect(andesCorePanel).toContainText("蒂瓦纳库");
+    await expect(andesCorePanel).toContainText("瓦里帝国");
+    await expect(andesCorePanel).toContainText("奇穆帝国");
+    await expect(andesCorePanel).toContainText("印加帝国");
+    await expect(
+      atlas.getByRole("button", { name: /对比瓦里帝国与蒂瓦纳库|对比蒂瓦纳库与瓦里帝国/ })
+    ).toBeVisible();
+
+    // 5. 桌面端验证 2.5D 古都年轮柱自动汇聚撒马尔罕（五朝叠柱）、布哈拉与八剌沙衮。
+    if (!isMobile) {
+      await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
+      await page.goto("/?view=atlas&mode=point&year=1644&strata=1");
+      await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
+      await expect(
+        atlas.locator('.atlas-strata-column[data-strata-column="Samarkand"]')
+      ).toBeVisible({ timeout: 5000 });
+      await expect(atlas.locator('.atlas-strata-column[data-strata-column="Bukhara"]')).toBeVisible(
+        {
+          timeout: 5000
+        }
+      );
+      await expect(
+        atlas.locator('.atlas-strata-column[data-strata-column="Balasagun"]')
+      ).toBeVisible({ timeout: 5000 });
+    }
+
+    // 6. 暗色主题下校验无具名王表美洲政权（蒙特阿尔万、蒂瓦纳库、瓦里）及带原名东南亚政权（室利佛逝、马六甲）详情弹窗：不泄漏内部审查键名且零严重无障碍违规。
+    await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+    for (const [polityId, expectedTitle, expectedExtra] of [
+      ["polity-zapotec-monte-alban", "萨波特克蒙特阿尔万政权", "蒙特阿尔万"],
+      ["polity-tiwanaku-state", "蒂瓦纳库", "阿尔蒂普拉诺"],
+      ["polity-wari-empire", "瓦里帝国", "阿亚库乔"],
+      ["polity-srivijaya-empire", "室利佛逝", "Śrīvijaya"],
+      ["polity-malacca-sultanate", "马六甲苏丹国", "ملاك"]
+    ] as const) {
+      await page.goto(`/?detail=${polityId}`);
+      const dialog = page.getByRole("dialog");
+      await expect(dialog).toBeVisible();
+      await expect(dialog).toContainText(expectedTitle);
+      await expect(dialog).toContainText(expectedExtra);
+      await expect(dialog).not.toContainText("reviewed-unavailable");
+      await expect(dialog).not.toContainText("rulerDetails");
+      await expect(dialog).not.toContainText("localNames");
+      await expectNoSeriousA11yViolations(page);
+    }
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
 });

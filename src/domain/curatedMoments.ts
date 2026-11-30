@@ -96,12 +96,12 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     id: "moment-qin-unification",
     year: -221,
     title: "秦统一与欧亚",
-    subtitle: "秦始皇建制，同期覆盖孔雀、塞琉古、安息、托勒密、迦太基与罗马共和国",
+    subtitle: "秦始皇建制，同期覆盖希腊-巴克特里亚、孔雀、塞琉古、安息、托勒密、迦太基与罗马共和国",
     regionScope: { mode: "global" },
     viewMode: "timeline",
     voyage: {
       kicker: "公元前 221 年 · 欧亚非古典共时切片",
-      summary: "从咸阳出发西望恒河、两河与地中海，观照前 221 年欧亚非主要古典政权共时格局。",
+      summary: "从咸阳出发西望阿姆河、恒河、两河与地中海，观照前 221 年欧亚非古典政权共时格局。",
       waypoints: [
         {
           id: "qin-xianyang",
@@ -114,22 +114,24 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
         },
         {
           id: "qin-maurya-west-asia",
-          title: "恒河至两河 · 孔雀、塞琉古与安息",
-          caption: "南亚孔雀帝国据华氏城，西亚塞琉古帝国与新兴安息帝国并立伊朗高原与两河流域。",
+          title: "阿姆河至两河 · 巴克特里亚、孔雀、塞琉古与安息",
+          caption:
+            "中亚阿姆河流域希腊-巴克特里亚王国与南亚孔雀帝国隔兴都库什山互通商路，西亚塞琉古与新兴安息帝国并立两河与伊朗高原。",
           highlightEntityIds: [
+            "polity-greco-bactrian-kingdom",
             "polity-maurya-empire",
             "polity-seleucid-empire",
             "polity-parthian-empire"
           ],
-          camera: { longitude: 60, latitude: 31, zoom: 2.6, pitch: 18, bearing: 0 },
-          showRelationships: false,
+          camera: { longitude: 62, latitude: 32, zoom: 2.65, pitch: 18, bearing: 0 },
+          showRelationships: true,
           dwellMs: 5400
         },
         {
           id: "qin-mediterranean-nile",
           title: "地中海与尼罗河 · 罗马、迦太基、托勒密与库施",
           caption:
-            "西地中海罗马共和国与迦太基长期对峙；尼罗河流域托勒密王国与库施王国在下努比亚保持文化交流。",
+            "西地中海罗马共和国与迦太基长期对峙；尼罗河流域托勒密王国与库施王国在下努比亚保持文化交流；大洋彼岸瓦哈卡谷地亦已矗立萨波特克蒙特阿尔万山顶都城。",
           highlightEntityIds: [
             "polity-roman-republic",
             "polity-carthage",
@@ -147,21 +149,25 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     id: "moment-han-silk-road",
     year: 100,
     title: "汉与贵霜丝路",
-    subtitle: "东汉、贵霜、安息与罗马连通陆海丝路，同期并立阿克苏姆、库施与蒂卡尔",
+    subtitle: "东汉、贵霜、安息与罗马连通陆海丝路，同期并立扶南、阿克苏姆、萨波特克与蒂卡尔",
     regionScope: { mode: "global" },
     viewMode: "map",
     voyage: {
       kicker: "公元 100 年 · 欧亚丝路与跨洋并立",
       summary:
-        "循洛阳、贝格拉姆、泰西封至罗马的已校订丝路贸易弧线西望，再转向红海与中美洲古典早期。",
+        "自洛阳、贝格拉姆与湄公河下游启程，循泰西封至罗马的已校订丝路贸易弧线西望，再转向红海与中美洲前古典晚期。",
       waypoints: [
         {
           id: "han-silk-corridor",
-          title: "洛阳至贝格拉姆 · 东汉与贵霜",
+          title: "洛阳至贝格拉姆 · 东汉、贵霜与扶南",
           caption:
-            "公元 100 年，东汉都洛阳、贵霜据贝格拉姆；经中亚—南亚通道形成已校订的丝路贸易往来。",
-          highlightEntityIds: ["polity-cn-eastern-han", "polity-kushan-empire"],
-          camera: { longitude: 91, latitude: 35, zoom: 3.05, pitch: 18, bearing: 0 },
+            "公元 100 年，东汉都洛阳、贵霜据贝格拉姆，经中亚—南亚通道形成已校订丝路贸易往来；南海彼端湄公河下游扶南王国亦在吴哥博雷—俄厄运河网兴起。",
+          highlightEntityIds: [
+            "polity-cn-eastern-han",
+            "polity-kushan-empire",
+            "polity-funan-kingdom"
+          ],
+          camera: { longitude: 94, latitude: 28, zoom: 2.7, pitch: 18, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         },
@@ -186,10 +192,11 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
         },
         {
           id: "han-tikal",
-          title: "佩滕丛林 · 玛雅蒂卡尔",
-          caption: "大洋彼岸的中美洲低地，玛雅城邦蒂卡尔已在同一世纪步入古典期早期发展。",
-          highlightEntityIds: ["polity-maya-tikal"],
-          camera: { longitude: -89.6, latitude: 17.2, zoom: 3.55, pitch: 16, bearing: 0 },
+          title: "瓦哈卡与佩滕 · 萨波特克蒙特阿尔万与蒂卡尔",
+          caption:
+            "大洋彼岸的中美洲，瓦哈卡谷地的萨波特克蒙特阿尔万政权与佩滕低地的玛雅城邦蒂卡尔已在同一世纪并行演进。",
+          highlightEntityIds: ["polity-zapotec-monte-alban", "polity-maya-tikal"],
+          camera: { longitude: -93.0, latitude: 17.1, zoom: 3.55, pitch: 16, bearing: 0 },
           showRelationships: false,
           dwellMs: 5400
         }
@@ -248,16 +255,17 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
           id: "tang-global-horizon",
           title: "八世纪中叶 · 跨洲共时全览",
           caption:
-            "放大至大洲尺度可见，西非加纳、尼罗河中游马库里亚、东非阿克苏姆、南亚遮娄其与中美洲玛雅诸城邦均在同年并行演进。",
+            "放大至大洲尺度可见，西非加纳、尼罗河中游马库里亚、南亚遮娄其与苏门答腊室利佛逝在欧亚非大陆海陆并行；大洋彼岸的安第斯高原亦正值瓦里与蒂瓦纳库盛期。",
           highlightEntityIds: [
             "polity-cn-tang",
             "polity-tibet-empire",
             "polity-byzantine-empire",
             "polity-chalukya-dynasty",
+            "polity-srivijaya-empire",
             "polity-makuria-kingdom",
             "polity-ghana-empire"
           ],
-          camera: { longitude: 52, latitude: 24, zoom: 1.95, pitch: 10, bearing: 0 },
+          camera: { longitude: 52, latitude: 20, zoom: 1.9, pitch: 10, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         }
@@ -300,15 +308,17 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
           id: "africa-eurasia-973",
           title: "十世纪后期 · 非洲与欧亚共时全览",
           caption:
-            "十世纪后期，西非萨赫勒、尼罗河走廊与东亚北宋开封、西亚阿拔斯及拜占庭并行演进；未点亮区域不代表历史上无政权。",
+            "十世纪后期，西非萨赫勒、尼罗河走廊与中亚喀喇汗、东亚北宋开封、苏门答腊室利佛逝及拜占庭并行演进；未点亮区域不代表历史上无政权。",
           highlightEntityIds: [
             "polity-ghana-empire",
             "polity-makuria-kingdom",
             "polity-fatimid-caliphate",
             "polity-byzantine-empire",
-            "polity-cn-northern-song"
+            "polity-karakhanid-khanate",
+            "polity-cn-northern-song",
+            "polity-srivijaya-empire"
           ],
-          camera: { longitude: 48, latitude: 25, zoom: 1.95, pitch: 10, bearing: 0 },
+          camera: { longitude: 54, latitude: 22, zoom: 1.9, pitch: 10, bearing: 0 },
           showRelationships: true,
           dwellMs: 5600
         }
@@ -324,7 +334,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     viewMode: "map",
     voyage: {
       kicker: "公元 1271 年 · 陆海格局重构",
-      summary: "自草原上都与临安对峙出发，经德里与吴哥，远眺印度洋黄金贸易与欧洲诸国。",
+      summary: "自草原上都与临安对峙出发，经德里、吴哥与苏门答腊，远眺印度洋黄金贸易与欧洲诸国。",
       waypoints: [
         {
           id: "yuan-east-asia",
@@ -337,15 +347,17 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
         },
         {
           id: "yuan-south-southeast-asia",
-          title: "德里至吴哥 · 南亚与中南半岛",
-          caption: "同期南亚与东南亚上，德里苏丹国、蒲甘、素可泰、高棉帝国与占婆各自鼎立。",
+          title: "德里至苏门答腊 · 南亚与东南亚",
+          caption:
+            "同期南亚与东南亚上，德里苏丹国、蒲甘、素可泰、高棉帝国、占婆与以占碑为中心的晚期室利佛逝各自鼎立。",
           highlightEntityIds: [
             "polity-delhi-sultanate",
             "polity-pagan-kingdom",
             "polity-sukhothai-kingdom",
-            "polity-khmer-empire"
+            "polity-khmer-empire",
+            "polity-srivijaya-empire"
           ],
-          camera: { longitude: 92, latitude: 19, zoom: 3.1, pitch: 16, bearing: 0 },
+          camera: { longitude: 94, latitude: 15, zoom: 2.85, pitch: 16, bearing: 0 },
           showRelationships: false,
           dwellMs: 5200
         },
@@ -390,13 +402,14 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
         },
         {
           id: "turning-ming-ocean",
-          title: "紫禁城与印度洋 · 明朝对外网络",
+          title: "紫禁城、马六甲与印度洋 · 明朝对外网络",
           caption:
-            "明朝定都北京，维系与朝鲜、琉球的朝贡体系；中国瓷器亦经印度洋网络远抵东非基尔瓦。",
+            "明朝定都北京，维系与朝鲜、琉球及海峡枢轴马六甲苏丹国的朝贡外交；中国瓷器亦经印度洋网络远抵东非基尔瓦。",
           highlightEntityIds: [
             "polity-cn-ming",
             "polity-joseon-dynasty",
             "polity-ryukyu-kingdom",
+            "polity-malacca-sultanate",
             "polity-kilwa-sultanate"
           ],
           camera: { longitude: 88, latitude: 18, zoom: 2.25, pitch: 14, bearing: 0 },
@@ -428,7 +441,8 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     viewMode: "timeline",
     voyage: {
       kicker: "公元 1644 年 · 鼎革之际与欧亚格局",
-      summary: "近观北京与南京的政权更迭，继而延展至东亚海陆外交网络与欧亚三大近代早期帝国。",
+      summary:
+        "近观北京与南京的政权更迭，继而延展至东亚海陆外交网络，并西望莫卧儿、布哈拉汗国、萨法维与奥斯曼并立的近代早期欧亚格局。",
       waypoints: [
         {
           id: "mq-beijing-nanjing",
@@ -456,15 +470,16 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
         },
         {
           id: "mq-eurasian-empires",
-          title: "十七世纪欧亚帝国 · 阿格拉至伊斯坦布尔",
+          title: "十七世纪欧亚帝国与汗国 · 阿格拉、布哈拉至伊斯坦布尔",
           caption:
-            "同期欧亚西中部的莫卧儿、萨法维与奥斯曼三大帝国正值阿格拉、伊斯法罕与伊斯坦布尔盛期。",
+            "同期欧亚西中部的莫卧儿、中亚布哈拉汗国、萨法维与奥斯曼正值阿格拉、布哈拉、伊斯法罕与伊斯坦布尔并立格局。",
           highlightEntityIds: [
             "polity-mughal-empire",
+            "polity-bukhara-khanate",
             "polity-safavid-iran",
             "polity-ottoman-empire"
           ],
-          camera: { longitude: 56, latitude: 31, zoom: 2.65, pitch: 15, bearing: 0 },
+          camera: { longitude: 58, latitude: 33, zoom: 2.65, pitch: 15, bearing: 0 },
           showRelationships: false,
           dwellMs: 5600
         }

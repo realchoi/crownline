@@ -1,0 +1,37 @@
+[
+  {
+    "id": "geo-funan-angkor-borei",
+    "polityId": "polity-funan-kingdom",
+    "periods": [
+      {
+        "start": { "year": 100, "precision": "circa" },
+        "end": { "year": 550, "precision": "circa" }
+      }
+    ],
+    "placeName": "Angkor Borei",
+    "role": "political-center",
+    "coordinates": { "latitude": 10.9958, "longitude": 104.9753 },
+    "positionPrecision": "approximate",
+    "positionNote": "吴哥博雷（今柬埔寨茶胶省）为扶南时期湄公河三角洲规模最大的砖墙环绕内陆政治中心，并通过人工古运河直连越南南部沿海商港俄厄（Óc Eo，约 10.2558, 105.1535）。坐标取 OSM Node 3712549925（并经 UNESCO 预备名单第 6455 号档案与斯塔克考古研究核对）作历史中心锚点，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-angkor-borei",
+        "locator": "Tentative List Ref. 6455：Angkor Borei walled settlement and canal link to Oc Eo as Funan inland capital"
+      },
+      {
+        "sourceId": "source-unesco-oc-eo",
+        "locator": "Tentative List Ref. 6572：Oc Eo–Ba The archaeological site linked by ancient canal to Angkor Borei"
+      },
+      {
+        "sourceId": "source-carter-stark-angkor-borei-2020",
+        "locator": "pp. 32–40：Angkor Borei archaeological chronology and Mekong Delta Funan trade network"
+      },
+      {
+        "sourceId": "source-osm-angkor-borei",
+        "locator": "OSM Node 3712549925 (Angkor Borei)：10.9958363, 104.9753308"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "吴哥博雷与俄厄双核心考古地位确凿，但扶南早期王廷是否始终固定于单一中心仍有学术讨论。"
+  }
+]

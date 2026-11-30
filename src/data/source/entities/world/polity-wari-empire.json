@@ -1,0 +1,70 @@
+{
+  "order": 1310,
+  "entities": [
+    {
+      "id": "polity-wari-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "瓦里帝国",
+        "aliases": [
+          "瓦里国家",
+          "华里帝国",
+          "Wari Empire",
+          "Huari Empire",
+          "Wari State"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 600, "precision": "circa" },
+          "end": { "year": 1000, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用安第斯中期视域考古学（Schreiber 1992、Moseley et al. 2005、Jennings 2024）通行的约公元600—1000年瓦里帝国口径：公元6世纪末至7世纪初兴起于秘鲁中部高原阿亚库乔盆地华里（Huari）古城，在约600—1000年间于库斯科近郊皮基利亚克塔（Pikillacta）、北部维拉科查潘帕及南部莫克瓜河谷塞罗巴乌尔（Cerro Baúl）建立标准化网格建筑与飞地，并于约公元1000年前后系统撤离与瓦解。需注意当代考古学（如 Justin Jennings 2024）对瓦里究竟属于高度集权领土帝国抑或「低权力马赛克式」地方精英联盟网络仍展开深入争论，已列约550—1050年宽幅地层替代口径。瓦里虽已使用结绳记事（奇普 khipu）辅助行政，但无已释读的具名王表或绝对统治纪年；「瓦里/华里」系后世当地地名，无法安全复原同期官方自称，故统治者任期与原名栏均保持缺省。",
+      "alternativeChronologies": [
+        {
+          "label": "宽幅考古地层口径（约550—1050年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 550, "precision": "circa" },
+              "end": { "year": 1050, "precision": "circa" }
+            }
+          ],
+          "note": "包含阿亚库乔盆地早期国家化过渡（约550年）及部分外围殖民据点延续至11世纪前半期的放射性碳测年跨度。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-jennings-wari-2024",
+              "locator": "pp. 251–262：Middle Horizon Wari chronology (c. 550/600–1000/1050 CE) and regional mosaic debate"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-americas"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元7至10世纪以秘鲁中部安第斯高原阿亚库乔盆地华里（Huari）为都城的扩张型早期国家，与南方的蒂瓦纳库共同塑造了南美安第斯「中期视域」（Middle Horizon），直接为后来奇穆与印加帝国奠定制度先声。瓦里率先在秘鲁高原大规模兴筑标准化正交网格行政中心、山地梯田水利、早期道路干线以及用于账目统计的结绳（奇普）体系，并通过华美织物、彩陶与胡椒木果酒（chicha de molle）宴饮仪轨维系跨谷地政治关系。在秘鲁南部莫克瓜河谷，瓦里于海拔险峻的塞罗巴乌尔平顶山修筑直面蒂瓦纳库聚落的飞地要塞并持续经营近四百年，直至约公元1000年前后经由庄严焚毁酿酒坊的仪礼有序撤离。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-schreiber-wari-1992",
+          "locator": "Ch. 1 & 3：Wari state expansion, provincial centers (Pikillacta/Jincamocco), and imperial mosaic model"
+        },
+        {
+          "sourceId": "source-jennings-wari-2024",
+          "locator": "pp. 249–296：reassessment of Wari imperialism, administrative architecture, and regional interaction"
+        },
+        {
+          "sourceId": "source-britannica-huari",
+          "locator": "正文：Huari capital near Ayacucho and Middle Horizon Andean expansion (c. 600–1000 CE)"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "华里古城、皮基利亚克塔与塞罗巴乌尔考古发掘确证600—1000年间存在大规模跨区域组织，但起讫年代依赖放射性碳测年且帝国集权程度存在学术争论。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}

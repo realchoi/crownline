@@ -363,4 +363,34 @@ describe("atlasCamera", () => {
     );
     expect(nearPair.zoom).toBe(4.5);
   });
+
+  it("南亚与东南亚预设在桌面与移动窄屏下同时容纳德里至满者伯夷而不坠入底部操控区", () => {
+    const seaGlobe = getAtlasPresetCamera("south-southeast-asia", "globe");
+    const seaMercator = getAtlasPresetCamera("south-southeast-asia", "mercator");
+    expect(seaGlobe.latitude).toBeLessThanOrEqual(9);
+    expect(seaGlobe.zoom).toBeLessThanOrEqual(2.55);
+    expect(seaMercator.latitude).toBeLessThanOrEqual(9);
+
+    const keyPoints = [
+      { name: "Delhi", latitude: 28.6139, longitude: 77.209 },
+      { name: "Ayutthaya", latitude: 14.3532, longitude: 100.5689 },
+      { name: "Melaka", latitude: 2.1917, longitude: 102.2625 },
+      { name: "Palembang", latitude: -2.9888, longitude: 104.7569 },
+      { name: "Trowulan", latitude: -7.55, longitude: 112.38 }
+    ];
+
+    for (const vp of [
+      { width: 1280, height: 800, minY: 110, maxY: 660 },
+      { width: 412, height: 915, minY: 228, maxY: 575 }
+    ]) {
+      for (const point of keyPoints) {
+        const projected = projectPointForFallback(point, seaGlobe, "globe", vp);
+        expect(projected.visible, `${point.name}@${vp.width}`).toBe(true);
+        expect(projected.x, `${point.name}@${vp.width}`).toBeGreaterThan(20);
+        expect(projected.x, `${point.name}@${vp.width}`).toBeLessThan(vp.width - 20);
+        expect(projected.y, `${point.name}@${vp.width}`).toBeGreaterThanOrEqual(vp.minY);
+        expect(projected.y, `${point.name}@${vp.width}`).toBeLessThanOrEqual(vp.maxY);
+      }
+    }
+  });
 });

@@ -225,7 +225,7 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     );
     expect(tangSecond?.interruptionBefore).toMatchObject({ gapStartYear: 691, gapEndYear: 704 });
 
-    // 安第斯预设：400km 命中库斯科（印加），800km 同时命中昌昌（奇穆）与库斯科（印加）。
+    // 安第斯预设：400km 命中华里（瓦里帝国）与库斯科（印加帝国），800km 进一步命中昌昌（奇穆帝国）与蒂瓦纳库。
     const andes = CORE_SAMPLE_PRESETS.find((preset) => preset.id === "andes")!;
     const andes400 = buildGeoCoreSample(
       andes.coordinates,
@@ -239,8 +239,21 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
       artifacts.index.entities,
       artifacts.geography.geographicSnapshots
     );
-    expect(andes400.polityCount).toBe(1);
-    expect(andes800.polityCount).toBe(2);
+    expect(andes400.polityCount).toBe(2);
+    expect(andes400.strata.map((s) => s.entity.id)).toEqual([
+      "polity-wari-empire",
+      "polity-inca-empire"
+    ]);
+    expect(andes400.gaps).toEqual([
+      expect.objectContaining({ startYear: 1001, endYear: 1437, gapYears: 437 })
+    ]);
+    expect(andes800.polityCount).toBe(4);
+    expect(andes800.strata.map((s) => s.entity.id)).toEqual([
+      "polity-tiwanaku-state",
+      "polity-wari-empire",
+      "polity-chimu-empire",
+      "polity-inca-empire"
+    ]);
 
     // 太平洋中空区域诚实返回空结果。
     const ocean = buildGeoCoreSample(
@@ -510,6 +523,96 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     expect(mapungubweStratum.isActiveInCurrentYear).toBe(true);
     expect(mapungubweStratum.isOverlapping).toBe(true);
     expect(mapungubweStratum.concurrentPolityNames).toContain("大津巴布韦王国");
+  });
+
+  it("在真实河中—阿姆河、中南半岛—马六甲海峡与中美洲瓦哈卡钻芯中保持跨公元前后纪年与诚实间隙", () => {
+    // 1. 河中—阿姆河走廊（39.7°N, 65.7°E，400 km）：希腊-巴克特里亚巴克特拉（-250..-125）→ 跨公元前后间隙（-124..818，共 942 年）→ 萨曼 → 喀喇汗 → 塞尔柱 → 花剌子模 → 帖木儿 → 布哈拉汗国。
+    const transoxiana = buildGeoCoreSample(
+      { latitude: 39.7, longitude: 65.7 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1644 }
+    );
+    expect(transoxiana.polityCount).toBe(7);
+    expect(transoxiana.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-greco-bactrian-bactra",
+      "geo-samanid-samarkand",
+      "geo-samanid-bukhara",
+      "geo-karakhanid-samarkand",
+      "geo-seljuk-merv",
+      "geo-khwarazmian-samarkand",
+      "geo-timurid-samarkand",
+      "geo-bukhara-samarkand",
+      "geo-bukhara-bukhara"
+    ]);
+    expect(transoxiana.gaps).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ startYear: -124, endYear: 818, gapYears: 942 })
+      ])
+    );
+    expect(
+      transoxiana.strata.find((s) => s.snapshot.id === "geo-bukhara-bukhara")!.isActiveInCurrentYear
+    ).toBe(true);
+    expect(transoxiana.strata.every((s) => s.startYear !== 0 && s.endYear !== 0)).toBe(true);
+
+    // 2. 马六甲海峡—苏门答腊钻芯（1.5°N, 103.5°E，800 km）：室利佛逝巨港（671..1079）→ 穆阿罗占碑（1080..1275）→ 间隙（1276..1399）→ 马六甲苏丹国（1400..1511）。
+    const malaccaStrait = buildGeoCoreSample(
+      { latitude: 1.5, longitude: 103.5 },
+      800,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1453 }
+    );
+    expect(malaccaStrait.polityCount).toBe(2);
+    expect(malaccaStrait.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-srivijaya-palembang",
+      "geo-srivijaya-muaro-jambi",
+      "geo-malacca-melaka"
+    ]);
+    expect(malaccaStrait.gaps).toEqual([
+      expect.objectContaining({ startYear: 1276, endYear: 1399, gapYears: 124 })
+    ]);
+    expect(
+      malaccaStrait.strata.find((s) => s.snapshot.id === "geo-malacca-melaka")!
+        .isActiveInCurrentYear
+    ).toBe(true);
+
+    // 3. 湄公河下游—吴哥走廊（12.2°N, 104.4°E，400 km）：扶南吴哥博雷（100..550）→ 真腊未收录诚实间隙（551..801）→ 高棉吴哥（802..1431）。
+    const mekong = buildGeoCoreSample(
+      { latitude: 12.2, longitude: 104.4 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 243 }
+    );
+    expect(mekong.polityCount).toBe(2);
+    expect(mekong.strata.map((s) => s.snapshot.id)).toEqual([
+      "geo-funan-angkor-borei",
+      "geo-khmer-angkor"
+    ]);
+    expect(mekong.gaps).toEqual([
+      expect.objectContaining({ startYear: 551, endYear: 801, gapYears: 251 })
+    ]);
+    expect(
+      mekong.strata.find((s) => s.snapshot.id === "geo-funan-angkor-borei")!.isActiveInCurrentYear
+    ).toBe(true);
+
+    // 4. 瓦哈卡山谷（17.05°N, -96.77°W，150 km）：萨波特克蒙特阿尔万跨公元前后（-500..750，持续 1250 年且跳过公元 0 年）。
+    const oaxaca = buildGeoCoreSample(
+      { latitude: 17.05, longitude: -96.77 },
+      150,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: -1 }
+    );
+    expect(oaxaca.polityCount).toBe(1);
+    expect(oaxaca.strata[0]).toMatchObject({
+      startYear: -500,
+      endYear: 750,
+      durationYears: 1250,
+      isActiveInCurrentYear: true
+    });
   });
 
   it("unprojectPointForFallback 与 projectPointForFallback 在球面与平面模式下互为精确逆运算", () => {

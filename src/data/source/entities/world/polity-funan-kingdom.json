@@ -1,0 +1,257 @@
+{
+  "order": 1230,
+  "entities": [
+    {
+      "id": "polity-funan-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "扶南王国",
+        "aliases": [
+          "扶南",
+          "扶南国",
+          "Funan",
+          "Kingdom of Funan"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 100, "precision": "circa" },
+          "end": { "year": 550, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用现代考古与东南亚史学通行的约公元100—550年湄公河下游扶南（吴哥博雷—俄厄运河网络）兴盛口径：1—6世纪吴哥博雷围城与俄厄海港遗址地层支持该地形成早期港市联盟与王权，3—6世纪《三国志》《晋书》《宋书》《南齐书》《梁书》及扶南晚期梵文碑铭保存了具名君主与对外通使纪年；6世纪中叶起内陆真腊兴起并逐步取代扶南主导地位。部分传统史学据《梁书》混填传说与俄厄早期器物将起点上推至约公元68年，亦有口径以《隋书》《旧唐书》所载7世纪初最后通使（约627年）为下限，均列为替代口径。「扶南」系汉文音译（学界多推测源自古高棉语 bnaṃ「山」或王衔 kurung bnaṃ），本土梵文碑铭未见统一领土国号，故原名栏保持缺省。统治者仅收录正史与碑铭直接支撑的四位具名代表君主，早中期缺乏绝对纪年时段保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "晚至7世纪初真腊完全并吞口径",
+          "existencePeriods": [
+            {
+              "start": { "year": 100, "precision": "circa" },
+              "end": { "year": 627, "precision": "circa" }
+            }
+          ],
+          "note": "计入6世纪后期扶南失势退居南部沿海后仍向隋唐遣使直至约627年前后彻底并入真腊的残存阶段。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-vickery-funan-reviewed-2003",
+              "locator": "pp. 122–135：6th–early 7th century transition from Funan to Zhenla in Chinese chronicles and inscriptions"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-southeast-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元1—6世纪兴起于湄公河下游三角洲及今柬埔寨南部、越南南部一带的东南亚最早跨海商贸与早期国家政权之一，衔接前史聚落与后来高棉文明。考古发掘证实其以内陆运河围城吴哥博雷（Angkor Borei）和沿海商港俄厄（Óc Eo）为双核心，借人工运河网连通印度洋、南亚、南海及中国东吴、南朝的远程海上贸易，并吸收印度婆罗门教、佛教、梵文碑铭与早期水工制度。现代学界（Stark、Vickery、Manguin）指出扶南更接近以港市与运河枢纽为核心的早期王权或松散政体网络，而非近代意义上的高度中央集权领土帝国；6世纪中叶后随南海航线与内陆政治重心转移，渐由上游真腊所取代。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-stark-early-mainland-sea-2006",
+          "locator": "pp. 412–421：Mekong Delta first-millennium CE archaeology, Angkor Borei, Oc Eo, and Funan state formation"
+        },
+        {
+          "sourceId": "source-vickery-funan-reviewed-2003",
+          "locator": "pp. 101–143：reassessment of Chinese records, Khmer/Sanskrit evidence, and Funan political organization"
+        },
+        {
+          "sourceId": "source-britannica-funan",
+          "locator": "正文：1st–6th century CE Mekong Delta Hinduized polity superseded by Chenla"
+        },
+        {
+          "sourceId": "source-unesco-oc-eo",
+          "locator": "Tentative List Ref. 6572：Oc Eo–Ba The maritime port and canal network of the Funan polity"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "吴哥博雷与俄厄考古地层及3—6世纪中国正史、梵文碑铭确证扶南存在，但立国与解体确年及早期政体集权程度仍有学术争论。"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-funan-fan-zhan",
+      "names": {
+        "primary": "范旃",
+        "aliases": ["Fan Zhan", "Fan Chan"]
+      },
+      "description": "3世纪前半期扶南国王。据《三国志·吴主传》与《梁书·扶南传》，范旃系大王范蔓姊子，篡位后曾遣使赴印度天竺，并于孙吴赤乌六年（243年）十二月遣使建业献乐人及方物，为扶南正史纪年明确可考的最早君主之一。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-sanguozhi-47",
+          "locator": "吴主传·赤乌六年（243年）十二月：扶南王范旃遣使献乐人及方物"
+        },
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：范旃篡范蔓自立及为范蔓遗子长所袭杀"
+        }
+      ]
+    },
+    {
+      "id": "person-funan-fan-xun",
+      "names": {
+        "primary": "范寻",
+        "aliases": ["Fan Xun", "Fan Hsun"]
+      },
+      "description": "3世纪中后期扶南国王，原为范旃大将，诛杀范长后自立。在位期间接待东吴使节康泰、朱应出访（约245—250年），促成最早关于扶南风俗与海上贸易的汉文亲历记述，并自西晋泰始、太康年间累次遣使通好。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：范寻自立、吴遣康泰与朱应出使寻国及晋武帝太康中遣使贡献"
+        },
+        {
+          "sourceId": "source-vickery-funan-reviewed-2003",
+          "locator": "pp. 109–113：Fan Xun receiving Kang Tai and Zhu Ying and Western Jin embassies (268–287 CE)"
+        }
+      ]
+    },
+    {
+      "id": "person-funan-kaundinya-jayavarman",
+      "names": {
+        "primary": "憍陈如·阇耶跋摩",
+        "aliases": ["Kaundinya Jayavarman", "Jayavarman of Funan", "阇邪跋摩"]
+      },
+      "description": "5世纪末至6世纪初扶南鼎盛期国王，见于《南齐书》《梁书》及扶南早期梵文碑铭（K.5）。齐永明中（484年）与梁天监二年（503年）累遣僧侣及使团通好南朝，获梁武帝敕封为「安南将军、扶南王」，卒于天监十三年（514年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：齐永明中遣使、天监二年敕封安南将军扶南王及天监十三年死"
+        },
+        {
+          "sourceId": "source-goodall-revire-funan-inscriptions-2021",
+          "locator": "pp. 258–266：Sanskrit epigraphy associated with Jayavarman (K.5) and late Funan royal titulature"
+        }
+      ]
+    },
+    {
+      "id": "person-funan-rudravarman",
+      "names": {
+        "primary": "留陀跋摩",
+        "aliases": ["Rudravarman", "留陁跋摩"]
+      },
+      "description": "扶南王国最后一位在南朝史籍与本土梵文碑铭（K.40）中均有明确记载的主要国王。天监十三年（514年）趁父憍陈如·阇耶跋摩逝世杀嫡弟自立，517—539年间多次遣使向梁朝献天竺旃檀瑞像与生犀，此后扶南渐衰。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：天监十三年留陁跋摩杀嫡弟自立，及天监十六年至大同五年（517–539年）累遣使献瑞像与生犀"
+        },
+        {
+          "sourceId": "source-goodall-revire-funan-inscriptions-2021",
+          "locator": "pp. 259–268：Rudravarman in Sanskrit epigraphy (K.40) and final phase of Funan kingship"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-funan-fan-zhan",
+      "personId": "person-funan-fan-zhan",
+      "polityId": "polity-funan-kingdom",
+      "titles": ["扶南王"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 243, "precision": "exact" },
+          "end": { "year": 243, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "《三国志·吴主传》确记赤乌六年（243年）十二月扶南王范旃遣使东吴，但其篡位起年与遇弑确年均无同期精确纪年；此处保守锚定有正史纪年支撑的243年，不倒推虚构早年任期，前后时段保留「资料尚未校订」。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-sanguozhi-47",
+          "locator": "吴主传·赤乌六年（243年）十二月：扶南王范旃遣使献乐人及方物"
+        },
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：范旃篡位与遇弑记述"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "243年遣使纪年确凿，但范旃总在位起讫年份缺乏同期纪年。"
+    },
+    {
+      "id": "reign-funan-fan-xun",
+      "personId": "person-funan-fan-xun",
+      "polityId": "polity-funan-kingdom",
+      "titles": ["扶南王"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 245, "precision": "circa" },
+          "end": { "year": 287, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "《梁书·扶南传》载东吴遣康泰、朱应出使范寻（约245—250年）及晋武帝太康中遣使贡献，结合《晋书·武帝纪》所载泰始四年（268年）及太康六至八年（285—287年）扶南入贡纪年，取文献有据之约245—287年区间；即位与卒年均无精确单年记载。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：吴遣康泰朱应使寻国与晋武帝太康中遣使贡献"
+        },
+        {
+          "sourceId": "source-vickery-funan-reviewed-2003",
+          "locator": "pp. 109–113：Fan Xun chronological anchors from Wu mission to 287 CE Jin embassy"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "东吴使团与西晋太康年间通使均见正史，具体即位与卒年属约年估算。"
+    },
+    {
+      "id": "reign-funan-kaundinya-jayavarman",
+      "personId": "person-funan-kaundinya-jayavarman",
+      "polityId": "polity-funan-kingdom",
+      "titles": ["扶南王"],
+      "localTitles": ["Śrī Jayavarman"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 478, "precision": "circa" },
+          "end": { "year": 514, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "《南齐书》《梁书》确记其于齐永明二年（484年）已在位、梁天监二年（503年）受封，并于天监十三年（514年）去世；即位起年据学界通行约478—480年口径，终年514年精确可考。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：齐永明中至梁天监十三年（514年）死"
+        },
+        {
+          "sourceId": "source-goodall-revire-funan-inscriptions-2021",
+          "locator": "pp. 258–264：Jayavarman chronology corroborated by Chinese annals and K.5 inscription"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "514年卒年由《梁书》确记，即位起年属约年口径。"
+    },
+    {
+      "id": "reign-funan-rudravarman",
+      "personId": "person-funan-rudravarman",
+      "polityId": "polity-funan-kingdom",
+      "titles": ["扶南王"],
+      "localTitles": ["Śrī Rudravarman"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 514, "precision": "exact" },
+          "end": { "year": 550, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "《梁书·扶南传》确记其于天监十三年（514年）自立，并连续遣使至梁大同五年（539年）；其后卒年无确切史载，学界多以约550年前后为其统治与扶南盛期终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-wikisource-liangshu-54",
+          "locator": "诸夷传·扶南国：天监十三年自立及至大同五年（539年）遣使贡献"
+        },
+        {
+          "sourceId": "source-britannica-funan",
+          "locator": "正文：Rudravarman (514–c. 550 CE) as last major king of Funan"
+        }
+      ],
+      "confidence": "medium",
+      "confidenceNote": "514年即位与539年仍在位有正史支撑，终年约550年为学术约估。"
+    }
+  ],
+  "reignVacancies": []
+}

@@ -1,0 +1,447 @@
+[
+  {
+    "id": "relationship-funan-eastern-wu-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-funan-kingdom", "role": "遣使与接待回访方" },
+      { "entityId": "polity-cn-eastern-wu", "role": "受使与派使回访方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 243, "precision": "exact" },
+        "end": { "year": 250, "precision": "circa" }
+      }
+    ],
+    "summary": "赤乌六年（243年）十二月扶南王范旃遣使抵孙吴建业献乐人及方物；随后东吴遣中郎康泰、宣化从事朱应泛海回访扶南新王范寻（约245—250年），留下最早详尽记述湄公河下游与南海航路的汉文域外见闻。双方系跨海双边通使与商业地理交涉，并非领土隶属。",
+    "eventIds": ["event-funan-embassy-eastern-wu-243"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-sanguozhi-47",
+        "locator": "卷四十七 吴主传·赤乌六年（243）十二月：扶南王范旃遣使献乐人及方物"
+      },
+      {
+        "sourceId": "source-wikisource-liangshu-54",
+        "locator": "卷五十四 诸夷传·扶南国：吴时遣中郎康泰、宣化从事朱应使于范寻国（约245—250年）"
+      }
+    ],
+    "confidence": "high",
+    "confidenceNote": "243年范旃遣使东吴见《三国志》确年，东吴遣康泰、朱应回访《梁书》未系单年，学界据范寻嗣立与吴主孙权晚年推算为约245—250年。"
+  },
+  {
+    "id": "relationship-funan-liang-tribute",
+    "type": "tribute",
+    "participants": [
+      { "entityId": "polity-funan-kingdom", "role": "遣使朝贡与佛教文化交流方" },
+      { "entityId": "polity-cn-liang", "role": "册封与回赐方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 503, "precision": "exact" },
+        "end": { "year": 539, "precision": "exact" }
+      }
+    ],
+    "summary": "据《梁书·扶南传》，天监二年（503年）扶南王憍陈如·阇耶跋摩遣使献珊瑚佛像与方物，梁武帝敕封为「安南将军、扶南王」；其后511、514年及新王留陀跋摩在位期间（517、519、520、530、535、539年）累遣使献天竺旃檀瑞像、香药与生犀，大同五年（539年）梁廷亦诏遣沙门释云宝随使往迎佛发；此外南朝高僧传等佛教史料亦记扶南僧侣赴建康译经。此系礼仪册封与跨海佛教商贸框架，不等同于政治臣属。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-liangshu-54",
+        "locator": "卷五十四 诸夷传·扶南国：天监二年（503）册封憍陈如·阇耶跋摩至大同五年（539）留陀跋摩遣使贡献"
+      },
+      {
+        "sourceId": "source-vickery-funan-reviewed-2003",
+        "locator": "pp. 113–122：503–539 CE Funan embassies to Liang court and Buddhist scholarly exchange"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-srivijaya-northern-song-tribute",
+    "type": "tribute",
+    "participants": [
+      { "entityId": "polity-srivijaya-empire", "role": "海上遣使朝贡与贸易方" },
+      { "entityId": "polity-cn-northern-song", "role": "受贡、赐额与市舶回赐方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 960, "precision": "exact" },
+        "end": { "year": 1091, "precision": "exact" }
+      }
+    ],
+    "summary": "《宋史·三佛齐传》记载自建隆元年（960年）九月至元祐六年（1091年），室利佛逝（三佛齐）频繁遣使入贡北宋（其后绍圣年间约1094—1097年亦再入贡，南宋绍兴二十六年与淳熙五年仍有通使），进献乳香、象牙、真珠、琉璃瓶、龙脑等印度洋与南海转口货品，并借广州与京师官方礼赏开展大规模海上贸易。其中咸平六年（1003年）宋真宗赐「承天万寿」寺额与铜钟，大中祥符元年（1008年）许其使陪位泰山朝觐坛，元丰二年（1079年）优赐钱六万四千缗。本区间依北宋确年记载取960—1091年；此系朝贡礼仪与市舶互市框架，绝不代表北宋对苏门答腊行使政治臣属或领土管辖。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-songshi-489",
+        "locator": "卷四百八十九 外国五·三佛齐国：建隆元年（960）至元祐六年（1091）历次遣使入贡（及绍圣中再贡）、咸平六年（1003）赐承天万寿寺额与元丰二年（1079）优赐"
+      },
+      {
+        "sourceId": "source-sen-chola-srivijaya-2009",
+        "locator": "pp. 61–70：Srivijaya's frequent tribute-trade missions to Northern Song court"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-chola-srivijaya-naval-war-1025",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-chola-empire", "role": "跨海海军远征方" },
+      { "entityId": "polity-srivijaya-empire", "role": "受袭海港联盟方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1025, "precision": "exact" },
+        "end": { "year": 1025, "precision": "exact" }
+      }
+    ],
+    "summary": "11世纪初朱罗与室利佛逝原维持友好往来（1005—1006年莱顿大铜板铭文记室利佛逝获准在朱罗港城纳加帕蒂南建佛寺），但因争夺孟加拉湾至北宋海上贸易通道控制权而反目。1025年朱罗皇帝罗贞陀罗一世派舰队奇袭巨港、吉打（卡达拉姆）等十余处港口并俘获国王桑格拉玛·维杰约通加瓦尔曼，成为印度洋史上罕见的跨洋海军突袭。",
+    "eventIds": ["event-chola-naval-raid-srivijaya-1025"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-sen-chola-srivijaya-2009",
+        "locator": "pp. 61–75：1025 CE Chola naval campaigns against Srivijaya and the Chola-Srivijaya-Song maritime triangle"
+      },
+      {
+        "sourceId": "source-kulke-nagapattinam-2009",
+        "locator": "Introduction & Tanjore Inscription：1025 raid on Palembang and Kadaram"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-malacca-ming-tribute",
+    "type": "tribute",
+    "participants": [
+      { "entityId": "polity-malacca-sultanate", "role": "遣使朝贡与寻求外交庇护方" },
+      { "entityId": "polity-cn-ming", "role": "册封、郑和航线依托与外交调停方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1405, "precision": "exact" },
+        "end": { "year": 1508, "precision": "exact" }
+      }
+    ],
+    "summary": "永乐元年（1403年）明使尹庆招谕满剌加后，永乐三年（1405年）明成祖正式册封拜里迷苏剌为满剌加国王并赐镇国之山御制碑文；永乐六年（《明史·满剌加传》；按郑和下西洋第三次航次于1409年抵满剌加）郑和奉使至国，永乐九年（1411年）拜里迷苏剌亲率五百四十余人入朝南京。此后历代苏丹持续遣使至正德三年（1508年），明廷借郑和船队以马六甲为印度洋转运枢纽，并于1419与1431年敕谕暹罗勿侵满剌加。双方系明代朝贡册封与海上安全互利体系，马六甲保持独立主权与自主治理。",
+    "eventIds": ["event-parameswara-ming-embassy-1411"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-mingshi-325",
+        "locator": "卷三百二十五 外国六·满剌加：永乐三年（1405）册封、永乐九年（1411）亲朝至正德三年（1508）入贡"
+      },
+      {
+        "sourceId": "source-sen-zheng-he-2016",
+        "locator": "pp. 614–624：Zheng He expeditions utilizing Melaka as strategic entrepôt and Ming diplomatic protection"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-malacca-ayutthaya-rivalry",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-ayutthaya-kingdom", "role": "南下征讨与主张宗主权方" },
+      { "entityId": "polity-malacca-sultanate", "role": "本土防御与反击方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1445, "precision": "circa" },
+        "end": { "year": 1456, "precision": "circa" }
+      }
+    ],
+    "summary": "马六甲建国初期曾被迫向北方阿瑜陀耶（暹罗）岁输金赋，后借明朝外交庇护逐步摆脱暹罗干预（《明史》记1419与1431年满剌加两度诉暹罗见侵）。约1445—1456年间，阿瑜陀耶先后经陆路与海路两次发兵南攻马六甲，均在苏丹穆扎法尔·沙与宰相敦霹雳指挥下于麻坡（Muar）与峇株巴辖一线被击退，马六甲由此确立马来半岛南部主导地位。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-borschberg-melaka-2022",
+        "locator": "pp. 356–360：mid-15th-century Siamese expeditions against Melaka repelled under Sultan Muzaffar Shah"
+      },
+      {
+        "sourceId": "source-wikisource-mingshi-325",
+        "locator": "卷三百二十五 外国六·满剌加：永乐十七年（1419）与宣德六年（1431）暹罗侵扰满剌加之历史背景"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "暹罗—马六甲15世纪中叶两次攻防战广见《马来纪年》与葡萄牙文献，但具体战役单年存在1445/1446与1456年等约年差异。"
+  },
+  {
+    "id": "relationship-greco-bactrian-seleucid-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-seleucid-empire", "role": "东征围城方" },
+      { "entityId": "polity-greco-bactrian-kingdom", "role": "守城抗衡与议和方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -208, "precision": "exact" },
+        "end": { "year": -206, "precision": "exact" }
+      }
+    ],
+    "summary": "公元前208年塞琉古国王安条克三世展开东方远征，试图收复脱离中央的巴克特里亚行省；塞琉古军虽在阿里乌斯河渡口击退巴克特里亚骑兵，但在巴克特拉城下遭欧西德莫斯一世顽强坚守历时两年。前206年双方缔结和约，安条克三世正式承认欧西德莫斯王号并与之联姻，换取战象与军粮补给，确立希腊-巴克特里亚独立大国地位。",
+    "eventIds": ["event-siege-of-bactra-208"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-bactria-i",
+        "locator": "The Greco-Bactrian Kingdom：Antiochus III Eastern Anabasis, Arius battle (208 BCE), and 206 BCE treaty"
+      },
+      {
+        "sourceId": "source-mairs-graeco-bactrian-2020",
+        "locator": "Euthydemus I：Seleucid-Bactrian war and diplomatic recognition (208–206 BCE)"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-greco-bactrian-maurya-exchange",
+    "type": "cultural-exchange",
+    "participants": [
+      { "entityId": "polity-greco-bactrian-kingdom", "role": "阿姆河—兴都库什北麓希腊化文化与商贸方" },
+      { "entityId": "polity-maurya-empire", "role": "印度西北—兴都库什南麓阿育王碑铭与商贸方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": -250, "precision": "circa" },
+        "end": { "year": -185, "precision": "circa" }
+      }
+    ],
+    "summary": "公元前3世纪中叶至前2世纪初，希腊-巴克特里亚王国与孔雀帝国以兴都库什山相接，借坎大哈与喀布尔河谷商路形成持续的货币、工艺与跨文化交流：阿伊哈努姆国库遗址出土印度打压银币、贝壳镶嵌与石刻工艺品，而孔雀帝国西北边疆亦保留希腊语—阿拉米语双语阿育王法敕。此联系反映跨兴都库什贸易与文化流通，并不代表双方订有长期双边条约；前185年前后孔雀王朝覆灭之际，德米特里一世方率军南越兴都库什山。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-mairs-graeco-bactrian-2020",
+        "locator": "Bactria and India chapters：cross-Hindu Kush monetary, artistic, and epigraphic interaction before 185 BCE"
+      },
+      {
+        "sourceId": "source-iranica-ay-kanom",
+        "locator": "Treasury & Indian Contacts：Indian punch-marked coins and luxury imports excavated at Ai-Khanoum"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "交流由阿伊哈努姆出土印度钱币器物及兴都库什南麓希腊语铭文实证，属跨区域物质文化与商路联系，非明确记载的政府间条约。"
+  },
+  {
+    "id": "relationship-karakhanid-samanid-conquest",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-karakhanid-khanate", "role": "南下河中征服方" },
+      { "entityId": "polity-samanid-empire", "role": "河中防御与覆亡方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 992, "precision": "exact" },
+        "end": { "year": 999, "precision": "exact" }
+      }
+    ],
+    "summary": "992年喀喇汗哈桑（哈伦）·博格拉汗乘萨曼朝内乱一度进占布哈拉，旋因病撤还；999年10月伊列克汗纳斯尔·伊本·阿里再度西进接管布哈拉并俘获萨曼王室，彻底终结萨曼帝国对河中地区的统治，推动波斯—伊斯兰城市制度与突厥草原王权的融合。",
+    "eventIds": ["event-karakhanid-capture-bukhara-999"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-golden-karakhanids-1990",
+        "locator": "pp. 358–361：992 and 999 Qarakhanid campaigns terminating Samanid rule in Transoxania"
+      },
+      {
+        "sourceId": "source-iranica-ilak-khanids",
+        "locator": "Conquest of Transoxania：992 occupation and 999 definitive takeover of Bukhara"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-qara-khitai-karakhanid-vassalage",
+    "type": "vassalage",
+    "participants": [
+      { "entityId": "polity-qara-khitai", "role": "宗主帝国方" },
+      { "entityId": "polity-karakhanid-khanate", "role": "保留本国王统与自治之藩属方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1134, "precision": "exact" },
+        "end": { "year": 1211, "precision": "exact" }
+      }
+    ],
+    "summary": "1134年西辽耶律大石应东喀喇汗请援进驻八剌沙衮并将其降为属部；1141年卡特万之战西辽大败塞尔柱与西喀喇汗联军后，撒马尔罕西喀喇汗国亦改向西辽称藩纳贡。西辽实行间接统治体制：东西喀喇汗国均保留原有突厥伊斯兰王统、伊斯兰教法行政与自主铸币权，唯须向虎思斡耳朵呈纳岁贡并受常驻监官节制，直至1211年屈出律夺权与河中易主方解体。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-biran-qara-khitai-orea",
+        "locator": "Imperial Administration：1134–1211 Qara Khitai indirect rule over Eastern and Western Qarakhanid vassals"
+      },
+      {
+        "sourceId": "source-iranica-ilak-khanids",
+        "locator": "Qara Khitai Suzerainty：Eastern (1134) and Western (1141) Qarakhanid tributary autonomy until 1211"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-khwarazm-karakhanid-war-1212",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-khwarazmian-empire", "role": "进驻河中与灭国方" },
+      { "entityId": "polity-karakhanid-khanate", "role": "撒马尔罕起事与终结方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1212, "precision": "exact" },
+        "end": { "year": 1212, "precision": "exact" }
+      }
+    ],
+    "summary": "西喀喇汗末代大汗奥斯曼·伊本·伊卜拉欣初附花剌子模沙阿阿拉丁·穆罕默德二世以摆脱西辽，但1212年在撒马尔罕起兵反抗花剌子模驻军。阿拉丁·穆罕默德二世迅速率军镇压，攻破撒马尔罕并处决奥斯曼及喀喇汗宗室，随即迁都撒马尔罕，宣告延续三百余年的喀喇汗王朝正式终结。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-ilak-khanids",
+        "locator": "End of the Dynasty：1212 Samarkand revolt and execution of Uthman b. Ibrahim by Khwarazmshah Muhammad II"
+      },
+      {
+        "sourceId": "source-golden-karakhanids-1990",
+        "locator": "pp. 368–370：1212 liquidation of the Western Karakhanid Khanate by Khwarazm"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-bukhara-timurid-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-bukhara-khanate", "role": "南下河中与呼罗珊征服方" },
+      { "entityId": "polity-timurid-empire", "role": "河中与赫拉特守御覆亡方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1500, "precision": "exact" },
+        "end": { "year": 1507, "precision": "exact" }
+      }
+    ],
+    "summary": "1500—1501年乌兹别克穆罕默德·昔班尼汗击败帖木儿宗室巴布尔等人，夺取河中重镇撒马尔罕与布哈拉；1507年再渡阿姆河攻陷帖木儿最后都城赫拉特，终结帖木儿王朝在中亚与呼罗珊的统治，奠定近代早期布哈拉汗国版图基干。",
+    "eventIds": ["event-shaybani-capture-herat-1507"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-abul-khayrids",
+        "locator": "Muhammad Shaybani：1500–1501 Transoxania conquest and 1507 capture of Herat"
+      },
+      {
+        "sourceId": "source-subtelny-timurids-2007",
+        "locator": "Ch. 6：1500–1507 Uzbek conquest replacing Timurid authority in Samarkand and Herat"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-bukhara-safavid-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-bukhara-khanate", "role": "逊尼派河中参战方" },
+      { "entityId": "polity-safavid-iran", "role": "什叶派伊朗参战方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1510, "precision": "exact" },
+        "end": { "year": 1512, "precision": "exact" }
+      },
+      {
+        "start": { "year": 1588, "precision": "exact" },
+        "end": { "year": 1598, "precision": "exact" }
+      }
+    ],
+    "summary": "16世纪布哈拉昔班尼汗国与萨法维伊朗围绕呼罗珊（赫拉特、马什哈德）及逊尼/什叶宗派边界爆发多轮大战。1510年12月萨法维沙阿伊斯梅尔一世在梅尔夫之战击杀穆罕默德·昔班尼汗，但1512年乌拜杜拉汗于吉日杜万之战大败萨法维与巴布尔联军、稳固河中；1588—1598年阿卜杜拉汗二世大举占领呼罗珊与赫拉特，直至1598年阿卜杜拉汗卒后方由萨法维沙阿阿拔斯一世在赫拉特附近反攻收复。因梅尔夫与吉日杜万均非双方既有都城快照点位，地图不虚构战役信标。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-abul-khayrids",
+        "locator": "Safavid Wars：1510 Battle of Merv, 1512 Battle of Ghijduvan, and 1588–1598 Khorasan campaigns"
+      },
+      {
+        "sourceId": "source-burton-bukharans-2020",
+        "locator": "Ch. 2–3：Abdullah Khan II occupation of Khorasan (1588–1598) and Shah Abbas I reconquest"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-bukhara-mughal-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-bukhara-khanate", "role": "河中遣使与划界协商方" },
+      { "entityId": "polity-mughal-empire", "role": "印度遣使与划界协商方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1586, "precision": "exact" },
+        "end": { "year": 1598, "precision": "exact" }
+      }
+    ],
+    "summary": "尽管莫卧儿帝国由曾被昔班尼汗逐出河中的帖木儿后裔巴布尔建立，16世纪后期布哈拉阿卜杜拉汗二世与莫卧儿阿克巴大帝为平衡共同对手萨法维伊朗，于1586—1598年间互派多轮高级使团并达成以兴都库什山为南北势力分界的外交谅解（布哈拉保有巴达赫尚与巴尔赫，莫卧儿稳控喀布尔与坎大哈）。1646—1647年莫卧儿沙贾汗一度出兵巴尔赫系此后阿斯特拉罕王朝时期另起战端，故本条严格限定于1586—1598年外交协定期。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-burton-bukharans-2020",
+        "locator": "Ch. 3：1586–1598 embassies and Hindu Kush diplomatic accord between Abdullah Khan II and Emperor Akbar"
+      },
+      {
+        "sourceId": "source-iranica-abul-khayrids",
+        "locator": "Foreign Relations：Abdullah Khan II diplomatic equilibrium with Mughal India"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-zapotec-teotihuacan-exchange",
+    "type": "cultural-exchange",
+    "participants": [
+      { "entityId": "polity-zapotec-monte-alban", "role": "瓦哈卡萨波特克侨民与文化交流方" },
+      { "entityId": "polity-teotihuacan-state", "role": "中部墨西哥都城接纳与文化互动方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 200, "precision": "circa" },
+        "end": { "year": 550, "precision": "circa" }
+      }
+    ],
+    "summary": "古典期特奥蒂瓦坎城西缘发掘出延续数世纪的「瓦哈卡坊」（Tlailotlacan），稳定氧同位素分析（White, Spence et al. 2004）与萨波特克式墓葬、灰陶及文字遗物证实其为与瓦哈卡保持持续人员往来的多代萨波特克侨民聚居区；同时蒙特阿尔万出土的巴赞石板（Lápida de Bazán）等浮雕亦呈现特奥蒂瓦坎服饰使者与瓦哈卡领主会晤场景。学界普遍视之为两大中美洲城市国家间的长期和平文化与商贸外交往来，而非一方对另一方的军事征服或领土吞并。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-white-spence-tlailotlacan-2004",
+        "locator": "pp. 385–403：oxygen-isotope and mortuary evidence for multi-generational Zapotec enclave at Teotihuacan (Tlailotlacan)"
+      },
+      {
+        "sourceId": "source-spencer-redmond-mesoamerica-2004",
+        "locator": "pp. 188–194：Classic-period Monte Albán–Teotihuacan peaceful interaction and enclave evidence"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "交流由特奥蒂瓦坎瓦哈卡坊同位素与考古发掘以及蒙特阿尔万浮雕确证，但缺乏可读外交文书，具体起始与终止年份属考古约年。"
+  },
+  {
+    "id": "relationship-wari-tiwanaku-moquegua-exchange",
+    "type": "cultural-exchange",
+    "participants": [
+      { "entityId": "polity-wari-empire", "role": "莫克瓜河谷塞罗巴乌尔飞地方" },
+      { "entityId": "polity-tiwanaku-state", "role": "莫克瓜河谷奥莫聚落网络方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 600, "precision": "circa" },
+        "end": { "year": 1000, "precision": "circa" }
+      }
+    ],
+    "summary": "约公元600—1000年安第斯中期视域内，瓦里帝国与蒂瓦纳库在秘鲁南部莫克瓜河谷形成罕见的直接前沿接触：瓦里在险峻的塞罗巴乌尔（Cerro Baúl）平顶山修筑宫殿与酿酒坊飞地，俯瞰河谷中游大片蒂瓦纳库奥莫（Omo）农耕移民聚落。双方共享安第斯「持杖神」核心宗教图像并在陶器与宴饮礼仪中展现互动，但持续近四百年间并未在考古地层中留下大规模相互攻毁迹象（Moseley, Nash & Williams 2005；Goldstein 2015）。因无文字记载，此关系严格限定为考古实证的前沿共存与宗教文化交流，不推断正式国家条约或战争；且因莫克瓜前沿并非双方都城快照点位，地图不虚构事件信标。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-moseley-williams-cerro-baul-2005",
+        "locator": "pp. 17264–17271：600–1000 CE Wari enclave at Cerro Baúl facing Tiwanaku settlements in Moquegua Valley"
+      },
+      {
+        "sourceId": "source-goldstein-tiwanaku-2015",
+        "locator": "pp. 9202–9209：Tiwanaku Moquegua diaspora coexistence and interaction with Wari frontier"
+      },
+      {
+        "sourceId": "source-jennings-wari-2024",
+        "locator": "pp. 265–276：shared Middle Horizon iconography and Wari-Tiwanaku frontier dynamics"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "前沿并存、共享宗教图像与礼仪交流获莫克瓜河谷长期发掘与碳十四测年实证，但因缺乏文字材料，双方政治关系性质（竞争抑或礼仪共存）仍为考古学讨论议题。"
+  }
+]

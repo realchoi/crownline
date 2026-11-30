@@ -73,15 +73,17 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(corePanel).toBeInTheDocument();
     expect(corePanel).toHaveTextContent("未收录时段或空白区域不代表历史上无人居住或无政权");
 
-    // 2. 切换至「安第斯」并在 400km / 800km 半径下验证命中政权数变化（印加 → 印加 + 奇穆）。
+    // 2. 切换至「安第斯」并在 400km / 800km 半径下验证命中政权数变化（瓦里 + 印加 → 蒂瓦纳库 + 瓦里 + 奇穆 + 印加）。
     const presetGroup = within(corePanel).getByRole("group", { name: "经典文化核心区快捷钻芯" });
     await user.click(within(presetGroup).getByRole("button", { name: "安第斯" }));
-    expect(corePanel).toHaveTextContent("1 个政权");
+    expect(corePanel).toHaveTextContent("2 个政权");
+    expect(corePanel).toHaveTextContent("瓦里帝国");
     expect(corePanel).toHaveTextContent("印加帝国");
 
     const radiusGroup = within(corePanel).getByRole("group", { name: "钻芯采样半径" });
     await user.click(within(radiusGroup).getByRole("button", { name: "800 km" }));
-    expect(corePanel).toHaveTextContent("2 个政权");
+    expect(corePanel).toHaveTextContent("4 个政权");
+    expect(corePanel).toHaveTextContent("蒂瓦纳库");
     expect(corePanel).toHaveTextContent("奇穆帝国");
 
     // 3. 切至「关中」并缩放至 150 km，验证地图玻璃透镜把柄支持 1:1 指针拖拽与键盘方向键/+/-调节。

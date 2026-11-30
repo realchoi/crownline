@@ -32,7 +32,8 @@ export const EVENT_BEACON_EPISTEMIC_NOTE =
 /**
  * 已校订事件的既有地理快照锚点映射（只复用源数据既有坐标，绝不虚构事件坐标）：
  * - 无明确既有地理快照承载点的事件（如卡迭石战役、埃德萨战役、曼齐克特战役、黑石号沉船、澶渊之盟、
- *   叶库诺·阿姆拉克推翻扎格维王朝、维也纳之战、第一次帕尼帕特战役、阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
+ *   叶库诺·阿姆拉克推翻扎格维王朝、梅尔夫之战、莫克瓜河谷前沿接触、维也纳之战、第一次帕尼帕特战役、
+ *   阿兹特克—普雷佩查边境战役等）仅保留在关系弧线与详情文本中。
  */
 export interface EventBeaconAnchorSpec {
   readonly eventId: string;
@@ -74,6 +75,14 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorNote: "居鲁士二世入主并接管新巴比伦都城巴比伦，复用已校订巴比伦古城地理快照"
   },
   {
+    eventId: "event-siege-of-bactra-208",
+    snapshotId: "geo-greco-bactrian-bactra",
+    anchorEntityId: "polity-greco-bactrian-kingdom",
+    years: [-208, -207, -206],
+    anchorNote:
+      "安条克三世围攻巴克特拉历时两年并于前206年与欧西德莫斯一世议和，复用 Pleiades 核验巴克特拉都城地理快照"
+  },
+  {
     eventId: "event-destruction-of-carthage-146",
     snapshotId: "geo-carthage-carthage",
     anchorEntityId: "polity-carthage",
@@ -107,6 +116,13 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorEntityId: "polity-parthian-empire",
     years: [116],
     anchorNote: "图拉真东征攻占安息冬都泰西封，复用已校订泰西封遗址地理快照"
+  },
+  {
+    eventId: "event-funan-embassy-eastern-wu-243",
+    snapshotId: "geo-eastern-wu-jianye",
+    anchorEntityId: "polity-cn-eastern-wu",
+    years: [243],
+    anchorNote: "扶南王范旃使团抵孙吴宫廷献乐人及方物，复用已校订东吴都城建业地理快照"
   },
   {
     eventId: "event-teotihuacan-tikal-entrada-378",
@@ -153,11 +169,26 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
       "法蒂玛使节阿斯瓦尼南赴旧栋古拉觐见乔治二世并续订《巴克特协议》，复用马库里亚都城旧栋古拉地理快照"
   },
   {
+    eventId: "event-karakhanid-capture-bukhara-999",
+    snapshotId: "geo-samanid-bukhara",
+    anchorEntityId: "polity-samanid-empire",
+    years: [999],
+    anchorNote: "喀喇汗伊列克汗纳斯尔·伊本·阿里进占布哈拉终结萨曼帝国，复用萨曼都城布哈拉地理快照"
+  },
+  {
     eventId: "event-chola-embassy-song-1015",
     snapshotId: "geo-northern-song-kaifeng",
     anchorEntityId: "polity-cn-northern-song",
     years: [1015],
     anchorNote: "使团抵达北宋宫廷，复用北宋都城开封地理快照"
+  },
+  {
+    eventId: "event-chola-naval-raid-srivijaya-1025",
+    snapshotId: "geo-srivijaya-palembang",
+    anchorEntityId: "polity-srivijaya-empire",
+    years: [1025],
+    anchorNote:
+      "朱罗皇帝罗贞陀罗一世跨海突袭室利佛逝核心港都巨港及马来半岛诸港，复用已校订巨港地理快照"
   },
   {
     eventId: "event-northern-song-champa-envoy",
@@ -189,6 +220,13 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
       "曼萨·穆萨朝觐归途驻跸加奥接受归附并建清真寺，复用加奥古城地理快照（初服年份存在萨库拉与穆萨两种史源口径）"
   },
   {
+    eventId: "event-parameswara-ming-embassy-1411",
+    snapshotId: "geo-ming-nanjing",
+    anchorEntityId: "polity-cn-ming",
+    years: [1411],
+    anchorNote: "马六甲国王拜里迷苏剌亲率五百四十余人入朝明廷奉天殿，复用明初都城南京地理快照"
+  },
+  {
     eventId: "event-ayutthaya-angkor-1431",
     snapshotId: "geo-khmer-angkor",
     anchorEntityId: "polity-khmer-empire",
@@ -201,6 +239,13 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorEntityId: "polity-byzantine-empire",
     years: [1453],
     anchorNote: "陷落发生于拜占庭都城君士坦丁堡，复用已校订都城地理快照"
+  },
+  {
+    eventId: "event-shaybani-capture-herat-1507",
+    snapshotId: "geo-timurid-herat",
+    anchorEntityId: "polity-timurid-empire",
+    years: [1507],
+    anchorNote: "昔班尼汗渡阿姆河攻陷帖木儿帝国末都赫拉特，复用已校订赫拉特都城地理快照"
   }
 ];
 

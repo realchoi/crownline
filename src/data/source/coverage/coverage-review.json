@@ -59,6 +59,66 @@
       "dimension": "localNames",
       "status": "reviewed-unavailable",
       "note": "2026-11-29正式审查：马蓬古布韦缺乏同期书写记录，今名源于后世当地口传地名，无法可靠恢复13世纪林波波—沙舍河汇流处王权的同期官方自称；按数据契约保持原名缺省。依据 source-unesco-mapungubwe、source-huffman-mapungubwe-book。"
+    },
+    {
+      "entityId": "polity-funan-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「扶南」（Funan）系3—6世纪中国正史音译（学界多推测源自古高棉语 bnaṃ「山」或王衔 kurung bnaṃ），同期湄公河下游梵文碑铭仅见个人王号而未存统一领土国号；按数据契约不将汉文音译或推测古高棉语重构词回填为同期官方自称，保持原名缺省。依据 source-vickery-funan-reviewed-2003、source-goodall-revire-funan-inscriptions-2021。"
+    },
+    {
+      "entityId": "polity-greco-bactrian-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「希腊-巴克特里亚王国」系现代史学称谓；同期巴克特里亚钱币与阿伊哈努姆铭文均采用希腊语君主个人王号（Βασιλεὺς）或地区地理名（Βακτριανή），并无统一固定的领土国号；按数据契约参照安息帝国先例保持原名缺省。依据 source-mairs-graeco-bactrian-2020、source-iranica-bactria-i。"
+    },
+    {
+      "entityId": "polity-karakhanid-khanate",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「喀喇汗」（Qarakhanid）与「伊列克汗」（Ilak-Khanid）均为19世纪现代史学界据王衔拟定之称谓；同期伊斯兰史籍与钱币使用「阿弗拉西亚卜王室」（Al-i Afrasiyab）、「可汗王室」（al-Khaqaniyya）及繁复双汗个人称号，缺乏统一规范的突厥语官方领土国号；按数据契约不以现代史学称谓或拟构词回填，保持原名缺省。依据 source-iranica-ilak-khanids、source-golden-karakhanids-1990。"
+    },
+    {
+      "entityId": "polity-bukhara-khanate",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「布哈拉汗国」系现代史学对1500—1785年河中乌兹别克昔班尼（阿布海儿）与阿斯特拉罕（扎尼）两朝统治的统称；16—18世纪波斯语与察合台语官书多泛称「河中」（Māwarāʾ al-nahr）、「图兰」或都城「布哈拉」且随两朝更迭而无单一固定官方国号；按数据契约保持原名缺省。依据 source-iranica-abul-khayrids、source-burton-bukharans-2020。"
+    },
+    {
+      "entityId": "polity-zapotec-monte-alban",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：蒙特阿尔万保存中美洲最早的萨波特克象形文字碑铭并记录部分带历法名号的领主，但文字释读尚不完整，无法安全恢复具名、连续且带绝对任期的君主王表；按数据契约不新增人物、任期或空位，继续保留资料缺口而不写成无人统治。依据 source-spencer-redmond-mesoamerica-2004、source-unesco-monte-alban、source-britannica-monte-alban。"
+    },
+    {
+      "entityId": "polity-zapotec-monte-alban",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「蒙特阿尔万」系殖民时期西班牙语地名，现存前古典晚期至古典期萨波特克象形文字尚未能可靠释读出统一官方国家自称；按数据契约不以现代萨波特克语地名或族群称谓回填，保持原名缺省。依据 source-unesco-monte-alban、source-spencer-redmond-mesoamerica-2004。"
+    },
+    {
+      "entityId": "polity-tiwanaku-state",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：蒂瓦纳库属无字母或已释读文字体系之安第斯高原文明，UNESCO 第 567 号档案与 Janusek、Goldstein 考古研究确证其500—1000年间为复杂国家与宗教中心，但无法恢复具名统治者及绝对任期序列；按数据契约不新增人物、任期或空位。依据 source-unesco-tiwanaku、source-janusek-tiwanaku-2006。"
+    },
+    {
+      "entityId": "polity-tiwanaku-state",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：蒂瓦纳库缺乏同期文字记录，今名源自后世艾马拉/克丘亚语地名，无法安全恢复公元6—10世纪阿尔蒂普拉诺高原国家的同期官方自称；按数据契约保持原名缺省。依据 source-unesco-tiwanaku、source-janusek-tiwanaku-2006。"
+    },
+    {
+      "entityId": "polity-wari-empire",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：瓦里帝国虽已使用结绳记事（奇普）辅助行政，但无已释读文字材料可恢复具名君主及绝对任期序列；按数据契约不新增人物、任期或空位，继续保留资料缺口而不写成无人统治。依据 source-schreiber-wari-1992、source-jennings-wari-2024。"
+    },
+    {
+      "entityId": "polity-wari-empire",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-29正式审查：「瓦里/华里」系秘鲁阿亚库乔省遗址后世当地地名，缺乏同期文字证据可确认公元7—10世纪该政权的官方自称；按数据契约保持原名缺省。依据 source-schreiber-wari-1992、source-jennings-wari-2024。"
     }
   ]
 }

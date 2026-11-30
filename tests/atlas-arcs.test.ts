@@ -492,4 +492,138 @@ describe("atlasArcs 3D/2D 大圆政权关系弧线", () => {
       )
     ).toBe(true);
   });
+
+  it("真实数据：东南亚、中亚与美洲跨阶段衔接关系弧线精确渲染且绝不因跨洲共时虚构连线", async () => {
+    const cases = [
+      {
+        year: -208,
+        detailIds: ["polity-seleucid-empire", "polity-greco-bactrian-kingdom"],
+        focusId: "polity-greco-bactrian-kingdom",
+        expectedRelId: "relationship-greco-bactrian-seleucid-war",
+        expectedType: "war",
+        expectedEventId: "event-siege-of-bactra-208"
+      },
+      {
+        year: -221,
+        detailIds: ["polity-greco-bactrian-kingdom", "polity-maurya-empire"],
+        focusId: "polity-greco-bactrian-kingdom",
+        expectedRelId: "relationship-greco-bactrian-maurya-exchange",
+        expectedType: "cultural-exchange",
+        expectedEventId: null
+      },
+      {
+        year: 243,
+        detailIds: ["polity-funan-kingdom", "polity-cn-eastern-wu"],
+        focusId: "polity-funan-kingdom",
+        expectedRelId: "relationship-funan-eastern-wu-diplomacy",
+        expectedType: "diplomacy",
+        expectedEventId: "event-funan-embassy-eastern-wu-243"
+      },
+      {
+        year: 378,
+        detailIds: ["polity-zapotec-monte-alban", "polity-teotihuacan-state"],
+        focusId: "polity-zapotec-monte-alban",
+        expectedRelId: "relationship-zapotec-teotihuacan-exchange",
+        expectedType: "cultural-exchange",
+        expectedEventId: null
+      },
+      {
+        year: 751,
+        detailIds: ["polity-wari-empire", "polity-tiwanaku-state"],
+        focusId: "polity-wari-empire",
+        expectedRelId: "relationship-wari-tiwanaku-moquegua-exchange",
+        expectedType: "cultural-exchange",
+        expectedEventId: null
+      },
+      {
+        year: 999,
+        detailIds: ["polity-karakhanid-khanate", "polity-samanid-empire"],
+        focusId: "polity-karakhanid-khanate",
+        expectedRelId: "relationship-karakhanid-samanid-conquest",
+        expectedType: "war",
+        expectedEventId: "event-karakhanid-capture-bukhara-999"
+      },
+      {
+        year: 1025,
+        detailIds: ["polity-chola-empire", "polity-srivijaya-empire"],
+        focusId: "polity-srivijaya-empire",
+        expectedRelId: "relationship-chola-srivijaya-naval-war-1025",
+        expectedType: "war",
+        expectedEventId: "event-chola-naval-raid-srivijaya-1025"
+      },
+      {
+        year: 1141,
+        detailIds: ["polity-qara-khitai", "polity-karakhanid-khanate"],
+        focusId: "polity-karakhanid-khanate",
+        expectedRelId: "relationship-qara-khitai-karakhanid-vassalage",
+        expectedType: "vassalage",
+        expectedEventId: null
+      },
+      {
+        year: 1453,
+        detailIds: ["polity-malacca-sultanate", "polity-cn-ming", "polity-ayutthaya-kingdom"],
+        focusId: "polity-malacca-sultanate",
+        expectedRelId: "relationship-malacca-ming-tribute",
+        expectedType: "tribute",
+        expectedEventId: "event-parameswara-ming-embassy-1411"
+      },
+      {
+        year: 1507,
+        detailIds: ["polity-bukhara-khanate", "polity-timurid-empire"],
+        focusId: "polity-bukhara-khanate",
+        expectedRelId: "relationship-bukhara-timurid-war",
+        expectedType: "war",
+        expectedEventId: "event-shaybani-capture-herat-1507"
+      },
+      {
+        year: 1590,
+        detailIds: ["polity-bukhara-khanate", "polity-safavid-iran", "polity-mughal-empire"],
+        focusId: "polity-bukhara-khanate",
+        expectedRelId: "relationship-bukhara-mughal-diplomacy",
+        expectedType: "diplomacy",
+        expectedEventId: null
+      }
+    ] as const;
+
+    for (const tc of cases) {
+      const sel = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, tc.year);
+      const details = await loadDetailsForIds(tc.detailIds);
+      const arcs = buildAtlasRelationshipArcs(sel.points, details, {
+        mode: "focus",
+        focusEntityIds: [tc.focusId],
+        currentYear: tc.year
+      });
+      const matched = arcs.find((arc) => arc.relationship.id === tc.expectedRelId);
+      expect(matched, `${tc.year} ${tc.expectedRelId}`).toBeDefined();
+      expect(matched!.type).toBe(tc.expectedType);
+      if (tc.expectedEventId) {
+        expect(matched!.events.map((event) => event.id)).toContain(tc.expectedEventId);
+      }
+    }
+
+    // 751 年安第斯瓦里/蒂瓦纳库与南海室利佛逝或东亚唐朝仅系共时并存，绝不产生跨洋虚假关系弧线。
+    const sel751 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 751);
+    const details751 = await loadDetailsForIds([
+      "polity-wari-empire",
+      "polity-tiwanaku-state",
+      "polity-srivijaya-empire",
+      "polity-cn-tang"
+    ]);
+    const arcs751 = buildAtlasRelationshipArcs(sel751.points, details751, {
+      mode: "global",
+      focusEntityIds: ["polity-wari-empire", "polity-tiwanaku-state", "polity-srivijaya-empire"],
+      currentYear: 751
+    });
+    expect(
+      arcs751.some(
+        (arc) =>
+          (arc.leftEntityId === "polity-wari-empire" ||
+            arc.rightEntityId === "polity-wari-empire") &&
+          (arc.leftEntityId === "polity-srivijaya-empire" ||
+            arc.rightEntityId === "polity-srivijaya-empire" ||
+            arc.leftEntityId === "polity-cn-tang" ||
+            arc.rightEntityId === "polity-cn-tang")
+      )
+    ).toBe(false);
+  });
 });

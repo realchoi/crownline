@@ -1,0 +1,74 @@
+{
+  "order": 1300,
+  "entities": [
+    {
+      "id": "polity-tiwanaku-state",
+      "entityKind": "polity",
+      "polityForms": ["state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "蒂瓦纳库",
+        "aliases": [
+          "蒂亚瓦纳科",
+          "蒂瓦纳库国家",
+          "Tiwanaku",
+          "Tiahuanaco",
+          "Tiwanaku State"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 500, "precision": "circa" },
+          "end": { "year": 1000, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用安第斯考古学（Janusek 2006、Goldstein 2015）与 UNESCO 第 567 号世界遗产档案通行的约公元500—1000年蒂瓦纳库中期视域高原国家盛期口径：的的喀喀湖南岸蒂瓦纳库聚落虽可溯至形成期，但至约公元500年前后方演进为具备大型纪念性石构神庙（阿卡帕纳金字塔、卡拉萨萨亚与太阳门）、广袤高畦农田（suka kollus）及跨生态带移民网络的高原国家；约公元1000年前后伴随长期干旱、内部政治重组与农田废弃而瓦解。部分研究将城市起步延伸至约公元300—1000年或下限延至约1100年，已列为替代口径。蒂瓦纳库属无字母文字系统之安第斯文明，现存石雕与考古遗存无法恢复具名君主及绝对任期序列；今名源于后世艾马拉/克丘亚语地名，亦无同期官方国号可考，故统治者任期与原名栏均保持缺省，不将资料缺口写成无人统治。",
+      "alternativeChronologies": [
+        {
+          "label": "含晚期形成期城市萌芽延展口径（约300—1000年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 300, "precision": "circa" },
+              "end": { "year": 1000, "precision": "circa" }
+            }
+          ],
+          "note": "纳入蒂瓦纳库早期城市宗教中心初具规模的约公元300—500年形成过渡阶段。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-janusek-tiwanaku-2006",
+              "locator": "pp. 471–482：Late Formative urban roots (c. 300–500 CE) to Tiwanaku state florescence (500–1000 CE)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-americas"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元6至10世纪兴盛于南美安第斯阿尔蒂普拉诺高原、的的喀喀湖南岸（今玻利维亚西部）的前印加高原国家与宗教中心，填补了奇穆与印加帝国之前的安第斯公元1千纪后期脉络。都城蒂瓦纳库海拔约三千八百五十米，依托湖滨高畦排水灌溉系统（suka kollus）与羊驼商队支撑数万城市人口，留下以精密榫卯巨石砌筑的卡拉萨萨亚神庙、阿卡帕纳阶梯平台与雕刻「持杖神」浮雕的太阳门。蒂瓦纳库通过多元族群的垂直生态带移民群岛（如秘鲁南部莫克瓜河谷与智利北部阿萨帕河谷）向外辐射影响力，并在莫克瓜河谷与北方的瓦里帝国飞地长期比邻共处；约公元1000年前后解体，但其遗址与神圣记忆深远影响了后来印加帝国的创世神话与石构传统。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-janusek-tiwanaku-2006",
+          "locator": "pp. 469–492：Tiwanaku religion, monumental core, raised fields, and Andean state formation (c. 500–1000 CE)"
+        },
+        {
+          "sourceId": "source-goldstein-tiwanaku-2015",
+          "locator": "pp. 9202–9209：multiethnic Tiwanaku diaspora enclaves in Moquegua and alternative state expansion"
+        },
+        {
+          "sourceId": "source-unesco-tiwanaku",
+          "locator": "Ref. 567 Description：spiritual and political centre of Tiwanaku near Lake Titicaca"
+        },
+        {
+          "sourceId": "source-britannica-tiwanaku",
+          "locator": "正文：Tiwanaku Middle Horizon (c. 500–1000 CE) Andean state and Inca sacred memory"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "蒂瓦纳库纪念性石构建筑群与碳十四地层确证其500—1000年间为安第斯高原核心政权，但精确起讫年与国家集权程度均属考古约年与学术讨论范畴。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}

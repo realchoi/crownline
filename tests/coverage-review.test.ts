@@ -30,7 +30,7 @@ describe("覆盖审查目录加载与校验", () => {
   it("正常加载有效文件，并固定枚举集合", async () => {
     const review = await loadCoverageReviewData();
 
-    expect(review.entries).toHaveLength(10);
+    expect(review.entries).toHaveLength(20);
     expect(review.entries).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
@@ -70,6 +70,56 @@ describe("覆盖审查目录加载与校验", () => {
         }),
         expect.objectContaining({
           entityId: "polity-mapungubwe-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-funan-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-greco-bactrian-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-karakhanid-khanate",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-bukhara-khanate",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-zapotec-monte-alban",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-zapotec-monte-alban",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-tiwanaku-state",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-tiwanaku-state",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-wari-empire",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-wari-empire",
           dimension: "localNames",
           status: "reviewed-unavailable"
         })

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "event-siege-of-bactra-208",
+    "type": "battle",
+    "title": "安条克三世围攻巴克特拉与塞琉古—巴克特里亚和约",
+    "periods": [
+      {
+        "start": { "year": -208, "precision": "exact" },
+        "end": { "year": -206, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-seleucid-empire", "polity-greco-bactrian-kingdom"],
+    "regionIds": ["region-west-asia", "region-central-asia"],
+    "summary": "公元前208年塞琉古国王安条克三世东征渡过阿里乌斯河击败巴克特里亚骑兵后，围攻希腊-巴克特里亚都城巴克特拉历时两年而未能攻克。据波利比乌斯《历史》卷十、十一记载，前206年双方借使节斡旋议和：欧西德莫斯一世以北方游牧威胁为由说服安条克三世承认其巴克特里亚王号并订立联姻，同时交出战象并供应塞琉古军粮。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-bactria-i",
+        "locator": "The Greco-Bactrian Kingdom：Antiochus III two-year siege of Bactra (208–206 BCE) and treaty recognizing Euthydemus I"
+      },
+      {
+        "sourceId": "source-mairs-graeco-bactrian-2020",
+        "locator": "Euthydemus I：Polybius Books 10.49 & 11.34 siege of Bactra and 206 BCE peace settlement"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-funan-embassy-eastern-wu-243",
+    "type": "diplomatic",
+    "title": "扶南王范旃遣使抵孙吴建业献乐人与方物",
+    "periods": [
+      {
+        "start": { "year": 243, "precision": "exact" },
+        "end": { "year": 243, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-funan-kingdom", "polity-cn-eastern-wu"],
+    "regionIds": ["region-southeast-asia", "region-east-asia", "region-china"],
+    "summary": "孙吴赤乌六年（243年）十二月，扶南王范旃遣使抵达东吴都城建业献乐人及方物，为正史最早明确纪年的扶南与中国宫廷外交往来；此后数年间东吴旋遣中郎康泰、宣化从事朱应回访扶南王范寻，留下关于湄公河三角洲与南海贸易的最早汉文亲历记载。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-sanguozhi-47",
+        "locator": "吴主传·赤乌六年（243年）十二月：扶南王范旃遣使献乐人及方物"
+      },
+      {
+        "sourceId": "source-wikisource-liangshu-54",
+        "locator": "诸夷传·扶南国：孙吴遣康泰与朱应回访扶南"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-karakhanid-capture-bukhara-999",
+    "type": "dissolution",
+    "title": "喀喇汗纳斯尔·伊本·阿里攻占布哈拉与萨曼帝国终结",
+    "periods": [
+      {
+        "start": { "year": 999, "precision": "exact" },
+        "end": { "year": 999, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-karakhanid-khanate", "polity-samanid-empire"],
+    "regionIds": ["region-central-asia", "region-west-asia"],
+    "summary": "公元999年10月，喀喇汗统帅伊列克汗纳斯尔·伊本·阿里率突厥军不血刃进占萨曼都城布哈拉，俘获萨曼王室成员并废黜阿卜杜勒·马利克二世，宣告统治河中近两世纪的伊朗系萨曼帝国正式终结，中亚自此进入突厥伊斯兰王朝主导时代。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-golden-karakhanids-1990",
+        "locator": "pp. 358–360：October 999 entry of Ilek Nasr b. Ali into Bukhara ending Samanid rule"
+      },
+      {
+        "sourceId": "source-iranica-ilak-khanids",
+        "locator": "Conquest of Transoxania：999 fall of Bukhara to Qarakhanids"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-chola-naval-raid-srivijaya-1025",
+    "type": "battle",
+    "title": "朱罗罗贞陀罗一世跨海突袭室利佛逝巨港与诸港",
+    "periods": [
+      {
+        "start": { "year": 1025, "precision": "exact" },
+        "end": { "year": 1025, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-chola-empire", "polity-srivijaya-empire"],
+    "regionIds": ["region-south-asia", "region-southeast-asia"],
+    "summary": "1025年南印度朱罗皇帝罗贞陀罗一世遣庞大舰队横渡孟加拉湾，突袭室利佛逝核心港都巨港及马六甲海峡沿线吉打（卡达拉姆）等十余处港口，俘获国王桑格拉玛·维杰约通加瓦尔曼并掠取巨额宝藏。学界（Kulke、Tansen Sen）指出此役意在打破室利佛逝对印度洋—北宋海上航线的商贸垄断而非长期领土占领，但沉重打击了巨港权威并加速苏门答腊政治中心向占碑转移。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-sen-chola-srivijaya-2009",
+        "locator": "pp. 61–75：1025 CE Rajendra Chola naval raid on Palembang/Srivijaya and maritime trade motives"
+      },
+      {
+        "sourceId": "source-kulke-nagapattinam-2009",
+        "locator": "Tanjore Inscription & Introduction：1025 capture of Sangrama Vijayottungavarman"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-parameswara-ming-embassy-1411",
+    "type": "diplomatic",
+    "title": "马六甲国王拜里迷苏剌亲率使团入朝明廷南京",
+    "periods": [
+      {
+        "start": { "year": 1411, "precision": "exact" },
+        "end": { "year": 1411, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-malacca-sultanate", "polity-cn-ming"],
+    "regionIds": ["region-southeast-asia", "region-east-asia", "region-china"],
+    "summary": "明永乐九年（1411年），马六甲开国国王拜里迷苏剌（帕拉梅斯瓦拉）亲率王妃、王子及陪臣五百四十余人随郑和航线北上抵达明都南京，获明成祖于奉天殿亲宴并厚赐玉带、金银、锦绮与宝钞，进一步巩固明朝对马六甲的外交庇护与郑和下西洋期间的马六甲海峡中转基地地位。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-mingshi-325",
+        "locator": "外国六·满剌加·永乐九年（1411年）：国王率妻子陪臣五百四十余人入朝南京奉天殿"
+      },
+      {
+        "sourceId": "source-sen-zheng-he-2016",
+        "locator": "pp. 614–620：1411 Parameswara visit to Nanjing and Ming-Melaka maritime alliance"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-shaybani-capture-herat-1507",
+    "type": "dissolution",
+    "title": "昔班尼汗攻陷赫拉特与帖木儿王朝终结",
+    "periods": [
+      {
+        "start": { "year": 1507, "precision": "exact" },
+        "end": { "year": 1507, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-bukhara-khanate", "polity-timurid-empire"],
+    "regionIds": ["region-central-asia", "region-west-asia"],
+    "summary": "1507年，已据有撒马尔罕与布哈拉的乌兹别克大汗穆罕默德·昔班尼乘帖木儿赫拉特君主苏丹·忽辛·拜哈拉卒后诸子内讧，渡过阿姆河攻陷帖木儿帝国最后都城赫拉特，终结帖木儿王朝在河中与呼罗珊的统治；帖木儿遗裔巴布尔则退守喀布尔并于1526年南下印度肇建莫卧儿帝国。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-iranica-abul-khayrids",
+        "locator": "Muhammad Shaybani：1507 capture of Herat ending Timurid rule in Khorasan"
+      },
+      {
+        "sourceId": "source-subtelny-timurids-2007",
+        "locator": "Ch. 6：May 1507 Uzbek takeover of Timurid Herat under Muhammad Shaybani Khan"
+      }
+    ],
+    "confidence": "high"
+  }
+]

@@ -62,9 +62,38 @@ describe("curatedMoments", () => {
         "polity-ghana-empire",
         "polity-gao-kingdom",
         "polity-fatimid-caliphate",
-        "polity-makuria-kingdom"
+        "polity-makuria-kingdom",
+        "polity-karakhanid-khanate",
+        "polity-srivijaya-empire"
       ])
     );
+
+    const qinMoment = CURATED_MOMENTS.find((moment) => moment.id === "moment-qin-unification");
+    expect(qinMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toContain(
+      "polity-greco-bactrian-kingdom"
+    );
+    const hanMoment = CURATED_MOMENTS.find((moment) => moment.id === "moment-han-silk-road");
+    expect(hanMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toEqual(
+      expect.arrayContaining(["polity-funan-kingdom", "polity-zapotec-monte-alban"])
+    );
+    expect(hanMoment?.voyage?.summary).toContain("前古典晚期");
+    expect(hanMoment?.voyage?.summary).not.toContain("古典早期");
+    const yuanMoment = CURATED_MOMENTS.find(
+      (moment) => moment.id === "moment-eurasian-realignment"
+    );
+    expect(yuanMoment?.voyage?.summary).toContain("苏门答腊");
+    const turningMoment = CURATED_MOMENTS.find(
+      (moment) => moment.id === "moment-empire-turning-point"
+    );
+    expect(turningMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toContain(
+      "polity-malacca-sultanate"
+    );
+    const mqMoment = CURATED_MOMENTS.find((moment) => moment.id === "moment-ming-qing-transition");
+    expect(mqMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toContain(
+      "polity-bukhara-khanate"
+    );
+    expect(mqMoment?.voyage?.summary).toContain("布哈拉汗国");
+    expect(mqMoment?.voyage?.summary).not.toContain("欧亚三大");
 
     for (const moment of CURATED_MOMENTS) {
       expect(Number.isInteger(moment.year)).toBe(true);

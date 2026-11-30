@@ -432,6 +432,94 @@ describe("历史事件时空信标领域逻辑", () => {
     });
   });
 
+  it("在东南亚、中亚跨阶段锚定年份（-208、243、999、1025、1411、1507）精确构建事件信标，无承载点战役（1510 梅尔夫）不虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+
+    const corridorCases = [
+      {
+        year: -208,
+        expectedEventId: "event-siege-of-bactra-208",
+        expectedSnapshotId: "geo-greco-bactrian-bactra",
+        prefetchIds: ["polity-greco-bactrian-kingdom"],
+        detailIds: ["polity-greco-bactrian-kingdom", "polity-seleucid-empire"]
+      },
+      {
+        year: 243,
+        expectedEventId: "event-funan-embassy-eastern-wu-243",
+        expectedSnapshotId: "geo-eastern-wu-jianye",
+        prefetchIds: ["polity-cn-eastern-wu"],
+        detailIds: ["polity-cn-eastern-wu", "polity-funan-kingdom"]
+      },
+      {
+        year: 999,
+        expectedEventId: "event-karakhanid-capture-bukhara-999",
+        expectedSnapshotId: "geo-samanid-bukhara",
+        prefetchIds: ["polity-samanid-empire"],
+        detailIds: ["polity-samanid-empire", "polity-karakhanid-khanate"]
+      },
+      {
+        year: 1025,
+        expectedEventId: "event-chola-naval-raid-srivijaya-1025",
+        expectedSnapshotId: "geo-srivijaya-palembang",
+        prefetchIds: ["polity-srivijaya-empire"],
+        detailIds: ["polity-srivijaya-empire", "polity-chola-empire"]
+      },
+      {
+        year: 1411,
+        expectedEventId: "event-parameswara-ming-embassy-1411",
+        expectedSnapshotId: "geo-ming-nanjing",
+        prefetchIds: ["polity-cn-ming"],
+        detailIds: ["polity-cn-ming", "polity-malacca-sultanate"]
+      },
+      {
+        year: 1507,
+        expectedEventId: "event-shaybani-capture-herat-1507",
+        expectedSnapshotId: "geo-timurid-herat",
+        prefetchIds: ["polity-timurid-empire"],
+        detailIds: ["polity-timurid-empire", "polity-bukhara-khanate"]
+      }
+    ] as const;
+
+    for (const tc of corridorCases) {
+      const sel = selectMapSnapshots(polities, data.geographicSnapshots, tc.year);
+      expect(selectEventBeaconPrefetchEntityIds(sel.points, tc.year)).toEqual(tc.prefetchIds);
+      const details = await loadDetailsMap(tc.detailIds);
+      const beacons = buildAtlasEventBeacons(
+        data.entities,
+        sel.points,
+        data.geographicSnapshots,
+        details,
+        [],
+        { timeRange: "year", currentYear: tc.year, relationMode: "off" }
+      );
+      expect(beacons.map((b) => b.id)).toEqual([tc.expectedEventId]);
+      const expectedSnap = data.geographicSnapshots.find(
+        (snap) => snap.id === tc.expectedSnapshotId
+      )!;
+      expect(beacons[0]!.coordinates).toEqual(expectedSnap.coordinates);
+      expect(beacons[0]!.isExactYearMatch).toBe(true);
+    }
+
+    // 1510 年梅尔夫之战（梅尔夫非布哈拉或萨法维既有都城快照）不虚构事件信标。
+    const sel1510 = selectMapSnapshots(polities, data.geographicSnapshots, 1510);
+    expect(selectEventBeaconPrefetchEntityIds(sel1510.points, 1510)).toEqual([]);
+    const details1510 = await loadDetailsMap(["polity-bukhara-khanate", "polity-safavid-iran"]);
+    expect(
+      buildAtlasEventBeacons(
+        data.entities,
+        sel1510.points,
+        data.geographicSnapshots,
+        details1510,
+        [],
+        {
+          timeRange: "year",
+          currentYear: 1510,
+          relationMode: "off"
+        }
+      )
+    ).toEqual([]);
+  });
+
   it("在关系弧线模式下随关系弧线呈现关联事件信标，并对输入顺序保持严格不变性", async () => {
     const polities = data.entities.filter((entity) => entity.entityKind === "polity");
     const sel1127 = selectMapSnapshots(polities, data.geographicSnapshots, 1127);

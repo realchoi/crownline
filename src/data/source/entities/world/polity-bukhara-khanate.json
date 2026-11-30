@@ -1,0 +1,354 @@
+{
+  "order": 1280,
+  "entities": [
+    {
+      "id": "polity-bukhara-khanate",
+      "entityKind": "polity",
+      "polityForms": ["khanate", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "布哈拉汗国",
+        "aliases": [
+          "昔班尼王朝",
+          "阿布海儿王朝",
+          "布哈拉昔班尼汗国",
+          "Khanate of Bukhara",
+          "Shaybanid Khanate",
+          "Abu'l-Khayrid Khanate"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1500, "precision": "exact" },
+          "end": { "year": 1785, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用中亚近代早期史通行的1500—1785年布哈拉汗国口径：1500年成吉思汗术赤系后裔穆罕默德·昔班尼汗攻克撒马尔罕与布哈拉，1507年陷赫拉特终结帖木儿王朝，开启昔班尼（学界更精确称阿布海儿系 Abu'l-Khayrids，1500—1599年）统治；1533年乌拜杜拉汗即位大汗后政治中心转向布哈拉，阿卜杜拉汗二世统合河中并确立布哈拉常都地位；1599年由同属术赤系的阿斯特拉罕（扎尼/托海帖木儿）王朝承袭汗位，直至1785年非黄金家族出身的曼吉特部沙阿·穆拉德正式废除名义成吉思汗系大汗、改建布哈拉埃米尔国（1785—1920年）。学界亦常单独划出1500—1599年昔班尼王朝或连同曼吉特埃米尔国合算至1920年，均列为替代口径。16—18世纪波斯语与察合台语官书多以「河中」（Māwarāʾ al-nahr）、「图兰」或都城「布哈拉」指称，并随昔班尼、阿斯特拉罕两朝更迭而无单一固定国号，「布哈拉汗国」系现代史学区域统称，故原名栏保持缺省。本表收录昔班尼与阿斯特拉罕两朝七位关键大汗，其余过渡汗位保留「资料尚未校订」。",
+      "alternativeChronologies": [
+        {
+          "label": "昔班尼（阿布海儿）王朝狭义口径（1500—1599年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1500, "precision": "exact" },
+              "end": { "year": 1599, "precision": "exact" }
+            }
+          ],
+          "note": "仅计阿布海儿系（昔班尼）统治河中之16世纪阶段，止于阿卜杜拉汗二世之后王系绝嗣。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-iranica-abul-khayrids",
+              "locator": "正文：Abu'l-Khayrids (1500–1599) from Muhammad Shaybani to extinction before Janid succession"
+            }
+          ]
+        },
+        {
+          "label": "含布哈拉埃米尔国延展口径（1500—1920年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1500, "precision": "exact" },
+              "end": { "year": 1920, "precision": "exact" }
+            }
+          ],
+          "note": "将1785年曼吉特部改行埃米尔制后延续至1920年布哈拉苏维埃革命前的国家连续体合并计算。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-levi-bukharan-crisis-2020",
+              "locator": "Ch. 1 & Epilogue：transition from Janid Bukhara Khanate to Manghit Emirate (1785)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-central-asia"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "16至18世纪以河中地区撒马尔罕、布哈拉与巴尔赫为核心的乌兹别克汗国，直接承接帖木儿帝国之后的中亚历史，先后经历昔班尼（阿布海儿）王朝（1500—1599年）与阿斯特拉罕（扎尼）王朝（1599—1785年）两代术赤系黄金家族统治。1500—1507年间穆罕默德·昔班尼汗将帖木儿势力逐出河中与呼罗珊，此后布哈拉长期与什叶派萨法维伊朗争夺呼罗珊，并与南亚莫卧儿帝国在兴都库什山南北开展外交与军事博弈（如阿卜杜拉汗二世与阿克巴的外交协定及1646—1647年巴尔赫战事）。汗国虽推行突厥—蒙古宗室分封制，却以波斯语与察合台语文化及布哈拉米尔阿拉伯经学院等建筑群维系着中亚伊斯兰学术与丝路商贸命脉，至1785年转型为曼吉特王朝布哈拉埃米尔国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "正文：Shaybanid conquest of Transoxania (1500–1507), Bukhara center, and 16th-century politics"
+        },
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 1–7：Shaybanid and Ashtarkhanid dynastic chronology, Safavid wars, and Mughal diplomacy"
+        },
+        {
+          "sourceId": "source-levi-bukharan-crisis-2020",
+          "locator": "Ch. 1–3：18th-century crisis, 1740 Nader Shah submission, and 1785 Manghit transformation"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-bukhara-muhammad-shaybani",
+      "names": {
+        "primary": "穆罕默德·昔班尼汗",
+        "aliases": ["Muhammad Shaybani", "Muhammad Shaybani Khan", "Shibani Khan"]
+      },
+      "description": "乌兹别克阿布海儿汗之孙、昔班尼王朝奠基者（1500—1510年）。1500—1501年夺取撒马尔罕与布哈拉，1507年攻克赫拉特终结帖木儿王朝，1510年12月在梅尔夫之战败于萨法维沙阿伊斯梅尔一世并阵亡。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "Muhammad Shaybani (1500–1510)：conquest of Samarkand and Herat, death at Merv (1510)"
+        },
+        {
+          "sourceId": "source-subtelny-timurids-2007",
+          "locator": "Ch. 6：1507 Shaybanid capture of Herat ending Timurid rule"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-ubaydullah-khan",
+      "names": {
+        "primary": "乌拜杜拉汗",
+        "aliases": ["Ubaydullah Khan", "Ubayd Allah Khan"]
+      },
+      "description": "穆罕默德·昔班尼汗之侄，1512年在吉日杜万之战大败萨法维与巴布尔联军，1533—1539年出任乌兹别克宗室最高大汗并将政治与文化重心固定在布哈拉，推动米尔阿拉伯经学院等建筑兴修。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "Ubaydullah Khan (1533–1539)：1512 Ghijduvan victory and elevation of Bukhara as capital"
+        },
+        {
+          "sourceId": "source-britannica-shaybanid",
+          "locator": "正文：Ubayd Allah (1533–1539) shifting capital to Bukhara"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-abdullah-khan-ii",
+      "names": {
+        "primary": "阿卜杜拉汗二世",
+        "aliases": ["Abdullah Khan II", "Abd Allah Khan II"]
+      },
+      "description": "布哈拉汗国昔班尼王朝鼎盛君主，1557年起实掌布哈拉并在父伊斯坎达尔汗名义下逐步统一河中与巴尔赫，1583—1598年正式称最高大汗；任内废除割据分封、固定布哈拉为常都，1588年夺取赫拉特并与莫卧儿阿克巴维持外交谅解。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 2–3：Abdullah Khan II actual power from 1557, formal khanship 1583–1598, and diplomacy with Akbar"
+        },
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "Abdullah Khan II (r. 1583–1598)：centralization of Bukhara and Khorasan campaigns"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-imam-quli-khan",
+      "names": {
+        "primary": "伊玛目·库里汗",
+        "aliases": ["Imam Quli Khan", "Imamquli Khan"]
+      },
+      "description": "阿斯特拉罕（扎尼）王朝最负盛名的布哈拉大汗（1611—1642年），治下河中社会安定、商贸繁盛、撒马尔罕雷吉斯坦希尔多尔经学院等建筑落成，1642年因失明禅位于弟纳迪尔·穆罕默德汗并赴麦加朝觐。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 5：Imam Quli Khan (1611–1642) stability and cultural patronage"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-nadir-muhammad",
+      "names": {
+        "primary": "纳迪尔·穆罕默德汗",
+        "aliases": ["Nadir Muhammad Khan", "Nadhr Muhammad Khan"]
+      },
+      "description": "阿斯特拉罕王朝大汗（1642—1645年），早年长期镇守巴尔赫，1642年继兄位为布哈拉大汗；1645年因内乱退回巴尔赫并向莫卧儿沙贾汗求援，引发1646—1647年莫卧儿远征巴尔赫战事。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 6：Nadir Muhammad Khan (1642–1645) and Mughal intervention in Balkh"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-abd-al-aziz",
+      "names": {
+        "primary": "阿卜杜勒·阿齐兹汗",
+        "aliases": ["Abd al-Aziz Khan", "Abdulaziz Khan"]
+      },
+      "description": "纳迪尔·穆罕默德汗之子，1645—1681年在位，1646—1647年成功抵御莫卧儿大军并迫使奥朗则布撤离巴尔赫，维护布哈拉汗国对阿姆河两岸之控制。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 6–7：Abd al-Aziz Khan (1645–1681) repelling Mughal Balkh expedition"
+        }
+      ]
+    },
+    {
+      "id": "person-bukhara-abul-fayz",
+      "names": {
+        "primary": "阿布勒·法伊兹汗",
+        "aliases": ["Abu'l-Fayz Khan", "Abulfayz Khan"]
+      },
+      "description": "阿斯特拉罕王朝后期主要大汗（1711—1747年），任内费尔干纳（浩罕）与撒马尔罕离心，1740年向波斯纳迪尔沙阿称臣，1747年为曼吉特部权臣穆罕默德·拉希姆所杀，此后布哈拉大汗沦为曼吉特傀儡直至1785年废汗建埃米尔国。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-levi-bukharan-crisis-2020",
+          "locator": "Ch. 2–3：Abu'l-Fayz Khan (1711–1747), 1740 Nader Shah invasion, and Manghit rise"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-bukhara-muhammad-shaybani",
+      "personId": "person-bukhara-muhammad-shaybani",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1500, "precision": "exact" },
+          "end": { "year": 1510, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "Muhammad Shaybani (1500–1510)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-ubaydullah-khan",
+      "personId": "person-bukhara-ubaydullah-khan",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1533, "precision": "exact" },
+          "end": { "year": 1539, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "乌拜杜拉汗自1512年起实掌布哈拉封邑，1533—1539年出任昔班尼全汗国最高大汗。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-iranica-abul-khayrids",
+          "locator": "Ubaydullah Khan supreme khanate (1533–1539)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-abdullah-khan-ii",
+      "personId": "person-bukhara-abdullah-khan-ii",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["布哈拉大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1583, "precision": "exact" },
+          "end": { "year": 1598, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "阿卜杜拉汗二世自1557年起掌控布哈拉并于1561—1583年辅佐其父伊斯坎达尔汗名义在位；此处依正式最高大汗在位期记1583—1598年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 2–3：Abdullah Khan II formal khanship 1583–1598"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-imam-quli-khan",
+      "personId": "person-bukhara-imam-quli-khan",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["布哈拉大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1611, "precision": "exact" },
+          "end": { "year": 1642, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 5：Imam Quli Khan (1611–1642)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-nadir-muhammad",
+      "personId": "person-bukhara-nadir-muhammad",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["布哈拉大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1642, "precision": "exact" },
+          "end": { "year": 1645, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 6：Nadir Muhammad Khan (1642–1645)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-abd-al-aziz",
+      "personId": "person-bukhara-abd-al-aziz",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["布哈拉大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1645, "precision": "exact" },
+          "end": { "year": 1681, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burton-bukharans-2020",
+          "locator": "Ch. 6–7：Abd al-Aziz Khan (1645–1681)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-bukhara-abul-fayz",
+      "personId": "person-bukhara-abul-fayz",
+      "polityId": "polity-bukhara-khanate",
+      "titles": ["布哈拉大汗"],
+      "localTitles": ["Khan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1711, "precision": "exact" },
+          "end": { "year": 1747, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-levi-bukharan-crisis-2020",
+          "locator": "Ch. 2–3：Abu'l-Fayz Khan (1711–1747)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

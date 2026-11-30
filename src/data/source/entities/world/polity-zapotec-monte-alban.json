@@ -1,0 +1,74 @@
+{
+  "order": 1290,
+  "entities": [
+    {
+      "id": "polity-zapotec-monte-alban",
+      "entityKind": "polity",
+      "polityForms": ["state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "萨波特克蒙特阿尔万政权",
+        "aliases": [
+          "蒙特阿尔万",
+          "萨波特克国家",
+          "Monte Albán",
+          "Zapotec State",
+          "Monte Albán Zapotec State"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": -500, "precision": "circa" },
+          "end": { "year": 750, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用中美洲考古学与 UNESCO 第 415 号世界遗产档案通行的约公元前500—公元750年蒙特阿尔万萨波特克都城国家口径：约前500年瓦哈卡谷地三支聚落协力在海拔高出谷底约四百米的山脊人工削平建城，至前古典晚期（蒙特阿尔万 I 晚期—II 期，约前300—公元200年）形成多层级行政、神庙与王宫制度并向外扩张；古典期（蒙特阿尔万 IIIA—IIIB 期，约公元200—750年）步入人口与建筑鼎盛，约公元750—800年间因区域重心分散而逐步弃置为仪式中心。斯宾塞与雷德蒙（Spencer & Redmond 2004, 2010）将严格意义上具备科层行政与领土扩张的国家形态确立置于约前300年，已列为替代口径。蒙特阿尔万石碑保存了中美洲最早的象形文字体系之一并出现带历法名号的领主，但现有释读尚无法恢复可靠连续的具名君主及绝对任期序列；此外「蒙特阿尔万」系殖民时期西班牙语地名，无法安全复原同期统一官方国号，故统治者任期与原名栏均保持缺省，不将资料缺口等同于无人统治。",
+      "alternativeChronologies": [
+        {
+          "label": "严格国家体制确立起点口径（约前300—公元750年）",
+          "existencePeriods": [
+            {
+              "start": { "year": -300, "precision": "circa" },
+              "end": { "year": 750, "precision": "circa" }
+            }
+          ],
+          "note": "依斯宾塞与雷德蒙考古标准，从蒙特阿尔万 I 晚期至 II 期（约前300—前100年）出现王宫、四级聚落体系与谷地外军事扩张起算原生国家阶段。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-spencer-redmond-mesoamerica-2004",
+              "locator": "pp. 176–182：emergence of the Monte Albán Zapotec state by c. 300–100 BCE"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-americas"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "公元前6世纪末至公元8世纪中叶雄踞墨西哥南部瓦哈卡谷地的萨波特克早期城市国家，是中美洲最早确立文字碑铭、人工山顶都城与区域国家行政体制的原生政权之一，填补了特奥蒂瓦坎与古典期玛雅城邦之前的美洲前古典晚期脉络。都城蒙特阿尔万建于瓦哈卡三岔谷交汇处的山脊台地，以大广场、王宫、球场、历法观测建筑和早期象形文字「舞者石刻」与征服石板著称。古典时期，蒙特阿尔万与中部墨西哥特奥蒂瓦坎维持长期和平往来与文化交流，并在特奥蒂瓦坎城内留有延续数代的瓦哈卡坊（Tlailotlacan）萨波特克聚居区；约8世纪中后期蒙特阿尔万作为统一都城衰落，瓦哈卡谷地转为多城邦分立格局。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-spencer-redmond-mesoamerica-2004",
+          "locator": "pp. 173–199：Monte Albán founding c. 500 BCE, Zapotec primary state formation, and administrative hierarchy"
+        },
+        {
+          "sourceId": "source-spencer-territorial-expansion-2010",
+          "locator": "pp. 7119–7126：Zapotec territorial expansion beyond Oaxaca Valley in Late Formative"
+        },
+        {
+          "sourceId": "source-unesco-monte-alban",
+          "locator": "Ref. 415 Description：Monte Albán hilltop ceremonial and political capital of the Zapotec state"
+        },
+        {
+          "sourceId": "source-britannica-monte-alban",
+          "locator": "正文：Monte Albán Zapotec capital chronology and 8th-century CE decline"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "蒙特阿尔万山顶都城遗址、宫殿与象形文字碑铭确证前古典晚期至古典期萨波特克国家存在，但起止绝对年代系考古地层与碳十四约年，且无已释读的连续王表。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}
