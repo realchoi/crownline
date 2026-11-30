@@ -35,10 +35,16 @@
       "description": "唐末宣武军节度使朱温控制朝廷，于907年迫使唐哀帝禅位，在开封建立梁朝，史称后梁，五代由此开始。后梁据有黄河中下游，与河东李克用、李存勖集团长期争夺河北。朱温死后宫廷政变和继承冲突削弱统治，923年后唐军攻入开封，末帝朱友贞自尽，后梁灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷三·梁太祖本纪三（开平元年/907年四月受唐禅建梁）至卷十·梁末帝本纪下（龙德三年/923年十月后唐入汴梁亡）"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷一至卷三·梁本纪：907—923年后梁史"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 1 (Standen): The Five Dynasties, pp. 38–132：907—923年后梁"
         }
       ],
       "confidence": "medium"

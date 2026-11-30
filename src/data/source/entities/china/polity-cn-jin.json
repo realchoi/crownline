@@ -36,10 +36,12 @@
       "description": "金由女真完颜部首领阿骨打于1115年在东北建立，先灭辽，又于1127年攻破北宋都城，控制华北与东北广大地区。金朝逐步采用中原官制、法律与礼仪，同时保留女真军事传统，长期与南宋对峙。十三世纪遭蒙古持续进攻并迁都汴京，1234年蔡州陷落，哀宗与末帝相继死去，金亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷二·太祖本纪（收国元年/1115年正月阿骨打称帝建大金）至卷十八·哀宗本纪下（天兴三年/1234年正月蔡州陷落、金亡）"
         },
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 3 (Franke): The Chin dynasty, pp. 215–320：1115—1234年金朝史"
         }
       ],
       "confidence": "medium"

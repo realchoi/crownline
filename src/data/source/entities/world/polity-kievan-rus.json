@@ -40,10 +40,12 @@
       "description": "基辅罗斯是9世纪由瓦良格—罗斯人在东欧斯拉夫土地上建立的政治联合体，奥列格约882年定都基辅后形成统一罗斯中心。988年弗拉基米尔一世受洗并推行东正教，雅罗斯拉夫一世时期编纂法典、与拜占庭及西欧通婚，国势达于鼎盛。11世纪后诸王公分据封邑、基辅大公权威渐衰，1240年拔都汗攻陷基辅，罗斯政治中心东移，本条目止于蒙古攻陷。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：9世纪后期奥列格定都基辅、弗拉基米尔受洗与留里克诸王公政治"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 1 (The era of Vladimir I, pp. 1–23)；Ch. 2 (Princes and politics (1015–1125), pp. 24–63)；Ch. 4 (Kievan Rus': the final century, pp. 100–148)：至1240年蒙古攻陷基辅"
         }
       ],
       "confidence": "medium",

@@ -40,10 +40,16 @@
       "description": "莫卧儿帝国由帖木儿后裔巴布尔在第一次帕尼帕特战役后建立，以德里、阿格拉、拉合尔等宫廷中心统合北印度并逐步扩张到次大陆大部。阿克巴至奥朗则布时期帝国疆域和财政能力达到顶峰；胡马雍失国与复辟、十八世纪后的地方离心及英属东印度公司的扩张，则构成其由强盛转入名义统治并最终在1857年终结的主线。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1 (Conquest and stability, pp. 6–28)；Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281)；Conclusion, pp. 282–297"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 5 (The Rise and Fall of the Mughal Empire, pp. 151–193)：1526年帕尼帕特建国至1857年终结"
+        },
+        {
+          "sourceId": "source-mughal-history",
+          "locator": "The arts of the Mughal Empire：1526—1857年莫卧儿王朝概览"
         }
       ],
       "confidence": "medium",

@@ -1,0 +1,412 @@
+[
+  {
+    "id": "source-wikisource-hanshu",
+    "title": "汉书",
+    "sourceType": "primary",
+    "citation": "班固撰：《汉书》，维基文库点校本；用于校订西汉建国（卷一·高帝纪）与王莽建新及地皇四年覆灭（卷九十九上/中/下·王莽传）。",
+    "authors": ["班固"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-songshu",
+    "title": "宋书",
+    "sourceType": "primary",
+    "citation": "沈约撰：《宋书》，维基文库点校本；用于校订刘宋永初元年（420）建国（卷三·武帝纪下）至昇明三年（479）禅齐终结（卷十·顺帝纪）。",
+    "authors": ["沈约"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-nanqishu",
+    "title": "南齐书",
+    "sourceType": "primary",
+    "citation": "萧子显撰：《南齐书》，维基文库点校本；用于校订南齐建元元年（479）萧道成受禅建国（卷二·高帝纪下）至中兴二年（502）禅梁终结（卷八·和帝纪）。",
+    "authors": ["萧子显"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E9%BD%8A%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-liangshu",
+    "title": "梁书",
+    "sourceType": "primary",
+    "citation": "姚思廉撰：《梁书》，维基文库点校本；用于校订南梁天监元年（502）萧衍受禅建国（卷二·武帝纪中）至太平二年（557）禅陈终结（卷六·敬帝纪）。",
+    "authors": ["姚思廉"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%81%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-chenshu",
+    "title": "陈书",
+    "sourceType": "primary",
+    "citation": "姚思廉撰：《陈书》，维基文库点校本；用于校订陈朝永定元年（557）陈霸先建国（卷二·高祖纪下）至祯明三年（589）隋灭陈（卷六·后主纪）。",
+    "authors": ["姚思廉"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E9%99%B3%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-beiqishu",
+    "title": "北齐书",
+    "sourceType": "primary",
+    "citation": "李百药撰：《北齐书》，维基文库点校本；用于校订北齐天保元年（550）高洋受禅建国（卷四·文宣帝纪）至承光元年（577）北周灭齐（卷八·后主/幼主纪）。",
+    "authors": ["李百药"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%8C%97%E9%BD%8A%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-zhoushu",
+    "title": "周书",
+    "sourceType": "primary",
+    "citation": "令狐德棻等撰：《周书》，维基文库点校本；用于校订西魏关中立朝（卷一至卷二·文帝纪）与北周宇文觉建国（卷三·孝闵帝纪）至大定元年（581）禅隋（卷八·静帝纪）。",
+    "authors": ["令狐德棻"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-suishu",
+    "title": "隋书",
+    "sourceType": "primary",
+    "citation": "魏徵等撰：《隋书》，维基文库点校本；用于校订隋开皇元年（581）杨坚受禅建国（卷一·高祖纪上）至义宁二年（618）江都之变及恭帝禅唐（卷四·炀帝纪下、卷五·恭帝纪）。",
+    "authors": ["魏徵"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-jiu-wudaishi",
+    "title": "旧五代史",
+    "sourceType": "primary",
+    "citation": "薛居正等撰：《旧五代史》，维基文库点校本；用于校订后梁、后唐、后晋、后汉、后周五朝本纪起讫纪年。",
+    "authors": ["薛居正"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-xin-wudaishi",
+    "title": "新五代史",
+    "sourceType": "primary",
+    "citation": "欧阳修撰：《新五代史》，维基文库点校本；用于校订五代本纪（卷一至十二）及十国世家（卷六十一至七十）之起讫与政权沿革。",
+    "authors": ["欧阳修"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-mingshi",
+    "title": "明史",
+    "sourceType": "primary",
+    "citation": "张廷玉等撰：《明史》，维基文库点校本；用于校订洪武元年（1368）建国大明（卷二·太祖本纪二）、崇祯十七年（1644）京师失守（卷二十四·庄烈帝本纪二）及南明诸王政权（卷一百一十六、一百一十八、一百二十·诸王传）。",
+    "authors": ["张廷玉"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wikisource-zuozhuan",
+    "title": "春秋左氏传",
+    "sourceType": "primary",
+    "citation": "左丘明撰：《春秋左氏传》，维基文库点校本；用于校订春秋时期鲁隐公元年（前722）至鲁哀公末年（前479—前468）诸侯编年与东周早期史实。",
+    "authors": ["左丘明"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-china-v3p1-1979",
+    "title": "The Cambridge History of China, Volume 3: Sui and T'ang China, 589–906, Part 1",
+    "sourceType": "secondary",
+    "citation": "Denis C. Twitchett (ed.), The Cambridge History of China, Volume 3: Sui and T'ang China, 589–906, Part 1 (Cambridge: Cambridge University Press, 1979)；用于校订隋（Ch. 2 Wright, pp. 48–149）、唐（Ch. 3 Wechsler, pp. 150–187；Ch. 10 Somers, pp. 682–789）与武周（Ch. 6 Guisso, pp. 290–332）存续分期。",
+    "authors": ["Denis C. Twitchett"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521214469",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-china-v7p1-1988",
+    "title": "The Cambridge History of China, Volume 7: The Ming Dynasty, 1368–1644, Part 1",
+    "sourceType": "secondary",
+    "citation": "Frederick W. Mote and Denis Twitchett (eds.), The Cambridge History of China, Volume 7: The Ming Dynasty, 1368–1644, Part 1 (Cambridge: Cambridge University Press, 1988)；用于校订明朝建国与覆灭（Ch. 3 Langlois, pp. 107–181；Ch. 10 Atwell, pp. 585–640）及南明诸政权（Ch. 11 Struve, pp. 641–725）。",
+    "authors": ["Frederick W. Mote", "Denis Twitchett"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521243322",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-china-v11-1980",
+    "title": "The Cambridge History of China, Volume 11: Late Ch'ing, 1800–1911, Part 2",
+    "sourceType": "secondary",
+    "citation": "John K. Fairbank and Kwang-Ching Liu (eds.), The Cambridge History of China, Volume 11: Late Ch'ing, 1800–1911, Part 2 (Cambridge: Cambridge University Press, 1980)；用于校订晚清新政改革（Ch. 7 Ichiko, pp. 375–415）与辛亥革命及清廷终结（Ch. 9 Gasster, pp. 463–534）。",
+    "authors": ["John K. Fairbank", "Kwang-Ching Liu"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521220293",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-guha-maratha-oreah-2019",
+    "title": "The Maratha Empire",
+    "sourceType": "secondary",
+    "citation": "Sumit Guha, 'The Maratha Empire', Oxford Research Encyclopedia of Asian History (New York: Oxford University Press, 2019)；用于校订1674年希瓦吉加冕、佩什瓦联盟演进与1818年马拉塔政权终结。",
+    "authors": ["Sumit Guha"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277727.013.356",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-el-hibri-abbasid-2021",
+    "title": "The Abbasid Caliphate: A History",
+    "sourceType": "secondary",
+    "citation": "Tayeb El-Hibri, The Abbasid Caliphate: A History (Cambridge: Cambridge University Press, 2021)；用于校订750年阿拔斯革命建国（pp. 28–68）、晚期宗教权威（pp. 193–245）与1258年巴格达陷落终结（pp. 246–276）。",
+    "authors": ["Tayeb El-Hibri"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781316869567",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-japan-v4-1991",
+    "title": "The Cambridge History of Japan, Volume 4: Early Modern Japan",
+    "sourceType": "secondary",
+    "citation": "John Whitney Hall (ed.) and James L. McClain (assistant ed.), The Cambridge History of Japan, Volume 4: Early Modern Japan (Cambridge: Cambridge University Press, 1991)；用于校订1603年德川家康开创幕府、幕藩体制演进与历代将军统治架构（Ch. 1 Hall, pp. 1–39；Ch. 4 Hall, pp. 128–182；Ch. 9 Tsuji/Bolitho, pp. 425–477）。",
+    "authors": ["John Whitney Hall", "James L. McClain"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521223553",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-japan-v5-1989",
+    "title": "The Cambridge History of Japan, Volume 5: The Nineteenth Century",
+    "sourceType": "secondary",
+    "citation": "Marius B. Jansen (ed.), The Cambridge History of Japan, Volume 5: The Nineteenth Century (Cambridge: Cambridge University Press, 1989)；用于校订1867年德川庆喜大政奉还与1868年明治维新幕府终结（Ch. 5 Jansen, pp. 308–366）。",
+    "authors": ["Marius B. Jansen"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521223560",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-turkey-v4-2008",
+    "title": "The Cambridge History of Turkey, Volume 4: Turkey in the Modern World",
+    "sourceType": "secondary",
+    "citation": "Reşat Kasaba (ed.), The Cambridge History of Turkey, Volume 4: Turkey in the Modern World (Cambridge: Cambridge University Press, 2008)；用于校订奥斯曼帝国晚期立宪、独立战争与1922年苏丹制废除（Ch. 4 Hanioğlu, pp. 62–111；Ch. 5 Kayalı, pp. 112–146）。",
+    "authors": ["Reşat Kasaba"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521620963",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-roberts-history-england-v1-2024",
+    "title": "A History of England, Volume 1: Prehistory to 1714",
+    "sourceType": "secondary",
+    "citation": "Douglas Bisson, Clayton Roberts, and David Roberts, A History of England, Volume 1: Prehistory to 1714 (London: Routledge, 2024)；用于校订盎格鲁-撒克逊王国统一（pp. 27–50）、1649—1660年革命与共和国中断期（pp. 280–304）、1660年复辟（pp. 305–331）及1707年联合法案（pp. 332–358）。",
+    "authors": ["Douglas Bisson", "Clayton Roberts", "David Roberts"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781003482932",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-goldie-union-1707-1996",
+    "title": "Divergence and Union: Scotland and England, 1660–1707",
+    "sourceType": "secondary",
+    "citation": "Mark Goldie, 'Divergence and Union: Scotland and England, 1660–1707', in The British Problem, c. 1534–1707, eds. Brendan Bradshaw and John Morrill (London: Macmillan Education UK, 1996), pp. 220–245；用于校订1660年王政复辟至1707年英格兰与苏格兰合并为大不列颠王国的宪制终结。",
+    "authors": ["Mark Goldie"],
+    "publisher": "Macmillan Education UK",
+    "url": "https://doi.org/10.1007/978-1-349-24731-8_9",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-iran-v3p1-1983",
+    "title": "The Cambridge History of Iran, Volume 3(1): The Seleucid, Parthian and Sasanian Periods",
+    "sourceType": "secondary",
+    "citation": "Ehsan Yarshater (ed.), The Cambridge History of Iran, Volume 3(1): The Seleucid, Parthian and Sasanian Periods (Cambridge: Cambridge University Press, 1983)；用于校订224—651年萨珊王朝政治史与起讫年代（Ch. 4 Frye, pp. 116–180）。",
+    "authors": ["Ehsan Yarshater"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521200929",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-mahalakshmi-chalukya-2016",
+    "title": "Chalukya dynasty",
+    "sourceType": "secondary",
+    "citation": "R. Mahalakshmi, 'Chalukya dynasty', in The Encyclopedia of Empire (Hoboken: Wiley-Blackwell, 2016), pp. 1–3；用于校订约543—753年巴达米/西遮娄其王朝的建立、补罗稽舍二世与拉什特拉库塔取代口径。",
+    "authors": ["R. Mahalakshmi"],
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/9781118455074.wbeoe404",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-hawting-umayyad-2002",
+    "title": "The First Dynasty of Islam: The Umayyad Caliphate AD 661–750",
+    "sourceType": "secondary",
+    "citation": "G. R. Hawting, The First Dynasty of Islam: The Umayyad Caliphate AD 661–750, 2nd ed. (London: Routledge, 2002)；用于校订661年倭马亚哈里发国建立（Ch. 2, pp. 21–33）至750年马尔万二世败亡与阿拔斯革命终结（Ch. 7–8, pp. 90–119）。",
+    "authors": ["G. R. Hawting"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9780203137000",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-iran-v6-1986",
+    "title": "The Cambridge History of Iran, Volume 6: The Timurid and Safavid Periods",
+    "sourceType": "secondary",
+    "citation": "Peter Jackson and Lawrence Lockhart (eds.), The Cambridge History of Iran, Volume 6: The Timurid and Safavid Periods (Cambridge: Cambridge University Press, 1986)；用于校订1370—1507年帖木儿王朝（Ch. 2–3 Roemer, pp. 42–146）及1501—1736年萨法维王朝（Ch. 5 Roemer, pp. 189–350）。",
+    "authors": ["Peter Jackson", "Lawrence Lockhart"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521200943",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-new-cambridge-islam-v3-2010",
+    "title": "The New Cambridge History of Islam, Volume 3: The Eastern Islamic World, Eleventh to Eighteenth Centuries",
+    "sourceType": "secondary",
+    "citation": "David O. Morgan and Anthony Reid (eds.), The New Cambridge History of Islam, Volume 3: The Eastern Islamic World, Eleventh to Eighteenth Centuries (Cambridge: Cambridge University Press, 2010)；用于校订德里苏丹国（Ch. 3 Jackson, pp. 100–127）、帖木儿王朝（Ch. 5 Subtelny, pp. 169–200）与萨法维王朝（Ch. 6 Quinn, pp. 201–238）。",
+    "authors": ["David O. Morgan", "Anthony Reid"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521850315",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-baker-phongpaichit-ayutthaya-2017",
+    "title": "A History of Ayutthaya: Siam in the Early Modern World",
+    "sourceType": "secondary",
+    "citation": "Chris Baker and Pasuk Phongpaichit, A History of Ayutthaya: Siam in the Early Modern World (Cambridge: Cambridge University Press, 2017)；用于校订1351年乌通建都阿瑜陀耶（Ch. 2, pp. 43–84）至1767年缅甸攻陷王都（Ch. 6, pp. 211–260）。",
+    "authors": ["Chris Baker", "Pasuk Phongpaichit"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781108120197",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-jacobsen-khmer-2016",
+    "title": "Khmer Empire",
+    "sourceType": "secondary",
+    "citation": "Trude Jacobsen, 'Khmer Empire', in The Encyclopedia of Empire (Hoboken: Wiley-Blackwell, 2016), pp. 1–12；用于校订802年阇耶跋摩二世奠基吴哥高棉帝国至1431年吴哥陷落的存续分期。",
+    "authors": ["Trude Jacobsen"],
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/9781118455074.wbeoe203",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-hall-majapahit-2016",
+    "title": "Majapahit Empire",
+    "sourceType": "secondary",
+    "citation": "Kenneth R. Hall, 'Majapahit Empire', in The Encyclopedia of Empire (Hoboken: Wiley-Blackwell, 2016), pp. 1–3；用于校订1293年满者伯夷建国及15世纪末至约1527年晚期延续争议口径。",
+    "authors": ["Kenneth R. Hall"],
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/9781118455074.wbeoe134",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-liu-kushan-oreah-2020",
+    "title": "The Kushan Empire",
+    "sourceType": "secondary",
+    "citation": "Xinru Liu, 'The Kushan Empire', Oxford Research Encyclopedia of Asian History (New York: Oxford University Press, 2020)；用于校订公元1至3世纪贵霜帝国起讫年代及迦腻色伽纪元争议口径。",
+    "authors": ["Xinru Liu"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277727.013.227",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-agrawal-gupta-2016",
+    "title": "Gupta Empire",
+    "sourceType": "secondary",
+    "citation": "Ashvini Agrawal, 'Gupta Empire', in The Encyclopedia of Empire (Hoboken: Wiley-Blackwell, 2016), pp. 1–11；用于校订约320—550年笈多帝国兴起、鼎盛及6世纪中叶瓦解的约年口径。",
+    "authors": ["Ashvini Agrawal"],
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/9781118455074.wbeoe251",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-smith-aztecs-oxford-2011",
+    "title": "Aztecs",
+    "sourceType": "secondary",
+    "citation": "Michael E. Smith, 'Aztecs', in The Oxford Handbook of Mesoamerican Archaeology (Oxford: Oxford University Press, 2011)；用于校订1428年三方同盟确立至1521年特诺奇蒂特兰陷落的阿兹特克帝国口径。",
+    "authors": ["Michael E. Smith"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199232444.013.0036",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kelly-medieval-ethiopia-2020",
+    "title": "A Companion to Medieval Ethiopia and Eritrea",
+    "sourceType": "secondary",
+    "citation": "Samantha Kelly (ed.), A Companion to Medieval Ethiopia and Eritrea (Leiden: Brill, 2020)；用于校订1270年所罗门王朝复辟与中世纪行政扩张（Ch. 3 Ayenachew, pp. 57–85）、中世纪穆斯林苏丹国（Ch. 4 Chekroun & Hirsch, pp. 86–112）及16世纪冲突转型（Ch. 16 Chekroun & Hirsch, pp. 454–476）。",
+    "authors": ["Samantha Kelly"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/9789004419582",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-phillipson-aksum-2012",
+    "title": "Foundations of an African Civilisation: Aksum and the Northern Horn, 1000 BC–AD 1300",
+    "sourceType": "secondary",
+    "citation": "David W. Phillipson, Foundations of an African Civilisation: Aksum and the Northern Horn, 1000 BC–AD 1300 (Woodbridge: Boydell & Brewer / James Currey, 2012)；用于校订公元1世纪前后阿克苏姆王国兴起（Ch. 4, pp. 45–50）至约10世纪衰落转型（Ch. 16, pp. 209–224）。",
+    "authors": ["David W. Phillipson"],
+    "publisher": "Boydell & Brewer",
+    "url": "https://doi.org/10.1515/9781846158735",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cowgill-teotihuacan-2015",
+    "title": "Ancient Teotihuacan: Early Urbanism in Central Mexico",
+    "sourceType": "secondary",
+    "citation": "George L. Cowgill, Ancient Teotihuacan: Early Urbanism in Central Mexico (Cambridge: Cambridge University Press, 2015)；用于校订约公元150—550年特奥蒂瓦坎城市国家兴衰及约550年前后核心瓦解（Ch. 2, pp. 27–37；Ch. 9, pp. 233–244）。",
+    "authors": ["George L. Cowgill"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9781139046817",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-dewiere-kanem-borno-oreah-2024",
+    "title": "The Kanem and Borno Sultanates (11th–19th Centuries)",
+    "sourceType": "secondary",
+    "citation": "Rémi Dewière, 'The Kanem and Borno Sultanates (11th–19th Centuries)', Oxford Research Encyclopedia of African History (New York: Oxford University Press, 2024)；用于校订卡涅姆—博尔努政权演进、14世纪末迁往博尔努与1893年拉巴赫攻陷终结。",
+    "authors": ["Rémi Dewière"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.1147",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-africa-v3-1977",
+    "title": "The Cambridge History of Africa, Volume 3: From c. 1050 to c. 1600",
+    "sourceType": "secondary",
+    "citation": "Roland Oliver (ed.), The Cambridge History of Africa, Volume 3: From c. 1050 to c. 1600 (Cambridge: Cambridge University Press, 1977)；用于校订所罗门埃塞俄比亚（Ch. 2 Tamrat, pp. 98–182）、卡涅姆-博尔努（Ch. 4 Fisher, pp. 232–330）、马里帝国（Ch. 5 Levtzion, pp. 331–462）与大津巴布韦—穆塔帕（Ch. 8 Birmingham & Marks, pp. 567–620）。",
+    "authors": ["Roland Oliver"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521209816",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-africa-v4-1975",
+    "title": "The Cambridge History of Africa, Volume 4: From c. 1600 to c. 1790",
+    "sourceType": "secondary",
+    "citation": "Richard Gray (ed.), The Cambridge History of Africa, Volume 4: From c. 1600 to c. 1790 (Cambridge: Cambridge University Press, 1975)；用于校订17—18世纪博尔努苏丹国（Ch. 2 Fisher, pp. 58–141）、穆塔帕帝国晚期瓦解（Ch. 6 Marks & Gray, pp. 384–468）与埃塞俄比亚贡德尔时期（Ch. 8 Abir, pp. 537–577）。",
+    "authors": ["Richard Gray"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521204132",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-pikirayi-zimbabwe-oxford-2013",
+    "title": "The Zimbabwe Culture and its Neighbours",
+    "sourceType": "secondary",
+    "citation": "Innocent Pikirayi, 'The Zimbabwe Culture and its Neighbours', in The Oxford Handbook of African Archaeology (Oxford: Oxford University Press, 2013)；用于校订大津巴布韦兴衰（约1220—1450）及后继穆塔帕国家（约1430—1760）的考古与历史分期。",
+    "authors": ["Innocent Pikirayi"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199569885.013.0063",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-holmes-basil-ii-2005",
+    "title": "Basil II and the Governance of Empire (976–1025)",
+    "sourceType": "secondary",
+    "citation": "Catherine Holmes, Basil II and the Governance of Empire (976–1025) (Oxford: Oxford University Press, 2005)；用于校订巴西尔二世时期拜占庭东境战略、992—998年北叙利亚对法蒂玛战事（Ch. 6, pp. 299–391）与1001—1016年拜占庭—法蒂玛和约（Ch. 8, pp. 448–543）。",
+    "authors": ["Catherine Holmes"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199279685.001.0001",
+    "accessedAt": "2026-11-30"
+  }
+]

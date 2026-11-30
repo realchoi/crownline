@@ -44,7 +44,12 @@
           "locator": "§ 1 Introduction；§ 3 Imperial Cholas；§ 4 Later Cholas"
         },
         {
-          "sourceId": "source-wikipedia-chola-dynasty"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：约850年维阇耶洛耶复兴朱罗、罗阇罗阇一世与罗阇因陀罗一世及13世纪末终结"
+        },
+        {
+          "sourceId": "source-kulke-nagapattinam-2009",
+          "locator": "Nagapattinam to Suvarnadwipa：11世纪朱罗帝国海上扩张与孟加拉湾贸易网络"
         }
       ],
       "confidence": "medium",

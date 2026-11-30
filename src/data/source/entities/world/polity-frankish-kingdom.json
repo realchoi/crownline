@@ -42,10 +42,12 @@
       "description": "法兰克王国发端于莱茵下游与高卢北部的法兰克诸部联合，在墨洛温王朝时期完成对大部分高卢的征服并逐步转向拉丁基督教世界；加洛林时期又以亚琛、巴黎、梅斯等政治中心向西欧和中欧扩张。它既包括长期存在的纽斯特里亚、奥斯特拉西亚和勃艮第等分王结构，也包括丕平和查理曼时代的再统一王国，最终在843年《凡尔登条约》后分化为西、中、东法兰克诸国。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：481年克洛维即位、墨洛温诸支分治至751年丕平取代"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814, pp. 85–109；Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West, pp. 110–141：843年《凡尔登条约》三分帝国"
         }
       ],
       "confidence": "medium",

@@ -40,10 +40,12 @@
       "description": "托尔特克通常指9—12世纪以墨西哥中部图拉（Tula）为中心、影响中美洲后续文明的政治—文化体。传说与考古证据将其与羽蛇神（Quetzalcoatl）崇拜、武士集团与区域贸易网络联系在一起；Ce Acatl Topiltzin Quetzalcoatl 等人物在后出编年史中占据核心位置，但其历史性与年代仍有争议。12世纪前后图拉遭焚毁或废弃，托尔特克作为统一政治中心的说法逐步让位于分散的地方政权，本条目止于约1150年这一常见史学口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico：约900—1150年图拉托尔特克政权兴起、城市格局与12世纪瓦解"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill): The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317"
         }
       ],
       "confidence": "low",

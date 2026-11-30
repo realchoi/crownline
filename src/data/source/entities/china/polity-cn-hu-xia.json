@@ -36,10 +36,20 @@
       "description": "匈奴铁弗部首领赫连勃勃于407年脱离后秦，自称大夏天王，建立夏国，后世为区别古代夏朝而称胡夏或赫连夏。政权以统万城为中心，一度乘东晋撤军占领长安。赫连勃勃死后继承争夺削弱国力，北魏攻占统万，残余势力向西转移。431年末主赫连定被吐谷浑俘获，胡夏灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三十·载记第三十·赫连勃勃：义熙三年（407）称大夏天王建夏"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连定）：神䴥四年（431）吐谷浑慕璝袭擒赫连定、胡夏亡"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十二·元嘉八年（431）：吐谷浑执夏主赫连定"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：407—431年胡夏史"
         }
       ],
       "confidence": "medium"

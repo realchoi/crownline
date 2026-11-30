@@ -86,7 +86,14 @@
     "regionIds": ["region-south-asia", "region-china", "region-east-asia"],
     "summary": "1015年，朱罗使团携珍珠、玻璃等礼物抵达北宋宫廷；朝见、礼物和商业诉求共同构成这次远洋接触。",
     "sourceRefs": [
-      { "sourceId": "source-inflibnet-chola-trade", "locator": "§2.3, Song chronicle record of the 1015 Chola mission" }
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷四百八十九·外国传五·注辇：大中祥符八年（1015）九月国王罗茶罗乍遣娑里三文等奉真珠、碧玻璃来贡"
+      },
+      {
+        "sourceId": "source-sen-chola-srivijaya-2009",
+        "locator": "The Military Campaigns of Rajendra Chola and the Chola-Srivijaya-China Triangle：1015年朱罗使团入宋记述"
+      }
     ],
     "confidence": "high"
   },

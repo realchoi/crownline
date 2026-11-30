@@ -191,7 +191,14 @@
     "summary": "宋代记录显示朱罗使团于1015、1033和1077年抵达中国；礼物、朝见与商贸诉求交织，是印度洋—南海贸易网络中的可定位国家接触。",
     "eventIds": ["event-chola-embassy-song-1015"],
     "sourceRefs": [
-      { "sourceId": "source-inflibnet-chola-trade", "locator": "§2.3 Trade Relation with China and other Countries, pp. 3–4" }
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷四百八十九·外国传五·注辇：大中祥符八年（1015）九月、明道二年（1033）十月及熙宁十年（1077）注辇遣使奉表入贡"
+      },
+      {
+        "sourceId": "source-sen-chola-srivijaya-2009",
+        "locator": "The Military Campaigns of Rajendra Chola and the Chola-Srivijaya-China Triangle：1015、1033与1077年朱罗遣使北宋与印度洋—南海贸易网络"
+      }
     ],
     "confidence": "high"
   },

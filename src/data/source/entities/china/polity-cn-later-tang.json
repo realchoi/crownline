@@ -36,10 +36,16 @@
       "description": "沙陀军事集团首领李存勖继承晋王势力，于923年称帝并灭后梁，以洛阳为都，国号唐，史称后唐。庄宗一度灭前蜀、扩展至长江上游，但用人和财政失策引发兵变。明宗李嗣源即位后政局稍安，晚年继承争夺再起。936年石敬瑭借契丹援军攻入洛阳，末帝李从珂自焚，后唐灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷二十九·唐庄宗本纪三（同光元年/923年四月称帝）至卷四十八·唐末帝本纪下（清泰三年闰月/闰十一月、公历937年1月自焚于元武楼，后唐亡）"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷四至卷七·唐本纪：923—936年后唐史"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 1 (Standen): The Five Dynasties, pp. 38–132：923—936年后唐"
         }
       ],
       "confidence": "medium"

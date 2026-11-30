@@ -38,10 +38,12 @@
       "description": "笈多帝国是四至六世纪统治北印度大部分地区的印度古典王朝，以华氏城（Pataliputra）为宫廷中心。旃陀罗笈多一世借助与栗呫毗（Licchavi）的联姻扩张势力，被视为帝国的实际奠基者；沙摩陀罗笈多通过一系列征伐将帝国扩展到北印度广大区域，旃陀罗笈多二世灭西萨特拉普后帝国臻于鼎盛，并成为印度古典文化的繁荣时期。五世纪中叶以后，帝国在嚈哒（Huna）入侵与内部纷争中逐渐衰落，至六世纪中叶瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：约320年旃陀罗笈多一世建国、沙摩陀罗笈多与旃陀罗笈多二世极盛及约550年瓦解"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：笈多帝国古典盛期与嚈哒入侵后衰落"
         }
       ],
       "confidence": "medium",

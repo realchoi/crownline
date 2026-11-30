@@ -35,7 +35,16 @@
       "description": "周朝前期，前771年犬戎攻破镐京后结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（武王克商至申侯与犬戎攻杀幽王）与卷十四·十二诸侯年表（幽王十一年/前771年为犬戎所杀）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：西周克商年代与前771年镐京陷落"
+        },
+        {
+          "sourceId": "source-li-feng-western-zhou-2006",
+          "locator": "Landscape and Power in Early China: The Crisis and Fall of the Western Zhou 1045–771 BC：西周政治史与前771年西周终结"
         }
       ],
       "confidence": "medium"

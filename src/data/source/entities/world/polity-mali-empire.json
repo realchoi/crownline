@@ -40,10 +40,12 @@
       "description": "马里帝国兴起于上尼日尔河与曼丁腹地之间的西非萨赫勒—苏丹草原地带，通过金盐贸易、尼日尔河城镇网络与跨撒哈拉通道扩张影响力。曼萨·穆萨时期其财富与声望最为著名，后期则在桑海崛起、地方离心与王统记载稀疏中逐步瓦解；这里将其理解为覆盖西非内陆贸易走廊的历史政权网络，不直接等同于任何单一现代国家边界。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)；Ch. 6 (Mansā Mūsā and Global Mali, pp. 92–143)；Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion): The western Maghrib and Sudan, pp. 331–462：马里帝国兴起、曼萨·穆萨与15—17世纪初瓦解"
         }
       ],
       "confidence": "medium",

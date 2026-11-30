@@ -35,10 +35,12 @@
       "description": "后唐西川节度使孟知祥在中原政局动荡中割据四川，于934年在成都称帝，建立蜀国，史称后蜀。孟昶长期在位，前期整顿吏治、发展农业和文化，但后期边备松弛，秦凤等州被后周夺取。965年北宋军队由两路入蜀，孟昶投降，后蜀灭亡，四川并入北宋。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十四·后蜀世家第四·孟知祥（附孟昶）：明德元年（934）成都称帝至乾德三年（965）宋军入蜀、孟昶降"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：934—965年后蜀"
         }
       ],
       "confidence": "medium"

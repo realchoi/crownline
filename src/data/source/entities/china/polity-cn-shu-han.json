@@ -36,10 +36,12 @@
       "description": "刘备在东汉末年据有益州，于221年在成都称帝，沿用汉国号，自认继承汉室，后世称蜀汉或季汉。其疆域以今四川、重庆及云南、贵州、陕西南部部分地区为核心，在诸葛亮辅政时期多次北伐曹魏。263年魏军攻入成都，后主刘禅投降，蜀汉灭亡，其故地随后归入曹魏和西晋。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-sanguozhi",
+          "locator": "卷三十二·蜀书二·先主传（章武元年/221年四月即皇帝位）与卷三十三·蜀书三·后主传（炎兴元年/263年十一月降魏）"
         },
         {
-          "sourceId": "source-zgbk-three-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 3 (Farmer): Shu-Han, pp. 66–78：221—263年蜀汉史"
         }
       ],
       "confidence": "medium"

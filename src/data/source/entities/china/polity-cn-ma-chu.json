@@ -36,10 +36,12 @@
       "description": "唐末武安军节度使马殷据有湖南，于907年受后梁封楚王，建立楚国，史称马楚，以潭州为中心。政权利用茶叶、铅铁和南北贸易发展财政，并向中原王朝称臣。马希范死后诸弟争位，内战严重破坏统治，南唐乘机出兵；951年马希崇投降，马楚灭亡，湖南随后又进入地方割据。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附马希声至马希崇）：梁太祖即位（907）封楚王至广顺元年（951）南唐入潭州、马希崇降"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：907—951年马楚"
         }
       ],
       "confidence": "medium"

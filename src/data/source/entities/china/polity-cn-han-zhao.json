@@ -37,10 +37,12 @@
       "description": "匈奴贵族刘渊于304年在并州称汉王，建立以恢复汉室为政治号召的政权，后世称汉赵或前赵。刘聪时期军队先后攻陷洛阳、长安，俘获西晋怀帝、愍帝，促成西晋灭亡。刘曜掌权后改国号为赵并迁都长安，与后赵石勒争夺北方。329年刘熙残部被后赵消灭，汉赵终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一·载记第一·刘元海（永兴元年/304年称汉王）至卷一百三·载记第三·刘曜（咸和三年末刘曜败擒被杀），并卷一百五·载记第五·石勒下（石虎克上邽灭刘熙）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：304—329年汉赵（前赵）史"
         }
       ],
       "confidence": "medium"

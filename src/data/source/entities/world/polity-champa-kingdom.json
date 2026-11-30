@@ -40,10 +40,12 @@
       "description": "占婆王国是活跃于越南中部沿海的印度化海洋政权，以林邑、阿摩罗补罗与毗阇耶等为政治中心。王国长期奉印度教与大乘佛教，与美山、波那加等砖塔群共同构成独特文化遗产，并与高棉帝国及交趾、大越长期交战；1471年毗阇耶陷落于黎圣宗后，占婆作为独立王国的主体阶段通常视为结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-history"
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa：约192年林邑建国、中部沿海政权网络与1471年毗阇耶陷落"
         },
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised：占婆诸政治中心更替与1471年转折"
         }
       ],
       "confidence": "medium",

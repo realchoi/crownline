@@ -35,10 +35,20 @@
       "description": "蒙舍诏首领皮逻阁在唐朝支持下统一洱海地区六诏，于738年受封云南王，建立南诏，以太和城、羊苴咩城为中心。南诏在唐、吐蕃之间多次调整关系，势力扩展至云南大部及周边地区，佛教和多族文化兴盛。长期战争和权臣专政削弱王室，902年清平官郑买嗣夺位，南诏灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上/中·南诏传上/中：开元末皮逻阁合六诏、受册云南王，至舜化立、建元中兴"
         },
         {
-          "sourceId": "source-zgbk-nanzhao"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百一十四·唐纪三十·开元二十六年（738）：唐廷许皮逻阁合六诏为一、赐名归义、徙居大和城"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：738年统一六诏至902年郑买嗣夺位终结"
+        },
+        {
+          "sourceId": "source-bryson-goddess-frontier-2016",
+          "locator": "Goddess on the Frontier：738—902年南诏政权沿革"
         }
       ],
       "confidence": "medium"

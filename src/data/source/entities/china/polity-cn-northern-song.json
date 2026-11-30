@@ -36,7 +36,12 @@
       "description": "宋朝前期，以开封为都，1127年靖康之变后结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷一·太祖本纪一（建隆元年/960年正月陈桥兵变受禅）至卷二十三·钦宗本纪（靖康二年/1127年北宋亡）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 3 (Lau & Huang, pp. 206–278)；Ch. 7 (Levine, pp. 556–643)：960—1127年北宋兴亡"
         }
       ],
       "confidence": "medium"

@@ -35,10 +35,16 @@
       "description": "契丹灭后晋后，河东节度使刘知远于947年在太原称帝，随后进入洛阳、开封，建立汉朝，史称后汉。政权承接后晋中原疆域，但开国皇帝次年即死，隐帝刘承祐年少即位，朝政由重臣把持。950年隐帝诛杀大臣引发郭威起兵，次年郭威称帝建立后周，后汉在中原的统治结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷九十九·汉高祖本纪上（天福十二年/947年二月太原称帝）至卷一百三·汉隐帝本纪下（乾祐三年底至951年正月郭威代汉）"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷十·汉本纪：947—951年后汉史"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 1 (Standen): The Five Dynasties, pp. 38–132：947—951年后汉"
         }
       ],
       "confidence": "medium"

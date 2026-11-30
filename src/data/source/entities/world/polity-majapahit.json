@@ -39,10 +39,16 @@
       "description": "满者伯夷是以东爪哇为核心的海陆复合政权，1293年由拉登·维查耶在击退元军后建立。哈亚姆·乌鲁克与宰相加查·马达时期，宫廷通过盟约、贸易和军事行动把影响力扩展到群岛多地；十五世纪后内战与沿海新兴伊斯兰政权兴起削弱王朝，末期延续与终结时间在史学上存在不同口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-history"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：1293年建国、14世纪极盛与15世纪末至约1527年衰落争议"
         },
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 4 (Hall): Economic History of Early Southeast Asia, pp. 183–275：满者伯夷爪哇与群岛体系"
+        },
+        {
+          "sourceId": "source-gomperts-trowulan-2012",
+          "locator": "Mapping Majapahit, pp. 177–196：满者伯夷王都特罗乌兰与年代分期"
         }
       ],
       "confidence": "medium",

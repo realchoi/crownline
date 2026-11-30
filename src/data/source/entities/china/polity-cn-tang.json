@@ -46,7 +46,16 @@
       "description": "690至705年间由武周取代，神龙政变后复唐。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一·高祖本纪（武德元年/618年五月建唐）、卷七·中宗本纪（神龙元年/705年二月复国号唐）与卷二十下·哀帝本纪（天祐四年/907年四月禅梁）"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷一·高祖本纪、卷四·则天皇后/中宗本纪与卷十·哀帝本纪：618—690及705—907年唐朝两段存续"
+        },
+        {
+          "sourceId": "source-cambridge-china-v3p1-1979",
+          "locator": "Ch. 3 (Wechsler, pp. 150–187)；Ch. 6 (Guisso, pp. 290–332)；Ch. 10 (Somers, pp. 682–789)"
         }
       ],
       "confidence": "medium",

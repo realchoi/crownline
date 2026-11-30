@@ -42,10 +42,8 @@
       "description": "印加帝国是十五至十六世纪安第斯中部形成的高地帝国，以库斯科为政治与宗教中心，并通过道路、仓储、贡役与地方贵族整合把势力扩展到今厄瓜多尔南部、秘鲁高原、玻利维亚西部及智利、阿根廷西北一线。其常见克丘亚国号为 Tawantinsuyu（西语常写 Tahuantinsuyo，意为“四方之地”）；瓦伊纳·卡帕克时期达到疆域高峰，随后在1530年代的兄弟内战、西班牙征服与扶立傀儡萨帕·印加过程中迅速瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
-        },
-        {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris): The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863；Ch. 12 (Spalding): The Crises and Transformations of Invaded Societies: Andean Area (1500–1580), pp. 904–972"
         }
       ],
       "confidence": "medium",

@@ -35,10 +35,16 @@
       "description": "羯族首领石勒在汉赵势力中崛起，于319年称赵王，以襄国为都，后灭汉赵并控制北方大部，史称后赵。石虎迁都邺城，扩张军政力量，但徭役、战争和严酷统治加重社会负担。石虎死后诸子争位，冉闵夺取邺城，宗室残余相继败亡，351年石祗被杀，后赵政权结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百四至卷一百七·载记第四至第七（卷一百四·石勒上记群臣劝进，卷一百五·石勒下记太兴二年/319年称赵王，至卷一百七·石季龙下）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷九十九·永和七年（351）：四月刘显杀赵王石祗、后赵亡"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：319—351年后赵史"
         }
       ],
       "confidence": "medium"

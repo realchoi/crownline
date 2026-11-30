@@ -36,10 +36,12 @@
       "description": "刘宋权臣萧道成于479年受宋顺帝禅位，建立齐朝，定都建康，史称南齐。高帝、武帝时期延续南朝门阀与州郡体制，并与北魏在淮河流域对峙。武帝死后皇位更替频繁，萧鸾夺位并大规模诛杀宗室，东昏侯时期政治进一步失序。502年萧宝融禅位于萧衍，南齐被梁取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷二·本纪第二·高帝下（建元元年/479年四月受宋禅）至卷八·本纪第八·和帝（中兴二年/502年三月禅位于梁）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 11 (Chittick): The Southern Dynasties, pp. 237–272：479—502年南齐史"
         }
       ],
       "confidence": "medium"

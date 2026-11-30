@@ -36,10 +36,20 @@
       "description": "粟末靺鞨首领大祚荣于698年在东北建立震国，713年接受唐朝册封为渤海郡王，此后专称渤海。渤海以靺鞨人为主体并吸收高句丽遗民，设置五京十五府，积极学习唐制，发展农业、手工业、佛教与对外交通，被称为海东盛国。十世纪初国势衰落，926年契丹攻破上京，渤海灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：圣历中（698）大祚荣自立振国王与先天二年（713）唐册封渤海郡王"
         },
         {
-          "sourceId": "source-jilin-bohai-history"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：万岁通天以后大祚荣建国自号震国王至咸通年间朝贡与五京十五府体制（唐末以后史失其传）"
+        },
+        {
+          "sourceId": "source-wikisource-liao-shi",
+          "locator": "卷二·太祖本纪下·天显元年（926）正月：契丹围忽汗城、渤海王大諲譔请降，渤海亡"
+        },
+        {
+          "sourceId": "source-song-bohai-capitals-2010",
+          "locator": "The Capital Sites of Bohai Kingdom, pp. 83–90：698—926年渤海国存续与五京体制"
         }
       ],
       "confidence": "medium"

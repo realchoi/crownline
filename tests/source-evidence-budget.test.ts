@@ -12,12 +12,15 @@ import { buildDataCoverageReport } from "../src/data/coverageReport";
 const data = await loadSourceData();
 const coverageReview = await loadCoverageReviewData();
 const personBudget = SOURCE_EVIDENCE_BUDGET.persons;
-const partialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
+const entityPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.entities;
+const geoPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
 
 describe("来源证据非回归预算", () => {
-  it("当前来源定位缺口不超过已登记预算且全库地理快照无定位与部分定位均已清零", () => {
+  it("当前来源定位缺口不超过已登记预算且全库实体与地理快照无定位及部分定位均已清零", () => {
     const report = buildDataCoverageReport(data, coverageReview);
 
+    expect(SOURCE_EVIDENCE_BUDGET.entities).toBe(0);
+    expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.entities).toBe(0);
     expect(SOURCE_EVIDENCE_BUDGET.geographicSnapshots).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots).toBe(0);
     expect(checkSourceEvidenceBudget(report)).toEqual([]);
@@ -46,6 +49,41 @@ describe("来源证据非回归预算", () => {
     ]);
   });
 
+  it("实体出现部分定位或无定位退化时拒绝通过", () => {
+    const report = buildDataCoverageReport(data, coverageReview);
+    expect(checkSourceEvidenceBudget(report)).toEqual([]);
+
+    const partialRegressed = structuredClone(report);
+    partialRegressed.sourceReferenceQuality.entities.recordsWithAllSourceRefsLocated -= 1;
+    expect(checkSourceEvidenceBudget(partialRegressed)).toEqual([
+      expect.stringContaining(
+        `entities 部分定位记录由 ${entityPartialBudget} 增至 ${entityPartialBudget + 1}`
+      )
+    ]);
+
+    const unlocatedRegressed = structuredClone(report);
+    unlocatedRegressed.sourceReferenceQuality.entities.recordsWithoutLocatedSourceRefs += 1;
+    expect(checkSourceEvidenceBudget(unlocatedRegressed)).toEqual([
+      expect.stringContaining("entities 无定位记录由 0 增至 1")
+    ]);
+  });
+
+  it("实体替代口径缺少定位时经覆盖报告与预算检查联动拦截", () => {
+    const fixture = structuredClone(data);
+    const hre = fixture.entities.find(({ id }) => id === "polity-holy-roman-empire");
+    if (!hre?.alternativeChronologies?.[0]?.sourceRefs[0]) {
+      throw new Error("缺少神圣罗马帝国替代口径测试夹具");
+    }
+    delete hre.alternativeChronologies[0].sourceRefs[0].locator;
+
+    const report = buildDataCoverageReport(fixture, coverageReview);
+    expect(checkSourceEvidenceBudget(report)).toEqual([
+      expect.stringContaining(
+        `entities 部分定位记录由 ${entityPartialBudget} 增至 ${entityPartialBudget + 1}`
+      )
+    ]);
+  });
+
   it("部分定位点位不得超过已登记预算", () => {
     const report = buildDataCoverageReport(data, coverageReview);
     expect(checkSourceEvidenceBudget(report)).toEqual([]);
@@ -53,7 +91,7 @@ describe("来源证据非回归预算", () => {
     report.sourceReferenceQuality.geographicSnapshots.recordsWithLocatedSourceRefs += 1;
     expect(checkSourceEvidenceBudget(report)).toEqual([
       expect.stringContaining(
-        `geographicSnapshots 部分定位记录由 ${partialBudget} 增至 ${partialBudget + 1}`
+        `geographicSnapshots 部分定位记录由 ${geoPartialBudget} 增至 ${geoPartialBudget + 1}`
       )
     ]);
   });

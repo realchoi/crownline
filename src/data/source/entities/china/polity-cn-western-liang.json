@@ -35,10 +35,20 @@
       "description": "汉族豪族李暠于400年在敦煌自称凉公，建立西凉，后迁治酒泉，控制河西西部部分地区。政权重视农桑、学校与汉文化传统，并依靠敦煌、酒泉的绿洲和丝路交通维持统治，长期同北凉争夺河西。李歆对北凉用兵失败身亡，李恂退守敦煌，421年城陷，西凉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十七·列传第五十七·凉武昭王李玄盛：隆安四年（400）敦煌称凉公建西凉"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·私署凉王李暠传（附李歆、李恂）与沮渠蒙逊传：记泰常中北凉克敦煌、李恂自杀，西凉亡"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十九·宋纪一·永初二年（421）三月：沮渠蒙逊水灌敦煌、李恂自杀，西凉亡"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：400—421年西凉史"
         }
       ],
       "confidence": "medium"

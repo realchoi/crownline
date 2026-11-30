@@ -35,10 +35,12 @@
       "description": "唐末西川节度使王建控制四川，于907年唐亡后在成都称帝，建立蜀国，史称前蜀。四川地势险固，受中原战争影响较小，经济文化一度延续发展。王建死后后主王衍奢侈用事，军政逐渐松弛；925年后唐庄宗派军入蜀，地方守军迅速瓦解，王衍投降，前蜀灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十三·前蜀世家第三·王建（附王衍）：907年成都称帝至同光三年（925）后唐入蜀、王衍降"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：907—925年前蜀"
         }
       ],
       "confidence": "medium"

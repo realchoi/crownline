@@ -36,10 +36,12 @@
       "description": "东汉末年曹操控制北方并受封魏王，其子曹丕于220年迫使汉献帝禅位，建立魏国，定都洛阳，史称曹魏。曹魏据有黄河流域及西北、东北广大地区，以屯田和整顿选官巩固统治，并先后灭蜀汉、平辽东。后期朝政逐渐由司马氏掌握，265年魏元帝曹奂禅位于司马炎，曹魏亡，西晋建立。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-sanguozhi",
+          "locator": "卷二·魏书二·文帝纪（黄初元年/220年受汉禅）与卷四·魏书四·三少帝纪（咸熙二年/265年十二月禅位于晋）"
         },
         {
-          "sourceId": "source-zgbk-three-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 1 (de Crespigny): Wei, pp. 27–49：220—265年曹魏史"
         }
       ],
       "confidence": "medium"

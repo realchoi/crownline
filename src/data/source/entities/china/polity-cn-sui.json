@@ -35,7 +35,12 @@
       "description": "结束南北朝长期分裂，为唐朝统一奠定制度基础。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷一·帝纪第一·高祖上（开皇元年/581年二月受周禅）至卷四·炀帝下与卷五·恭帝（义宁二年/618年五月禅位于唐）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v3p1-1979",
+          "locator": "Ch. 2 (Wright): The Sui dynasty (581–617), pp. 48–149：581—618年隋朝史"
         }
       ],
       "confidence": "medium"

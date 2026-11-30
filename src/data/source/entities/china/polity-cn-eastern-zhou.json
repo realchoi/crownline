@@ -35,7 +35,12 @@
       "description": "周平王东迁洛邑后的周朝，与春秋、战国分期部分重叠。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（平王东迁雒邑至赧王五十九年/前256年西周君献邑于秦、周亡）与卷十四·十二诸侯年表（平王元年/前770年东徙雒邑）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 8 (Hsu): The Spring and Autumn Period, pp. 545–586；Ch. 9 (Lewis): Warring States Political History, pp. 587–650"
         }
       ],
       "confidence": "medium"

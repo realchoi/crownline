@@ -47,7 +47,12 @@
           "locator": "Overview；The reign of Muʿāwiyah I；The second civil war；Decline and fall"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 2 (The Umayyad Family and its Rise to the Caliphate, pp. 21–33)；Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)；Ch. 8 (The Overthrow of the Umayyad Caliphate, pp. 104–119)"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson, pp. 171–225)；Ch. 6 (Cobb): The empire in Syria, 705–763, pp. 226–268"
         }
       ],
       "confidence": "medium",

@@ -35,10 +35,12 @@
       "description": "西晋凉州刺史张轨于301年开始经营河西，张氏世守凉州，名义上长期奉晋正朔，后逐渐形成独立政权，治所以姑臧为中心。前凉在北方战乱中保全河西农业、交通与学术文化，并联结西域。统治后期宗室内争加剧，国力衰落，376年张天锡向前秦军投降，前凉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨传（附张寔至张天锡）：永宁初（301）任凉州刺史至太元元年（376）张天锡降前秦"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：301—376年前凉史"
         }
       ],
       "confidence": "medium"

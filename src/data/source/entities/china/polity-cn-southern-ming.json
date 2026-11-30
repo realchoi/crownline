@@ -38,10 +38,12 @@
       "description": "南明是1644年北京失陷后，明宗室与官员在南方先后建立的若干延续政权统称，并非始终统一的单一朝廷。弘光、鲁王监国、隆武、绍武与永历政权曾并立或相继活动于江南、浙闽、两广及云贵，内部存在正统之争。清军持续南下后各政权相继覆灭，永历帝于1662年被杀，南明结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百一十六·诸王传一（鲁王以海）、卷一百一十八·诸王传三（唐王聿键）与卷一百二十·诸王传五（福王由崧、桂王由榔与唐王弟聿鐭：1644—1662年南明诸政权始末）"
         },
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：南明诸朝廷兴亡"
         }
       ],
       "confidence": "medium",
@@ -60,7 +62,12 @@
       "description": "弘光帝（朱由崧），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·福王由崧：1644年五月自立于南京号弘光，次年五月清军渡江南都降"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：弘光朝廷（1644—1645）"
         }
       ]
     },
@@ -75,7 +82,12 @@
       "description": "鲁王监国（朱以海），重要争位者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百一十六·诸王传一·鲁王以海：张国维等迎居绍兴号鲁监国，顺治三年（1646）六月遁入海"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：鲁王监国（1645—1653）"
         }
       ]
     },
@@ -90,7 +102,12 @@
       "description": "隆武帝（朱聿键），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百一十八·诸王传三·唐王聿键：顺治二年（1645）立于福州号隆武，顺治三年（1646）八月汀州被执死于福州"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：隆武朝廷（1645—1646）"
         }
       ]
     },
@@ -105,7 +122,12 @@
       "description": "绍武帝（朱聿鐭），重要争位者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·桂王由榔（附唐王弟聿鐭）：顺治三年（1646）十一月浮海至粤称帝号绍武并旋败亡"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：广州绍武政权（1646）"
         }
       ]
     },
@@ -120,7 +142,12 @@
       "description": "永历帝（朱由榔），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·桂王由榔：顺治三年（1646）十月监国肇庆称永历，顺治十八年（1661）十二月自缅被送军前、明年四月死于云南"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：永历政权（1646—1662）"
         }
       ]
     }
@@ -149,7 +176,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·福王由崧：1644年五月自立于南京号弘光，次年五月清军渡江南都降"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：弘光朝廷（1644—1645）"
         }
       ],
       "confidence": "medium"
@@ -177,7 +209,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百一十六·诸王传一·鲁王以海：张国维等迎居绍兴号鲁监国，顺治三年（1646）六月遁入海"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：鲁王监国（1645—1653）"
         }
       ],
       "confidence": "medium"
@@ -205,7 +242,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百一十八·诸王传三·唐王聿键：顺治二年（1645）立于福州号隆武，顺治三年（1646）八月汀州被执死于福州"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：隆武朝廷（1645—1646）"
         }
       ],
       "confidence": "medium"
@@ -233,7 +275,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·桂王由榔（附唐王弟聿鐭）：顺治三年（1646）十一月浮海至粤称帝号绍武并旋败亡"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：广州绍武政权（1646）"
         }
       ],
       "confidence": "medium"
@@ -261,7 +308,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-southern-ming"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷一百二十·诸王传五·桂王由榔：顺治三年（1646）十月监国肇庆称永历，顺治十八年（1661）十二月自缅被送军前、明年四月死于云南"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：永历政权（1646—1662）"
         }
       ],
       "confidence": "medium"

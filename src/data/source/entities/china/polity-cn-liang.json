@@ -36,10 +36,12 @@
       "description": "南齐将领萧衍起兵控制建康，于502年受禅建立梁朝，史称南梁。梁武帝前期整顿政治、提倡文教与佛教，江南经济文化继续发展；晚年侯景之乱攻陷建康，中央权威瓦解，长江上游和淮南大片领土被西魏夺取。陈霸先平定局势后控制朝廷，557年梁敬帝禅位，陈朝建立。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷二·本纪第二·武帝中（天监元年/502年四月受齐禅）至卷六·本纪第六·敬帝（太平二年/557年十月禅位于陈）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 11 (Chittick): The Southern Dynasties, pp. 237–272：502—557年南梁史"
         }
       ],
       "confidence": "medium"

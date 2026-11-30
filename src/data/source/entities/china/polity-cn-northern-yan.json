@@ -35,10 +35,20 @@
       "description": "后燕末年冯跋等在龙城发动政变，高云死后冯跋于409年即位，政权史称北燕。北燕以辽西为核心，统治汉人、鲜卑、高句丽等多族人口，在北魏扩张压力下维持辽东和辽西的割据。冯弘继位后内部不稳，北魏持续进攻；436年冯弘率余众逃往高句丽，北燕在本土的统治结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·冯跋：冯跋即天王位于昌黎、国号燕、建元太平"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十七·海夷冯跋传（附冯弘）：太延二年（436）冯弘东奔高句丽、北燕亡"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十五·义熙五年（409）十月（冯跋即天王位于昌黎、建元太平）与卷一百二十三·元嘉十三年（436）（燕王冯弘奔高丽、和龙平）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：409—436年北燕史"
         }
       ],
       "confidence": "medium"

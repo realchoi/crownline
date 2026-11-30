@@ -38,10 +38,12 @@
       "description": "特奥蒂瓦坎是1—6世纪中美洲墨西哥高原上的大型城市国家，以太阳金字塔、月亮金字塔与“死者大道”闻名。考古证据显示其具有高度规划的城市布局、跨区域贸易网络与对玛雅、萨波特克等文明的深远影响，但缺乏可读的本土文字王表。约550年前后城市核心遭焚毁或废弃，政治中心瓦解，本条目采用约150—550年这一常见考古—史学口径，作为托尔特克与阿兹特克之前中部墨西哥的代表性样本。",
       "sourceRefs": [
         {
-          "sourceId": "source-teotihuacan-history"
+          "sourceId": "source-cowgill-teotihuacan-2015",
+          "locator": "Ch. 2 (Situating Teotihuacan, pp. 27–37)；Ch. 9 (“Interesting Times”: Teotihuacan Comes Apart and a New Story Begins: 550 CE and After, pp. 233–244)：约150—550年兴衰与无连续可读王表"
         },
         {
-          "sourceId": "source-teotihuacan-rulers"
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill): The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317"
         }
       ],
       "confidence": "low",

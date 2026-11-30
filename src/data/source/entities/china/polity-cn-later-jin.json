@@ -35,10 +35,16 @@
       "description": "后唐河东节度使石敬瑭借契丹援助起兵，于936年称帝，建立晋朝，史称后晋，并向契丹割让燕云十六州。政权以开封为都，统治中原大部，对契丹长期称臣纳贡。出帝石重贵即位后转向对抗契丹，连年战争耗损国力；947年契丹军攻入开封，石重贵被俘，后晋灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷七十五至卷七十六·晋高祖本纪一/二（卷七十五记936年十一月契丹册立为大晋皇帝，卷七十六记天福元年十一月己亥御北京崇元殿改元）至卷八十五·晋少帝本纪五（开运三年底至947年正月契丹入汴、后晋亡）"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷八至卷九·晋本纪：936—947年后晋史"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 1 (Standen): The Five Dynasties, pp. 38–132：936—947年后晋"
         }
       ],
       "confidence": "medium"

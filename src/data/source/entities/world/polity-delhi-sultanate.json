@@ -41,10 +41,12 @@
       "description": "德里苏丹国由古尔王朝将领库特布·乌德·丁·艾巴克于1206年在北印度建立，以德里为政治中心，先后经历奴隶（马穆鲁克）、卡尔吉、图格鲁克、赛义德与洛迪五个王朝。卡尔吉与图格鲁克时期其势力远及德干与南印度；1398年帖木儿攻陷德里后国势骤衰，赛义德与洛迪时期降为北印度的地方性强权。1526年巴布尔在第一次帕尼帕特战役中击杀末代苏丹易卜拉欣·洛迪，苏丹国终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-delhi-sultanate-britannica"
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 3 (Jackson): Muslim India: the Delhi sultanate, pp. 100–127：1206年艾巴克建国、五朝更替与1526年帕尼帕特终结"
         },
         {
-          "sourceId": "source-delhi-sultanate-ruler-list"
+          "sourceId": "source-asher-talbot-india-2006",
+          "locator": "Ch. 2 (The expansion of Turkic power, 1180–1350, pp. 25–52)；Ch. 4 (North India between empires, 1350–1550, pp. 84–114)"
         }
       ],
       "confidence": "medium",

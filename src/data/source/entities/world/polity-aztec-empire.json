@@ -40,10 +40,12 @@
       "description": "阿兹特克帝国通常指1428年后三方同盟形成后、由墨西卡人主导的中部墨西哥进贡帝国，以特诺奇蒂特兰为核心，并与特斯科科、特拉科潘共同分享征服与赋贡收益。十五世纪后期起，特诺奇蒂特兰的大特拉托阿尼逐步成为联盟的主导权力中心；阿维特索特尔和蒙特苏马二世时期帝国达到极盛，1521年特诺奇蒂特兰在西班牙人与原住民盟军围攻下陷落后，这一“阿兹特克帝国”口径通常即告终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428年三方同盟形成至1521年特诺奇蒂特兰陷落"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton): The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558"
         }
       ],
       "confidence": "medium",

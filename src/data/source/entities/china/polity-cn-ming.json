@@ -36,7 +36,12 @@
       "description": "传统主线通常以1644年北京失守、崇祯帝自缢为终点。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二·太祖本纪二（洪武元年/1368年正月即皇帝位、定国号曰明）至卷二十四·庄烈帝本纪二（崇祯十七年/1644年三月京师陷、自缢万岁山）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v7p1-1988",
+          "locator": "Ch. 3 (Langlois, pp. 107–181)；Ch. 10 (Atwell, pp. 585–640)：1368—1644年明朝兴亡"
         }
       ],
       "confidence": "medium"

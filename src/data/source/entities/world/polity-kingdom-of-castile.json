@@ -39,10 +39,12 @@
       "description": "卡斯蒂利亚王国是位于伊比利亚半岛北部的基督教王国，在收复失地运动中向南扩张。1037年斐迪南一世由伯爵称王奠定独立政体；阿方索六世收复托莱多，阿方索八世于拉斯纳瓦斯之战大捷，斐迪南三世于1230年与莱昂永久合并前完成王国末段统合。",
       "sourceRefs": [
         {
-          "sourceId": "source-castile-history"
+          "sourceId": "source-ocallaghan-medieval-spain-2013",
+          "locator": "Ch. 8 (Alfonso VI, the Taifas, and the Almoravids, pp. 193–214)；Ch. 10 (The Duel with the Almohads, pp. 234–253)；Ch. 11 (Government, 1031–1212, pp. 254–281)；Ch. 14 (The Great Reconquest, pp. 333–357)：1037年卡斯蒂利亚称王至1230年斐迪南三世与莱昂永久合并"
         },
         {
-          "sourceId": "source-castile-rulers"
+          "sourceId": "source-barton-spain-11c-2004",
+          "locator": "Spain in the eleventh century：1037年斐迪南一世确立卡斯蒂利亚独立王权"
         }
       ],
       "confidence": "medium",

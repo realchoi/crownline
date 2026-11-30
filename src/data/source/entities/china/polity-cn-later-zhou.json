@@ -36,10 +36,16 @@
       "description": "后汉枢密使郭威起兵控制开封，于951年建立周朝，史称后周。郭威减轻部分苛税、整顿军政，世宗柴荣继位后改革禁军、发展财政，并向北汉、南唐和辽发动战争，为北宋统一奠定基础。柴荣早逝后幼主柴宗训即位，960年赵匡胤发动陈桥兵变受禅称帝，后周被北宋取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百十·周太祖本纪一（广顺元年/951年正月称帝）至卷一百二十·周恭帝本纪（显德七年/960年正月禅位于宋）"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷十一至卷十二·周本纪：951—960年后周史"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 1 (Standen): The Five Dynasties, pp. 38–132：951—960年后周"
         }
       ],
       "confidence": "medium"

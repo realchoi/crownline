@@ -36,7 +36,12 @@
       "description": "宋朝后期，以临安为都，1279年崖山海战后结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷二十四·高宗本纪一（建炎元年/1127年五月即位于南京应天府）至卷四十七·瀛国公/二王纪（祥兴二年/1279年二月崖山覆亡）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 8 (Tao, pp. 644–709)；Ch. 12 (Davis, pp. 913–962)：1127—1279年南宋兴亡"
         }
       ],
       "confidence": "medium"

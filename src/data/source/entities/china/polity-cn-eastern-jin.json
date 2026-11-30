@@ -35,7 +35,12 @@
       "description": "司马睿在建康建立，与北方十六国长期南北并立。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷六·帝纪第六·中宗元帝（建武元年/317年三月即晋王位）与卷十·帝纪第十·恭帝（元熙二年/420年六月禅位于宋）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 5 (Holcombe): Eastern Jin, pp. 96–118：317—420年东晋史"
         }
       ],
       "confidence": "medium"

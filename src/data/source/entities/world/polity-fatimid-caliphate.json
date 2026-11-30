@@ -41,10 +41,12 @@
       "description": "法蒂玛王朝是伊斯玛仪派什叶派建立的哈里发政权，909年在伊夫里基叶推翻阿格拉卜王朝后于北非起家，早期以拉卡达、迈赫迪耶与曼苏里亚为中心。969年征服埃及、973年迁都开罗后，埃及成为其政治、宗教与财政核心；虽然王朝一度控制或影响马格里布、地中海岛屿与东地中海部分地区，但十一至十二世纪逐步失去伊夫里基叶、叙利亚和巴勒斯坦等地，最终于1171年被阿尤布政权取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Ch. 1 (The Coming of the Mahdī, pp. 13–37)；Ch. 11 (The Final Failure, pp. 262–295)：909年马赫迪建国至1171年萨拉丁终结"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Empire of the Mahdi: The Rise of the Fatimids：909年伊夫里基叶建国与969—973年入主埃及"
         }
       ],
       "confidence": "medium",

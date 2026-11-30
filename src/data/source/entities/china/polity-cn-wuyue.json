@@ -35,10 +35,12 @@
       "description": "唐末镇海、镇东节度使钱镠控制两浙，于907年受封吴越王，建立吴越国，以杭州为中心。钱氏奉中原五代和北宋为正朔，通过保境安民、修筑海塘、发展水利与海上贸易维持长期稳定，并积极营建佛寺。978年末王钱俶遵从宋朝要求纳土，吴越和平并入北宋。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附钱元瓘至钱俶）：梁太祖即位（907）封吴越王至太平兴国三年（978）钱俶纳土归宋"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：907—978年吴越"
         }
       ],
       "confidence": "medium"

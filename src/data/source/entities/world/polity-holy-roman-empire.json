@@ -42,10 +42,16 @@
           "locator": "Overview：Heiliges Römisches Reich 962—1806"
         },
         {
-          "sourceId": "source-met-hre"
+          "sourceId": "source-met-hre",
+          "locator": "Background on the Empire：800年查理曼加冕、962年奥托一世加冕与1806年帝国解散"
         },
         {
-          "sourceId": "source-wikipedia-holy-roman-emperors"
+          "sourceId": "source-wilson-heart-of-europe-2016",
+          "locator": "Ch. 7 (Kingship, pp. 295–352)；Ch. 9 (Dynasty, pp. 422–482)：帝国宪制与诸侯选举"
+        },
+        {
+          "sourceId": "source-whaley-hre-v2-2011",
+          "locator": "Part VI (War and Dissolution: The Reich, 1792–1806, pp. 554–644)：1806年帝国正式解散"
         }
       ],
       "confidence": "medium",
@@ -68,7 +74,8 @@
           "note": "将800年查理曼加冕视为帝国传统的起点。",
           "sourceRefs": [
             {
-              "sourceId": "source-met-hre"
+              "sourceId": "source-met-hre",
+              "locator": "Background on the Empire：800年圣诞日查理曼受加冕为西方皇帝与帝国传统起源"
             }
           ]
         }

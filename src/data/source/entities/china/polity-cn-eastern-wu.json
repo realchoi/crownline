@@ -36,10 +36,12 @@
       "description": "孙权承继孙策在江东的基业，于222年受魏封吴王后建立独立政权，229年称帝，先后以武昌、建业为都，史称孙吴或东吴。其统治范围以长江中下游和岭南为主，通过屯田、航运与江南开发维持国力，并与曹魏、蜀汉长期并立。后期宗室斗争和政治动荡加剧，280年晋军攻克建业，末帝孙皓投降。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-sanguozhi",
+          "locator": "卷四十七·吴书二·吴主传（黄武元年/222年改元建国、黄龙元年/229年称帝）与卷四十八·吴书三·三嗣主传（天纪四年/280年三月孙皓降晋）"
         },
         {
-          "sourceId": "source-zgbk-three-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 2 (de Crespigny): Wu, pp. 50–65：222—280年孙吴史"
         }
       ],
       "confidence": "medium"

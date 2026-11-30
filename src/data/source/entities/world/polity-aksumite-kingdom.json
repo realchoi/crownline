@@ -40,10 +40,12 @@
       "description": "阿克苏姆王国是1—10世纪控制埃塞俄比亚高原北部与红海贸易通道的非洲之角政权，以阿克苏姆城为政治与宗教中心。其通过控制曼德海峡—红海商路连接罗马/拜占庭世界、阿拉伯半岛与印度，发行自有货币并留下大量吉兹语与希腊语铭文。埃扎纳时期国教转向基督教，成为埃塞俄比亚正教传统的重要源头；7世纪后随着伊斯兰势力扩张与贸易路线转移，阿克苏姆逐步衰落，本条目止于约940年这一常见史学口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 4 (Aksumite civilisation: an introductory summary, pp. 45–50)；Ch. 16 (Decline and Transformation of the Aksumite State, pp. 209–224)：公元1世纪兴起至约10世纪衰落"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-oxfordre-meroe-aksum",
+          "locator": "Meroe and Aksum：阿克苏姆红海贸易、埃扎纳皈依基督教与晚期衰落口径"
         }
       ],
       "confidence": "medium",

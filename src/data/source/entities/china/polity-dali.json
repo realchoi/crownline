@@ -36,10 +36,16 @@
       "description": "大理由段思平联合滇东诸部于937年推翻大义宁国后建立，定都羊苴咩城，疆域以今云南为核心并及周边地区。政权尊崇佛教，段氏君主与高氏相国长期共治，1094至1096年一度被高昇泰建立的大中国取代，史称前、后大理。1253年蒙古军攻占都城，段氏王朝结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十八·外国传四·大理：熙宁九年（1076）至南宋淳熙年间宋与大理朝贡及政和七年（1117）册封段和誉为大理国王"
         },
         {
-          "sourceId": "source-yunnan-dali-history"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷六十一·地理志四·大理路（记石晋时段思平更号大理国、元宪宗三年/1253年收附）与卷四·世祖本纪一（1253年十二月忽必烈入大理城）"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：937—1253年前后大理政权"
         }
       ],
       "confidence": "medium"

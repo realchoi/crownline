@@ -41,10 +41,16 @@
       "description": "以帖木儿为名的征服王朝，兴起于河中地区并以撒马尔罕为都，势力一度扩展至伊朗、阿富汗与两河流域。英国博物馆将其界定为1370至1507年的王朝：帖木儿凭借与成吉思汗家族联姻取得“驸马”合法性，后期诸支主要分治河中与呼罗珊，最终在1507年被乌兹别克的昔班尼势力取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 2 (Roemer): Tīmūr in Iran, pp. 42–97；Ch. 3 (Roemer): The Successors of Tīmūr, pp. 98–146：1370—1507年帖木儿帝国史"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons, pp. 169–200"
+        },
+        {
+          "sourceId": "source-p2-met-timurid",
+          "locator": "The Art of the Timurid Period (ca. 1370–1507)：1370年帖木儿称霸至1507年赫拉特易手"
         }
       ],
       "confidence": "medium",

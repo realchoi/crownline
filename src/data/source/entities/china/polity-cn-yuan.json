@@ -36,7 +36,12 @@
       "description": "1271年定国号元；1368年退出中原，北元继续存在。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷七·世祖本纪四（至元八年/1271年十一月乙亥建国号曰大元）至卷四十七·顺帝本纪十（至正二十八年/1368年闰七月北行、八月明克大都）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 5 (Rossabi, pp. 414–489)；Ch. 7 (Dardess): Shun-ti and the end of Yüan rule in China, pp. 561–586"
         }
       ],
       "confidence": "medium"

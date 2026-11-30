@@ -41,10 +41,12 @@
       "description": "孔雀帝国是古代南亚首个覆盖次大陆大部的泛区域帝国，由旃陀罗笈多在恒河中下游的摩揭陀基础上扩张而成。阿育王时期帝国势力达到高峰，并借由碑铭、道路与行政体系深刻影响南亚政治文化；晚期则在王位继承与地方离心之下迅速收缩，最终于前185年被巽伽政权取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Aśoka and the Decline of the Mauryas：旃陀罗笈多约前322/321年建国、阿育王与前185年巽伽取代"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国建立、阿育王与衰落"
         }
       ],
       "confidence": "medium",

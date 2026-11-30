@@ -45,10 +45,16 @@
       "description": "陇西鲜卑乞伏部首领乞伏国仁于385年自立，建立西秦，活动中心在苑川、金城及枹罕一带。政权夹处后秦、南凉、吐谷浑和胡夏之间，依靠部族联盟多次迁徙。400年乞伏乾归降于后秦，政权中断；409年复国后曾灭南凉。431年胡夏攻灭西秦，末主乞伏暮末被杀。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏国仁/乾归/炽磐：太元十年（385）建国、乾归降后秦与复称秦王改元更始（本卷作义熙三年）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十一（隆安四年/400年八月乾归降后秦）、卷一百十五（义熙五年/409年乾归复国）与卷一百二十二（元嘉八年/431年六月夏主杀乞伏暮末、西秦亡）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：385—400及409—431年西秦史"
         }
       ],
       "confidence": "medium",

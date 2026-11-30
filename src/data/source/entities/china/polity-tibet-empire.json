@@ -35,10 +35,16 @@
       "description": "雅隆部落联盟在松赞干布时期完成青藏高原主要地区的整合，形成吐蕃王朝，并以逻些为政治中心。吐蕃与唐朝长期存在战争、会盟、和亲及频繁文化交流，鼎盛时势力进入河陇、西域和喜马拉雅周边。九世纪王室内争、宗教冲突和属民起义相继爆发，朗达玛死后中央权力瓦解，842年后进入分裂时期。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上/下·吐蕃传上/下：弃宗弄赞（松赞干布）整合高原至会昌二年（842）赞普卒后大中三年内乱瓦解"
         },
         {
-          "sourceId": "source-neac-tibetan-history"
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 1 (pp. 11–36)；Ch. 6 (The Late Empire, pp. 143–172)：约7世纪初至842年吐蕃帝国兴衰"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：松赞干布以来吐蕃王统与行政纪年"
         }
       ],
       "confidence": "medium",

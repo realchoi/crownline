@@ -45,7 +45,12 @@
           "locator": "Overview：Early Western Chalukyas / Chalukyas of Badami（543—753）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：约543—753年巴达米/西遮娄其王朝兴亡"
+        },
+        {
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其与补罗稽舍二世"
         }
       ],
       "confidence": "medium",

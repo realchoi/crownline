@@ -39,10 +39,12 @@
       "description": "素可泰王国是十三世纪在暹罗中部兴起的泰族政权，通常被视为泰国历史上第一个独立王国。1238年室因陀罗提脱离高棉宗主权建立素可泰；兰甘亨时期势力扩张、创制泰文字并与元朝保持往来。十四世纪后国力衰退，1438年在末代君主摩诃达摩罗阇三世时期并入阿瑜陀耶。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-history"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：13世纪中叶素可泰兴起、兰甘亨时期与1438年并入阿瑜陀耶"
         },
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 4 (Hall): Economic History of Early Southeast Asia, pp. 183–275：素可泰与早期泰族王国"
         }
       ],
       "confidence": "medium",

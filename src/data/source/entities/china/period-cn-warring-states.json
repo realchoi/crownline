@@ -33,7 +33,16 @@
       "description": "历史分期，并非单一王朝；通常以秦统一六国为终点。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷十五·六国年表：周元王元年（前475）至秦始皇二十六年（前221）统一六国"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一·周纪一·威烈王二十三年（前403）：初命晋大夫魏斯、赵籍、韩虔为诸侯（战国分期主要替代起点之一）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 9 (Lewis): Warring States Political History, pp. 587–650：战国时期至前221年秦统一"
         }
       ],
       "confidence": "medium"

@@ -48,11 +48,12 @@
       "description": "以英格兰本土为核心、并在不同时期直接统辖威尔士及其边区的中世纪与近世王国。该政权通常以阿塞尔斯坦在927年控制约克后的统一为起点，经历诺曼征服、金雀花与都铎—斯图亚特诸王朝，至1707年依《联合法案》并入大不列颠王国；1649至1660年英格兰为共和国与护国公政体，此处按王国口径视为中断。",
       "sourceRefs": [
         {
-          "sourceId": "source-england-history",
-          "locator": "United Kingdom：England before 1066；Norman and Plantagenet periods；1707 union"
+          "sourceId": "source-roberts-history-england-v1-2024",
+          "locator": "Ch. 3 (Anglo-Saxon England: 450–1066, pp. 27–50)；Ch. 4 (Norman England, pp. 51–69)；Ch. 14 (The English Revolution: 1640–1660, pp. 280–304)；Ch. 15 (Restoration and Revolution: 1660–1689, pp. 305–331)；Ch. 16 (War and Society, pp. 332–358)"
         },
         {
-          "sourceId": "source-england-rulers"
+          "sourceId": "source-goldie-union-1707-1996",
+          "locator": "Divergence and Union: Scotland and England, 1660–1707, pp. 220–245：1660年复辟至1707年联合法案"
         }
       ],
       "confidence": "medium",
@@ -75,7 +76,8 @@
           "note": "部分宪制叙事会将1649—1660视为英格兰国家连续史中的非常时期，仍以1707年前的英格兰王国作连续称呼。",
           "sourceRefs": [
             {
-              "sourceId": "source-england-history"
+              "sourceId": "source-roberts-history-england-v1-2024",
+              "locator": "Ch. 14 (The English Revolution: 1640–1660, pp. 280–304)；Ch. 15 (Restoration and Revolution: 1660–1689, pp. 305–331)：1649—1660年共和与护国公非常时期"
             }
           ]
         }

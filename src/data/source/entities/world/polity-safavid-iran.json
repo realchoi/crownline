@@ -46,7 +46,12 @@
           "locator": "Safavids：Origins；State religion；Capitals；Fall of Isfahan and 1736 deposition"
         },
         {
-          "sourceId": "source-safavid-rulers"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 5 (Roemer): The Safavid Period, pp. 189–350：1501年伊斯玛仪一世称沙至1736年纳迪尔废黜阿巴斯三世"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 6 (Quinn): Iran under Safavid rule, pp. 201–238"
         }
       ],
       "confidence": "medium",

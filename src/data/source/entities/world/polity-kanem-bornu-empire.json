@@ -38,10 +38,16 @@
       "description": "卡涅姆-博尔努帝国是乍得湖盆地长期存续的萨赫勒政权，由赛法瓦王朝统治。早期政治中心在卡涅姆，13—14世纪在杜纳马·迪巴勒米等君主推动下扩张；1380年代左右因内乱与外部压力将首都迁至博尔努地区的恩加扎尔加穆。16—17世纪在伊德里斯·阿拉乌马统治下推行伊斯兰改革并强化军事组织，成为跨撒哈拉贸易与学术网络的重要节点。19世纪在苏丹马赫迪运动与英—法殖民压力下面临危机，1893年拉巴赫·祖拜尔攻占恩加扎尔加穆后，赛法瓦主线通常即告终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：卡涅姆—博尔努赛法瓦王朝演进、14世纪末迁博尔努与1893年终结"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher): The eastern Maghrib and the central Sudan, pp. 232–330"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 2 (Fisher): The central Sahara and Sudan, pp. 58–141"
         }
       ],
       "confidence": "medium",

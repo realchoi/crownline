@@ -611,7 +611,15 @@ export function buildDataCoverageReport(
     relationshipSummary,
     sourceQuality: buildSourceQuality(data),
     sourceReferenceQuality: {
-      entities: sourceReferenceQuality(data.entities),
+      entities: sourceReferenceQuality(
+        data.entities.map((entity) => ({
+          id: entity.id,
+          sourceRefs: [
+            ...entity.sourceRefs,
+            ...(entity.alternativeChronologies ?? []).flatMap((alt) => alt.sourceRefs)
+          ]
+        }))
+      ),
       persons: sourceReferenceQuality(data.persons),
       reigns: sourceReferenceQuality(data.reigns),
       reignVacancies: sourceReferenceQuality(data.reignVacancies),

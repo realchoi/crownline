@@ -39,10 +39,12 @@
       "description": "莱昂王国是910年从阿斯图里亚斯王国分立出来的伊比利亚西北基督教政权，核心领土涵盖今莱昂、加利西亚东部与卡斯蒂利亚西部。该王国承续阿方索三世对收复失地运动的遗产，经奥多尼奥二世、拉米罗二世与阿方索五世等君主巩固并扩张，长期与卡斯蒂利亚、加利西亚发生联合与冲突；阿方索九世在位期间议会制度有所发展，1230年其与卡斯蒂利亚的最终合并标志莱昂作为独立王国的终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-leon-history"
+          "sourceId": "source-ocallaghan-medieval-spain-2013",
+          "locator": "Ch. 7 (Government, Society, and Culture in Christian Spain, 711–1035, pp. 163–190)；Ch. 9 (Alfonso VII and the Leonese Empire, pp. 215–233)；Ch. 14 (The Great Reconquest, pp. 333–357)：910年莱昂分立至1230年阿方索九世卒后并入卡斯蒂利亚王冠"
         },
         {
-          "sourceId": "source-leon-rulers"
+          "sourceId": "source-barton-spain-11c-2004",
+          "locator": "Spain in the eleventh century：莱昂王国王权与伊比利亚基督教诸邦格局"
         }
       ],
       "confidence": "medium",

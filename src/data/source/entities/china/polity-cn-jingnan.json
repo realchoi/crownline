@@ -37,10 +37,16 @@
       "description": "后梁荆南节度使高季兴以江陵为中心，于924年前后受封南平王，建立荆南政权，又称南平。其疆域狭小，控制长江中游交通要地，在五代和十国之间灵活称臣，通过转运和商贸维持生存。北宋建立后，高继冲面对宋军南下，于963年纳地归降，荆南结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附高从诲至高继冲）：后唐同光年间（本卷作同光三年）封南平王至乾德元年（963）高继冲纳地归宋"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百七十三·后唐纪二·同光二年（924）三月丙午：加高季兴兼尚书令、封南平王"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：924—963年荆南（南平）"
         }
       ],
       "confidence": "medium"

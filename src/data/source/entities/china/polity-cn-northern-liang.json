@@ -35,10 +35,16 @@
       "description": "卢水胡首领沮渠蒙逊等于397年拥立段业，在张掖建立北凉；401年蒙逊夺取政权，后迁都姑臧，控制河西走廊大部。北凉处在北魏、西秦、南凉与西域诸国之间，佛教译经、石窟营造和丝路交流较为活跃。439年北魏攻克姑臧，沮渠牧犍投降，河西本土的北凉政权结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十九·载记第二十九·沮渠蒙逊：吕光龙飞二年（397）拥立段业建北凉，隆安五年（401）蒙逊代立"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·卢水胡沮渠蒙逊传（附沮渠牧犍）：太延五年（439）北魏克姑臧、牧犍出降"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：397—439年北凉史"
         }
       ],
       "confidence": "medium"

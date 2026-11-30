@@ -35,10 +35,12 @@
       "description": "氐族苻氏在关中建立的政权，苻健于351年在长安称天王，次年称帝。苻坚在王猛辅佐下整顿政治、发展生产，先后消灭前燕、前凉等政权，于376年统一北方。383年南征东晋在淝水之战中失败，各族势力相继脱离。此后前秦退守关陇，394年苻崇败亡，政权终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十二·载记第十二·苻健（永和七年/351年称天王）至卷一百十五·载记第十五·苻丕/苻登（太元十九年/394年苻崇败亡于乞伏乾归，凡四十四岁灭）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：351—394年前秦史"
         }
       ],
       "confidence": "medium"

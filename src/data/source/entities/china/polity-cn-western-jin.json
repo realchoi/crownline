@@ -35,7 +35,12 @@
       "description": "司马炎代魏建立，280年统一三国，后因内乱与北方政局崩溃而亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷三·帝纪第三·世祖武帝（泰始元年/265年十二月受魏禅）与卷五·帝纪第五·孝愍帝（建兴四年/316年十一月长安出降、西晋亡）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 4 (Chaussende): Western Jin, pp. 79–95：265—316年西晋史"
         }
       ],
       "confidence": "medium"

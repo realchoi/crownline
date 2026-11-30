@@ -35,10 +35,12 @@
       "description": "河西鲜卑秃发部首领秃发乌孤于397年脱离后凉，自称西平王，建立南凉，先后以西平、乐都等地为统治中心。政权与后凉、北凉、后秦和西秦反复争夺河西，秃发傉檀一度向后秦称臣，后恢复凉王称号。连年战争削弱部众和粮食基础，414年秃发傉檀降于西秦，南凉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发乌孤/利鹿孤/傉檀：隆安元年（397）称西平王至义熙十年（414）傉檀降于西秦"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：397—414年南凉史"
         }
       ],
       "confidence": "medium"

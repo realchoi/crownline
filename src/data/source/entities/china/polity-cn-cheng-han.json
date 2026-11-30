@@ -37,10 +37,12 @@
       "description": "西晋末年巴氐流民首领李雄据成都，于304年称王，后称帝，国号先为成，李寿改国号为汉，合称成汉。政权控制益州大部，在中原和北方长期战乱时维持巴蜀相对独立，也接纳大量流民。后期宫廷政变频仍、统治削弱，347年东晋将领桓温攻入成都，李势投降，成汉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李雄至李势：永兴元年（304）李雄称成都王，至永和三年（347）桓温克成都李势降"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 7 (Kleeman): Cheng-Han State, pp. 145–154：304—347年成汉史"
         }
       ],
       "confidence": "medium"

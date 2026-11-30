@@ -81,7 +81,20 @@
     "participantEntityIds": ["polity-cn-northern-song", "polity-cn-liao"],
     "regionIds": ["region-china", "region-east-asia"],
     "summary": "1005年，宋辽在澶州议和：双方约为兄弟之国，宋向辽输送岁币并划定边界；此后约百余年大体维持和平。",
-    "sourceRefs": [{ "sourceId": "source-zgbk-chanyuan-treaty", "locator": "全文" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷七·真宗本纪二·景德元年（1004）十二月：澶渊议和与国书交换"
+      },
+      {
+        "sourceId": "source-wikisource-liao-shi",
+        "locator": "卷十四·圣宗本纪五·统和二十二年（1004）十二月：澶渊盟约成立"
+      },
+      {
+        "sourceId": "source-cambridge-china-v5p1-2009",
+        "locator": "Ch. 3 (Lau & Huang): Founding and Consolidation of the Sung Dynasty, pp. 206–278：1004—1005年澶渊之盟"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -99,7 +112,10 @@
     "summary": "1044年，北宋与西夏达成和约：西夏向宋称臣，宋册封元昊为夏国主，并约定岁赐与互市；结束持续数年的战争。",
     "sourceRefs": [
       { "sourceId": "source-cambridge-alien-regimes", "locator": "The Hsi Hsia, pp. 180–190" },
-      { "sourceId": "source-cssn-song-xia-boundary", "locator": "pp. 160–166" }
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷十一·仁宗本纪三·庆历四年（1044）十月庚寅/十二月乙未与卷四百八十五·夏国传上：元昊上誓表称臣、宋赐誓诏并册封为夏国主、岁赐二十五万五千及置保安/镇戎军互市场"
+      }
     ],
     "confidence": "high"
   },

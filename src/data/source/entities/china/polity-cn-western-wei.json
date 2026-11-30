@@ -35,10 +35,12 @@
       "description": "北魏孝武帝进入关中后，宇文泰于535年拥立元宝炬为帝，以长安为都，建立西魏。政权控制关陇、河西及巴蜀部分地区，与东魏长期对峙；宇文泰掌握实权，推行府兵等军政改革，为北周和隋唐制度奠定基础。556年恭帝元廓被迫禅位于宇文觉，次年北周正式建立，西魏终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷一至卷二·文帝纪上/下（永熙三年闰十二月/535年初尊立元宝炬、改元大统）与卷三·孝闵帝纪（魏恭帝三年十二月庚子禅位、元年/557年正月宇文觉即天王位）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 10 (Dien): Western Wei–Northern Zhou, pp. 210–236：535—557年西魏史"
         }
       ],
       "confidence": "medium"

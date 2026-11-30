@@ -107,8 +107,12 @@
     "eventIds": [],
     "sourceRefs": [
       {
-        "sourceId": "source-dir-basil-ii",
-        "locator": "The East: Fatimid armies repeatedly besieged Aleppo … defeated in open battle in 992 and 994 … arrived unexpectedly in northern Syria in the early spring of 995 … In 998 Byzantine forces based at Antioch … suffered another defeat"
+        "sourceId": "source-holmes-basil-ii-2005",
+        "locator": "Ch. 6 (Administration and Imperial Authority on the Eastern Frontier, pp. 299–391)；Ch. 8 (The Reign of Basil II: A Reconstruction, pp. 448–543)：992—998年北叙利亚阿勒颇战事与巴西尔二世995年亲征"
+      },
+      {
+        "sourceId": "source-brett-fatimid-empire-2017",
+        "locator": "Ch. 5 (The Formation of the Empire, pp. 106–124)：990年代法蒂玛与拜占庭在北叙利亚的阿勒颇争夺"
       }
     ],
     "confidence": "high"
@@ -142,8 +146,12 @@
     "eventIds": [],
     "sourceRefs": [
       {
-        "sourceId": "source-dir-basil-ii",
-        "locator": "The East: persuaded the advisors surrounding the young Fatimid caliph, al-Hakim, to come to terms. The result was a peace which lasted without serious rupture from 1001 to 1016"
+        "sourceId": "source-holmes-basil-ii-2005",
+        "locator": "Ch. 6 (Administration and Imperial Authority on the Eastern Frontier, pp. 299–391)；Ch. 8 (The Reign of Basil II: A Reconstruction, pp. 448–543)：1001—1016年拜占庭与法蒂玛北叙利亚休战和约"
+      },
+      {
+        "sourceId": "source-brett-fatimid-empire-2017",
+        "locator": "Ch. 6 (A Failure of Direction: The Reign of al-Ḥākim bi Amr Allāh, pp. 125–156)：哈基姆朝对拜占庭休战与阿勒颇局势"
       }
     ],
     "confidence": "high"

@@ -35,10 +35,16 @@
       "description": "唐末王潮、王审知兄弟控制福建，王审知于909年受后梁封闽王，闽国由此形成，以福州为中心。王审知在位时保境发展海贸，死后宗室争位频繁，王延钧称帝，王延政又在建州分立。内战使政权迅速衰弱，945年南唐军攻灭建州政权，福州余部随后也被吴越控制。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附王延翰至王延政）：唐亡、梁太祖加拜审知中书令封闽王（909）至王延政败亡"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百八十五·开运二年（945）八月：南唐克建州、王延政降"
+        },
+        {
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：909—945年闽国"
         }
       ],
       "confidence": "medium"

@@ -36,10 +36,16 @@
       "description": "武则天在唐高宗后期参与朝政，690年改唐为周，自立为皇帝，定都神都洛阳，史称武周。她继续推行科举、整顿吏治并扩充统治基础，同时借酷吏打击政治反对者。晚年张柬之等发动神龙政变，迫使武则天退位；705年唐中宗复国号唐，武周结束，唐朝进入第二个存续阶段。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷六·本纪第六·则天皇后（天授元年/690年九月改唐为周，至神龙元年/705年正月政变传位）与卷七·本纪第七·中宗（神龙元年二月甲寅复国号为唐）"
         },
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷四·本纪第四·则天皇后/中宗：690—705年武周存续"
+        },
+        {
+          "sourceId": "source-cambridge-china-v3p1-1979",
+          "locator": "Ch. 6 (Guisso): The reigns of the empress Wu, Chung-tsung and Jui-tsung (684–712), pp. 290–332"
         }
       ],
       "confidence": "medium"

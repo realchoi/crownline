@@ -35,7 +35,16 @@
       "description": "传统中国史叙事中的早期王朝；起止年代多采用常见估年。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷二·夏本纪：大禹至履癸（桀）夏世系与商汤放桀传统记述"
+        },
+        {
+          "sourceId": "source-oxford-xia-debate",
+          "locator": "Introduction to the Xia Period: Definitions, Themes, and Debate：夏—二里头考古年代与约前2070—前1600年传统估年讨论"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 1 (Chang): China on the Eve of the Historical Period, pp. 37–73：早期青铜时代与夏商分期讨论"
         }
       ],
       "confidence": "medium",

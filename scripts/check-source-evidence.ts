@@ -6,9 +6,9 @@ import { loadCoverageReviewData } from "./coverage-review";
 import { loadSourceData } from "./data-source";
 
 export const SOURCE_EVIDENCE_BUDGET = {
-  entities: 101,
-  persons: 1060,
-  reigns: 1096,
+  entities: 0,
+  persons: 1055,
+  reigns: 1091,
   reignVacancies: 0,
   regions: 0,
   relationships: 0,
@@ -18,10 +18,12 @@ export const SOURCE_EVIDENCE_BUDGET = {
 } as const;
 
 export const SOURCE_EVIDENCE_PARTIAL_BUDGET = {
+  entities: 0,
   geographicSnapshots: 0
 } as const;
 
 type EvidenceDimension = keyof typeof SOURCE_EVIDENCE_BUDGET;
+type PartialEvidenceDimension = keyof typeof SOURCE_EVIDENCE_PARTIAL_BUDGET;
 
 /** 预算必须随证据改善同步收紧，从而永久阻止无定位引用回退。 */
 export function checkSourceEvidenceBudget(report: DataCoverageReport): string[] {
@@ -37,21 +39,21 @@ export function checkSourceEvidenceBudget(report: DataCoverageReport): string[] 
         : [];
     }
   );
-  const geographyQuality = report.sourceReferenceQuality.geographicSnapshots;
-  const partial =
-    geographyQuality.recordsWithLocatedSourceRefs -
-    geographyQuality.recordsWithAllSourceRefsLocated;
-  const partialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
-  const partialIssues =
-    partial > partialBudget
-      ? [
-          `geographicSnapshots 部分定位记录由 ${partialBudget} 增至 ${partial}；请补齐全部引用 locator`
-        ]
-      : partial < partialBudget
-        ? [
-            `geographicSnapshots 部分定位记录已由 ${partialBudget} 降至 ${partial}；请同步收紧证据预算`
-          ]
-        : [];
+  const partialIssues = (
+    Object.keys(SOURCE_EVIDENCE_PARTIAL_BUDGET) as PartialEvidenceDimension[]
+  ).flatMap((dimension) => {
+    const quality = report.sourceReferenceQuality[dimension];
+    const partial = quality.recordsWithLocatedSourceRefs - quality.recordsWithAllSourceRefsLocated;
+    const partialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET[dimension];
+    if (partial > partialBudget) {
+      return [
+        `${dimension} 部分定位记录由 ${partialBudget} 增至 ${partial}；请补齐全部引用 locator`
+      ];
+    }
+    return partial < partialBudget
+      ? [`${dimension} 部分定位记录已由 ${partialBudget} 降至 ${partial}；请同步收紧证据预算`]
+      : [];
+  });
 
   return [...missingIssues, ...partialIssues];
 }

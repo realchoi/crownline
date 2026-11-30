@@ -44,7 +44,12 @@
           "locator": "Overview；History：Origins and early history / Wars with Rome / Arab conquest"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians, pp. 116–180：224年阿尔达希尔一世建国至651年耶兹德格尔三世败亡"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East, pp. 98–152"
         }
       ],
       "confidence": "medium",

@@ -36,10 +36,12 @@
       "description": "东晋将领刘裕通过北伐和军政整合掌握朝廷，于420年受晋恭帝禅位，建立宋朝，定都建康，为区别赵宋而称刘宋。文帝时期社会相对安定，史称元嘉之治，但多次北伐未能恢复中原。中后期宗室冲突、废立和内战频繁，权臣萧道成控制朝政，479年宋顺帝禅位，南齐取代刘宋。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷三·本纪第三·武帝下（永初元年/420年六月受晋禅）至卷十·本纪第十·顺帝（昇明三年/479年四月禅位于齐）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 11 (Chittick): The Southern Dynasties, pp. 237–272：420—479年刘宋史"
         }
       ],
       "confidence": "medium"

@@ -36,10 +36,12 @@
       "description": "后金是建州女真首领努尔哈赤在统一女真诸部、创立八旗后，于1616年在赫图阿拉建立的政权，国号大金，史称后金。努尔哈赤起兵反明并扩张至辽东，皇太极继位后继续整合女真、蒙古与汉军力量，改革制度。1636年皇太极称帝，改族名满洲、国号大清，后金阶段结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷一·太祖本纪（天命元年/1616年正月即位建国号金）与卷三·太宗本纪二（崇德元年/1636年四月定国号大清）"
         },
         {
-          "sourceId": "source-dpm-later-jin"
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li): State Building before 1644, pp. 9–72：1616—1636年后金阶段"
         }
       ],
       "confidence": "medium"

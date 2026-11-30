@@ -40,14 +40,16 @@
       "description": "阿瑜陀耶王国是以昭披耶河中游大城为中心的中部泰国政权。1351年乌通建都后逐步向东扩张，1431年攻陷吴哥；十六至十七世纪与葡萄牙等欧洲国家展开贸易，纳瑞宣、那莱等君主时期国势盛极一时，此后与缅甸长期战争，1767年终为缅军攻陷王都而灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-history"
-        },
-        {
-          "sourceId": "source-ayutthaya-rulers"
-        },
-        {
           "sourceId": "source-ayutthaya-provincial-kings",
           "locator": "พระมหากษัตริย์และพระราชวงศ์ ในสมัยกรุงศรีอยุธยา（33王表）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)；Ch. 6 (Ayutthaya Falling, pp. 211–260)：1351年乌通建都至1767年王都陷落"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：阿瑜陀耶王国兴衰"
         }
       ],
       "confidence": "medium",

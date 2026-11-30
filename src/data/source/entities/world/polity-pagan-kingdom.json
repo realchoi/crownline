@@ -40,10 +40,12 @@
       "description": "蒲甘王朝以缅甸中北部伊洛瓦底江中游的蒲甘为都城，1044年阿奴律陀统一缅甸并大力推行上座部佛教，王都兴建大量佛塔与佛寺，形成闻名于世的万塔之城；1287年末王拿罗梯诃波在蒙古入侵后弃城南逃，王朝实质终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：1044年阿奴律陀统一蒲甘至1287年蒙古入侵后瓦解"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor): The Early Kingdoms, pp. 137–182：蒲甘王朝兴衰"
         }
       ],
       "confidence": "medium",

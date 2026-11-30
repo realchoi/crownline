@@ -35,10 +35,12 @@
       "description": "刘隐、刘䶮兄弟在唐末控制岭南，刘䶮于917年在广州称帝，国号先为大越，次年改汉，史称南汉。政权据有今广东、广西及海南部分地区，依靠海上贸易维持财政，也多次与楚、南唐交战。中后期宦官势力膨胀、刑罚严酷，971年北宋军攻入广州，后主刘鋹投降，南汉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附刘䶮至刘鋹）：乾亨元年（917）广州称帝至开宝四年（971）宋克广州、刘鋹降"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：917—971年南汉"
         }
       ],
       "confidence": "medium"

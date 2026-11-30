@@ -126,7 +126,11 @@ describe("运行时数据产物", () => {
       new Set(tang?.reigns.map(({ personId }) => personId))
     );
     expect(tang?.sources.map(({ id }) => id)).toEqual(
-      expect.arrayContaining(["source-cn-chronology-table"])
+      expect.arrayContaining([
+        "source-wikisource-jiu-tangshu",
+        "source-wikisource-xin-tangshu",
+        "source-cambridge-china-v3p1-1979"
+      ])
     );
     const tangPersonIds = new Set(tang?.reigns.map(({ personId }) => personId));
     expect(tang?.persons).toEqual(data.persons.filter(({ id }) => tangPersonIds.has(id)));

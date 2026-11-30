@@ -36,7 +36,12 @@
       "description": "又称殷商；早期年代为约数，晚期有较丰富甲骨文记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：成汤灭夏至牧野之战周武王灭商"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 4 (Keightley): The Shang: China’s First Historical Dynasty, pp. 232–291：商朝年代框架与甲骨文晚商分期"
         }
       ],
       "confidence": "medium",

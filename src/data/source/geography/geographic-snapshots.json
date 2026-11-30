@@ -4853,8 +4853,12 @@
     "positionNote": "坐标采用既有核实的 GeoNames Feature 1799962（南京历史城区参照，与明代南京点位一致）；南明由多个并立或相继政权构成，本条只定位1644—1645年弘光政权，不把南京写成整个南明时期的唯一都城，也不表示政权疆域。",
     "sourceRefs": [
       {
-        "sourceId": "source-dpm-southern-ming",
-        "locator": "南明诸政权：1644年福王朱由崧在南京称帝，1645年南京失守"
+        "sourceId": "source-wikisource-mingshi",
+        "locator": "卷一百二十·诸王传五·福王由崧：崇祯十七年（1644）五月自立于南京、号弘光，顺治二年（1645）五月南都降"
+      },
+      {
+        "sourceId": "source-cambridge-china-v7p1-1988",
+        "locator": "Ch. 11 (Struve): The Southern Ming, 1644–1662, pp. 641–725：1644—1645年弘光政权南京驻都与失守"
       },
       {
         "sourceId": "source-locator-review-geonames-nanjing",

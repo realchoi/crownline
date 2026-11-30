@@ -35,7 +35,12 @@
       "description": "秦始皇统一六国后建立的统一王朝。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：二十六年（前221）初并天下称皇帝，至秦王子婴降沛公（前206）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前221—前206年秦帝国兴亡"
         }
       ],
       "confidence": "medium"

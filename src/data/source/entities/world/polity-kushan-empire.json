@@ -41,10 +41,12 @@
       "description": "由月氏贵霜部统一诸翕侯后建立的跨区域帝国，核心据有巴克特里亚、喀布尔河谷与印度西北部，并在公元一至三世纪间连接中亚、伊朗与南亚的商贸和佛教传播网络。其君主序列主要依靠钱币、汉文记载与铭文重建，尤其迦腻色伽纪元的起算与二世纪中叶诸王先后次序长期存在争议；此处采用常见的前期帝国口径，止于约三世纪前期婆苏提婆一世时期。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：约公元1—3世纪贵霜帝国演进与迦腻色伽纪元争议"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-kushan-history",
+          "locator": "KUSHAN DYNASTY i. Dynastic History：大月氏贵霜统一诸翕侯、迦腻色伽纪元与婆苏提婆一世后衰落"
         }
       ],
       "confidence": "medium",

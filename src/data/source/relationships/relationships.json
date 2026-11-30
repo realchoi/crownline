@@ -151,7 +151,20 @@
     ],
     "summary": "1004至1005年，宋辽在澶州议和：双方约为兄弟之国，宋向辽输送岁币并划定边界；此后约百余年大体维持和平，是宋辽关系中的关键节点。",
     "eventIds": ["event-chanyuan-treaty"],
-    "sourceRefs": [{ "sourceId": "source-zgbk-chanyuan-treaty", "locator": "全文" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷七·真宗本纪二·景德元年（1004）十一月至十二月：车驾北巡澶州、遣曹利用与契丹议和"
+      },
+      {
+        "sourceId": "source-wikisource-liao-shi",
+        "locator": "卷十四·圣宗本纪五·统和二十二年（1004）十一月至十二月：次澶渊、曹利用请和与盟约成立"
+      },
+      {
+        "sourceId": "source-cambridge-china-v5p1-2009",
+        "locator": "Ch. 3 (Lau & Huang): Founding and Consolidation of the Sung Dynasty, pp. 206–278：1004—1005年澶渊之盟"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -171,7 +184,10 @@
     "eventIds": ["event-song-xia-qingli-treaty"],
     "sourceRefs": [
       { "sourceId": "source-cambridge-alien-regimes", "locator": "The Hsi Hsia, pp. 180–190" },
-      { "sourceId": "source-cssn-song-xia-boundary", "locator": "pp. 160–166" }
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷十一·仁宗本纪三·庆历四年（1044）十月/十二月与卷四百八十五·夏国传上：宋夏战事后元昊上誓表、宋册封夏国主并约定岁赐二十五万五千与保安/镇戎军互市场"
+      }
     ],
     "confidence": "high"
   },

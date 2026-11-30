@@ -38,10 +38,12 @@
       "description": "大津巴布韦王国通常指1220—1450年前后以津巴布韦高原石构城市“大津巴布韦”为核心的绍纳语系政治体，通过控制内陆黄金、象牙与印度洋贸易网络积累财富。考古证据显示其具有分层社会、集中祭祀与长途贸易联系，但缺乏同期书面王表。15世纪前后政治中心可能东移，并与后来穆塔帕帝国等后继政权存在连续关系；本条目止于约1450年大津巴布韦作为首要政治中心衰落的考古—史学口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-great-zimbabwe-history"
+          "sourceId": "source-chirikure-great-zimbabwe",
+          "locator": "Ch. 9 (Rise and decline: Resilience of Great Zimbabwe, pp. 225–256)：约1220—1450年大津巴布韦兴衰与考古年代"
         },
         {
-          "sourceId": "source-great-zimbabwe-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：大津巴布韦作为南部非洲核心政治体的考古分期与无书面王表特征"
         }
       ],
       "confidence": "low",

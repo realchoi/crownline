@@ -37,7 +37,16 @@
       "description": "1636年改国号为清，1644年入关；1912年清帝退位。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷三·太宗本纪二（崇德元年/1636年四月定国号大清）至卷二十五·宣统皇帝本纪（宣统三年十二月戊午/1912年2月12日颁诏逊位）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li, pp. 9–72)；Ch. 2 (Dennerline, pp. 73–119)：1636年建清与1644年入关"
+        },
+        {
+          "sourceId": "source-cambridge-china-v11-1980",
+          "locator": "Ch. 9 (Gasster): The republican revolutionary movement, pp. 463–534：辛亥革命与清帝退位"
         }
       ],
       "confidence": "medium",

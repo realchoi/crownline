@@ -35,10 +35,12 @@
       "description": "侯景之乱后，陈霸先在平乱和南朝内部战争中掌握军政，于557年受梁敬帝禅位，建立陈朝，定都建康。陈朝疆域主要限于长江中下游及岭南，北方边境先后面对北齐、北周和隋，但文帝、宣帝时期逐步恢复江南秩序。589年隋军渡江攻克建康，后主陈叔宝被俘，陈亡，南北重新统一。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷二·本纪第二·高祖下（永定元年/557年十月受梁禅）至卷六·本纪第六·后主（祯明三年/589年正月隋军克建康灭陈）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 11 (Chittick): The Southern Dynasties, pp. 237–272：557—589年陈朝史"
         }
       ],
       "confidence": "medium"

@@ -39,10 +39,16 @@
       "description": "高棉帝国是以吴哥地区为中心的东南亚强权。802年阇耶跋摩二世确立王权后，帝国长期控制湄公河中下游要地；苏利耶跋摩二世营建吴哥窟，阇耶跋摩七世在占城入侵后重建王都吴哥通并推动佛教化，1431年吴哥失陷于阿瑜陀耶后这一阶段通常视为结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-history"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：802年阇耶跋摩二世奠基吴哥高棉帝国至1431年吴哥陷落"
         },
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor): The Early Kingdoms, pp. 137–182：吴哥高棉帝国兴衰"
+        },
+        {
+          "sourceId": "source-khmer-history",
+          "locator": "Brief Synthesis：9—15世纪高棉帝国吴哥都城遗址与历史概览"
         }
       ],
       "confidence": "medium",

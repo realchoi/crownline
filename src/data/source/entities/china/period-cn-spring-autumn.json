@@ -33,7 +33,16 @@
       "description": "历史分期，并非单一王朝；起止年在不同史学口径中略有差异。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-zuozhuan",
+          "locator": "隐公元年（前722）至哀公末年：春秋诸侯编年分期核心史料"
+        },
+        {
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷十四·十二诸侯年表：东周平王东迁（前770）至周敬王末年诸侯纪年"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 8 (Hsu): The Spring and Autumn Period, pp. 545–586：春秋分期与列国格局"
         }
       ],
       "confidence": "medium",

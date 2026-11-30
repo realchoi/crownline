@@ -39,10 +39,12 @@
       "description": "蒙古帝国由铁木真在1206年忽里勒台获尊为成吉思汗后建立，以蒙古高原为核心迅速征服欧亚大陆大片地区。成吉思汗诸子后裔分掌各地，大汗之位经历监国、选举与争夺，帝国逐渐形成多个汗国。1260年忽必烈与阿里不哥争位，1271年忽必烈定国号为大元，本条由此衔接元朝。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷一·太祖本纪（元年丙寅/1206年即皇帝位称成吉思皇帝）与卷七·世祖本纪四（至元八年/1271年十一月乙亥建国号曰大元）"
         },
         {
-          "sourceId": "source-inner-mongolia-mongol-empire"
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire and Mongolian rule in north China, pp. 321–413；Ch. 5 (Rossabi): The reign of Khubilai khan, pp. 414–489"
         }
       ],
       "confidence": "medium"

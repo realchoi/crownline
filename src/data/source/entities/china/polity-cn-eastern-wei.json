@@ -35,10 +35,12 @@
       "description": "北魏孝武帝西走关中后，权臣高欢于534年拥立元善见为帝，迁都邺城，建立东魏。政权控制黄河下游和东北广大地区，皇帝长期受高氏军政集团控制，并与宇文泰主导的西魏持续交战。高欢死后高澄、高洋相继掌权，550年元善见禅位于高洋，东魏灭亡，北齐建立。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十二·孝静纪：天平元年（534）十月高欢立元善见迁邺，至武定八年（550）五月禅位于北齐"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 9 (Dien): Eastern Wei–Northern Qi, pp. 184–209：534—550年东魏史"
         }
       ],
       "confidence": "medium"

@@ -35,10 +35,12 @@
       "description": "鲜卑慕容部在辽西、辽东长期发展，慕容皝于337年称燕王，建立前燕。慕容儁乘后赵崩溃进入中原，迁都蓟城，后又迁邺并称帝，疆域扩展至河北、河南和山东等地。慕容暐年幼即位后，朝政受宗室权臣影响，内部矛盾加深。370年前秦攻克邺城，慕容暐被俘，前燕灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百九·载记第九·慕容皝（咸康三年/337年称燕王）至卷一百十一·载记第十一·慕容暐（太和五年/370年前秦克邺灭燕）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：337—370年前燕史"
         }
       ],
       "confidence": "medium"

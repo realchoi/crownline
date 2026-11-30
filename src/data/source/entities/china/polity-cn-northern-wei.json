@@ -36,10 +36,12 @@
       "description": "鲜卑拓跋部首领拓跋珪于386年重建代国并改国号为魏，史称北魏。道武帝定都平城，太武帝于439年统一北方；孝文帝迁都洛阳，推行制度改革与汉化政策，促进北方各族交融。六镇起事后军政集团争权，朝廷分裂，534年孝武帝西走关中，北魏随即分为东魏与西魏。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷二·太祖纪（登国元年/386年即代王位、改称魏王）至卷十一·废出三帝纪（永熙三年/534年孝武帝西奔、北魏分裂）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 8 (Pearce): Northern Wei, pp. 155–183：386—534年北魏史"
         }
       ],
       "confidence": "medium"

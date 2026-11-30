@@ -36,7 +36,12 @@
       "description": "汉高祖刘邦建立；公元9年王莽建立新朝。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷一·高帝纪（汉五年/前202年二月甲午刘邦即皇帝位）至卷十二·平帝纪与卷九十九上/中·王莽传上/中（初始元年/公元8年末即真建新、始建国元年/9年正月朔去汉号）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 2 (Loewe): The Former Han dynasty, pp. 103–222：前202—公元8年西汉史"
         }
       ],
       "confidence": "medium"

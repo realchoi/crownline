@@ -447,7 +447,7 @@ describe("生产历史数据", () => {
     );
     expect(data.relationships).toHaveLength(190);
     expect(data.events).toHaveLength(58);
-    expect(data.sources).toHaveLength(774);
+    expect(data.sources).toHaveLength(803);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));

@@ -42,10 +42,12 @@
       "description": "塞尔柱帝国由乌古斯突厥出身的塞尔柱家族在呼罗珊崛起，并以尼沙布尔、雷伊、伊斯法罕、哈马丹与梅尔夫等宫廷中心统合伊朗高原、伊拉克与更广泛的西亚腹地。阿尔普·阿尔斯兰和马立克沙一世时期帝国达到军事与制度高峰，但1092年后王族分治伊拉克—伊朗西部、呼罗珊及诸支属地，权力呈多中心继承；这里仍按常见 Great Seljuk 口径，将主体政权延续至1194年图格里勒三世败于花剌子模为止。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217)：大塞尔柱兴起至1194年图格里勒三世败亡"
         }
       ],
       "confidence": "medium",

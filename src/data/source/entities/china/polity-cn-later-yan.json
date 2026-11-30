@@ -35,10 +35,16 @@
       "description": "前燕宗室慕容垂在前秦淝水战败后起兵，于384年称燕王，复建燕政权，史称后燕，以中山为都。后燕一度占有河北、山东和辽西部分地区，参合陂之战后遭北魏持续进攻，国土分裂，南部另建南燕。慕容氏后期政变频繁，高云取代慕容熙后政权进一步转入北燕，409年后燕告终。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十三·载记第二十三·慕容垂（称燕王建元燕元，本卷作太元八年）至卷一百二十四·载记第二十四·慕容云（高云为离班、桃仁所弑，后燕终结）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百五·太元九年（384）正月（慕容垂称大将军、大都督、燕王）与卷一百十五·义熙五年（409）（冯跋代立、后燕终结）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：384—409年后燕史"
         }
       ],
       "confidence": "medium"

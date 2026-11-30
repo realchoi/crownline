@@ -36,10 +36,12 @@
       "description": "西汉外戚王莽于公元9年代汉建立，定都长安。政权以恢复周礼为理想，推行王田、币制、官名与地名等多项改制，但措施反复且执行困难，又遭遇灾害、财政紧张及绿林、赤眉起义。公元23年起义军攻入长安，王莽被杀，新朝灭亡，此后群雄争夺，东汉逐步重建统一。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九十九中·王莽传中（始建国元年/公元9年正月朔去汉号建新）与卷九十九下·王莽传下（地皇四年/公元23年长安破、王莽被杀）"
         },
         {
-          "sourceId": "source-ccdi-xin-fall"
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 3 (Bielenstein): Wang Mang, the restoration of the Han dynasty, and Later Han, pp. 223–290：公元9—23年王莽新朝兴亡"
         }
       ],
       "confidence": "medium"

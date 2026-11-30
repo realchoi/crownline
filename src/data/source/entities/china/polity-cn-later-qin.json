@@ -35,10 +35,12 @@
       "description": "羌族姚苌在淝水之战后脱离前秦，于384年称万年秦王，后据长安称帝，史称后秦。姚兴在位时控制关中和陇右部分地区，重视佛教译经，鸠摩罗什等人在长安译出大量经典。后期北受胡夏侵扰、东晋军队西进，国势转弱。417年刘裕北伐攻克长安，姚泓投降，后秦灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十六·载记第十六·姚苌（太元九年/384年称万年秦王）至卷一百十九·载记第十九·姚泓（义熙十三年/417年刘裕克长安、姚泓出降）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：384—417年后秦史"
         }
       ],
       "confidence": "medium"

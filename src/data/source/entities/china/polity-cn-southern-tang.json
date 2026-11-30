@@ -36,10 +36,12 @@
       "description": "徐知诰于937年代杨吴称帝，建国号齐，后恢复李姓并改国号唐，史称南唐，定都金陵。烈祖、元宗时期控制江淮和江西等地，文化经济发达；与后周战争失败后割让江北，去帝号称国主。后主李煜时期国势继续受北宋压迫，975年金陵陷落，次年相关建制终止，南唐灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪（附李璟、李煜）：昇元元年（937）建国，开宝八年十二月（975年末至976年初）王师克金陵、九年（976）李煜俘至京师"
         },
         {
-          "sourceId": "source-shanxi-yungang-five-dynasties"
+          "sourceId": "source-cambridge-china-v5p1-2009",
+          "locator": "Ch. 2 (Clark): The Southern Kingdoms between the T’ang and the Sung, 907–979, pp. 133–205：937—976年南唐"
         }
       ],
       "confidence": "medium"

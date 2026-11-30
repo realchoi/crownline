@@ -35,10 +35,12 @@
       "description": "高洋于550年迫使东魏孝静帝禅位，在邺城建立齐朝，史称北齐。政权据有山东、河北、河南及山西东部等地，继承东魏军事力量，与北周、南朝梁陈长期对峙。北齐前期整顿军政，后期皇室内斗、权臣和近侍干政加剧，边防削弱。577年北周攻克邺城，幼主高恒被俘，北齐灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷四·帝纪第四·文宣帝（天保元年/550年五月受东魏禅）至卷八·帝纪第八·后主/幼主（承光元年/577年北周灭齐）"
         },
         {
-          "sourceId": "source-shanxi-yungang-chronology"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 9 (Dien): Eastern Wei–Northern Qi, pp. 184–209：550—577年北齐史"
         }
       ],
       "confidence": "medium"

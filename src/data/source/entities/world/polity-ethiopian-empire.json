@@ -41,10 +41,20 @@
       "description": "埃塞俄比亚帝国通常指1270年叶库诺·阿姆拉克推翻扎格维王朝后、以所罗门王朝名义统治埃塞俄比亚高原的中世纪—近代政权。阿姆达·塞翁一世与札拉·雅各布时期帝国通过军事扩张与教会体系巩固对高原诸地的控制；16世纪与阿达勒苏丹国及奥斯曼支持的穆斯林势力长期交战，勒布纳·登格尔与加尔纳德沃斯时期尤为激烈。17世纪法西利德斯定都贡德尔后形成相对稳定的宫廷政治，直至18世纪中叶诸省权贵割据的“王子时代”前夕，本条目止于1769年前后。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-oxfordre-medieval-ethiopia",
+          "locator": "“Medieval” Ethiopia：1270年叶库诺·阿姆拉克复辟所罗门王朝至中世纪后期演进"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew): Territorial Expansion and Administrative Evolution under the “Solomonic” Dynasty, pp. 57–85"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat): Ethiopia, the Red Sea and the Horn, pp. 98–182：所罗门王朝扩张与16世纪前史"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir): Ethiopia and the Horn of Africa, pp. 537–577：17—18世纪贡德尔时期埃塞俄比亚帝国至约1769年王权衰微"
         }
       ],
       "confidence": "medium",

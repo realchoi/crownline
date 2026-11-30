@@ -39,10 +39,16 @@
       "description": "穆塔帕帝国通常指15—18世纪由绍纳语系统治者在津巴布韦高原以东建立的政权，传说由尼亚齐姆巴·穆托塔自大津巴布韦向东扩张而建立。帝国通过控制黄金、象牙与印度洋贸易网络维持权力，16世纪葡萄牙人沿赞比西河进入后，与“Mwene Mutapa”（穆塔帕）发生多次接触、冲突与传教活动。18世纪前后帝国在地方割据与罗兹维兰等竞争者压力下逐步瓦解，本条目止于约1760年这一常见史学口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：约15世纪中叶穆塔帕国家在津巴布韦高原北部兴起与后大津巴布韦转型"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 6 (Marks & Gray): Southern Africa and Madagascar, pp. 384–468：16—18世纪穆塔帕与葡萄牙及罗兹维兰互动及瓦解"
+        },
+        {
+          "sourceId": "source-pwiti-northern-zimbabwe-2004",
+          "locator": "Economic change, ideology and the development of cultural complexity in northern Zimbabwe：穆塔帕早期考古与印度洋贸易"
         }
       ],
       "confidence": "medium",

@@ -36,10 +36,12 @@
       "description": "辽由契丹首领耶律阿保机整合诸部后于916年称帝建立，先后号契丹、辽，统治核心涵盖今东北、内蒙古及燕云地区。它以南北面官制度分别治理游牧与农耕社会，长期与五代、北宋、西夏并立。辽末政治内耗，女真崛起建立金朝，天祚帝败亡后辽于1125年终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-liao-shi",
+          "locator": "卷一·太祖本纪上（神册元年/916年耶律阿保机称帝）至卷三十·天祚皇帝本纪四（保大五年/1125年二月被俘、辽亡）"
         },
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 1 (Twitchett & Tietze): The Liao, pp. 43–153：916—1125年辽朝史"
         }
       ],
       "confidence": "medium"

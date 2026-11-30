@@ -131,7 +131,7 @@ describe("数据覆盖报告 v4", () => {
         relationships: 190,
         events: 58,
         geographicSnapshots: 254,
-        sources: 774
+        sources: 803
       },
       polityCoverage: {
         rulerDetails: {
@@ -201,28 +201,29 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 774,
-      byType: { primary: 27, secondary: 214, tertiary: 73, dataset: 165, institutional: 295 },
-      withUrl: 773,
+      total: 803,
+      byType: { primary: 39, secondary: 237, tertiary: 73, dataset: 165, institutional: 289 },
+      withUrl: 802,
       withoutUrl: 1,
-      withAccessedAt: 773,
+      withAccessedAt: 802,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
       entities: {
         records: 171,
-        recordsWithLocatedSourceRefs: 70,
-        recordsWithoutLocatedSourceRefs: 101
+        recordsWithLocatedSourceRefs: 171,
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 171
       },
       persons: {
         records: 1608,
-        recordsWithLocatedSourceRefs: 548,
-        recordsWithoutLocatedSourceRefs: 1060
+        recordsWithLocatedSourceRefs: 553,
+        recordsWithoutLocatedSourceRefs: 1055
       },
       reigns: {
         records: 1647,
-        recordsWithLocatedSourceRefs: 551,
-        recordsWithoutLocatedSourceRefs: 1096
+        recordsWithLocatedSourceRefs: 556,
+        recordsWithoutLocatedSourceRefs: 1091
       },
       reignVacancies: {
         records: 6,
@@ -254,9 +255,7 @@ describe("数据覆盖报告 v4", () => {
         recordsWithAllSourceRefsLocated: 254
       }
     });
-    expect(report.sourceReferenceQuality.entities.recordIdsWithoutLocatedSourceRefs).toContain(
-      "polity-cn-xia"
-    );
+    expect(report.sourceReferenceQuality.entities.recordIdsWithoutLocatedSourceRefs).toEqual([]);
   });
 
   it("按六个时代段生成顶层地区覆盖矩阵", () => {
@@ -616,6 +615,19 @@ describe("关系分布和来源质量", () => {
         recordsWithoutLocatedSourceRefs: 2
       }
     });
+  });
+
+  it("实体替代口径出现无定位引用时不再计为全引用已定位", () => {
+    const fixture = structuredClone(data);
+    const england = fixture.entities.find(({ id }) => id === "polity-kingdom-of-england");
+    if (!england?.alternativeChronologies?.[0]?.sourceRefs[0]) {
+      throw new Error("缺少英格兰王国替代口径夹具");
+    }
+    delete england.alternativeChronologies[0].sourceRefs[0].locator;
+
+    const report = buildDataCoverageReport(fixture, coverageReview);
+    expect(report.sourceReferenceQuality.entities.recordsWithLocatedSourceRefs).toBe(171);
+    expect(report.sourceReferenceQuality.entities.recordsWithAllSourceRefsLocated).toBe(170);
   });
 });
 

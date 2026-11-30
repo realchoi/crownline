@@ -36,7 +36,12 @@
       "description": "汉光武帝刘秀建立，后期进入群雄割据。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷一上·光武帝纪上（建武元年/25年六月即皇帝位）与卷九·孝献帝纪（延康元年/220年十月禅位于魏）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 3 (Bielenstein, pp. 223–290)；Ch. 5 (Mansvelt Beck): The fall of Han, pp. 317–376"
         }
       ],
       "confidence": "medium"

@@ -35,10 +35,12 @@
       "description": "后燕宗室慕容德在北魏进攻中率部南迁，于398年在滑台称燕王，后转入山东，以广固为都并称帝，史称南燕。政权主要控制今山东及周边部分地区，与东晋边境冲突频繁。慕容超继位后政治失序，又扣留东晋使者。409年刘裕北伐围攻广固，次年城破，慕容超被俘，南燕灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十七·载记第二十七·慕容德（隆安二年/398年滑台称燕王）至卷一百二十八·载记第二十八·慕容超（义熙六年/410年刘裕克广固、南燕亡）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：398—410年南燕史"
         }
       ],
       "confidence": "medium"

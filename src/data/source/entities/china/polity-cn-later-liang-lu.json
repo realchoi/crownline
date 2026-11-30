@@ -35,10 +35,16 @@
       "description": "前秦将领吕光远征西域后返回河西，乘前秦瓦解据有姑臧，于386年建立后凉，后称天王。其政权控制河西走廊部分地区，延续当地交通与佛教文化交流，但内部宗室争夺和族群矛盾日益激烈，南凉、北凉相继分立。401年吕隆继位后势力收缩，403年向后秦投降，后凉灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕光/吕纂/吕隆：吕光据河西建元太安、称酒泉公，至吕隆归降后秦（卷末纪年作太元十二年至元兴三年）"
         },
         {
-          "sourceId": "source-dpm-sixteen-kingdoms"
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百六·太元十一年（386）十二月（吕光自称凉州牧、酒泉公）与卷一百十三·元兴二年（403）八月（吕隆迎后秦军降）"
+        },
+        {
+          "sourceId": "source-cambridge-six-dynasties",
+          "locator": "Ch. 6 (Holcombe): The Sixteen Kingdoms, pp. 119–144：386—403年后凉史"
         }
       ],
       "confidence": "medium"

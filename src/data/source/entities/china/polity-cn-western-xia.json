@@ -36,10 +36,12 @@
       "description": "西夏是党项首领李元昊于1038年在西北建立的多民族王朝，国号大夏，统治核心为河套、河西走廊及今宁夏一带，都兴庆府。它创制西夏文并吸收宋、辽制度，凭借地缘与军事力量在宋、辽、金之间维持独立。十三世纪蒙古军连续进攻，末帝李睍于1227年投降，西夏灭亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-cn-chronology-table"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五·夏国传上（宝元元年/1038年元昊称帝建大夏）至卷四百八十六·夏国传下（末主睍立二年丁亥/1227年秋为大元所取、国遂亡）"
         },
         {
-          "sourceId": "source-zgbk-western-xia"
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 2 (Dunnell): The Hsi Hsia, pp. 154–214：1038—1227年西夏史"
         }
       ],
       "confidence": "medium"

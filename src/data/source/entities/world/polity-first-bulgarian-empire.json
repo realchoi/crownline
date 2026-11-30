@@ -40,10 +40,12 @@
       "description": "第一保加利亚帝国由681年阿斯帕鲁赫率保加尔人在多瑙河下游建立，初称可汗国，后逐步向南扩张至巴尔干半岛。克鲁姆汗重创拜占庭并制定《克鲁姆法典》，鲍里斯一世于864年前后接受基督教并改称沙皇，确立斯拉夫语礼拜与西里尔文化传统。西蒙一世时期国势达于鼎盛，自称「保加利亚人与罗马人皇帝」。10世纪末萨穆埃尔与拜占庭皇帝巴希尔二世长期争战，1014年克雷西昂之战后帝国瓦解，1018年被拜占庭吞并。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 2 (pp. 70–110)；Ch. 3 (pp. 111–179)；Ch. 4 (pp. 180–247)；Ch. 5 (pp. 248–310)：681年阿斯帕鲁赫立国、鲍里斯一世改宗、西蒙一世与1018年拜占庭征服"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：681—1018年第一保加利亚帝国兴亡"
         }
       ],
       "confidence": "medium",

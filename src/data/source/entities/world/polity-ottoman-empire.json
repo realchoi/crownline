@@ -45,7 +45,12 @@
           "locator": "Collections term overview：Ottoman dynasty"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-imber-ottoman-empire-2009",
+          "locator": "Ch. 1 (Chronology)；Ch. 2 (The Dynasty)：约1300年兴起至1650年帝国建构"
+        },
+        {
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 4 (Hanioğlu, pp. 62–111)；Ch. 5 (Kayalı): The struggle for independence, pp. 112–146：1922年废除苏丹制"
         }
       ],
       "confidence": "medium",
