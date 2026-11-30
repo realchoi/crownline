@@ -91,7 +91,7 @@ describe("数据覆盖报告 v4", () => {
     expect(report.temporalCoverage.summary).toMatchObject({
       polities: 168,
       politiesWithYearsWithoutReignRecords: 71,
-      politiesWithUnknownGeographyYears: 42
+      politiesWithUnknownGeographyYears: 43
     });
     const hre = report.temporalCoverage.polities.find(
       ({ entityId }) => entityId === "polity-holy-roman-empire"
@@ -130,8 +130,8 @@ describe("数据覆盖报告 v4", () => {
         reigns: 1647,
         relationships: 190,
         events: 58,
-        geographicSnapshots: 249,
-        sources: 729
+        geographicSnapshots: 254,
+        sources: 774
       },
       polityCoverage: {
         rulerDetails: {
@@ -201,11 +201,11 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 729,
-      byType: { primary: 27, secondary: 207, tertiary: 73, dataset: 139, institutional: 283 },
-      withUrl: 728,
+      total: 774,
+      byType: { primary: 27, secondary: 214, tertiary: 73, dataset: 165, institutional: 295 },
+      withUrl: 773,
       withoutUrl: 1,
-      withAccessedAt: 728,
+      withAccessedAt: 773,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
@@ -247,11 +247,11 @@ describe("数据覆盖报告 v4", () => {
         recordsWithoutLocatedSourceRefs: 0
       },
       geographicSnapshots: {
-        records: 249,
-        recordsWithSourceRefs: 249,
-        recordsWithLocatedSourceRefs: 249,
+        records: 254,
+        recordsWithSourceRefs: 254,
+        recordsWithLocatedSourceRefs: 254,
         recordsWithoutLocatedSourceRefs: 0,
-        recordsWithAllSourceRefsLocated: 223
+        recordsWithAllSourceRefsLocated: 254
       }
     });
     expect(report.sourceReferenceQuality.entities.recordIdsWithoutLocatedSourceRefs).toContain(
@@ -550,7 +550,11 @@ describe("关系分布和来源质量", () => {
     expect(report.sourceReferenceQuality).toMatchObject({
       relationships: { records: 190, recordsWithLocatedSourceRefs: 190 },
       events: { records: 58, recordsWithLocatedSourceRefs: 58 },
-      geographicSnapshots: { records: 249, recordsWithLocatedSourceRefs: 249 }
+      geographicSnapshots: {
+        records: 254,
+        recordsWithLocatedSourceRefs: 254,
+        recordsWithAllSourceRefsLocated: 254
+      }
     });
   });
 

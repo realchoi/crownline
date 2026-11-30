@@ -1,3 +1,32 @@
 [
-  { "id": "geo-chimu-chan-chan", "polityId": "polity-chimu-empire", "periods": [{ "start": { "year": 1000, "precision": "circa" }, "end": { "year": 1470, "precision": "circa" } }], "placeName": "Chan Chan", "role": "capital", "coordinates": { "latitude": -8.106, "longitude": -79.074 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应昌昌遗址，仅表示奇穆王权和宫廷工匠中心，不表示沿海帝国疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-chimu-history", "locator": "Chan Chan" }], "confidence": "high" }
+  {
+    "id": "geo-chimu-chan-chan",
+    "polityId": "polity-chimu-empire",
+    "periods": [
+      {
+        "start": { "year": 1000, "precision": "circa" },
+        "end": { "year": 1470, "precision": "circa" }
+      }
+    ],
+    "placeName": "Chan Chan",
+    "role": "capital",
+    "coordinates": { "latitude": -8.1078, "longitude": -79.0747 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 366（Chan Chan Archaeological Zone 官方遗产核心坐标），仅表示约1000—1470年奇穆王权和宫廷工匠中心，不表示秘鲁北部沿海帝国疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-chimu-history",
+        "locator": "Chan Chan：约1000—1470年奇穆帝国首都昌昌与印加征服"
+      },
+      {
+        "sourceId": "source-unesco-chan-chan",
+        "locator": "Ref. 366 Description：Chan Chan Archaeological Zone，奇穆王国泥砖首都遗址群"
+      },
+      {
+        "sourceId": "source-unesco-chan-chan-maps",
+        "locator": "Ref. 366 Maps：Chan Chan Archaeological Zone，S8 6 28.21 W79 4 29.053（-8.1078, -79.0747）；2026-11-30核验"
+      }
+    ],
+    "confidence": "high"
+  }
 ]

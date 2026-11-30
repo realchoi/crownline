@@ -1,4 +1,62 @@
 [
-  { "id": "geo-maratha-raigad", "polityId": "polity-maratha-empire", "periods": [{ "start": { "year": 1674, "precision": "exact" }, "end": { "year": 1700, "precision": "exact" } }], "placeName": "Raigad", "role": "capital", "coordinates": { "latitude": 18.235, "longitude": 73.4403 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应赖加德堡，仅表示希瓦吉及早期王权中心，不表示政权疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-maratha-history", "locator": "Maratha Empire" }], "confidence": "high" },
-  { "id": "geo-maratha-pune", "polityId": "polity-maratha-empire", "periods": [{ "start": { "year": 1708, "precision": "exact" }, "end": { "year": 1818, "precision": "exact" } }], "placeName": "Pune", "role": "political-center", "coordinates": { "latitude": 18.5204, "longitude": 73.8567 }, "positionPrecision": "approximate", "positionNote": "坐标采用现代浦那；萨塔拉仍是恰特拉帕蒂王权中心，浦那则逐渐成为佩什瓦政府中枢，该点不表示联盟全部政治中心或疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-maratha-rulers", "locator": "Peshwas" }], "confidence": "medium" }
+  {
+    "id": "geo-maratha-raigad",
+    "polityId": "polity-maratha-empire",
+    "periods": [
+      {
+        "start": { "year": 1674, "precision": "exact" },
+        "end": { "year": 1689, "precision": "exact" }
+      }
+    ],
+    "placeName": "Raigad",
+    "role": "capital",
+    "coordinates": { "latitude": 18.2361, "longitude": 73.4444 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1739-005（赖加德山堡 Raigad 官方遗产坐标）；1674年希瓦吉于赖加德加冕建国，至1689年桑巴吉遇害、莫卧儿军攻陷赖加德（旧终年1700年已据莫卧儿破城年校订为1689年，1690—1719年多堡抗战与萨塔拉过渡期留作未知）。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-gordon-marathas-1993",
+        "locator": "Ch. 3 (Shivaji (1630–80) and the Maratha polity, pp. 59–90) & Ch. 4 (Responses to family invasion (1680–1719), pp. 91–113)：1674年希瓦吉定都赖加德及1689年赖加德陷落于莫卧儿"
+      },
+      {
+        "sourceId": "source-unesco-maratha-landscapes",
+        "locator": "Ref. 1739 Description：Maratha Military Landscapes of India，赖加德堡（1739-005）作为希瓦吉王都"
+      },
+      {
+        "sourceId": "source-unesco-maratha-landscapes-maps",
+        "locator": "Ref. 1739-005 Maps：Raigad Fort，N18 14 10 E73 26 40（18.2361, 73.4444）；2026-11-30核验"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-maratha-pune",
+    "polityId": "polity-maratha-empire",
+    "periods": [
+      {
+        "start": { "year": 1720, "precision": "exact" },
+        "end": { "year": 1818, "precision": "exact" }
+      }
+    ],
+    "placeName": "Pune",
+    "role": "political-center",
+    "coordinates": { "latitude": 18.5194, "longitude": 73.8553 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 1145089204（浦那沙尼瓦尔瓦达宫堡 Shaniwar Wada，1732年落成的佩什瓦官署），并与 GeoNames 1259229 互校；旧起点1708年系沙胡于萨塔拉加冕而非浦那，现据1720年巴吉·拉奥一世任佩什瓦确立浦那行政中枢校订为1720—1818年（萨塔拉仍保留恰特拉帕蒂王室中心）。点位不表示联盟全部政治中心或疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-gordon-marathas-1993",
+        "locator": "Ch. 5 (Baji Rao I's northern expansion (1720–1740), pp. 114–131) & Ch. 6–7 / Epilogue (pp. 132–177)：1720年后巴吉·拉奥一世及历任佩什瓦以浦那与沙尼瓦尔瓦达宫为马拉塔行政与军事中枢至1818年"
+      },
+      {
+        "sourceId": "source-osm-shaniwar-wada",
+        "locator": "OSM way 1145089204（Shaniwar Wada，historic=fort）；18.519386, 73.855347；2026-11-30核验"
+      },
+      {
+        "sourceId": "source-geonames-pune",
+        "locator": "Feature 1259229：Pune，18.51957, 73.85535；与沙尼瓦尔瓦达历史城心互校"
+      }
+    ],
+    "confidence": "medium"
+  }
 ]

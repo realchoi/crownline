@@ -10,12 +10,22 @@
     ],
     "placeName": "Ulundi",
     "role": "representative-center",
-    "coordinates": { "latitude": -28.3352, "longitude": 31.4162 },
+    "coordinates": { "latitude": -28.3237, "longitude": 31.4634 },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代乌伦迪；祖鲁王室聚落在沙卡、丁冈与姆潘德时期多次迁移，因此该点只作为王国浏览定位和塞奇瓦约末期中心，不表示全时期固定首都或疆域。",
+    "positionNote": "坐标取自 GeoNames Feature 968027（oNdini 丘地，紧邻昂迪尼王都遗址与博物馆），纠正旧坐标误落现代乌伦迪镇中心偏西南约4.8公里之偏差；祖鲁历代王室聚落（amakhanda）在沙卡、丁冈与姆潘德时期多次迁徙，塞奇瓦约于1873—1879年建都昂迪尼直至乌伦迪战役焚毁，该点仅作王国核心区代表性浏览定位，不表示全时期单一固定首都或政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-zulu-history", "locator": "Zulu; Anglo-Zulu War" }
+      {
+        "sourceId": "source-zulu-history",
+        "locator": "Zulu：1816—1828年沙卡建立祖鲁国家及19世纪末英祖战争（Anglo-Zulu Wars）后祖鲁丧失独立"
+      },
+      {
+        "sourceId": "source-fowler-zulu-amakhanda-2025",
+        "locator": "pp. 285–324：祖鲁王国王室聚落（amakhanda）等级迁徙体系及塞奇瓦约时期昂迪尼（oNdini）王都定位"
+      },
+      {
+        "sourceId": "source-geonames-ondini",
+        "locator": "Feature 968027：oNdini（Ondini, KwaZulu-Natal）；-28.32374, 31.46339；2026-11-30核验"
+      }
     ],
     "confidence": "medium"
   }

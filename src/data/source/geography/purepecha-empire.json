@@ -1,4 +1,62 @@
 [
-  { "id": "geo-purepecha-patzcuaro", "polityId": "polity-purepecha-empire", "periods": [{ "start": { "year": 1325, "precision": "circa" }, "end": { "year": 1450, "precision": "circa" } }], "placeName": "Patzcuaro", "role": "political-center", "coordinates": { "latitude": 19.513, "longitude": -101.609 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应帕茨夸罗，仅表示塔里亚库里与早期三中心结构中的主要王权中心，不表示疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-purepecha-history", "locator": "Tariacuri" }], "confidence": "medium" },
-  { "id": "geo-purepecha-tzintzuntzan", "polityId": "polity-purepecha-empire", "periods": [{ "start": { "year": 1450, "precision": "circa" }, "end": { "year": 1530, "precision": "exact" } }], "placeName": "Tzintzuntzan", "role": "capital", "coordinates": { "latitude": 19.628, "longitude": -101.578 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应钦聪灿遗址，仅表示帝国后期卡松西宫廷中心，不表示疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-purepecha-history", "locator": "Tzintzuntzan" }], "confidence": "high" }
+  {
+    "id": "geo-purepecha-patzcuaro",
+    "polityId": "polity-purepecha-empire",
+    "periods": [
+      {
+        "start": { "year": 1325, "precision": "circa" },
+        "end": { "year": 1450, "precision": "circa" }
+      }
+    ],
+    "placeName": "Patzcuaro",
+    "role": "political-center",
+    "coordinates": { "latitude": 19.5132, "longitude": -101.61 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 GeoNames Feature 3993179（墨西哥米却肯州帕茨夸罗 Pátzcuaro），仅表示约1325—1450年塔里亚库里与早期三中心（帕茨夸罗—伊瓦齐奥—钦聪灿）结构中的主要王权中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-purepecha-history",
+        "locator": "Tzintzuntzan (Lugares INAH)：塔里亚库里据帕茨夸罗建基并分治帕茨夸罗、伊瓦齐奥与钦聪灿三中心"
+      },
+      {
+        "sourceId": "source-pollard-tarascan-state-2008",
+        "locator": "pp. 217–230：14—15世纪帕茨夸罗湖盆地早期国家整合与多中心政治格局"
+      },
+      {
+        "sourceId": "source-geonames-patzcuaro",
+        "locator": "Feature 3993179：Pátzcuaro，19.51320, -101.60995；2026-11-30核验"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-purepecha-tzintzuntzan",
+    "polityId": "polity-purepecha-empire",
+    "periods": [
+      {
+        "start": { "year": 1450, "precision": "circa" },
+        "end": { "year": 1530, "precision": "exact" }
+      }
+    ],
+    "placeName": "Tzintzuntzan",
+    "role": "capital",
+    "coordinates": { "latitude": 19.6232, "longitude": -101.5734 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 26797083（墨西哥钦聪灿考古遗址区 Las Yácatas 大台基，historic=archaeological_site），纠正旧坐标落入西北约0.7公里现代钦聪灿镇中心之偏差；仅表示约1450—1530年普雷佩查帝国后期卡松西王都核心，不表示疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-purepecha-history",
+        "locator": "Tzintzuntzan (Lugares INAH)：15世纪上半叶至坦甘肖安一世（?–1454）钦聪灿成为塔拉斯坎最强大都城，延续至坦甘肖安二世（1510—1530）"
+      },
+      {
+        "sourceId": "source-pollard-tarascan-state-2008",
+        "locator": "pp. 217–230：15世纪中叶钦聪灿确立普雷佩查帝国中央首都直至西班牙征服"
+      },
+      {
+        "sourceId": "source-osm-tzintzuntzan-yacatas",
+        "locator": "OSM way 26797083（Zona Arqueológica de Tzintzuntzan / Las Yácatas，historic=archaeological_site）；19.62321, -101.57336；2026-11-30核验"
+      }
+    ],
+    "confidence": "high"
+  }
 ]

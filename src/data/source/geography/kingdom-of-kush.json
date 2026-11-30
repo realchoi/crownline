@@ -10,12 +10,22 @@
     ],
     "placeName": "Napata",
     "role": "political-center",
-    "coordinates": { "latitude": 18.5362, "longitude": 31.8389 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应杰贝尔巴尔卡勒—纳帕塔遗址区的现代示意位置，仅表示早期库施王权与阿蒙宗教中心，不表示政权疆域。",
+    "coordinates": { "latitude": 18.537, "longitude": 31.828 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1073-001（杰贝尔巴尔卡勒 Gebel Barkal 官方遗产坐标），纠正旧坐标偏东落入现代卡里马市区约1.15公里之偏差；仅表示约前760—前250年早期库施王权与阿蒙神庙宗教中心，不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-kush-history", "locator": "The Land of Nubia" }
+      {
+        "sourceId": "source-kush-history",
+        "locator": "The Land of Nubia：约前760—前250年库施纳帕塔时期王权与阿蒙宗教中心"
+      },
+      {
+        "sourceId": "source-unesco-gebel-barkal",
+        "locator": "Ref. 1073 Description：Gebel Barkal and the Sites of the Napatan Region，纳帕塔宗教与王室核心遗址"
+      },
+      {
+        "sourceId": "source-unesco-gebel-barkal-maps",
+        "locator": "Ref. 1073-001 Maps：Gebel Barkal，N18 32 13.2 E31 49 40.9（18.5370, 31.8280）；2026-11-30核验"
+      }
     ],
     "confidence": "medium"
   },
@@ -30,12 +40,26 @@
     ],
     "placeName": "Meroe",
     "role": "capital",
-    "coordinates": { "latitude": 16.9378, "longitude": 33.7483 },
+    "coordinates": { "latitude": 16.9333, "longitude": 33.7167 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应麦罗埃遗址的现代地点坐标，仅表示麦罗埃时期主要王权与贸易中心，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1336-001（麦罗埃王城遗址 Meroe Town Site 官方遗产坐标），纠正旧坐标偏东约3.4公里误落金字塔墓地区（1336-002）之偏差；仅表示约前250—公元350年麦罗埃时期王城与贸易中心，不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-kush-history", "locator": "Sudan, 1–500 A.D." }
+      {
+        "sourceId": "source-kush-history",
+        "locator": "Sudan, 1–500 A.D.：约前250—公元350年麦罗埃作为库施王都与尼罗河中游贸易中心"
+      },
+      {
+        "sourceId": "source-oxfordre-meroe-aksum",
+        "locator": "Meroe and Aksum：麦罗埃王城体系及其至公元4世纪中叶的衰落"
+      },
+      {
+        "sourceId": "source-unesco-meroe",
+        "locator": "Ref. 1336 Description：Archaeological Sites of the Island of Meroe，麦罗埃王城与阿蒙神庙核心遗址"
+      },
+      {
+        "sourceId": "source-unesco-meroe-maps",
+        "locator": "Ref. 1336-001 Maps：Meroe 1 – Meroe Town Site，N16 55 60.00 E33 43 0.00（16.9333, 33.7167）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

@@ -10,12 +10,22 @@
     ],
     "placeName": "Shuri",
     "role": "capital",
-    "coordinates": { "latitude": 26.217, "longitude": 127.7195 },
+    "coordinates": { "latitude": 26.217, "longitude": 127.7194 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应首里城的现代地点坐标，仅表示琉球王国政治、外交与文化中心，不表示群岛控制范围。",
+    "positionNote": "坐标取自 OSM node 4828423125（冲绳那霸首里城遗址山丘精确坐标，对应 UNESCO Ref. 972-007 Shuri-jô site；因 UNESCO 2000年登录表将 972-007 坐标整分取整至西南约3.7公里之 N26 12 00 E127 41 00，故采 OSM 城堡实测点），仅表示1429—1879年琉球王国政治、外交与文化中心，不表示群岛控制范围。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-ryukyu-history", "locator": "Shurijo Castle" }
+      {
+        "sourceId": "source-ryukyu-history",
+        "locator": "Shurijo Castle：1429年尚巴志统一琉球以首里城为王都至1879年废藩置县"
+      },
+      {
+        "sourceId": "source-unesco-gusuku-ryukyu",
+        "locator": "Ref. 972 Description（Component 972-007）：Shuri-jô site，琉球王国历代王城遗址"
+      },
+      {
+        "sourceId": "source-osm-shuri-castle",
+        "locator": "OSM node 4828423125（Shuri Castle，historic=castle）；26°13′01″N 127°43′10″E（26.2170, 127.7194）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

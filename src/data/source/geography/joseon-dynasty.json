@@ -10,12 +10,26 @@
     ],
     "placeName": "Gaegyeong",
     "role": "capital",
-    "coordinates": { "latitude": 37.9708, "longitude": 126.5544 },
+    "coordinates": { "latitude": 37.9718, "longitude": 126.5565 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代开城，仅表示朝鲜建国初期沿用高丽旧都的大致位置，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1278rev-003（开城南大门，位于李成桂1392年即位之寿昌宫所在开城内城历史核心区），仅表示朝鲜建国初期（1392—1394，后1399—1405亦曾短驻）沿用高丽旧都的大致位置，不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-joseon-history", "locator": "Yi Seonggye" }
+      {
+        "sourceId": "source-joseon-history",
+        "locator": "NMK Curator's Picks (relicRecommendId=519684)：李成桂接管高丽旧都开京（Gaegyeong）并于1392年即位建立朝鲜王朝"
+      },
+      {
+        "sourceId": "source-hwang-history-of-korea-2017",
+        "locator": "Ch. 7 (Goryeo-Joseon Transition, pp. 51–59)：1392年朝鲜建国初都开京，1394年迁都汉城"
+      },
+      {
+        "sourceId": "source-p2-unesco-kaesong",
+        "locator": "Ref. 1278 Description：Historic Monuments and Sites in Kaesong，开城内城历史城区遗存"
+      },
+      {
+        "sourceId": "source-unesco-kaesong-maps",
+        "locator": "Ref. 1278rev-003 Maps：Kaesong Namdae Gate，N37 58 18.408 E126 33 23.342（37.9718, 126.5565）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   },
@@ -30,12 +44,22 @@
     ],
     "placeName": "Hanseong",
     "role": "capital",
-    "coordinates": { "latitude": 37.5665, "longitude": 126.978 },
+    "coordinates": { "latitude": 37.5789, "longitude": 126.9911 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代首尔，仅表示朝鲜王朝长期都城汉城的大致位置，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 816（首尔昌德宫建筑群官方遗产坐标），纠正旧坐标落入现代首尔市政厅偏西南约1.8公里之偏差；仅表示1394—1897年朝鲜王朝长期都城汉城宫城核心（1399—1405年间定宗与太宗曾短暂回驻开京），不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-joseon-history", "locator": "Korean art timeline" }
+      {
+        "sourceId": "source-hwang-history-of-korea-2017",
+        "locator": "Ch. 7 (Goryeo-Joseon Transition, pp. 51–59) & Ch. 15 (The Great Korean Empire, pp. 119–128)：1394年朝鲜迁都汉城为长期王都，至1897年高宗改称大韩帝国"
+      },
+      {
+        "sourceId": "source-unesco-changdeokgung",
+        "locator": "Ref. 816 Description：Changdeokgung Palace Complex，1405年太宗敕建并长期充当朝鲜王室主宫"
+      },
+      {
+        "sourceId": "source-unesco-changdeokgung-maps",
+        "locator": "Ref. 816 Maps：Changdeokgung Palace Complex，N37 34 44 E126 59 28（37.5789, 126.9911）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

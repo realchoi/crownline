@@ -1,4 +1,70 @@
 [
-  { "id": "geo-vijayanagara-hampi", "polityId": "polity-vijayanagara-empire", "periods": [{ "start": { "year": 1336, "precision": "exact" }, "end": { "year": 1565, "precision": "exact" } }], "placeName": "Vijayanagara (Hampi)", "role": "capital", "coordinates": { "latitude": 15.335, "longitude": 76.46 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应亨比—毗奢耶那伽罗遗址，仅表示1565年前帝国主要都城，不表示疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-vijayanagara-history", "locator": "History" }], "confidence": "high" },
-  { "id": "geo-vijayanagara-penukonda", "polityId": "polity-vijayanagara-empire", "periods": [{ "start": { "year": 1565, "precision": "exact" }, "end": { "year": 1646, "precision": "exact" } }], "placeName": "Penukonda", "role": "representative-center", "coordinates": { "latitude": 14.0833, "longitude": 77.5833 }, "positionPrecision": "regional", "positionNote": "坐标采用佩努贡达现代地点作帝国南迁后的浏览定位；阿拉维杜王系后续还迁往昌德拉吉里和韦洛尔，不表示固定都城或疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-vijayanagara-rulers", "locator": "Aravidu dynasty" }], "confidence": "medium" }
+  {
+    "id": "geo-vijayanagara-hampi",
+    "polityId": "polity-vijayanagara-empire",
+    "periods": [
+      {
+        "start": { "year": 1336, "precision": "exact" },
+        "end": { "year": 1565, "precision": "exact" }
+      }
+    ],
+    "placeName": "Vijayanagara (Hampi)",
+    "role": "capital",
+    "coordinates": { "latitude": 15.3144, "longitude": 76.4717 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 241（亨比古迹群官方遗产核心坐标，锚定毗奢耶那伽罗王城核心区而非北侧约2.6公里之亨比市镇点），仅表示1336—1565年塔利科塔战役前的帝国首都，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-vijayanagara-history",
+        "locator": "History：1336年建都毗奢耶那伽罗（亨比）至1565年塔利科塔战败城毁"
+      },
+      {
+        "sourceId": "source-stein-vijayanagara-1989",
+        "locator": "Ch. 2 (The city and the kingdom, pp. 31–71) & Ch. 3 (Political economy and society: the sixteenth century, pp. 72–108)：1336—1565年毗奢耶那伽罗都城体系与1565年战败弃都"
+      },
+      {
+        "sourceId": "source-unesco-hampi",
+        "locator": "Ref. 241 Description：Group of Monuments at Hampi，14—16世纪毗奢耶那伽罗帝国都城遗址"
+      },
+      {
+        "sourceId": "source-unesco-hampi-maps",
+        "locator": "Ref. 241 Maps：Group of Monuments at Hampi，N15 18 51.984 E76 28 18.012（15.3144, 76.4717）；2026-11-30核验"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-vijayanagara-penukonda",
+    "polityId": "polity-vijayanagara-empire",
+    "periods": [
+      {
+        "start": { "year": 1565, "precision": "exact" },
+        "end": { "year": 1592, "precision": "exact" }
+      }
+    ],
+    "placeName": "Penukonda",
+    "role": "capital",
+    "coordinates": { "latitude": 14.0847, "longitude": 77.5967 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM node 245626213（佩努贡达山堡与加甘玛哈尔宫所在古镇核心），并与 GeoNames 1259905 互校，纠正旧坐标偏西约1.5公里之整分粗估；1565年塔利科塔战败后阿拉维杜王系南迁佩努贡达为都，至1592年文卡塔二世再迁昌德拉吉里（旧终年1646年已据史料收窄至1592年，1593—1646年昌德拉吉里与韦洛尔后期阶段留作未知）。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-stein-vijayanagara-1989",
+        "locator": "Ch. 4 (Imperial collapse and aftermath: 1542–1700, pp. 109–139)：1565年阿拉维杜王系南迁佩努贡达山堡为都，至1592年再迁昌德拉吉里"
+      },
+      {
+        "sourceId": "source-vijayanagara-history",
+        "locator": "History：1565年后佩努贡达承继毗奢耶那伽罗王廷中枢"
+      },
+      {
+        "sourceId": "source-osm-penukonda",
+        "locator": "OSM node 245626213（Penukonda，佩努贡达山堡片区）；14.08468, 77.59665；2026-11-30核验"
+      },
+      {
+        "sourceId": "source-geonames-penukonda",
+        "locator": "Feature 1259905：Penukonda，14.08286, 77.59473；与山堡片区互校"
+      }
+    ],
+    "confidence": "high"
+  }
 ]

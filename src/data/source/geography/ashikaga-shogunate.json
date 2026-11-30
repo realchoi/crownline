@@ -10,12 +10,22 @@
     ],
     "placeName": "Kyoto",
     "role": "political-center",
-    "coordinates": { "latitude": 35.0116, "longitude": 135.7681 },
+    "coordinates": { "latitude": 35.0395, "longitude": 135.7295 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代京都，仅表示足利将军府与室町政治文化中心的大致位置；应仁之乱后幕府控制范围显著收缩，点位不表示疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 688-013（鹿苑寺金阁，足利义满北山殿遗址），纠正旧坐标落入现代京都市役所之偏差；足利幕府常设幕府于京都室町花之御所及北山、东山等别殿，应仁之乱后幕府实权显著收缩，点位仅标示京都室町政权核心遗存，不表示疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-ashikaga-history", "locator": "Muromachi Period" }
+      {
+        "sourceId": "source-ashikaga-history",
+        "locator": "Muromachi Period (1392–1573) & Japan chronology：1336年足利尊氏在京都建幕府至1573年足利义昭被逐"
+      },
+      {
+        "sourceId": "source-unesco-kyoto",
+        "locator": "Ref. 688 Description：Historic Monuments of Ancient Kyoto，含足利氏天龙寺（688-012）、鹿苑寺金阁（688-013）与慈照寺银阁（688-014）"
+      },
+      {
+        "sourceId": "source-unesco-kyoto-maps",
+        "locator": "Ref. 688-013 Maps：Rokuon-ji (Kinkaku-ji)，N35 2 22.24 E135 43 46.2（35.0395, 135.7295）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

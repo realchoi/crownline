@@ -1,3 +1,36 @@
 [
-  { "id": "geo-numidia-cirta", "polityId": "polity-numidia", "periods": [{ "start": { "year": -202, "precision": "circa" }, "end": { "year": -46, "precision": "exact" } }], "placeName": "Cirta", "role": "capital", "coordinates": { "latitude": 36.365, "longitude": 6.6147 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应现代君士坦丁，仅表示努米底亚主要王都锡尔塔的大致位置，不表示政权疆域或历次分割。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-numidia-history", "locator": "Numides" }], "confidence": "high" }
+  {
+    "id": "geo-numidia-cirta",
+    "polityId": "polity-numidia",
+    "periods": [
+      {
+        "start": { "year": -202, "precision": "circa" },
+        "end": { "year": -46, "precision": "exact" }
+      }
+    ],
+    "placeName": "Cirta",
+    "role": "capital",
+    "coordinates": { "latitude": 36.3682, "longitude": 6.6126 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 Pleiades Place 305064（古锡尔塔岩台古城 Cirta/Constantina），并与 GeoNames 2501152 互校，锚定今阿尔及利亚君士坦丁古城岩台核心；仅表示约前202—前46年努米底亚主要王都锡尔塔的大致位置，不表示政权疆域或历次分割。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-numidia-history",
+        "locator": "Numides：马西尼萨于前203年夺取并定都锡尔塔（Cirta），前112年朱古达复据锡尔塔"
+      },
+      {
+        "sourceId": "source-law-cambridge-africa-v2-1979",
+        "locator": "Ch. 3 (North Africa in the Hellenistic and Roman periods, 323 BC to AD 305, pp. 148–209)：努米底亚王国以锡尔塔为主要王都，至前46年朱巴一世败亡与罗马吞并"
+      },
+      {
+        "sourceId": "source-pleiades-cirta",
+        "locator": "Place 305064 (DARE Location)：Cirta/Constantina，36.368187, 6.612555；古锡尔塔古城核心坐标；2026-11-30核验"
+      },
+      {
+        "sourceId": "source-geonames-constantine",
+        "locator": "Feature 2501152：Constantine，36.36500, 6.61472；现代城市对照坐标"
+      }
+    ],
+    "confidence": "high"
+  }
 ]

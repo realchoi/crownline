@@ -10,12 +10,22 @@
     ],
     "placeName": "Gyeongju",
     "role": "capital",
-    "coordinates": { "latitude": 35.8562, "longitude": 129.2247 },
+    "coordinates": { "latitude": 35.83, "longitude": 129.22 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代庆州，仅表示统一新罗王都金城的大致位置，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 976-002（庆州历史遗迹区月城地区 Wolseong Belt 官方遗产坐标），纠正旧坐标落入现代庆州市厅偏北约2.9公里之偏差；仅表示668—935年统一新罗王都金城月城宫城核心，不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-unified-silla-history", "locator": "Unified Silla" }
+      {
+        "sourceId": "source-unified-silla-history",
+        "locator": "Unified Silla (668–935)：庆州（金城）作为统一新罗王都与佛教文化中心"
+      },
+      {
+        "sourceId": "source-unesco-gyeongju",
+        "locator": "Ref. 976 Description：Gyeongju Historic Areas，月城地区（976-002）为新罗历代王宫遗址核心"
+      },
+      {
+        "sourceId": "source-unesco-gyeongju-maps",
+        "locator": "Ref. 976-002 Maps：Wolsong Belt (Wolseong Palace Site)，N35 49 47.99 E129 13 11.99（35.8300, 129.2200）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

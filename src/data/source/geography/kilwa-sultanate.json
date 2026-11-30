@@ -12,10 +12,20 @@
     "role": "capital",
     "coordinates": { "latitude": -8.9578, "longitude": 39.5228 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应基尔瓦基西瓦尼岛的现代地点坐标，仅表示苏丹国港口与宫廷中心，不表示其贸易影响范围或疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 144-001（基尔瓦基西瓦尼遗址官方遗产坐标），仅表示约1000—1505年苏丹国海岛港口与宫廷中心，不表示其印度洋贸易影响范围或疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-kilwa-history", "locator": "Executive Summary" }
+      {
+        "sourceId": "source-kilwa-history",
+        "locator": "Executive Summary：约11—15世纪基尔瓦基西瓦尼岛石构港口都城与1505年葡萄牙攻占"
+      },
+      {
+        "sourceId": "source-unesco-kilwa-trade",
+        "locator": "Ref. 144 Description：Ruins of Kilwa Kisiwani (144-001)，东非斯瓦希里海岸核心苏丹国遗址"
+      },
+      {
+        "sourceId": "source-unesco-kilwa-maps",
+        "locator": "Ref. 144-001 Maps：Ruins of Kilwa Kisiwani，S8 57 28.00 E39 31 22.00（-8.9578, 39.5228）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   }

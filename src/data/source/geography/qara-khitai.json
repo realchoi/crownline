@@ -10,12 +10,26 @@
     ],
     "placeName": "Balasagun",
     "role": "representative-center",
-    "coordinates": { "latitude": 42.746, "longitude": 75.25 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应布拉纳遗址附近的现代示意位置；巴拉沙衮是喀喇契丹核心政治中心，但点位不表示整个时期的固定宫廷或政权疆域。",
+    "coordinates": { "latitude": 42.7467, "longitude": 75.2503 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-009（丝绸之路遗产组件：巴拉沙衮城/布拉纳遗址 City of Balasagun / Site of Burana）；巴拉沙衮（虎思斡耳朵）是西辽核心政治据点，但菊儿汗亦维持季节性游牧行帐，点位不表示整个时期的单一固定宫廷或政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-qara-khitai-history", "locator": "History" }
+      {
+        "sourceId": "source-qara-khitai-history",
+        "locator": "History：约1134年耶律大石入据巴拉沙衮并以此为核心政治中心"
+      },
+      {
+        "sourceId": "source-biran-qara-khitai-orea",
+        "locator": "The Qara Khitai (1124–1218)：巴拉沙衮作为西辽直辖核心与帝国政治中枢直至1218年蒙古征服"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-009）：City of Balasagun (Site of Burana)"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-009（City of Balasagun / Site of Burana）；N42 44 48 E75 15 01（42.7467, 75.2503）；2026-11-30核验"
+      }
     ],
     "confidence": "medium"
   }

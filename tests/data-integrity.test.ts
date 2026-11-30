@@ -207,13 +207,13 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为七十个中国政权提供一百条地理快照并覆盖十三个顶层地区", () => {
+  it("为七十个中国政权提供一百零五条地理快照并覆盖十三个顶层地区", () => {
     const chinaSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return CHINA_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(chinaSnapshots).toHaveLength(100);
-    expect(data.geographicSnapshots).toHaveLength(249);
+    expect(chinaSnapshots).toHaveLength(105);
+    expect(data.geographicSnapshots).toHaveLength(254);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -447,7 +447,7 @@ describe("生产历史数据", () => {
     );
     expect(data.relationships).toHaveLength(190);
     expect(data.events).toHaveLength(58);
-    expect(data.sources).toHaveLength(729);
+    expect(data.sources).toHaveLength(774);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -1421,7 +1421,8 @@ describe("生产历史数据", () => {
       rulerSnapshot("polity-vijayanagara-empire", 1550).entries.map(({ person }) => person.id)
     ).toEqual(["person-vijayanagara-sadasiva", "person-vijayanagara-rama-raya"]);
     expect(activePlaces("polity-vijayanagara-empire", 1500)).toEqual(["Vijayanagara (Hampi)"]);
-    expect(activePlaces("polity-vijayanagara-empire", 1600)).toEqual(["Penukonda"]);
+    expect(activePlaces("polity-vijayanagara-empire", 1580)).toEqual(["Penukonda"]);
+    expect(activePlaces("polity-vijayanagara-empire", 1600)).toEqual([]);
 
     expect(
       rulerSnapshot("polity-maratha-empire", 1675).entries.map(({ person }) => person.id)

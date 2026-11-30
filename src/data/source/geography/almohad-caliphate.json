@@ -1,4 +1,62 @@
 [
-  { "id": "geo-almohad-tinmel", "polityId": "polity-almohad-caliphate", "periods": [{ "start": { "year": 1130, "precision": "exact" }, "end": { "year": 1147, "precision": "exact" } }], "placeName": "Tinmel", "role": "political-center", "coordinates": { "latitude": 30.98, "longitude": -8.23 }, "positionPrecision": "regional", "positionNote": "坐标采用 GeoNames 对应廷梅勒山区，仅表示穆瓦希德运动早期政治宗教中心，不表示疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-almohad-history", "locator": "Almohad establishment" }], "confidence": "medium" },
-  { "id": "geo-almohad-marrakesh", "polityId": "polity-almohad-caliphate", "periods": [{ "start": { "year": 1147, "precision": "exact" }, "end": { "year": 1269, "precision": "exact" } }], "placeName": "Marrakesh", "role": "capital", "coordinates": { "latitude": 31.6295, "longitude": -7.9811 }, "positionPrecision": "approximate", "positionNote": "坐标采用 GeoNames 对应马拉喀什，仅表示穆瓦希德主要北非都城；塞维利亚亦为安达卢斯宫廷中心，点位不表示疆域。", "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-almohad-history", "locator": "Almohad dynasty" }], "confidence": "high" }
+  {
+    "id": "geo-almohad-tinmel",
+    "polityId": "polity-almohad-caliphate",
+    "periods": [
+      {
+        "start": { "year": 1130, "precision": "exact" },
+        "end": { "year": 1147, "precision": "exact" }
+      }
+    ],
+    "placeName": "Tinmel",
+    "role": "political-center",
+    "coordinates": { "latitude": 30.9848, "longitude": -8.2284 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM relation 7122105（摩洛哥高阿特拉斯山区廷梅勒大清真寺遗址，对应 UNESCO 预备名录 Ref. 452），纠正旧坐标整分粗估；仅表示穆瓦希德运动早期政治宗教中心（1130—1147），不表示疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-almohad-history",
+        "locator": "Almohad establishment：穆瓦希德运动早期以高阿特拉斯山区廷梅勒为据点至1147年攻占马拉喀什"
+      },
+      {
+        "sourceId": "source-unesco-tinmel-tentative",
+        "locator": "UNESCO Tentative List Ref. 452：Mosquée de Tinmel，穆瓦希德发源地历史建筑遗存"
+      },
+      {
+        "sourceId": "source-osm-tinmel-mosque",
+        "locator": "OSM relation 7122105（Mosquée Tinmel / Great Mosque of Tinmal，Wikidata Q12192954）；30.984807, -8.228396；2026-11-30核验"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "geo-almohad-marrakesh",
+    "polityId": "polity-almohad-caliphate",
+    "periods": [
+      {
+        "start": { "year": 1147, "precision": "exact" },
+        "end": { "year": 1269, "precision": "exact" }
+      }
+    ],
+    "placeName": "Marrakesh",
+    "role": "capital",
+    "coordinates": { "latitude": 31.6314, "longitude": -7.9867 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 331-001（Medina of Marrakesh 官方遗产坐标，与萨阿德王朝马拉喀什点位统一），仅表示1147—1269年穆瓦希德主要北非都城；塞维利亚亦为安达卢斯宫廷中心，点位不表示疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-almohad-history",
+        "locator": "Almohad dynasty：1147年阿卜杜勒·穆明攻占马拉喀什并以此为帝国北非首都至1269年"
+      },
+      {
+        "sourceId": "source-unesco-marrakesh",
+        "locator": "Ref. 331 Description：Medina of Marrakesh，穆瓦希德时期兴建库图比亚清真寺与卡斯巴皇城"
+      },
+      {
+        "sourceId": "source-unesco-marrakesh-maps",
+        "locator": "Ref. 331-001 Maps：Medina of Marrakesh (N31 37 53.00 W7 59 12.00；31.6314, -7.9867)"
+      }
+    ],
+    "confidence": "high"
+  }
 ]

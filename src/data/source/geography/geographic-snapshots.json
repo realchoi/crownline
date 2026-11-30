@@ -2528,7 +2528,7 @@
       "longitude": 114.3448
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 OSM relation 9905551（河南开封龙亭公园，金南京汴京承继北宋东京皇城遗址核心），纠正旧坐标偏西约3.6公里之偏差；贞祐二年（1214）五月金宣宗自中都南迁南京开封府（汴京），至天兴元年十二月庚子（公历1233年2月）金哀宗出奔归德、天兴二年（1233）正月崔立以汴京降蒙古、四月蒙古军入城。旧终年1234年误把蔡州末年归入汴京，已修正至1233年（1234年蔡州守城阶段留作未知）。点位不表示政权疆域。",
+    "positionNote": "坐标取自 OSM relation 9905551（河南开封龙亭公园，金南京汴京承继北宋东京皇城遗址核心），纠正旧坐标偏西约3.6公里之偏差；贞祐二年（1214）五月金宣宗自中都南迁南京开封府（汴京），至天兴元年十二月庚子（公历1233年2月）金哀宗出奔归德、天兴二年（1233）正月崔立以汴京降蒙古、四月蒙古军入城。旧终年1234年误把蔡州末年归入汴京，已修正至1233年（1233—1234年蔡州行在阶段由独立点位表达，1233年按闭区间保留两地）。点位不表示政权疆域。",
     "sourceRefs": [
       {
         "sourceId": "source-wikisource-jin-shi",
@@ -2541,6 +2541,45 @@
       {
         "sourceId": "source-osm-kaifeng-longting",
         "locator": "OSM relation 9905551（开封龙亭公园，北宋东京与金南京汴京皇城遗址区）；34.807677, 114.344807；2026-11-30检索"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-jin-caizhou",
+    "polityId": "polity-cn-jin",
+    "periods": [
+      {
+        "start": {
+          "year": 1233,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1234,
+          "precision": "exact"
+        }
+      }
+    ],
+    "placeName": "蔡州",
+    "role": "political-center",
+    "coordinates": {
+      "latitude": 33.0059,
+      "longitude": 114.3434
+    },
+    "positionPrecision": "regional",
+    "positionNote": "坐标取自 OSM node 244081674（河南驻马店市东南古蔡州城址所在县城 Runan），采用区域级浏览定位；据《金史》，天兴二年（1233）六月己亥金哀宗自归德入蔡州为最后行在（1233年按闭区间与汴京并存），至天兴三年（1234）正月传位于完颜承麟（公历1234年2月9日），蒙宋联军破城，哀宗自缢而金亡。点位仅标示金末最后行在蔡州的大致位置，不表示精确宫室遗址或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jin-shi",
+        "locator": "卷十八·哀宗本纪下：天兴二年（1233）六月己卯决策迁蔡、己亥上入蔡州；三年（1234）正月戊申夜传位于承麟、己酉城破哀宗自缢于幽兰轩，末帝为乱兵所害，金亡"
+      },
+      {
+        "sourceId": "source-cambridge-alien-regimes",
+        "locator": "Ch. 3 Franke (The Chin dynasty, pp. 215–320)：1233年夏金哀宗退守蔡州至1234年初蒙宋联军破城金亡"
+      },
+      {
+        "sourceId": "source-osm-runan-caizhou",
+        "locator": "OSM node 244081674（Runan，河南驻马店东南古蔡州城址所在县城）；33.0059, 114.3434；2026-11-30核验"
       }
     ],
     "confidence": "high"
@@ -2645,7 +2684,7 @@
       "longitude": 112.6214
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；泰始元年（265）十二月司马炎受禅定都洛阳，至永嘉五年（311）六月汉赵军攻陷洛阳、俘晋怀帝（永嘉之乱）。旧记录误将洛阳延续至316年；312—316年西晋残余流亡及晋愍帝长安阶段留作未知不误标洛阳。点位不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；泰始元年（265）十二月司马炎受禅定都洛阳，至永嘉五年（311）六月汉赵军攻陷洛阳、俘晋怀帝（永嘉之乱）。旧记录误将洛阳延续至316年；312年过渡期留作未知，313—316年晋愍帝长安阶段由独立点位表达。点位不表示政权疆域。",
     "sourceRefs": [
       {
         "sourceId": "source-wikisource-jinshu",
@@ -2662,6 +2701,49 @@
       {
         "sourceId": "source-unesco-silk-roads-maps",
         "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-western-jin-changan",
+    "polityId": "polity-cn-western-jin",
+    "periods": [
+      {
+        "start": {
+          "year": 313,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 316,
+          "precision": "exact"
+        }
+      }
+    ],
+    "placeName": "长安",
+    "role": "capital",
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（与东汉及十六国长安点位统一）；据《晋书·卷五·孝愍帝纪》，永嘉六年（312）九月秦王司马邺入长安奉为皇太子，建兴元年（313）夏四月壬申即皇帝位于长安，至建兴四年（316）八月刘曜围逼京师、冬十月京师饥甚、十一月乙未愍帝因城未陷而舆榇出降，西晋亡（312年怀帝在平阳未崩、愍帝尚未即位之过渡年留作未知）。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷五·孝愍帝纪：永嘉六年（312）九月辛巳于长安奉秦王为皇太子，建兴元年（313）夏四月壬申即皇帝位；建兴四年（316）八月刘曜逼京师、冬十月京师饥甚、十一月乙未帝因城未陷舆榇出降，西晋亡"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 4 Chaussende (Western Jin, pp. 79–95)：313—316年晋愍帝以长安为都延续西晋至316年覆亡"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-001）：Weiyang Palace Site of Chang'an City of the Western Han Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
       }
     ],
     "confidence": "high"
@@ -2863,7 +2945,7 @@
       "longitude": 100.1978
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 OSM node 1506012235（云南大理太和村南诏德化碑，屹立于南诏太和城遗址核心），纠正旧坐标（25.70, 100.18）误落以北约7.5公里大理古城一带之偏差；据《资治通鉴》与《新唐书》，开元二十六年（738）皮逻阁并六诏徙居大和城（太和城），至大历十四年（779）异牟寻北迁羊苴咩城。旧记录误将太和城延至902年，现修正为738—779年，780—902年南诏羊苴咩城阶段暂留未知。点位不表示政权疆域。",
+    "positionNote": "坐标取自 OSM node 1506012235（云南大理太和村南诏德化碑，屹立于南诏太和城遗址核心），纠正旧坐标（25.70, 100.18）误落以北约7.5公里大理古城一带之偏差；据《资治通鉴》与《新唐书》，开元二十六年（738）皮逻阁并六诏徙居大和城（太和城），至大历十四年（779）异牟寻北迁羊苴咩城。旧记录误将太和城延至902年，现修正为738—779年，779—902年南诏羊苴咩城阶段由独立点位表达（迁都年779按闭区间保留两地）。点位不表示政权疆域。",
     "sourceRefs": [
       {
         "sourceId": "source-wikisource-xin-tangshu",
@@ -2880,6 +2962,49 @@
       {
         "sourceId": "source-osm-nanzhao-taihe",
         "locator": "OSM node 1506012235（南诏德化碑 / 太和城遗址核心）；25.634761, 100.197780；2026-11-30检索"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-nanzhao-yangjumie",
+    "polityId": "polity-nanzhao",
+    "periods": [
+      {
+        "start": {
+          "year": 779,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 902,
+          "precision": "exact"
+        }
+      }
+    ],
+    "placeName": "羊苴咩城",
+    "role": "capital",
+    "coordinates": {
+      "latitude": 25.7011,
+      "longitude": 100.1458
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM node 9883580615（云南大理古城片区阳苴咩城遗址，与大理国羊苴咩城点位统一）；据《资治通鉴》与《新唐书》，大历十四年（779）十月异牟寻自太和城北迁羊苴咩城（迁都年按闭区间保留两地），此后羊苴咩城长期为南诏王都（另以拓东/善阐为别都），直至天复二年（902）郑买嗣篡立大长和而南诏亡。点位仅标示羊苴咩城遗址核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-xin-tangshu",
+        "locator": "卷二百二十二上·南蛮上·南诏（王都羊苴咩城，别都曰善阐府；大历十四年异牟寻嗣立）& 卷二百二十二中·南蛮中·南诏续（元和三年异牟寻死至舜化中兴年间南诏后期纪事）"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷二百二十六·唐纪四十二：大历十四年（779）冬十月吐蕃南诏入寇败还，异牟寻惧，筑苴咩城，延袤十五里，徙居之"
+      },
+      {
+        "sourceId": "source-hayashi-nanzhao-dali-1999",
+        "locator": "pp. 28–54：779—902年南诏后期以羊苴咩城为王都之行政体制"
+      },
+      {
+        "sourceId": "source-osm-dali-yangjumie",
+        "locator": "OSM node 9883580615（阳苴咩城遗址 / Yangjumei City Ruins）；25.701128, 100.145825；2026-11-30检索"
       }
     ],
     "confidence": "high"
@@ -3124,7 +3249,7 @@
     "periods": [
       {
         "start": {
-          "year": 304,
+          "year": 309,
           "precision": "exact"
         },
         "end": {
@@ -3140,8 +3265,16 @@
       "longitude": 111.5083
     },
     "positionPrecision": "regional",
-    "positionNote": "坐标取自 OSM node 6160828809（山西临汾市尧都区，古平阳历史城市核心）；古平阳城址与现代行政范围不完全重合，采用 regional 精度，点位仅表示汉赵早期都城，不表示政权疆域。",
+    "positionNote": "坐标取自 OSM node 6160828809（山西临汾市尧都区，古平阳历史城市核心）；据《晋书·载记第一》与《资治通鉴》，刘渊304年称汉王初居左国城、离石与蒲子，至永嘉三年（河瑞元年，309）正月始徙都平阳，至318年平阳内乱城毁（旧起年304年照抄建国年已修正至309年，304—308年早期流动期留作未知）。古平阳城址与现代行政范围不完全重合，采用 regional 精度，点位不表示政权疆域。",
     "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百一·载记第一·刘元海：入都蒲子后于是迁都平阳，大赦境内，改年河瑞（309）"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷八十七·晋纪九：永嘉三年（309）春正月刘渊徙都平阳、改元河瑞"
+      },
       {
         "sourceId": "source-dpm-sixteen-kingdoms",
         "locator": "十六国：汉赵早期都城平阳"
@@ -3152,7 +3285,7 @@
       }
     ],
     "confidence": "medium",
-    "confidenceNote": "平阳的历史城址与现代临汾的对应为区域性定位；本条只表达早期政治中心，不把坐标当作精确遗址边界。"
+    "confidenceNote": "平阳的历史城址与现代临汾的对应为区域性定位；本条只表达309—318年平阳都城期，不把坐标当作精确遗址边界。"
   },
   {
     "id": "geo-han-zhao-changan",
@@ -3199,7 +3332,7 @@
           "precision": "exact"
         },
         "end": {
-          "year": 394,
+          "year": 385,
           "precision": "exact"
         }
       }
@@ -3211,8 +3344,16 @@
       "longitude": 108.8572
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；前秦以汉长安城为都，点位仅表示政治中心，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；据《晋书·载记第十二/十四》与《资治通鉴·卷一百六》，永和七年（皇始元年，351）苻健于长安称天王置百官，至太元十年（385）五月西燕主慕容冲攻长安、苻坚出奔五将山、六月秦太子宏出奔而西燕入据长安（旧终年394年误将386—394年苻丕晋阳、苻登南安残部期归入长安且与后秦长安重叠，已修正至385年，386—394年留作未知）。点位不表示政权疆域。",
     "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百一十二·载记第十二·苻健（永和七年/皇始元年/351年称天王置百官于长安）& 卷一百一十四·载记第十四·苻坚下（太元十年/385年坚率骑数百出如五将、太子宏出奔，慕容冲入据长安）"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷一百六·晋纪二十八：太元十年（385）五月西燕主冲攻长安、秦王坚出奔五将山，六月秦太子宏不能守长安出奔、西燕主冲入据长安"
+      },
       {
         "sourceId": "source-dpm-sixteen-kingdoms",
         "locator": "十六国：前秦以长安为都"
@@ -3694,7 +3835,17 @@
           "precision": "exact"
         },
         "end": {
-          "year": 334,
+          "year": 335,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 350,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 351,
           "precision": "exact"
         }
       }
@@ -3706,8 +3857,12 @@
       "longitude": 114.502
     },
     "positionPrecision": "regional",
-    "positionNote": "坐标取自 OSM way 438781737（河北邢台襄都区清风楼，古襄国城址核心片区）；古城遗址与现代市区并非同一边界，点位仅表示后赵早期都城，不表示政权疆域。",
+    "positionNote": "坐标取自 OSM way 438781737（河北邢台襄都区清风楼，古襄国城址核心片区）；据《资治通鉴》，319年石勒建都襄国至咸康元年（335）九月石虎迁都邺城（335年按闭区间与邺城并存），永和六年（350）三月石祗复于襄国称帝至永和七年（351）四月遇弑。古城遗址与现代市区并非同一边界，点位不表示政权疆域。",
     "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷九十五（咸康元年/335年九月赵王虎迁都于邺）、卷九十八（永和六年/350年三月赵新兴王祗即皇帝位于襄国）& 卷九十九（永和七年/351年四月刘显弑赵王祗）"
+      },
       {
         "sourceId": "source-cambridge-six-dynasties",
         "locator": "Chapter 6, The Sixteen Kingdoms: Later Zhao founded at Xiangguo"
@@ -3719,6 +3874,49 @@
     ],
     "confidence": "medium",
     "confidenceNote": "襄国故城只采用今邢台的区域级坐标，不把现代城市中心解释为精确遗址位置。"
+  },
+  {
+    "id": "geo-later-zhao-yecheng",
+    "polityId": "polity-cn-later-zhao",
+    "periods": [
+      {
+        "start": {
+          "year": 335,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 350,
+          "precision": "exact"
+        }
+      }
+    ],
+    "placeName": "邺城",
+    "role": "capital",
+    "coordinates": {
+      "latitude": 36.2883,
+      "longitude": 114.4142
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 587955769（河北临漳县西南邺城博物馆，位于邺城考古遗址区内，与东魏及北齐邺城点位统一）；据《晋书·载记第六》与《资治通鉴》，咸康元年（建武元年，335）九月石虎自襄国迁都邺城，至永和六年（350）闰月冉闵、李农废杀石鉴据邺建大魏（迁都年335及分裂年350按闭区间与襄国并存）。点位仅表示后赵邺城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百六·载记第六·石季龙上（季龙将迁于邺、及入邺宫）& 卷九十五·艺术传·佛图澄（及季龙僭位，迁都于邺）"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷九十五·晋纪十七（咸康元年/335年九月赵王虎迁都于邺）& 卷九十八·晋纪二十（永和六年/350年闰月闵、农废鉴杀之，即皇帝位建大魏）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Shi Hu's transfer of Later Zhao capital to Ye"
+      },
+      {
+        "sourceId": "source-osm-yecheng-museum",
+        "locator": "OSM way 587955769（邺城博物馆，临漳邺城考古遗址区）；36.288328, 114.414201；2026-11-30检索"
+      }
+    ],
+    "confidence": "high"
   },
   {
     "id": "geo-former-yan-longcheng",
@@ -3761,7 +3959,7 @@
     "periods": [
       {
         "start": {
-          "year": 384,
+          "year": 386,
           "precision": "exact"
         },
         "end": {
@@ -3777,8 +3975,16 @@
       "longitude": 108.8572
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；后秦沿用汉长安故城，点位仅表示政治中心，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；据《晋书·载记第十六/十九》与《资治通鉴》，姚苌384年在北地起兵称万年秦王时尚未据有长安，至太元十一年（建初元年，386）始入长安即皇帝位、改长安曰常安，至义熙十三年（417）刘裕北伐克长安、姚泓出降（旧起年384年照抄建国年已修正至386年，384—385年北地/新平起兵期留作未知）。点位不表示政权疆域。",
     "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百一十六·载记第十六·姚苌（太元十一年/386年僭即皇帝位于长安、改元建初、改长安曰常安）& 卷一百一十九·载记第十九·姚泓（刘裕北伐克长安，泓将妻子诣垒门而降，以安帝义熙十三年/417年而灭）"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷一百六·晋纪二十八：太元十一年（386）姚苌据长安称帝建元建初"
+      },
       {
         "sourceId": "source-cambridge-six-dynasties",
         "locator": "Chapter 6, The Sixteen Kingdoms: Later Qin court at Chang'an"
@@ -3943,7 +4149,7 @@
           "precision": "exact"
         },
         "end": {
-          "year": 411,
+          "year": 412,
           "precision": "exact"
         }
       }
@@ -3955,8 +4161,12 @@
       "longitude": 100.4556
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标取自 OSM node 244082916（甘肃张掖市甘州区历史城区）；北凉后来迁都姑臧，本条仅表示398—411年的都城，不表示整个存续期或政权疆域。",
+    "positionNote": "坐标取自 OSM node 244082916（甘肃张掖市甘州区历史城区）；398年段业自建康移治张掖，至义熙八年（412）沮渠蒙逊迁都姑臧（迁都年412按闭区间与姑臧并存，397年早期建康阶段留作未知）。点位仅表示398—412年北凉张掖都城，不表示政权疆域。",
     "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百二十九·载记第二十九·沮渠蒙逊：义熙八年（412）蒙逊自张掖迁于姑臧"
+      },
       {
         "sourceId": "source-cambridge-six-dynasties",
         "locator": "Chapter 6, The Sixteen Kingdoms: Northern Liang at Zhangye before the move to Guzang"
@@ -3964,6 +4174,49 @@
       {
         "sourceId": "source-osm-zhangye",
         "locator": "OSM node 244082916（张掖市甘州区历史城区）；38.936513, 100.455633；2026-11-30检索"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-northern-liang-guzang",
+    "polityId": "polity-cn-northern-liang",
+    "periods": [
+      {
+        "start": {
+          "year": 412,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 439,
+          "precision": "exact"
+        }
+      }
+    ],
+    "placeName": "姑臧",
+    "role": "capital",
+    "coordinates": {
+      "latitude": 37.9277838,
+      "longitude": 102.6348615
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自具体 OSM 对象（与前凉及后凉姑臧点位统一），用于标示今武威的历史姑臧城区域；据《晋书·载记第二十九》《资治通鉴》与《魏书·卷九十九》，义熙八年（412）沮渠蒙逊迁都姑臧、称河西王（412年按闭区间与张掖并存），至太延五年（439）北魏太武帝亲征破姑臧、沮渠牧犍面缚出降而北凉亡。现代城区与古城遗址并非同一边界，点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷一百二十九·载记第二十九·沮渠蒙逊：义熙八年（412）迁于姑臧，即河西王位、改元玄始"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷一百一十六·晋纪三十八：义熙八年（412）沮渠蒙逊迁于姑臧"
+      },
+      {
+        "sourceId": "source-wikisource-weishu",
+        "locator": "卷九十九·列传第八十七·卢水胡沮渠蒙逊（附牧犍）：太延五年（439）北魏世祖亲征至姑臧，城拔、牧犍与左右文武面缚请罪"
+      },
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244082207（Wuwei）；37.9277838, 102.6348615；2026-09-16检索"
       }
     ],
     "confidence": "high"

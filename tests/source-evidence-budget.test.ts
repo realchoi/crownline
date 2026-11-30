@@ -15,9 +15,11 @@ const personBudget = SOURCE_EVIDENCE_BUDGET.persons;
 const partialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
 
 describe("来源证据非回归预算", () => {
-  it("当前来源定位缺口不超过已登记预算", () => {
+  it("当前来源定位缺口不超过已登记预算且全库地理快照无定位与部分定位均已清零", () => {
     const report = buildDataCoverageReport(data, coverageReview);
 
+    expect(SOURCE_EVIDENCE_BUDGET.geographicSnapshots).toBe(0);
+    expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots).toBe(0);
     expect(checkSourceEvidenceBudget(report)).toEqual([]);
   });
 

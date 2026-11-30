@@ -10,12 +10,22 @@
     ],
     "placeName": "Bulawayo",
     "role": "representative-center",
-    "coordinates": { "latitude": -20.15, "longitude": 28.58 },
+    "coordinates": { "latitude": -20.3394, "longitude": 28.653 },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代布拉瓦约；姆济利卡齐和洛本古拉时期王室聚落位置曾变化，该点仅表示马塔贝莱兰时期代表性政治中心，不表示政权疆域。",
+    "positionNote": "坐标取自 OSM node 4618726589（津巴布韦马塔贝莱兰旧布拉瓦约遗址 Old Bulawayo / KoBulawayo），纠正旧坐标落入现代布拉瓦约市中心偏西北约22公里之偏差；姆济利卡齐时期（约1840—1868）王室聚落先后设于马塔贝莱兰盆地，洛本古拉1870—1881年建都旧布拉瓦约、1881—1893年北迁新布拉瓦约，该点仅作马塔贝莱兰王国代表性中心锚点，不表示全时期单一固定城址或政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-ndebele-history", "locator": "King Mzilikazi" }
+      {
+        "sourceId": "source-ndebele-history",
+        "locator": "The Ndebele under Mzilikazi：1840年姆济利卡齐率恩德贝莱人迁居今津巴布韦西南部（马塔贝莱兰）"
+      },
+      {
+        "sourceId": "source-gaffney-old-bulawayo-2005",
+        "locator": "pp. 31–49：1870—1881年洛本古拉王都旧布拉瓦约（KoBulawayo）王室围栏、1881年迁都与地球物理考古定位"
+      },
+      {
+        "sourceId": "source-osm-old-bulawayo",
+        "locator": "OSM node 4618726589（Old Bulawayo，historic=monument）；-20.33941, 28.65300；2026-11-30核验"
+      }
     ],
     "confidence": "medium"
   }

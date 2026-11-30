@@ -18,7 +18,7 @@ export const SOURCE_EVIDENCE_BUDGET = {
 } as const;
 
 export const SOURCE_EVIDENCE_PARTIAL_BUDGET = {
-  geographicSnapshots: 26
+  geographicSnapshots: 0
 } as const;
 
 type EvidenceDimension = keyof typeof SOURCE_EVIDENCE_BUDGET;

@@ -10,12 +10,22 @@
     ],
     "placeName": "Samarkand",
     "role": "political-center",
-    "coordinates": { "latitude": 39.6542, "longitude": 66.9597 },
+    "coordinates": { "latitude": 39.6667, "longitude": 66.9833 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，用于标示早期萨曼家族在河中的主要政治中心，不表示统一首都或政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 603rev-001（阿弗拉西阿卜考古遗址区 Afrosiab，前蒙古时期撒马尔罕古城），纠正旧坐标落入现代撒马尔罕市区偏西南约2.5公里之偏差；仅标示819—892年早期萨曼家族在河中的主要政治中心，不表示统一首都或政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-samanid-history", "locator": "The Samanids (819–1005)" }
+      {
+        "sourceId": "source-samanid-history",
+        "locator": "The Samanids (819–1005)：819—892年萨曼家族早期以撒马尔罕为河中主要政治中心"
+      },
+      {
+        "sourceId": "source-p2-unesco-samarkand",
+        "locator": "Ref. 603rev Description：Afrosiab Archaeological Area 为前蒙古时代撒马尔罕古城遗址"
+      },
+      {
+        "sourceId": "source-unesco-samarkand-maps",
+        "locator": "Ref. 603rev-001 Maps：Afrosiab Archaeological Area，N39 40 0 E66 58 60（39.6667, 66.9833）；2026-11-30核验"
+      }
     ],
     "confidence": "high"
   },
@@ -32,10 +42,20 @@
     "role": "capital",
     "coordinates": { "latitude": 39.7747, "longitude": 64.4286 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示统一时期萨曼都城的大致位置，不表示政权疆域。",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 602（布哈拉历史中心官方遗产坐标，与布哈拉汗国点位统一），仅表示892—999年统一时期萨曼帝国首都的大致位置，不表示政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-geonames" },
-      { "sourceId": "source-samanid-history", "locator": "The Samanids (819–1005)" }
+      {
+        "sourceId": "source-samanid-history",
+        "locator": "The Samanids (819–1005)：892年伊斯梅尔·萨曼尼统一河中后以布哈拉为帝国都城至999年喀喇汗攻陷"
+      },
+      {
+        "sourceId": "source-unesco-bukhara",
+        "locator": "Ref. 602 Description：Historic Centre of Bukhara 与10世纪伊斯梅尔·萨曼尼陵等萨曼王朝遗存"
+      },
+      {
+        "sourceId": "source-unesco-bukhara-maps",
+        "locator": "Ref. 602 Maps：Historic Centre of Bukhara，N39 46 28.992 E64 25 42.996（39.7747, 64.4286）"
+      }
     ],
     "confidence": "high"
   }
