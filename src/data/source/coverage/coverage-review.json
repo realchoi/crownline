@@ -119,6 +119,24 @@
       "dimension": "localNames",
       "status": "reviewed-unavailable",
       "note": "2026-11-29正式审查：「瓦里/华里」系秘鲁阿亚库乔省遗址后世当地地名，缺乏同期文字证据可确认公元7—10世纪该政权的官方自称；按数据契约保持原名缺省。依据 source-schreiber-wari-1992、source-jennings-wari-2024。"
+    },
+    {
+      "entityId": "polity-ndongo-kingdom",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-30正式审查：16—17世纪葡萄牙安哥拉档案与同期书信常混用君主王衔 Ngola 与地区名 Ndongo 指称恩东戈王国，未保存统一规范的同期古金本杜语官方领土国号书写形式；按数据契约不将现代拟构短语或王衔充当同期官方国号，保持原名缺省。依据 source-thornton-west-central-africa-2020、source-thornton-njinga-1991。"
+    },
+    {
+      "entityId": "polity-tui-tonga-empire",
+      "dimension": "rulerDetails",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-30正式审查：拉帕哈（Lapaha）巨石王陵群与石锛地球化学研究确证约1200—1865年存在跨海中央化图伊汤加国家，但19世纪以前汤加缺乏原生文字体系，39代图伊汤加世系源于后世口传，不能安全倒推绝对起讫任期，且18—19世纪晚期图伊汤加与图伊哈阿塔卡拉瓦、图伊卡诺库波卢分权并存亦缺无争议连续起讫年；按数据契约严禁倒推口传年份，继续保留资料缺口而不写成无人统治。依据 source-burley-tonga-archaeology-1998、source-clark-burley-murray-tonga-2008、source-clark-parton-lapaha-2018。"
+    },
+    {
+      "entityId": "polity-tui-tonga-empire",
+      "dimension": "localNames",
+      "status": "reviewed-unavailable",
+      "note": "2026-11-30正式审查：Tuʻi Tonga 系神圣世袭最高统治者头衔（意为「汤加之主」），而非同期文字记载的领土帝国官方国号；19世纪以前汤加属无文字社会，「汤加帝国 / Tuʻi Tonga Empire」为现代史学与考古学称谓；按数据契约不以王衔或现代汤加语国名回填同期自称，保持原名缺省。依据 source-burley-tonga-archaeology-1998、source-clark-reepmeyer-tonga-2014。"
     }
   ]
 }

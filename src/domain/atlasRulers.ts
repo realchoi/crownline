@@ -58,6 +58,19 @@ function getBestFormRank(entity: HistoricalEntity): number {
 }
 
 /**
+ * 在仅持有首屏轻量索引（未加载任期详情）的情况下评估纪年与可信度层级：
+ * - 0：high/medium 可信度且主口径公认（极高概率拥有同期文献支撑的具名王表）；
+ * - 1：high/medium 可信度但存在纪年分歧；
+ * - 2：low/disputed 可信度（涵盖全部考古无王表或早期口传待考政权）。
+ */
+function getEvidenceReliabilityRank(entity: HistoricalEntity): number {
+  if (entity.confidence === "low" || entity.confidence === "disputed") {
+    return 2;
+  }
+  return entity.chronologyStatus === "accepted" ? 0 : 1;
+}
+
+/**
  * 将历史地区向上归并至顶层大区（如 region-china → region-east-asia），用于跨地区均衡抽样。
  * 使用实体声明的首要历史地区（historicalRegionIds[0]），避免按 ASCII 排序把阿拔斯/奥斯曼误归至北非或欧洲。
  */
@@ -101,9 +114,10 @@ interface RankedPolityCandidate {
   point: MapPoint | undefined;
   inViewport: boolean;
   preferred: boolean;
+  lowConfidence: boolean;
   regionId: string;
   regionName: string;
-  scoreTuple: [number, number, number, number, number];
+  scoreTuple: [number, number, number, number, number, number];
 }
 
 function compareCandidates(left: RankedPolityCandidate, right: RankedPolityCandidate): number {
@@ -158,6 +172,8 @@ function roundRobinByRegion(
 
 /**
  * 分层跨地区均衡抽样：
+ * - 预取阶段（`prioritizeReliableChronology = true`）将 `low/disputed` 可信度政权（含全部无具名王表考古政权）
+ *   置于高/中可信度视野政权之后，避免高密度年份（如公元 751 年）被无王表政权挤占同期在位君主预取名额；
  * - 第一层：当前视野内可见政权与用户/剧场优先政权（宽视野涵盖 >= 2 个大区时，
  *   允许未定点的当期主要大区代表政权如 751 年阿拔斯补齐缺席大区）；
  * - 第二层：其余未定点政权；
@@ -165,31 +181,50 @@ function roundRobinByRegion(
  */
 function rankAndBalanceByRegion(
   candidates: readonly RankedPolityCandidate[],
-  maxCount: number
+  maxCount: number,
+  prioritizeReliableChronology = false
 ): RankedPolityCandidate[] {
   if (candidates.length === 0 || maxCount <= 0) return [];
 
   const visibleRegionIds = new Set<string>();
+  const reliableVisibleRegionIds = new Set<string>();
   for (const candidate of candidates) {
     if (candidate.inViewport || candidate.preferred) {
       visibleRegionIds.add(candidate.regionId);
+      if (candidate.preferred || !candidate.lowConfidence) {
+        reliableVisibleRegionIds.add(candidate.regionId);
+      }
     }
   }
   const broadMultiRegionView = visibleRegionIds.size >= 2;
+  const activeRegionCoverage = prioritizeReliableChronology
+    ? reliableVisibleRegionIds
+    : visibleRegionIds;
 
   const primaryPool: RankedPolityCandidate[] = [];
+  const lowConfidencePrimaryPool: RankedPolityCandidate[] = [];
   const unlocatedPool: RankedPolityCandidate[] = [];
+  const lowConfidenceUnlocatedPool: RankedPolityCandidate[] = [];
   const offscreenPool: RankedPolityCandidate[] = [];
+  const lowConfidenceOffscreenPool: RankedPolityCandidate[] = [];
 
   for (const candidate of candidates) {
+    const deferLowConfidence =
+      prioritizeReliableChronology && candidate.lowConfidence && !candidate.preferred;
     if (candidate.preferred || candidate.inViewport) {
-      primaryPool.push(candidate);
+      if (deferLowConfidence) lowConfidencePrimaryPool.push(candidate);
+      else primaryPool.push(candidate);
     } else if (candidate.point === undefined) {
-      if (broadMultiRegionView && !visibleRegionIds.has(candidate.regionId)) {
-        primaryPool.push(candidate);
+      if (broadMultiRegionView && !activeRegionCoverage.has(candidate.regionId)) {
+        if (deferLowConfidence) lowConfidencePrimaryPool.push(candidate);
+        else primaryPool.push(candidate);
+      } else if (deferLowConfidence) {
+        lowConfidenceUnlocatedPool.push(candidate);
       } else {
         unlocatedPool.push(candidate);
       }
+    } else if (deferLowConfidence) {
+      lowConfidenceOffscreenPool.push(candidate);
     } else {
       offscreenPool.push(candidate);
     }
@@ -203,8 +238,11 @@ function rankAndBalanceByRegion(
   };
 
   appendFrom(primaryPool);
+  appendFrom(lowConfidencePrimaryPool);
   appendFrom(unlocatedPool);
+  appendFrom(lowConfidenceUnlocatedPool);
   appendFrom(offscreenPool);
+  appendFrom(lowConfidenceOffscreenPool);
   return selected;
 }
 
@@ -216,6 +254,7 @@ function buildCandidates(
     visibleEntityIds?: ReadonlySet<string>;
     preferredEntityIds?: readonly string[];
     detailEntityIds?: ReadonlySet<string>;
+    prioritizeReliableChronology?: boolean;
   }
 ): RankedPolityCandidate[] {
   const regionById = new Map(regions.map((region) => [region.id, region]));
@@ -223,6 +262,7 @@ function buildCandidates(
   const visibleSet = options.visibleEntityIds;
   const hasVisibleFilter = visibleSet !== undefined && visibleSet.size > 0;
   const preferredSet = new Set(options.preferredEntityIds ?? []);
+  const useReliability = options.prioritizeReliableChronology === true;
 
   const candidates: RankedPolityCandidate[] = [];
   for (const entity of polities) {
@@ -236,19 +276,22 @@ function buildCandidates(
         ? visibleSet.has(entity.id)
         : false;
     const region = resolveTopHistoricalRegion(entity, regionById);
-    // 排序层级：用户/剧场优先 > 当前视野可见 > 主线/并立/地区类别 > 帝国/王朝层级 > 有点位优先。
+    const reliabilityRank = getEvidenceReliabilityRank(entity);
+    // 排序层级：用户/剧场优先 > 当前视野可见 > 主线/并立/地区类别 >（预取阶段）纪年可信度 > 帝国/王朝层级 > 有点位优先。
     const visibilityRank = preferred ? 0 : inViewport ? 1 : point === undefined ? 2 : 3;
     candidates.push({
       entity,
       point,
       inViewport,
       preferred,
+      lowConfidence: reliabilityRank === 2,
       regionId: region.id,
       regionName: region.name,
       scoreTuple: [
         preferred ? 0 : 1,
         visibilityRank,
         CATEGORY_RANK[entity.displayCategory],
+        useReliability ? reliabilityRank : 0,
         getBestFormRank(entity),
         point ? ROLE_RANK[point.snapshot.role] : 3
       ]
@@ -272,8 +315,11 @@ export function selectRulerPrefetchEntityIds(
     maxCount?: number;
   } = {}
 ): string[] {
-  const candidates = buildCandidates(polities, points, regions, options);
-  return rankAndBalanceByRegion(candidates, options.maxCount ?? 8).map(
+  const candidates = buildCandidates(polities, points, regions, {
+    ...options,
+    prioritizeReliableChronology: true
+  });
+  return rankAndBalanceByRegion(candidates, options.maxCount ?? 8, true).map(
     (candidate) => candidate.entity.id
   );
 }

@@ -36,7 +36,8 @@ export const MAP_VIEWPORT_PRESETS = [
   },
   { id: "europe", label: "欧洲", bounds: { west: -12, east: 48, south: 35, north: 65 } },
   { id: "africa", label: "非洲", bounds: { west: -20, east: 52, south: -35, north: 37 } },
-  { id: "americas", label: "美洲", bounds: { west: -125, east: -35, south: -40, north: 35 } }
+  { id: "americas", label: "美洲", bounds: { west: -125, east: -35, south: -40, north: 35 } },
+  { id: "oceania", label: "大洋洲", bounds: { west: -180, east: -125, south: -45, north: 30 } }
 ] as const satisfies readonly { id: string; label: string; bounds: GeographicBounds }[];
 
 export type MapViewportPresetId = (typeof MAP_VIEWPORT_PRESETS)[number]["id"];

@@ -225,6 +225,32 @@ describe("DetailDialog 档案检视抽屉与操作条", () => {
       })
     ).toHaveFocus();
   });
+
+  it("详情滚动主体具备 tabIndex=0，在加载中或无内部可聚焦控件时仍支持键盘滚动聚焦", () => {
+    const mapungubwe = requireEntity("polity-mapungubwe-kingdom");
+    const { unmount } = renderDetailDialog({
+      entity: mapungubwe,
+      detailState: { status: "loading" }
+    });
+
+    const dialog = screen.getByRole("dialog", { name: "马蓬古布韦王国" });
+    const body = dialog.querySelector<HTMLDivElement>(".dialog-body")!;
+    expect(body).toHaveAttribute("tabindex", "0");
+    expect(within(dialog).getByText("正在加载详情")).toBeInTheDocument();
+    body.focus();
+    expect(body).toHaveFocus();
+    unmount();
+
+    const period = requireEntity("period-cn-spring-autumn");
+    renderDetailDialog({
+      entity: period,
+      detailState: { status: "missing" }
+    });
+    const periodBody = screen
+      .getByRole("dialog", { name: period.names.primary })
+      .querySelector<HTMLDivElement>(".dialog-body")!;
+    expect(periodBody).toHaveAttribute("tabindex", "0");
+  });
 });
 
 describe("RelatedPolities 详情跳转与对比并存", () => {

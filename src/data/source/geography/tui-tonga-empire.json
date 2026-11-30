@@ -1,0 +1,36 @@
+[
+  {
+    "id": "geo-tui-tonga-lapaha",
+    "polityId": "polity-tui-tonga-empire",
+    "periods": [
+      {
+        "start": { "year": 1300, "precision": "circa" },
+        "end": { "year": 1865, "precision": "exact" }
+      }
+    ],
+    "placeName": "Lapaha (Muʻa)",
+    "role": "capital",
+    "coordinates": { "latitude": -21.1774, "longitude": -175.1172 },
+    "positionPrecision": "approximate",
+    "positionNote": "拉帕哈 / 穆阿（Lapaha / Muʻa）位于汤加塔布岛（Tongatapu）法阿努阿富潟湖东岸，约公元1300年前后起自赫凯塔迁此，修筑珊瑚礁填海港湾、环壕土城及二十余座阶梯巨石王陵（langi），长期作为图伊汤加王朝的礼仪都城与中太平洋贡赋中枢直至1865年头衔终结。坐标采用 GeoNames 4032543（-21.17735, -175.1172），并经 OSM Node 3187993643 与 UNESCO 预备名单第 5167 号交叉核对，不代表海域疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-tonga-capitals",
+        "locator": "Ref. 5167 Tentative List：Muʻa / Lapaha royal ceremonial capital and langi tombs"
+      },
+      {
+        "sourceId": "source-clark-burley-murray-tonga-2008",
+        "locator": "pp. 994–1008：Lapaha monumental center and maritime capital from c. 1300 CE"
+      },
+      {
+        "sourceId": "source-geonames-lapaha",
+        "locator": "GeoNames 4032543 (Lapaha)：-21.17735, -175.1172"
+      },
+      {
+        "sourceId": "source-osm-lapaha",
+        "locator": "OSM Node 3187993643 (Lapaha)：-21.1799251, -175.1181101"
+      }
+    ],
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,296 @@
+{
+  "order": 1330,
+  "entities": [
+    {
+      "id": "polity-ndongo-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "恩东戈王国",
+        "aliases": ["Kingdom of Ndongo", "Ndongo", "恩戈拉王国", "Kingdom of Angola"]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1518, "precision": "circa" },
+          "end": { "year": 1671, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "采用 John Thornton (1991, 2016, 2020) 档案考证口径：1518年葡萄牙文献首次确切记载恩东戈君主（恩戈拉）派使寻求通使与传教，1556年丹德河之战击败刚果军彻底确立独立地位，至1671年11月葡萄牙总督府攻陷岩堡王都朋戈·安东戈终结恩东戈王权。另在替代口径披露「卡巴萨核心期口径（约1500—1626年）」，即1626年津加女王退守东部马坦巴以前之本土核心阶段。1518—1574年间早期恩戈拉多见于零散传闻与口传，缺乏可靠起讫年份，本王表仅自1575年葡萄牙在罗安达设据点后有连续同期档案支撑的君主起录；1626—1663年间如实并列流亡马坦巴仍持正统主张的安娜·津加女王与受葡扶持据守朋戈·安东戈的菲利佩一世。同期文献常混用王衔 Ngola 与地区名 Ndongo，未见统一规范的古金本杜语官方领土国号，原名栏按审查保持缺省。",
+      "alternativeChronologies": [
+        {
+          "label": "卡巴萨本土核心期口径（约1500—1626年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1500, "precision": "circa" },
+              "end": { "year": 1626, "precision": "exact" }
+            }
+          ],
+          "note": "以16世纪初脱离刚果名义宗主崛起于宽扎河北岸高地为起点，至1626年葡军逐出津加女王、于朋戈·安东戈另立附庸君主为本土独立核心期终结。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-thornton-njinga-1991",
+              "locator": "pp. 25–34：expulsion of Njinga from Ndongo heartland in 1626 and dual kingship"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-central-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "16至17世纪位于今安哥拉北部宽扎河（Kwanza）与卢卡拉河流域的金本杜人王国，其君主尊号「恩戈拉」（Ngola）即现代「安哥拉」（Angola）国名之语源。早期曾与北方强邻刚果王国存在朝贡或名义宗属关系，1556年丹德河之战击退刚果国王迪奥戈一世后完全独立。自1575年葡萄牙殖民者据有罗安达建港以来，恩东戈长期成为中非大西洋侧抗击葡萄牙殖民入侵与奴隶掠夺的核心前沿。1624年安娜·津加女王（Njinga）即位后以卓越外交与军事手腕斡旋于葡萄牙、荷兰与刚果之间，1626年退据东部马坦巴并建立马坦巴—恩东戈联合体，而留守恩东戈本土朋戈·安东戈岩堡的恩戈拉·哈里支系亦于1671年反葡失败，王国最终为葡属安哥拉吞并。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 2–5：Ndongo emergence (1518 embassy), 1556 Dande war, Portuguese invasion, and 1671 fall of Pungo Andongo"
+        },
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 25–40：Ndongo kingship, Queen Njinga (1624–1663), and Pungo Andongo rival line"
+        },
+        {
+          "sourceId": "source-thornton-kongo-thirty-years-war-2016",
+          "locator": "pp. 195–210：1641–1648 Kongo-Ndongo-Dutch coalition against Portugal"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-ndongo-kilombo-kia-kasenda",
+      "names": {
+        "primary": "恩戈拉·基隆博·基亚·卡森达",
+        "aliases": ["Ngola Kilombo kia Kasenda", "Njinga Ngola Kilombo kia Kasenda"]
+      },
+      "description": "1575年葡萄牙总督保罗·迪亚斯·德·诺瓦伊斯登陆罗安达时在位的恩东戈国王（约1575—1592年），1579年起领导恩东戈军民展开针对葡萄牙殖民扩张的首轮全面战争并多次在卢卡拉河重创葡军。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Ngola Kilombo kia Kasenda (c. 1575–1592) and early war with Paulo Dias de Novais"
+        }
+      ]
+    },
+    {
+      "id": "person-ndongo-mbandi-a-ngola-kiluanje",
+      "names": {
+        "primary": "姆班迪·恩戈拉·基卢安热",
+        "aliases": ["Mbandi a Ngola Kiluanje", "Ngola Mbandi Kiluanje"]
+      },
+      "description": "恩东戈国王（约1592—1617年在位），安娜·津加女王之父。在位期间于卡巴萨抵御葡萄牙总督府与伊姆邦加拉雇佣兵联合进犯，竭力维系宽扎河上游核心领地。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Mbandi a Ngola Kiluanje (c. 1592–1617)"
+        },
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 27–29：genealogical background of Mbandi a Ngola Kiluanje"
+        }
+      ]
+    },
+    {
+      "id": "person-ndongo-ngola-mbandi",
+      "names": {
+        "primary": "恩戈拉·姆班迪",
+        "aliases": ["Ngola Mbandi", "Ngola Mbande"]
+      },
+      "description": "恩东戈国王（1617—1624年在位），安娜·津加之兄。因葡军与伊姆邦加拉联军攻破卡巴萨被迫退守宽扎河岛屿，1622年遣妹津加赴罗安达与葡萄牙总督谈判缔约，1624年去世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 28–31：Ngola Mbandi (1617–1624) and 1622 Luanda mission of Njinga"
+        }
+      ]
+    },
+    {
+      "id": "person-ndongo-njinga",
+      "names": {
+        "primary": "安娜·津加女王（津加·姆班迪）",
+        "aliases": ["Queen Njinga", "Njinga Mbandi", "Nzinga of Ndongo and Matamba", "Ana de Sousa"]
+      },
+      "description": "恩东戈与马坦巴最著名的女性君主（1624—1663年在位）。1622年赴罗安达谈判受洗称安娜·德·索萨，1624年继掌恩东戈王权；1626年遭葡军逐出核心区后东入马坦巴重整抗葡基地，1641—1648年与刚果国王加西亚二世及荷兰联手反攻罗安达，1656年迫使葡萄牙承认其主权地位，卒于1663年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 25–40：Queen Njinga (1624–1663) legitimacy, Matamba base, and 1656 peace settlement"
+        },
+        {
+          "sourceId": "source-thornton-kongo-thirty-years-war-2016",
+          "locator": "pp. 195–210：Njinga wartime alliance with Garcia II and the Dutch (1641–1648)"
+        }
+      ]
+    },
+    {
+      "id": "person-ndongo-filipe-i",
+      "names": {
+        "primary": "菲利佩一世（恩戈拉·哈里）",
+        "aliases": ["Filipe I of Ndongo", "Ngola Hari", "Hari a Kiluanje", "Dom Filipe de Sousa"]
+      },
+      "description": "1626年由葡萄牙当局在岩堡朋戈·安东戈扶立为恩东戈国王的恩戈拉王族竞争者（1626—1664年在位），与退守马坦巴的津加女王长期并立，名义上向葡萄牙纳贡但仍保有本土贵族支持。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 31–36：Ngola Hari / Filipe I installed at Pungo Andongo in 1626"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 4–5：Filipe I rule at Pungo Andongo (1626–1664)"
+        }
+      ]
+    },
+    {
+      "id": "person-ndongo-joao-hari-ii",
+      "names": {
+        "primary": "若昂·哈里二世（恩戈拉·哈里二世）",
+        "aliases": ["João Hari II", "Ngola Hari II", "Dom João Hari"]
+      },
+      "description": "恩东戈末代君主（1664—1671年在位），菲利佩一世之子。因反抗葡萄牙殖民苛税与干涉起兵抗葡，1671年11月葡军围攻并攻陷朋戈·安东戈岩堡，若昂·哈里二世败亡，恩东戈王国覆灭。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 5：João Hari II (1664–1671) revolt and Portuguese conquest of Pungo Andongo in 1671"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-ndongo-kilombo-kia-kasenda",
+      "personId": "person-ndongo-kilombo-kia-kasenda",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈国王（恩戈拉）"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1575, "precision": "circa" },
+          "end": { "year": 1592, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "1518—1574年间早期恩戈拉缺乏可靠独立起讫纪年，诚实保留未校订；此处自1575年罗安达建港后的葡萄牙档案确证阶段起录。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Ngola Kilombo kia Kasenda (c. 1575–1592)"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-ndongo-mbandi-a-ngola-kiluanje",
+      "personId": "person-ndongo-mbandi-a-ngola-kiluanje",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈国王（恩戈拉）"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1592, "precision": "circa" },
+          "end": { "year": 1617, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Mbandi a Ngola Kiluanje (c. 1592–1617)"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-ndongo-ngola-mbandi",
+      "personId": "person-ndongo-ngola-mbandi",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈国王（恩戈拉）"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1617, "precision": "exact" },
+          "end": { "year": 1624, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 28–31：Ngola Mbandi (1617–1624)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ndongo-njinga",
+      "personId": "person-ndongo-njinga",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈女王", "恩东戈与马坦巴女王"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1624, "precision": "exact" },
+          "end": { "year": 1663, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1626年起津加女王退守东部马坦巴并持续以恩东戈合法君主名义统治至1663年去世，期间与据守朋戈·安东戈的菲利佩一世形成并立王权。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 25–40：Queen Njinga reign (1624–1663)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ndongo-filipe-i",
+      "personId": "person-ndongo-filipe-i",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈国王（朋戈·安东戈支系）"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1626, "precision": "exact" },
+          "end": { "year": 1664, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1626年10月由葡萄牙扶持即位于朋戈·安东戈岩堡，与津加女王并立称王。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-njinga-1991",
+          "locator": "pp. 31–36：Ngola Hari / Filipe I at Pungo Andongo (1626–1664)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-ndongo-joao-hari-ii",
+      "personId": "person-ndongo-joao-hari-ii",
+      "polityId": "polity-ndongo-kingdom",
+      "titles": ["恩东戈国王（朋戈·安东戈支系）"],
+      "localTitles": ["Ngola"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1664, "precision": "exact" },
+          "end": { "year": 1671, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 5：João Hari II (1664–1671) and fall of Pungo Andongo"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

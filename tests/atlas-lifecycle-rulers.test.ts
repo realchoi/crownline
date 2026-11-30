@@ -242,6 +242,90 @@ describe("atlasRulers 共时在位君主字幕条均衡选择", () => {
     );
     expect(eurasiaPrefetch.includes("polity-maya-copan")).toBe(false);
   });
+
+  it("高密度年份预取排序优先保留具名王表政权，避免无王表或低可信考古政权挤占配额", async () => {
+    const detailIdSet = new Set(sourceData.entities.map((entity) => entity.id));
+
+    // 1. 公元 751 年全局预取（maxCount=8 与 12）：瓦里、蒂瓦纳库、加纳、室利佛逝等 low/disputed 政权不得挤占唐、拜占庭、遮娄其、阿拔斯、吐蕃配额。
+    const active751 = sourceData.entities.filter(
+      (entity) =>
+        entity.entityKind === "polity" &&
+        entity.existencePeriods.some((p) => 751 >= p.start.year && 751 <= p.end.year)
+    );
+    const sel751 = selectMapSnapshots(active751, sourceData.geographicSnapshots, 751);
+    const pref8 = selectRulerPrefetchEntityIds(active751, sel751.points, sourceData.regions, {
+      detailEntityIds: detailIdSet,
+      maxCount: 8
+    });
+    const pref12 = selectRulerPrefetchEntityIds(active751, sel751.points, sourceData.regions, {
+      detailEntityIds: detailIdSet,
+      maxCount: 12
+    });
+    expect(pref8).toEqual(
+      expect.arrayContaining([
+        "polity-cn-tang",
+        "polity-byzantine-empire",
+        "polity-chalukya-dynasty",
+        "polity-abbasid-caliphate"
+      ])
+    );
+    expect(pref8).not.toContain("polity-wari-empire");
+    expect(pref8).not.toContain("polity-tiwanaku-state");
+    expect(pref8).not.toContain("polity-ghana-empire");
+    expect(pref8).not.toContain("polity-srivijaya-empire");
+    expect(pref12).toContain("polity-tibet-empire");
+    expect(pref12).toContain("polity-unified-silla");
+
+    // 载入 751 年 pref12 详情后，共时君主字幕条应稳定填满 5 位跨地区真实在位君主。
+    const loaded751 = new Map<string, CrownlineDetail>(
+      await Promise.all(pref12.map(async (id) => [id, (await loadGeneratedDetail(id))!] as const))
+    );
+    const shown751 = buildContemporaryRulerItems(
+      active751,
+      sel751.points,
+      loaded751,
+      sourceData.regions,
+      751,
+      { maxCount: 5 }
+    );
+    expect(shown751).toHaveLength(5);
+    expect(shown751.map((item) => item.entityId)).toEqual(
+      expect.arrayContaining([
+        "polity-cn-tang",
+        "polity-byzantine-empire",
+        "polity-chalukya-dynasty",
+        "polity-abbasid-caliphate",
+        "polity-tibet-empire"
+      ])
+    );
+
+    // 2. 公元 1820 年大洋洲同屏存在夏威夷王国（完整精确王表）与汤加帝国（无王表 disputed）：夏威夷王国必须优先入选，不被汤加挤占。
+    const active1820 = sourceData.entities.filter(
+      (entity) =>
+        entity.entityKind === "polity" &&
+        entity.existencePeriods.some((p) => 1820 >= p.start.year && 1820 <= p.end.year)
+    );
+    const sel1820 = selectMapSnapshots(active1820, sourceData.geographicSnapshots, 1820);
+    const pref1820 = selectRulerPrefetchEntityIds(active1820, sel1820.points, sourceData.regions, {
+      detailEntityIds: detailIdSet,
+      maxCount: 8
+    });
+    expect(pref1820).toContain("polity-hawaiian-kingdom");
+    expect(pref1820).not.toContain("polity-tui-tonga-empire");
+
+    // 3. 若用户显式偏好（preferredEntityIds）某低可信度政权，仍可按优先队列纳入。
+    const preferredWithWari = selectRulerPrefetchEntityIds(
+      active751,
+      sel751.points,
+      sourceData.regions,
+      {
+        preferredEntityIds: ["polity-wari-empire"],
+        detailEntityIds: detailIdSet,
+        maxCount: 8
+      }
+    );
+    expect(preferredWithWari[0]).toBe("polity-wari-empire");
+  });
 });
 
 describe("useAtlasDetails 按需并发控制、防抖取消与请求乱序隔离", () => {

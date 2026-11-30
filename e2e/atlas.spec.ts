@@ -2801,6 +2801,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     const detailDialog = page.getByRole("dialog");
     await expect(detailDialog).toBeVisible();
     await expect(detailDialog).toContainText("马蓬古布韦王国");
+    await expect(detailDialog.getByRole("heading", { name: "统治序列" })).toBeVisible();
+    await expect(detailDialog.getByRole("heading", { name: "资料来源" })).toBeVisible();
     await expect(detailDialog).not.toContainText("reviewed-unavailable");
     await expect(detailDialog).not.toContainText("rulerDetails");
     await expectNoSeriousA11yViolations(page);
@@ -2810,6 +2812,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(dmtDetailDialog).toBeVisible();
     await expect(dmtDetailDialog).toContainText("达姆特王国");
     await expect(dmtDetailDialog).toContainText("Dʿmt");
+    await expect(dmtDetailDialog.getByRole("heading", { name: "统治序列" })).toBeVisible();
+    await expect(dmtDetailDialog.getByRole("heading", { name: "资料来源" })).toBeVisible();
     await expect(dmtDetailDialog).not.toContainText("reviewed-unavailable");
     await expect(dmtDetailDialog).not.toContainText("rulerDetails");
     await expectNoSeriousA11yViolations(page);
@@ -2951,10 +2955,198 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await expect(dialog).toBeVisible();
       await expect(dialog).toContainText(expectedTitle);
       await expect(dialog).toContainText(expectedExtra);
+      await expect(dialog.getByRole("heading", { name: "统治序列" })).toBeVisible();
+      await expect(dialog.getByRole("heading", { name: "资料来源" })).toBeVisible();
       await expect(dialog).not.toContainText("reviewed-unavailable");
       await expect(dialog).not.toContainText("rulerDetails");
       await expect(dialog).not.toContainText("localNames");
       await expectNoSeriousA11yViolations(page);
+    }
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1
+    );
+    expect(overflow).toBe(false);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("阶段 6 · 中部非洲、大洋洲跨 180° 经线与北非萨阿德收口：大洋洲预设、跨太平洋弧线、1591 通迪比信标与无口传倒推详情无障碍", async ({
+    page,
+    isMobile
+  }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    // 1. 1591 年萨阿德—桑海通迪比与攻占加奥事件信标、马拉喀什双朝钻芯（穆瓦希德 → 萨阿德）与无障碍检查。
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=1591");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 1591 年");
+
+    await atlas
+      .getByRole("navigation", { name: "大区飞镜预设" })
+      .getByRole("button", { name: "非洲" })
+      .click();
+
+    const tondibiBeacon = atlas.getByRole("button", {
+      name: /历史事件信标：通迪比之战与萨阿德远征军攻占桑海都城加奥/
+    });
+    await expect(tondibiBeacon).toBeVisible({ timeout: 5000 });
+    await tondibiBeacon.click();
+
+    const tondibiPanel = page.getByRole("complementary", {
+      name: "历史事件时空信标：通迪比之战与萨阿德远征军攻占桑海都城加奥"
+    });
+    await expect(tondibiPanel).toBeVisible();
+    await expect(tondibiPanel).toContainText("Gao");
+    await expect(tondibiPanel).toContainText("萨阿德王朝");
+    await expect(tondibiPanel).toContainText("桑海帝国");
+    await expectNoSeriousA11yViolations(page);
+
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+      await expect(tondibiPanel).toHaveCount(0);
+    }
+
+    // 2. 验证马拉喀什（31.63°N, -7.99°W，150 km）多朝钻芯：穆瓦希德哈里发国 → 1270—1548 未收录间隙 → 萨阿德王朝。
+    await page.goto("/?view=atlas&mode=point&year=1591&core=31.63,-7.99,150");
+    const marrakeshCore = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(marrakeshCore).toBeVisible();
+    await expect(marrakeshCore).toContainText("穆瓦希德哈里发国");
+    await expect(marrakeshCore).toContainText("萨阿德王朝");
+    await expect(marrakeshCore).toContainText("1270—1548");
+
+    // 3. 验证中部非洲 1644 年钻芯（-7.90°S, 14.90°E，400 km）与刚果—恩东戈反葡同盟大圆弧线。
+    await page.goto("/?view=atlas&mode=point&year=1644&core=-7.90,14.90,400&rel=global");
+    const centralAfricaCore = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(centralAfricaCore).toBeVisible();
+    await expect(centralAfricaCore).toContainText("刚果王国");
+    await expect(centralAfricaCore).toContainText("恩东戈王国");
+    await expect(
+      atlas.getByRole("button", {
+        name: /对比刚果王国与恩东戈王国：联盟|对比恩东戈王国与刚果王国：联盟/
+      })
+    ).toBeVisible({ timeout: 5000 });
+
+    // 4. 验证大洋洲 ±180° 经线适配：2D 墨卡托与 3D 球面下切入「大洋洲」预设，1820 年同时展示拉帕哈与拉海纳标点，并渲染夏威夷↔清朝跨太平洋贸易大圆弧线。
+    await page.goto("/?view=atlas&mode=point&year=1820&proj=mercator&rel=global");
+    await expect(atlas).toBeVisible();
+    await atlas
+      .getByRole("navigation", { name: "大区飞镜预设" })
+      .getByRole("button", { name: /大洋洲/ })
+      .click();
+    await expect(atlas.getByRole("button", { name: /夏威夷王国.*Lahaina/ })).toBeVisible({
+      timeout: 5000
+    });
+    await expect(
+      atlas.getByRole("button", { name: /汤加帝国（图伊汤加王朝）.*Lapaha/ })
+    ).toBeVisible({ timeout: 5000 });
+    await expect(
+      atlas.getByRole("button", { name: /对比夏威夷王国与清：贸易|对比清与夏威夷王国：贸易/ })
+    ).toBeVisible({ timeout: 5000 });
+    await expectNoSeriousA11yViolations(page);
+
+    // 4b. 验证数据覆盖诚实度透镜在默认 3D 球面与 2D 墨卡托下点击「大洋洲」均同步高亮「大洋洲」预设，
+    //     桌面端同时清晰框住夏威夷与汤加且汤加标点不被底部君主字幕条/操控坞遮挡。
+    for (const proj of ["globe", "mercator"] as const) {
+      await page.goto(`/?view=atlas&mode=point&year=1820&proj=${proj}&cov=1`);
+      const covPanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
+      await expect(covPanel).toBeVisible();
+      await covPanel.getByRole("button", { name: /^大洋洲/ }).click();
+      await expect(
+        atlas
+          .getByRole("navigation", { name: "大区飞镜预设" })
+          .getByRole("button", { name: /大洋洲/ })
+      ).toHaveAttribute("aria-pressed", "true");
+      if (!isMobile) {
+        const hawaiiPin = atlas.getByRole("button", { name: /夏威夷王国.*Lahaina/ });
+        const tongaPin = atlas.getByRole("button", { name: /汤加帝国（图伊汤加王朝）.*Lapaha/ });
+        await expect(hawaiiPin).toBeVisible({ timeout: 5000 });
+        await expect(tongaPin).toBeVisible({ timeout: 5000 });
+        for (const pin of [hawaiiPin, tongaPin]) {
+          await expect
+            .poll(async () =>
+              pin.evaluate((el) => {
+                const rect = el.getBoundingClientRect();
+                const hit = document.elementFromPoint(
+                  rect.left + rect.width / 2,
+                  rect.top + rect.height / 2
+                );
+                return hit !== null && (el === hit || el.contains(hit));
+              })
+            )
+            .toBe(true);
+        }
+      }
+      await expectNoSeriousA11yViolations(page);
+    }
+
+    // 5. 验证跨 ±180° 汤加拉帕哈 800 km 钻芯（圆环跨越东经 177° 至西经 167°）零报错且准确命中汤加帝国。
+    await page.goto("/?view=atlas&mode=point&year=1500&core=-21.18,-175.12,800");
+    const tongaCore = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
+    await expect(tongaCore).toBeVisible();
+    await expect(tongaCore).toContainText("汤加帝国（图伊汤加王朝）");
+    await expectNoSeriousA11yViolations(page);
+
+    // 6. 暗色主题下验证新增政权详情弹窗：等待异步详情包加载就绪后再断言统治序列/来源与无障碍；
+    //    汤加帝国诚实呈现「资料尚未校订」与零任期记录且不泄漏内部键名；夏威夷/刚果/萨阿德准确展示原名与代表君主。
+    await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+    for (const [polityId, expectedTitle, expectedExtra, expectedDetailContent] of [
+      ["polity-kongo-kingdom", "刚果王国", "Kongo dia Ntotila", "姆文巴·恩津加（阿方索一世）"],
+      ["polity-ndongo-kingdom", "恩东戈王国", "宽扎河", "安娜·津加女王（津加·姆班迪）"],
+      ["polity-tui-tonga-empire", "汤加帝国（图伊汤加王朝）", "资料尚未校订", "收录 0 条任期记录"],
+      ["polity-hawaiian-kingdom", "夏威夷王国", "Ko Hawaiʻi Pae ʻĀina", "卡美哈梅哈一世"],
+      ["polity-saadi-sultanate", "萨阿德王朝", "الدولة السعدية", "穆罕默德·谢赫"]
+    ] as const) {
+      await page.goto(`/?detail=${polityId}`);
+      const dialog = page.getByRole("dialog");
+      await expect(dialog).toBeVisible();
+      await expect(dialog).toContainText(expectedTitle);
+      await expect(dialog).toContainText(expectedExtra);
+      await expect(dialog.getByRole("heading", { name: "统治序列" })).toBeVisible();
+      await expect(dialog.getByRole("heading", { name: "资料来源" })).toBeVisible();
+      await expect(dialog).toContainText(expectedDetailContent);
+      await expect(dialog).not.toContainText("reviewed-unavailable");
+      await expect(dialog).not.toContainText("rulerDetails");
+      await expect(dialog).not.toContainText("localNames");
+      await expectNoSeriousA11yViolations(page);
+    }
+
+    // 7. 明确锁定详情加载中与时间点快照态：验证移动端 .dialog-body 键盘可聚焦（零 scrollable-region-focusable），
+    //    且汤加帝国 1500 年详情包就绪后诚实展示「这一年的统治者资料尚未校订」。
+    let releaseTongaDetail!: () => void;
+    const tongaDetailGate = new Promise<void>((resolve) => {
+      releaseTongaDetail = resolve;
+    });
+    const tongaDetailRoute = "**/data/generated/details/polity-tui-tonga-empire.json";
+    await page.route(tongaDetailRoute, async (route) => {
+      await tongaDetailGate;
+      await route.continue().catch(() => {});
+    });
+    try {
+      await page.goto("/?mode=point&year=1500&detail=polity-tui-tonga-empire");
+      const tongaPointDialog = page.getByRole("dialog");
+      await expect(tongaPointDialog).toBeVisible();
+      await expect(tongaPointDialog).toContainText("正在加载详情");
+      await expectNoSeriousA11yViolations(page);
+
+      releaseTongaDetail();
+      await expect(tongaPointDialog.getByRole("heading", { name: "资料来源" })).toBeVisible();
+      await expect(
+        tongaPointDialog.getByRole("heading", { name: "1500年 · 在位统治者" })
+      ).toBeVisible();
+      await expect(tongaPointDialog).toContainText("这一年的统治者资料尚未校订");
+      await expect(tongaPointDialog).toContainText(
+        "这表示当前数据集尚无可展示记录，不等于当时无人统治"
+      );
+      await expect(tongaPointDialog).not.toContainText("reviewed-unavailable");
+      await expectNoSeriousA11yViolations(page);
+    } finally {
+      releaseTongaDetail();
+      await page.unrouteAll({ behavior: "ignoreErrors" });
     }
 
     const overflow = await page.evaluate(

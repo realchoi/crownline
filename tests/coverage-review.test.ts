@@ -30,7 +30,7 @@ describe("覆盖审查目录加载与校验", () => {
   it("正常加载有效文件，并固定枚举集合", async () => {
     const review = await loadCoverageReviewData();
 
-    expect(review.entries).toHaveLength(20);
+    expect(review.entries).toHaveLength(23);
     expect(review.entries).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
@@ -120,6 +120,21 @@ describe("覆盖审查目录加载与校验", () => {
         }),
         expect.objectContaining({
           entityId: "polity-wari-empire",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-ndongo-kingdom",
+          dimension: "localNames",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-tui-tonga-empire",
+          dimension: "rulerDetails",
+          status: "reviewed-unavailable"
+        }),
+        expect.objectContaining({
+          entityId: "polity-tui-tonga-empire",
           dimension: "localNames",
           status: "reviewed-unavailable"
         })

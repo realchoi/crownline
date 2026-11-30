@@ -476,9 +476,44 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     await user.click(within(atlas).getByRole("button", { name: "覆盖口径" }));
     const covPanel = screen.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
     await user.click(within(covPanel).getByRole("button", { name: /^南部非洲/ }));
-    const lastCam = flyToSpy.mock.calls.at(-1)?.[0] as { latitude: number; longitude: number };
+    const lastCam = flyToSpy.mock.calls.at(-1)?.[0] as {
+      latitude: number;
+      longitude: number;
+      zoom: number;
+    };
     expect(lastCam.latitude).toBeLessThan(-15);
     expect(lastCam.longitude).toBeGreaterThan(25);
+
+    // 覆盖度透镜点选「大洋洲」应同步高亮顶部「大洋洲」预设并复用大洋洲预设镜头（-170°, -1°, zoom 2.15, pitch 10）完整框住汤加与夏威夷，
+    // 且紧接切换 3D ↔ 2D 投影时中心保持一致不发生跳变。
+    await user.click(within(covPanel).getByRole("button", { name: /^大洋洲/ }));
+    const oceaniaCam = flyToSpy.mock.calls.at(-1)?.[0] as {
+      latitude: number;
+      longitude: number;
+      zoom: number;
+      pitch: number;
+    };
+    expect(oceaniaCam.latitude).toBeCloseTo(-1, 2);
+    expect(oceaniaCam.longitude).toBeCloseTo(-170, 2);
+    expect(oceaniaCam.zoom).toBeCloseTo(2.15, 2);
+    expect(oceaniaCam.pitch).toBeCloseTo(10, 2);
+    expect(
+      within(within(atlas).getByRole("navigation", { name: "大区飞镜预设" })).getByRole("button", {
+        name: /大洋洲/
+      })
+    ).toHaveAttribute("aria-pressed", "true");
+
+    await user.click(within(atlas).getByRole("button", { name: "2D 平面" }));
+    const oceania2dCam = flyToSpy.mock.calls.at(-1)?.[0] as {
+      latitude: number;
+      longitude: number;
+      zoom: number;
+      pitch: number;
+    };
+    expect(oceania2dCam.latitude).toBeCloseTo(-1, 2);
+    expect(oceania2dCam.longitude).toBeCloseTo(-170, 2);
+    expect(oceania2dCam.zoom).toBeCloseTo(1.85, 2);
+    expect(oceania2dCam.pitch).toBe(0);
   });
 
   it("数据覆盖诚实度透镜展示顶层地区覆盖状态、来源定位口径、地图标记并支持点击定位与 Escape 归还焦点", async () => {

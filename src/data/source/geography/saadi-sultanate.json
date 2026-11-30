@@ -1,0 +1,62 @@
+[
+  {
+    "id": "geo-saadi-marrakesh",
+    "polityId": "polity-saadi-sultanate",
+    "periods": [
+      {
+        "start": { "year": 1549, "precision": "exact" },
+        "end": { "year": 1659, "precision": "exact" }
+      }
+    ],
+    "placeName": "Marrakesh",
+    "role": "capital",
+    "coordinates": { "latitude": 31.6314, "longitude": -7.9867 },
+    "positionPrecision": "exact",
+    "positionNote": "马拉喀什（Marrakesh）为萨阿德王朝核心都城，自阿卜杜拉·加利卜与艾哈迈德·曼苏尔起营建巴迪宫（El Badi Palace）与萨阿德王陵群，1603—1659年间始终作为萨阿德主支王都直至王朝终结，与此前穆瓦希德哈里发国（1147—1269）共同构成北非西部的多朝历史地层。坐标采用 UNESCO 第 331-001 号世界遗产「马拉喀什老城」官方登录点（N31 37 53.00 W7 59 12.00）并经 OSM Relation 2799538 交叉核对，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-marrakesh",
+        "locator": "Ref. 331 Description：Saadian capital, El Badi Palace, and Saadian Tombs in Marrakesh"
+      },
+      {
+        "sourceId": "source-unesco-marrakesh-maps",
+        "locator": "Ref. 331-001 Maps：Medina of Marrakesh (N31 37 53.00 W7 59 12.00)"
+      },
+      {
+        "sourceId": "source-osm-marrakesh",
+        "locator": "OSM Relation 2799538 (Marrakesh)：31.6258257, -7.9891608"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-saadi-fez",
+    "polityId": "polity-saadi-sultanate",
+    "periods": [
+      {
+        "start": { "year": 1549, "precision": "exact" },
+        "end": { "year": 1627, "precision": "exact" }
+      }
+    ],
+    "placeName": "Fez",
+    "role": "political-center",
+    "coordinates": { "latitude": 34.0626, "longitude": -4.9726 },
+    "positionPrecision": "exact",
+    "positionNote": "菲斯（Fez）于1549年被穆罕默德·谢赫攻克后成为萨阿德王朝北部王都与储君总督驻地，1604—1627年间亦为萨阿德菲斯支系据点。坐标采用 UNESCO 第 170-001 号世界遗产「菲斯老城」官方登录点（N34 03 45.3 W4 58 21.4）并经 OSM Relation 2799557 交叉核对，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-fez",
+        "locator": "Ref. 170 Description：historic royal city of Fez in 16th–17th century Morocco"
+      },
+      {
+        "sourceId": "source-unesco-fez-maps",
+        "locator": "Ref. 170-001 Maps：Medina of Fez (N34 03 45.3 W4 58 21.4)"
+      },
+      {
+        "sourceId": "source-osm-fez",
+        "locator": "OSM Relation 2799557 (Fez)：34.0346534, -5.0161926"
+      }
+    ],
+    "confidence": "high"
+  }
+]

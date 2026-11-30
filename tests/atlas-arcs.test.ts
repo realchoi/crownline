@@ -16,6 +16,7 @@ import {
 } from "../src/domain/atlasArcs";
 import {
   getAtlasPresetCamera,
+  isPointOnVisibleHemisphere,
   projectPointForFallback,
   type AtlasViewportSize
 } from "../src/domain/atlasCamera";
@@ -625,5 +626,134 @@ describe("atlasArcs 3D/2D 大圆政权关系弧线", () => {
             arc.rightEntityId === "polity-cn-tang")
       )
     ).toBe(false);
+  });
+
+  it("跨 ±180° 太平洋贸易弧线（夏威夷↔清朝）走最短大圆并在 3D 球面、WebGL 墨卡托与降级墨卡托下无撕裂错位", async () => {
+    const sel1820 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 1820);
+    const details1820 = await loadDetailsForIds(["polity-hawaiian-kingdom", "polity-cn-qing"]);
+    const arcs1820 = buildAtlasRelationshipArcs(sel1820.points, details1820, {
+      mode: "focus",
+      focusEntityIds: ["polity-hawaiian-kingdom"],
+      currentYear: 1820
+    });
+    const tradeArc = arcs1820.find(
+      (arc) => arc.relationship.id === "relationship-hawaii-qing-sandalwood-trade"
+    );
+    expect(tradeArc).toBeDefined();
+    expect(tradeArc!.type).toBe("trade");
+    expect(tradeArc!.crossesAntimeridian).toBe(true);
+    // 拉海纳/檀香山到北京的真实最短大圆跨度约 1.3–1.4 rad（~8200 km），绝不会绕行欧亚大陆（> 4 rad）。
+    expect(tradeArc!.angularDistanceRad).toBeGreaterThan(1.1);
+    expect(tradeArc!.angularDistanceRad).toBeLessThan(1.6);
+
+    const viewport = { width: 1280, height: 800 };
+    const fallbackProjector =
+      (
+        projection: "globe" | "mercator",
+        camera: ReturnType<typeof getAtlasPresetCamera>
+      ): AtlasPolylineProjector =>
+      (coords) =>
+        coords.map((coord) => projectPointForFallback(coord, camera, projection, viewport));
+    // 1. 降级墨卡托居中本初子午线 (lng=0)：弧线跨越左右边缘切缝应拆成 2 段，无横穿画布直线且法向/拱起无 NaN。
+    const primeCam = { longitude: 0, latitude: 20, zoom: 1.4, pitch: 0, bearing: 0 };
+    const splitProj = projectGreatCircleArcToScreen(
+      tradeArc!.samples,
+      tradeArc!.angularDistanceRad,
+      0,
+      fallbackProjector("mercator", primeCam),
+      { projection: "mercator", camera: primeCam, viewport }
+    );
+    expect(splitProj.visible).toBe(true);
+    expect(splitProj.segmentCount).toBe(2);
+    expect(splitProj.path).not.toContain("NaN");
+
+    // 2. 降级墨卡托居中大洋洲 (lng=-170)：夏威夷到北京向西跨 ±180° 全部位于同一连续侧，保持单一完整弧线。
+    const oceaniaCam = getAtlasPresetCamera("oceania", "mercator");
+    const oceaniaProj = projectGreatCircleArcToScreen(
+      tradeArc!.samples,
+      tradeArc!.angularDistanceRad,
+      0,
+      fallbackProjector("mercator", oceaniaCam),
+      { projection: "mercator", camera: oceaniaCam, viewport }
+    );
+    expect(oceaniaProj.visible).toBe(true);
+    expect(oceaniaProj.segmentCount).toBe(1);
+
+    // 3. 3D 球面居中太平洋中段 (lng=165, lat=30)：夏威夷与北京同时位于可见半球，连续拱起。
+    const pacificGlobe = { longitude: 165, latitude: 30, zoom: 1.9, pitch: 10, bearing: 0 };
+    const globeProj = projectGreatCircleArcToScreen(
+      tradeArc!.samples,
+      tradeArc!.angularDistanceRad,
+      0,
+      fallbackProjector("globe", pacificGlobe),
+      { projection: "globe", camera: pacificGlobe, viewport }
+    );
+    expect(globeProj.visible).toBe(true);
+    expect(globeProj.segmentCount).toBe(1);
+
+    // 3b. 3D 球面单端转至背面半球（如夏威夷在前、北京转入球背）时，不可见端点的哨兵坐标（如 WebGL 的 -9999）
+    // 绝不得污染可见段弦向量、法向或拱起高度。
+    const halfHiddenCam = { longitude: -145, latitude: -5, zoom: 2.15, pitch: 10, bearing: 0 };
+    const makeSentinelProjector =
+      (sentinel: number): AtlasPolylineProjector =>
+      (coords, opts) => {
+        const margin = opts?.hemisphereMargin ?? 0;
+        return coords.map((coord) => {
+          if (!isPointOnVisibleHemisphere(coord, halfHiddenCam, halfHiddenCam.zoom, margin)) {
+            return { x: sentinel, y: sentinel, visible: false };
+          }
+          const pt = projectPointForFallback(coord, halfHiddenCam, "globe", viewport);
+          return { x: pt.x, y: pt.y, visible: true };
+        });
+      };
+    const negSentinelProj = projectGreatCircleArcToScreen(
+      tradeArc!.samples,
+      tradeArc!.angularDistanceRad,
+      0,
+      makeSentinelProjector(-9999),
+      { projection: "globe", camera: halfHiddenCam, viewport }
+    );
+    const posSentinelProj = projectGreatCircleArcToScreen(
+      tradeArc!.samples,
+      tradeArc!.angularDistanceRad,
+      0,
+      makeSentinelProjector(9999),
+      { projection: "globe", camera: halfHiddenCam, viewport }
+    );
+    expect(negSentinelProj.visible).toBe(true);
+    expect(negSentinelProj.path).toBe(posSentinelProj.path);
+    expect(negSentinelProj.midpoint).toEqual(posSentinelProj.midpoint);
+
+    // 4. 顺带验证中部非洲刚果—恩东戈反葡同盟（1644）与北非萨阿德—桑海战争（1591）大圆弧线。
+    const sel1644 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 1644);
+    const details1644 = await loadDetailsForIds(["polity-kongo-kingdom", "polity-ndongo-kingdom"]);
+    const kongoArcs = buildAtlasRelationshipArcs(sel1644.points, details1644, {
+      mode: "focus",
+      focusEntityIds: ["polity-kongo-kingdom"],
+      currentYear: 1644
+    });
+    expect(
+      kongoArcs.some(
+        (arc) =>
+          arc.relationship.id === "relationship-kongo-ndongo-anti-portuguese-alliance" &&
+          arc.type === "alliance"
+      )
+    ).toBe(true);
+
+    const sel1591 = selectMapSnapshots(sourceData.entities, sourceData.geographicSnapshots, 1591);
+    const details1591 = await loadDetailsForIds([
+      "polity-saadi-sultanate",
+      "polity-songhai-empire"
+    ]);
+    const saadiArcs = buildAtlasRelationshipArcs(sel1591.points, details1591, {
+      mode: "focus",
+      focusEntityIds: ["polity-saadi-sultanate"],
+      currentYear: 1591
+    });
+    const tondibiArc = saadiArcs.find(
+      (arc) => arc.relationship.id === "relationship-saadi-songhai-war-1591"
+    );
+    expect(tondibiArc?.type).toBe("war");
+    expect(tondibiArc?.events.map((e) => e.id)).toContain("event-saadi-tondibi-gao-1591");
   });
 });

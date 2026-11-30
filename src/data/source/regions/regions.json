@@ -153,9 +153,9 @@
     "regionKind": "historical-region",
     "coverage": {
       "status": "sample",
-      "note": "北非目前收录古埃及古王国、古埃及中王国、古埃及新王国、迦太基、托勒密王国、努米底亚王国、法蒂玛王朝与穆瓦希德哈里发国，并通过跨地区的库施王国、阿契美尼德帝国、罗马共和国、罗马帝国、倭马亚与阿拔斯哈里发衔接青铜时代尼罗河流域、古典地中海至中世纪脉络；古埃及各中间期与第二十六王朝等阶段暂留空白，仍为有限代表条目。"
+      "note": "北非目前收录古埃及古王国、古埃及中王国、古埃及新王国、迦太基、托勒密王国、努米底亚王国、法蒂玛王朝、穆瓦希德哈里发国与萨阿德王朝，并通过跨地区的库施王国、阿契美尼德帝国、罗马共和国、罗马帝国、倭马亚与阿拔斯哈里发衔接青铜时代尼罗河流域、古典地中海至近代早期脉络；古埃及各中间期、马林王朝与17世纪后阿拉维王朝等阶段仍待后续评估，属于有限代表条目。"
     },
-    "description": "北非宽粒度历史地区；当前收录古埃及古王国、古埃及中王国、古埃及新王国、迦太基、托勒密王国、努米底亚王国、法蒂玛王朝与穆瓦希德哈里发国，并通过跨地区的库施王国、阿契美尼德帝国、罗马共和国、罗马帝国、倭马亚与阿拔斯哈里发补入样本，不代表精确疆域或现代主权范围。",
+    "description": "北非宽粒度历史地区；当前收录古埃及古王国、古埃及中王国、古埃及新王国、迦太基、托勒密王国、努米底亚王国、法蒂玛王朝、穆瓦希德哈里发国与萨阿德王朝，并通过跨地区的库施王国、阿契美尼德帝国、罗马共和国、罗马帝国、倭马亚与阿拔斯哈里发补入样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
         "sourceId": "source-crownline-coverage"
@@ -240,6 +240,60 @@
     "sourceRefs": [
       {
         "sourceId": "source-crownline-coverage"
+      }
+    ]
+  },
+  {
+    "id": "region-central-africa",
+    "names": {
+      "primary": "中部非洲",
+      "aliases": [
+        "Central Africa"
+      ]
+    },
+    "regionKind": "historical-region",
+    "coverage": {
+      "status": "sample",
+      "note": "中部非洲目前收录刚果王国与恩东戈王国两个代表性政权，初步覆盖14至19世纪下刚果与安哥拉北部宽扎河流域的文献确证王权脉络；公元1000年以前的班图早期农牧冶铁聚落及乌彭巴洼地考古文化不拔高为统一集权国家，卢巴、隆达与库巴等内陆政权仍待后续依据口传年代学规范评估补充。"
+    },
+    "description": "中部非洲宽粒度历史地区；当前收录刚果王国与恩东戈王国样本，初步呈现刚果河下游与中非大西洋侧的历史政权脉络，不代表精确疆域或现代主权范围。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-thornton-west-central-africa-2020",
+        "locator": "Introduction & Ch. 1–5：West Central Africa regional framework (Kongo and Ndongo polities)"
+      },
+      {
+        "sourceId": "source-bostoen-bantu-expansion-2018",
+        "locator": "Introduction & Archaeological Evidence for the Bantu Expansion：linguistic and archaeological dispersal distinct from centralized states"
+      }
+    ]
+  },
+  {
+    "id": "region-oceania",
+    "names": {
+      "primary": "大洋洲",
+      "aliases": [
+        "Oceania"
+      ]
+    },
+    "regionKind": "historical-region",
+    "coverage": {
+      "status": "sample",
+      "note": "大洋洲目前收录汤加帝国（图伊汤加王朝）与夏威夷王国两个波利尼西亚代表性政权，覆盖公元13世纪跨海巨石王权至19世纪近代主权王国脉络；拉皮塔文化、早期波利尼西亚航海聚落及美拉尼西亚、密克罗尼西亚与澳大利亚原住民分散社会不拔高为统一领土国家，公元1000年以前诚实保留为零收录。"
+    },
+    "description": "大洋洲宽粒度历史地区；当前收录汤加帝国（图伊汤加王朝）与夏威夷王国样本，呈现太平洋岛屿跨海王权与19世纪群岛王国脉络，不代表精确疆域或现代主权范围。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-burley-tonga-archaeology-1998",
+        "locator": "pp. 337–392：Polynesian settlement sequence and emergence of the Tongan maritime state"
+      },
+      {
+        "sourceId": "source-kirch-lapita-1988",
+        "locator": "pp. 103–117：Lapita cultural complex as long-distance exchange and colonization network rather than a unified state"
+      },
+      {
+        "sourceId": "source-kirch-hawaii-kings-2010",
+        "locator": "Ch. 1 & Ch. 3：Polynesian archaic state formation and Hawaiian Kingdom unification"
       }
     ]
   }

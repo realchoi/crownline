@@ -252,7 +252,7 @@ export function DetailDialog({
           </div>
         )}
 
-        <div className="dialog-body" ref={bodyRef}>
+        <div className="dialog-body" ref={bodyRef} tabIndex={0}>
           <p className="detail-summary">{entity.description}</p>
           {entity.chronologyNote && (
             <p className="chronology-note">采用口径：{entity.chronologyNote}</p>

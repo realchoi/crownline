@@ -119,9 +119,17 @@ const REGION_FALLBACK_ANCHORS: Record<
     coordinates: { latitude: -21.0, longitude: 28.5 },
     presetId: "africa"
   },
+  "region-central-africa": {
+    coordinates: { latitude: -4.0, longitude: 18.0 },
+    presetId: "africa"
+  },
   "region-americas": {
     coordinates: { latitude: 4.0, longitude: -80.0 },
     presetId: "americas"
+  },
+  "region-oceania": {
+    coordinates: { latitude: -12.0, longitude: -172.0 },
+    presetId: "oceania"
   }
 };
 
@@ -162,20 +170,19 @@ function summarizeSnapshots(snapshots: readonly GeographicSnapshot[]): {
   return { locatorStats, precisionStats };
 }
 
-function computeSnapshotAnchor(
-  snapshots: readonly GeographicSnapshot[],
+function computeCoordinatesCentroid(
+  coordinates: readonly GeographicCoordinates[],
   fallback: GeographicCoordinates
 ): GeographicCoordinates {
-  if (snapshots.length === 0) return fallback;
-  const ordered = [...snapshots].sort((left, right) => compareAscii(left.id, right.id));
+  if (coordinates.length === 0) return fallback;
   const degToRad = Math.PI / 180;
   const radToDeg = 180 / Math.PI;
   let sx = 0;
   let sy = 0;
   let sz = 0;
-  for (const snapshot of ordered) {
-    const lat = snapshot.coordinates.latitude * degToRad;
-    const lng = normalizeLongitude(snapshot.coordinates.longitude) * degToRad;
+  for (const coord of coordinates) {
+    const lat = coord.latitude * degToRad;
+    const lng = normalizeLongitude(coord.longitude) * degToRad;
     const cosLat = Math.cos(lat);
     sx += cosLat * Math.cos(lng);
     sy += cosLat * Math.sin(lng);
@@ -189,6 +196,31 @@ function computeSnapshotAnchor(
     latitude: Object.is(lat, -0) ? 0 : lat,
     longitude: Object.is(lng, -0) ? 0 : lng
   };
+}
+
+/**
+ * 先按政权各自计算球面质心，再对全部已定位政权等权求球面质心，
+ * 避免迁都次数较多或拥多条快照的单个政权把整片大区锚点显著拉偏（如夏威夷 2 条快照相对汤加 1 条快照）。
+ */
+function computeSnapshotAnchor(
+  snapshots: readonly GeographicSnapshot[],
+  fallback: GeographicCoordinates
+): GeographicCoordinates {
+  if (snapshots.length === 0) return fallback;
+  const ordered = [...snapshots].sort(
+    (left, right) => compareAscii(left.polityId, right.polityId) || compareAscii(left.id, right.id)
+  );
+  const byPolity = new Map<string, GeographicCoordinates[]>();
+  for (const snapshot of ordered) {
+    const list = byPolity.get(snapshot.polityId) ?? [];
+    list.push(snapshot.coordinates);
+    byPolity.set(snapshot.polityId, list);
+  }
+  const polityCentroids: GeographicCoordinates[] = [];
+  for (const coords of byPolity.values()) {
+    polityCentroids.push(computeCoordinatesCentroid(coords, coords[0]!));
+  }
+  return computeCoordinatesCentroid(polityCentroids, fallback);
 }
 
 /**

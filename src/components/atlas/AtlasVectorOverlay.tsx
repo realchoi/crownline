@@ -408,7 +408,7 @@ export function AtlasVectorOverlay({
       const prevCoord = index > 0 ? ringCoords[index - 1] : undefined;
       if (!pt.visible || !Number.isFinite(pt.x) || !Number.isFinite(pt.y)) {
         if (currentSub.length >= 2) subPaths.push(currentSub);
-        if (currentSub.length > 0) hadBreak = true;
+        hadBreak = true;
         currentSub = [];
         continue;
       }

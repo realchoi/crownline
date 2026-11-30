@@ -1,0 +1,486 @@
+[
+  {
+    "id": "source-thornton-kongo-1982",
+    "title": "The Kingdom of Kongo, ca. 1390-1678. The Development of an African Social Formation",
+    "sourceType": "secondary",
+    "citation": "John K. Thornton, 'The Kingdom of Kongo, ca. 1390-1678. The Development of an African Social Formation', Cahiers d'études africaines 22(87) (1982), pp. 325–342；用于核对刚果王国约1390年建国口径、中央化王权结构与1665年姆布维拉战后内战解体过程。",
+    "authors": ["John K. Thornton"],
+    "publisher": "PERSEE Program / Éditions de l'EHESS",
+    "url": "https://doi.org/10.3406/cea.1982.3380",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-thornton-kongo-origins-2001",
+    "title": "The Origins and Early History of the Kingdom of Kongo, c. 1350-1550",
+    "sourceType": "secondary",
+    "citation": "John Thornton, 'The Origins and Early History of the Kingdom of Kongo, c. 1350-1550', The International Journal of African Historical Studies 34(1) (2001), pp. 89–120；用于核对刚果早期口传建国谱系与1491年后葡萄牙—刚果同期文献的分界，以及刚果语自称 Kongo dia Ntotila 传统。",
+    "authors": ["John K. Thornton"],
+    "publisher": "JSTOR / Boston University African Studies Center",
+    "url": "https://doi.org/10.2307/3097288",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-thornton-west-central-africa-2020",
+    "title": "A History of West Central Africa to 1850",
+    "sourceType": "secondary",
+    "citation": "John K. Thornton, A History of West Central Africa to 1850 (Cambridge: Cambridge University Press, 2020)；用于核对中部非洲大西洋侧政权通史脉络，以及刚果王国（约1390—1857）与恩东戈王国（约1518—1671）之王表、迁都与双边战争/同盟纪年。",
+    "authors": ["John K. Thornton"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781316411568",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bostoen-brinkman-kongo-2018",
+    "title": "The Kongo Kingdom: The Origins, Dynamics and Cosmopolitan Culture of an African Polity",
+    "sourceType": "secondary",
+    "citation": "Koen Bostoen and Inge Brinkman (eds.), The Kongo Kingdom: The Origins, Dynamics and Cosmopolitan Culture of an African Polity (Cambridge: Cambridge University Press, 2018)；用于核对刚果语（Kikongo）历史语言学、姆班扎刚果考古与16—19世纪刚果王国政治文化。",
+    "authors": ["Koen Bostoen", "Inge Brinkman"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781108564823",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-heywood-kongo-slavery-2009",
+    "title": "Slavery and Its Transformation in the Kingdom of Kongo: 1491–1800",
+    "sourceType": "secondary",
+    "citation": "Linda M. Heywood, 'Slavery and Its Transformation in the Kingdom of Kongo: 1491–1800', The Journal of African History 50(1) (2009), pp. 1–22；用于核对1491年受洗后若昂一世、阿方索一世、迪奥戈一世、阿尔瓦罗一世至佩德罗四世等同期书信确证国王的统治与大西洋外交史实。",
+    "authors": ["Linda M. Heywood"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0021853709004228",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-thornton-njinga-1991",
+    "title": "Legitimacy and Political Power: Queen Njinga, 1624–1663",
+    "sourceType": "secondary",
+    "citation": "John K. Thornton, 'Legitimacy and Political Power: Queen Njinga, 1624–1663', The Journal of African History 32(1) (1991), pp. 25–40；用于核对恩东戈女王安娜·津加（1624—1663）、恩戈拉·姆班迪、受葡扶持的朋戈·安东戈并立君主菲利佩一世及恩东戈王位合法性演变的档案证据。",
+    "authors": ["John K. Thornton"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0021853700025329",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-thornton-kongo-thirty-years-war-2016",
+    "title": "The Kingdom of Kongo and the Thirty Years' War",
+    "sourceType": "secondary",
+    "citation": "John K. Thornton, 'The Kingdom of Kongo and the Thirty Years' War', Journal of World History 27(2) (2016), pp. 189–213；用于核对1641—1648年刚果国王加西亚二世与恩东戈女王津加协同荷兰反抗葡萄牙殖民扩张的外交同盟史实。",
+    "authors": ["John K. Thornton"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1353/jwh.2016.0100",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bostoen-bantu-expansion-2018",
+    "title": "The Bantu Expansion",
+    "sourceType": "secondary",
+    "citation": "Koen Bostoen, 'The Bantu Expansion', Oxford Research Encyclopedia of African History (Oxford: Oxford University Press, 2018)；用于说明中部非洲早期班图农牧与冶铁扩散属于跨区域语言与考古聚落脉络而非统一集权国家。",
+    "authors": ["Koen Bostoen"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acrefore/9780190277734.013.191",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-mbanza-kongo",
+    "title": "Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 1511): Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo (Angola)；说明姆班扎刚果作为14至19世纪刚果王国政治与精神都城之历史遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1511/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-mbanza-kongo-maps",
+    "title": "Mbanza Kongo World Heritage Property Coordinates (Maps)",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 1511 Maps): Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo 官方登录坐标 S6 16 08 E14 14 59。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1511/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-mbanza-kongo",
+    "title": "OpenStreetMap Node 668897842: Mbanza-Kongo",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 668897842 (Mbanza-Kongo, Zaire Province, Angola)；提供姆班扎刚果历史都城 WGS 84 实测交叉核对坐标（-6.2678204, 14.2417957）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/668897842",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-mbanza-kongo",
+    "title": "GeoNames 2239520: Mbanza Congo",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 2239520 (Mbanza Congo, Zaire Province, Angola)；提供姆班扎刚果地名库标准坐标锚点（-6.26667, 14.23833）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/2239520",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-pungo-andongo",
+    "title": "OpenStreetMap Node 2123967335: Pungo Andongo",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 2123967335 (Pungo Andongo, Malanje Province, Angola)；提供恩东戈1626—1671年岩堡都城朋戈·安东戈 WGS 84 实测坐标（-9.6694289, 15.5891821）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2123967335",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-pungo-andongo",
+    "title": "GeoNames 2238832: Pungo Andongo",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 2238832 (Pungo Andongo, Malanje Province, Angola)；提供朋戈·安东戈地名库交叉核对坐标（-9.66952, 15.58926）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/2238832",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-burley-tonga-archaeology-1998",
+    "title": "Tongan Archaeology and the Tongan Past, 2850–150 B.P.",
+    "sourceType": "secondary",
+    "citation": "David V. Burley, 'Tongan Archaeology and the Tongan Past, 2850–150 B.P.', Journal of World Prehistory 12(3) (1998), pp. 337–392；用于核对汤加从早期拉皮塔与波利尼西亚航海聚落演化至公元1200年后中央化图伊汤加航海国家之考古分期及口传年代学边界。",
+    "authors": ["David V. Burley"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1023/A:1022322303769",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-clark-burley-murray-tonga-2008",
+    "title": "Monumentality and the development of the Tongan maritime chiefdom",
+    "sourceType": "secondary",
+    "citation": "Geoffrey Clark, David Burley, and Tim Murray, 'Monumentality and the development of the Tongan maritime chiefdom', Antiquity 82(318) (2008), pp. 994–1008；用于核对拉帕哈（Lapaha）巨石王陵（langi）、填海工程与约1200—1300年汤加航海国家形成测年。",
+    "authors": ["Geoffrey Clark", "David Burley", "Tim Murray"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0003598X00097738",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-clark-reepmeyer-tonga-2014",
+    "title": "Stone architecture, monumentality and the rise of the early Tongan chiefdom",
+    "sourceType": "secondary",
+    "citation": "Geoffrey Clark and Christian Reepmeyer, 'Stone architecture, monumentality and the rise of the early Tongan chiefdom', Antiquity 88(342) (2014), pp. 1244–1260；用于核对赫凯塔至拉帕哈巨石采石运输体系与图伊汤加中央权威巩固的时间框架。",
+    "authors": ["Geoffrey Clark", "Christian Reepmeyer"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0003598X00115431",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-clark-pnas-tonga-2014",
+    "title": "Stone tools from the ancient Tongan state reveal prehistoric interaction centers in the Central Pacific",
+    "sourceType": "secondary",
+    "citation": "Geoffrey R. Clark, Christian Reepmeyer, Nivaleti Melekiola, Jon Woodhead, William R. Dickinson, and Helene Martinsson-Wallin, 'Stone tools from the ancient Tongan state reveal prehistoric interaction centers in the Central Pacific', Proceedings of the National Academy of Sciences 111(29) (2014), pp. 10491–10496；以拉帕哈出土石锛地球化学溯源直接证实汤加古代国家与萨摩亚、斐济及社会群岛的跨海贡赋与交换网络。",
+    "authors": [
+      "Geoffrey R. Clark",
+      "Christian Reepmeyer",
+      "Nivaleti Melekiola",
+      "Jon Woodhead",
+      "William R. Dickinson",
+      "Helene Martinsson-Wallin"
+    ],
+    "publisher": "National Academy of Sciences",
+    "url": "https://doi.org/10.1073/pnas.1406165111",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-clark-parton-lapaha-2018",
+    "title": "Conflict and State Development in Ancient Tonga: The Lapaha Earth Fort",
+    "sourceType": "secondary",
+    "citation": "Geoffrey Clark, Phillip Parton, Christian Reepmeyer, Nivaleti Melekiola, and David Burley, 'Conflict and State Development in Ancient Tonga: The Lapaha Earth Fort', The Journal of Island and Coastal Archaeology 13(3) (2018 [DOI 2017]), pp. 405–419；用于核对拉帕哈土城（Kolotau）14世纪防御工事测年与图伊汤加早期国家整合并发冲突的考古实证。",
+    "authors": [
+      "Geoffrey Clark",
+      "Phillip Parton",
+      "Christian Reepmeyer",
+      "Nivaleti Melekiola",
+      "David Burley"
+    ],
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/15564894.2017.1337658",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kirch-lapita-1988",
+    "title": "Long-distance exchange and Island colonization: The Lapita case",
+    "sourceType": "secondary",
+    "citation": "Patrick V. Kirch, 'Long-distance exchange and Island colonization: The Lapita case', Norwegian Archaeological Review 21(2) (1988), pp. 103–117；用于说明大洋洲拉皮塔文化系远洋拓殖与跨岛交换考古文化综合体，而非统一领土国家。",
+    "authors": ["Patrick V. Kirch"],
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/00293652.1988.9965475",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-tonga-capitals",
+    "title": "The Ancient Capitals of the Kingdom of Tonga",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre Tentative List (Ref. 5167): The Ancient Capitals of the Kingdom of Tonga；说明汤加塔布岛穆阿/拉帕哈（Muʻa / Lapaha）与赫凯塔作为图伊汤加历代王室礼仪都城与巨石王陵群的遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/5167/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-lapaha",
+    "title": "GeoNames 4032543: Lapaha",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 4032543 (Lapaha, Tongatapu, Tonga)；提供拉帕哈/穆阿古都区 WGS 84 标准坐标（-21.17735, -175.1172）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/4032543",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-lapaha",
+    "title": "OpenStreetMap Node 3187993643: Lapaha",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 3187993643 (Lapaha, Tongatapu, Tonga)；提供拉帕哈历史中心交叉核对坐标（-21.1799251, -175.1181101）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3187993643",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kirch-hawaii-kings-2010",
+    "title": "How Chiefs Became Kings: Divine Kingship and the Rise of Archaic States in Ancient Hawai'i",
+    "sourceType": "secondary",
+    "citation": "Patrick Vinton Kirch, How Chiefs Became Kings: Divine Kingship and the Rise of Archaic States in Ancient Hawai'i (Berkeley: University of California Press, 2010)；用于核对夏威夷诸岛早期酋邦向1795年卡美哈梅哈一世统一王国演进的制度脉络。",
+    "authors": ["Patrick Vinton Kirch"],
+    "publisher": "University of California Press",
+    "url": "https://doi.org/10.1525/california/9780520267251.001.0001",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kuykendall-hawaii-v1-1938",
+    "title": "The Hawaiian Kingdom—Volume 1: 1778–1854, Foundation and Transformation",
+    "sourceType": "secondary",
+    "citation": "Ralph S. Kuykendall, The Hawaiian Kingdom—Volume 1: 1778–1854, Foundation and Transformation (Honolulu: University of Hawaiʻi Press, 1938)；用于核对1795年统一、1810年考艾岛归附、卡美哈梅哈一至三世与摄政王卡阿胡马努/基瑙任期、拉海纳与檀香山迁都及1810—1829年对华檀香木贸易史实。",
+    "authors": ["Ralph S. Kuykendall"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1515/9780824843229",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kuykendall-hawaii-v2-1953",
+    "title": "The Hawaiian Kingdom—Volume 2: 1854–1874, Twenty Critical Years",
+    "sourceType": "secondary",
+    "citation": "Ralph S. Kuykendall, The Hawaiian Kingdom—Volume 2: 1854–1874, Twenty Critical Years (Honolulu: University of Hawaiʻi Press, 1953)；用于核对卡美哈梅哈四世、卡美哈梅哈五世与卢纳利洛精确在位年份及1864年宪政变革。",
+    "authors": ["Ralph S. Kuykendall"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1515/9780824845018",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kuykendall-hawaii-v3-1967",
+    "title": "The Hawaiian Kingdom—Volume 3: 1874–1893, The Kalakaua Dynasty",
+    "sourceType": "secondary",
+    "citation": "Ralph S. Kuykendall, The Hawaiian Kingdom—Volume 3: 1874–1893, The Kalakaua Dynasty (Honolulu: University of Hawaiʻi Press, 1967)；用于核对卡拉卡瓦国王与莉莉乌欧卡拉尼女王任期、1887年刺刀宪法及1893年王国被推翻确切纪年。",
+    "authors": ["Ralph S. Kuykendall"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1515/9780824847357",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osorio-dismembering-lahui-2002",
+    "title": "Dismembering Lāhui: A History of the Hawaiian Nation to 1887",
+    "sourceType": "secondary",
+    "citation": "Jonathan Kay Kamakawiwoʻole Osorio, Dismembering Lāhui: A History of the Hawaiian Nation to 1887 (Honolulu: University of Hawaiʻi Press, 2002 [ebook 2017])；用于核对夏威夷语国族自称（Ko Hawaiʻi Pae ʻĀina / Lāhui）、1840年宪政与大马赫莱土地改革及1887年前主权演变。",
+    "authors": ["Jonathan Kay Kamakawiwoʻole Osorio"],
+    "publisher": "University of Hawaiʻi Press",
+    "url": "https://doi.org/10.1515/9780824845407",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-arista-kingdom-republic-2018",
+    "title": "The Kingdom and the Republic: Sovereign Hawaiʻi and the Early United States",
+    "sourceType": "secondary",
+    "citation": "Noelani Arista, The Kingdom and the Republic: Sovereign Hawaiʻi and the Early United States (Philadelphia: University of Pennsylvania Press, 2019 [DOI 2018])；用于核对夏威夷语官方档案口径、卡阿胡马努与卡美哈梅哈二/三世时期主权法制构建及拉海纳/檀香山港都治理。",
+    "authors": ["Noelani Arista"],
+    "publisher": "University of Pennsylvania Press",
+    "url": "https://doi.org/10.9783/9780812295597",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-rosenthal-boki-sandalwood-2018",
+    "title": "Boki's Predicament (in Beyond Hawai'i: Native Labor in the Pacific World)",
+    "sourceType": "secondary",
+    "citation": "Gregory Rosenthal, 'Boki's Predicament', in Beyond Hawai'i: Native Labor in the Pacific World (Oakland: University of California Press, 2018)；用于核对19世纪10—20年代夏威夷王室与清代广州口岸之间的跨太平洋檀香木贸易与夏威夷本土劳工外派史实。",
+    "authors": ["Gregory Rosenthal"],
+    "publisher": "University of California Press",
+    "url": "https://doi.org/10.1525/california/9780520295063.003.0002",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-honolulu",
+    "title": "GeoNames 5856195: Honolulu",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 5856195 (Honolulu, Oahu, Hawaii)；提供夏威夷王国瓦胡岛都城檀香山 WGS 84 标准坐标（21.30694, -157.85833）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/5856195",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-honolulu",
+    "title": "OpenStreetMap Relation 119231: Honolulu",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 119231 (Honolulu, Hawaii)；提供檀香山历史都城交叉核对坐标（21.3045470, -157.8556760）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/119231",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-lahaina",
+    "title": "GeoNames 5849996: Lahaina",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 5849996 (Lahaina, Maui, Hawaii)；提供夏威夷王国1820—1845年毛伊岛都城拉海纳 WGS 84 标准坐标（20.87526, -156.67982）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/5849996",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-lahaina",
+    "title": "OpenStreetMap Relation 119167: Lahaina",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 119167 (Lahaina, Maui, Hawaii)；提供拉海纳古都交叉核对坐标（20.8871774, -156.6748024）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/119167",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-garcia-arenal-saadi-1990",
+    "title": "Mahdi, Murabit, Sharif: l'avènement de la dynastie sa'dienne",
+    "sourceType": "secondary",
+    "citation": "Mercedes García-Arenal, 'Mahdi, Murabit, Sharif: l'avènement de la dynastie sa'dienne', Studia Islamica 71 (1990), pp. 77–114；用于核对萨阿德谢里夫王朝1510年苏斯起势至1549年攻占菲斯统一摩洛哥的合法性构建与早期纪年。",
+    "authors": ["Mercedes García-Arenal"],
+    "publisher": "Brill / JSTOR",
+    "url": "https://doi.org/10.2307/1595639",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-abun-nasr-maghrib-1987",
+    "title": "A History of the Maghrib in the Islamic Period",
+    "sourceType": "secondary",
+    "citation": "Jamil M. Abun-Nasr, A History of the Maghrib in the Islamic Period (Cambridge: Cambridge University Press, 1987)；第五章「Morocco consolidates her national identity, 1510–1822」之「The Sa'diyans, 1510–1603」（pp. 206–219）与「Morocco dismembered, 1603–68」（pp. 219–227）用于核对萨阿德王朝1549—1659年全期苏丹序列、1603年后马拉喀什/菲斯内战分裂与1659年终结。",
+    "authors": ["Jamil M. Abun-Nasr"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CBO9780511608100",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cory-saadi-caliphate-2016",
+    "title": "Reviving the Islamic Caliphate in Early Modern Morocco",
+    "sourceType": "secondary",
+    "citation": "Stephen Cory, Reviving the Islamic Caliphate in Early Modern Morocco (London & New York: Routledge, 2016 [Ashgate 2013])；用于核对萨阿德苏丹艾哈迈德·曼苏尔（1578—1603）西方哈里发意识形态构建、巴迪宫建筑礼仪、跨撒哈拉远征及对博尔努、桑海与奥斯曼外交。",
+    "authors": ["Stephen Cory"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315606309",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kaba-tondibi-1981",
+    "title": "Archers, Musketeers, and Mosquitoes: The Moroccan Invasion of the Sudan and the Songhay Resistance (1591–1612)",
+    "sourceType": "secondary",
+    "citation": "Lansiné Kaba, 'Archers, Musketeers, and Mosquitoes: The Moroccan Invasion of the Sudan and the Songhay Resistance (1591–1612)', The Journal of African History 22(4) (1981), pp. 457–475；用于核对1590—1591年萨阿德火枪远征军横越撒哈拉、1591年3月通迪比之战与攻占加奥终结桑海帝国的精确史实。",
+    "authors": ["Lansiné Kaba"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0021853700019861",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-el-moudden-morocco-ottomans-1995",
+    "title": "The Idea of the Caliphate between Moroccans and Ottomans: Political and Symbolic Stakes in the 16th and 17th Century-Maghrib",
+    "sourceType": "secondary",
+    "citation": "Abderrahmane El Moudden, 'The Idea of the Caliphate between Moroccans and Ottomans: Political and Symbolic Stakes in the 16th and 17th Century-Maghrib', Studia Islamica 82 (1995), pp. 103–112；用于核对1554—1576年萨阿德与奥斯曼争夺菲斯及1578年后艾哈迈德·曼苏尔时期双方围绕哈里发名号与边界的外交博弈。",
+    "authors": ["Abderrahmane El Moudden"],
+    "publisher": "Brill / JSTOR",
+    "url": "https://doi.org/10.2307/1595583",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-hess-forgotten-frontier-1978",
+    "title": "The Forgotten Frontier: A History of the Sixteenth-Century Ibero-African Frontier",
+    "sourceType": "secondary",
+    "citation": "Andrew C. Hess, The Forgotten Frontier: A History of the Sixteenth-Century Ibero-African Frontier (Chicago: University of Chicago Press, 1978)；用于核对1554年奥斯曼阿尔及尔总督萨利赫·赖斯攻菲斯、1557年穆罕默德·谢赫遇刺、1576年奥斯曼助阿卜杜勒·马利克一世复位及1578年瓦迪·马哈津之战。",
+    "authors": ["Andrew C. Hess"],
+    "publisher": "University of Chicago Press",
+    "url": "https://doi.org/10.7208/chicago/9780226330303.001.0001",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-matar-morocco-elizabeth-2008",
+    "title": "Queen Elizabeth I Through Moroccan Eyes",
+    "sourceType": "secondary",
+    "citation": "Nabil Matar, 'Queen Elizabeth I Through Moroccan Eyes', Journal of Early Modern History 12(1) (2008), pp. 55–76；用于核对1585—1603年萨阿德摩洛哥与英格兰伊丽莎白一世宫廷反西班牙外交与商贸往来，以及1600年阿卜杜勒·瓦希德·本·马苏德使团出使伦敦史实。",
+    "authors": ["Nabil Matar"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/138537808X297153",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-errazzouki-mansur-elizabeth-2021",
+    "title": "Partners in empire: Sultan Ahmad al-Mansur and Queen Elizabeth I",
+    "sourceType": "secondary",
+    "citation": "Samia Errazzouki, 'Partners in empire: Sultan Ahmad al-Mansur and Queen Elizabeth I', The Journal of North African Studies 28(3) (2023 [DOI 2021]), pp. 501–518；用于核对艾哈迈德·曼苏尔与伊丽莎白一世间蔗糖—军火贸易、巴伯里公司特许及1600年伦敦使团的外交书信档案。",
+    "authors": ["Samia Errazzouki"],
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/13629387.2021.1973242",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-dewiere-borno-2017",
+    "title": "Du lac Tchad à la Mecque: Le sultanat du Borno et son monde (XVIe-XVIIe siècle)",
+    "sourceType": "secondary",
+    "citation": "Rémi Dewière, Du lac Tchad à la Mecque: Le sultanat du Borno et son monde (XVIe-XVIIe siècle) (Paris: Éditions de la Sorbonne, 2017)；用于核对1582—1583年卡涅姆-博尔努迈伊德里斯·阿拉乌马遣使赴马拉喀什谒见萨阿德苏丹艾哈迈德·曼苏尔以谋求火器支持及围绕哈里发宣誓之跨撒哈拉外交交涉。",
+    "authors": ["Rémi Dewière"],
+    "publisher": "Éditions de la Sorbonne",
+    "url": "https://doi.org/10.4000/books.psorbonne.30097",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-marrakesh",
+    "title": "Medina of Marrakesh",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 331): Medina of Marrakesh (Morocco)；说明马拉喀什古城内的巴迪宫（El Badi Palace）与萨阿德王陵群作为萨阿德王朝核心都城之历史遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/331/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-marrakesh-maps",
+    "title": "Medina of Marrakesh World Heritage Property Coordinates (Maps)",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 331-001 Maps): Medina of Marrakesh 官方登录坐标 N31 37 53.00 W7 59 12.00。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/331/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-marrakesh",
+    "title": "OpenStreetMap Relation 2799538: Marrakesh",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 2799538 (Marrakesh, Morocco)；提供马拉喀什历史都城 WGS 84 实测交叉核对坐标（31.6258257, -7.9891608）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/2799538",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-fez",
+    "title": "Medina of Fez",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 170): Medina of Fez (Morocco)；说明菲斯古城在1549—1627年间作为萨阿德王朝北部王都与内战并立支系政治中心之遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/170/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-fez-maps",
+    "title": "Medina of Fez World Heritage Property Coordinates (Maps)",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage Centre (Ref. 170-001 Maps): Medina of Fez 官方登录坐标 N34 03 45.3 W4 58 21.4。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/170/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-fez",
+    "title": "OpenStreetMap Relation 2799557: Fez",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 2799557 (Fez, Morocco)；提供菲斯历史都城 WGS 84 实测交叉核对坐标（34.0346534, -5.0161926）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/2799557",
+    "accessedAt": "2026-11-30"
+  }
+]

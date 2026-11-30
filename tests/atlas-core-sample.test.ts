@@ -615,6 +615,82 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     });
   });
 
+  it("跨 ±180° 经线的大洋洲钻芯（拉帕哈 800 km 测地圆与夏威夷双都）、中部非洲与马拉喀什双朝地层计算精确无错位", () => {
+    // 1. 跨 ±180° Haversine 球面距离与拉帕哈（-21.1774, -175.1172）800 km 测地圆横跨 +177° 至 -167°。
+    const crossDatelineKm = haversineDistanceKm(
+      { latitude: -21.1774, longitude: 179.0 },
+      { latitude: -21.1774, longitude: -179.0 }
+    );
+    expect(crossDatelineKm).toBeGreaterThan(200);
+    expect(crossDatelineKm).toBeLessThan(215);
+
+    const tongaRing = sampleGeodesicCircle({ latitude: -21.1774, longitude: -175.1172 }, 800, 64);
+    expect(tongaRing.some((pt) => pt.longitude > 175)).toBe(true);
+    expect(tongaRing.some((pt) => pt.longitude < -165 && pt.longitude > -180)).toBe(true);
+    expect(tongaRing.every((pt) => pt.longitude >= -180 && pt.longitude <= 180)).toBe(true);
+
+    const tongaCore = buildGeoCoreSample(
+      { latitude: -21.1774, longitude: -175.1172 },
+      800,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1500 }
+    );
+    expect(tongaCore.polityCount).toBe(1);
+    expect(tongaCore.strata[0]).toMatchObject({
+      entity: expect.objectContaining({ id: "polity-tui-tonga-empire" }),
+      isActiveInCurrentYear: true
+    });
+
+    // 2. 夏威夷群岛（21.10°N, -157.30°W，400 km）：按时序展开檀香山（1804–1812）→ 拉海纳（1820–1845）→ 檀香山（1845–1893），保留 1813–1819 间隙。
+    const hawaiiCore = buildGeoCoreSample(
+      { latitude: 21.1, longitude: -157.3 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1835 }
+    );
+    expect(hawaiiCore.polityCount).toBe(1);
+    expect(
+      hawaiiCore.strata.map((s) => `${s.snapshot.placeName}:${s.startYear}-${s.endYear}`)
+    ).toEqual(["Honolulu:1804-1812", "Lahaina:1820-1845", "Honolulu:1845-1893"]);
+    expect(hawaiiCore.gaps).toEqual([
+      expect.objectContaining({ startYear: 1813, endYear: 1819, gapYears: 7 })
+    ]);
+
+    // 3. 马拉喀什（31.63°N, -7.99°W，150 km）：穆瓦希德（1147–1269）→ 未收录间隙（1270–1548，279年）→ 萨阿德王朝（1549–1659）。
+    const marrakeshCore = buildGeoCoreSample(
+      { latitude: 31.63, longitude: -7.99 },
+      150,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1591 }
+    );
+    expect(marrakeshCore.strata.map((s) => s.entity.id)).toEqual([
+      "polity-almohad-caliphate",
+      "polity-almohad-caliphate",
+      "polity-saadi-sultanate"
+    ]);
+    expect(marrakeshCore.gaps).toEqual([
+      expect.objectContaining({ startYear: 1270, endYear: 1548, gapYears: 279 })
+    ]);
+    expect(marrakeshCore.strata.at(-1)?.isActiveInCurrentYear).toBe(true);
+
+    // 4. 中部非洲（-7.90°S, 14.90°E，400 km）：同时命中姆班扎刚果（刚果王国）与朋戈·安东戈（恩东戈王国）。
+    const centralAfricaCore = buildGeoCoreSample(
+      { latitude: -7.9, longitude: 14.9 },
+      400,
+      artifacts.index.entities,
+      artifacts.geography.geographicSnapshots,
+      { currentYear: 1644 }
+    );
+    expect(centralAfricaCore.strata.map((s) => s.entity.id)).toEqual([
+      "polity-kongo-kingdom",
+      "polity-ndongo-kingdom"
+    ]);
+    expect(centralAfricaCore.strata.every((s) => s.isActiveInCurrentYear)).toBe(true);
+  });
+
   it("unprojectPointForFallback 与 projectPointForFallback 在球面与平面模式下互为精确逆运算", () => {
     const viewport = { width: 1000, height: 700 };
     const target = { latitude: 34.26, longitude: 108.94 };

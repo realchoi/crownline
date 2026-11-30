@@ -89,6 +89,13 @@ export const ATLAS_CAMERA_PRESETS: readonly AtlasCameraPreset[] = [
     shortLabel: "美洲",
     globe: { longitude: -84, latitude: 8, zoom: 2.45, pitch: 12, bearing: 0 },
     mercator: { longitude: -84, latitude: 8, zoom: 2.35, pitch: 0, bearing: 0 }
+  },
+  {
+    id: "oceania",
+    label: "大洋洲与太平洋",
+    shortLabel: "大洋洲",
+    globe: { longitude: -170, latitude: -1, zoom: 2.15, pitch: 10, bearing: 0 },
+    mercator: { longitude: -170, latitude: -1, zoom: 1.85, pitch: 0, bearing: 0 }
   }
 ];
 
@@ -102,7 +109,13 @@ const REGION_TO_PRESET: Record<string, MapViewportPresetId> = {
   "region-central-asia": "west-asia-mediterranean",
   "region-europe": "europe",
   "region-africa": "africa",
-  "region-americas": "americas"
+  "region-north-africa": "africa",
+  "region-west-africa": "africa",
+  "region-central-africa": "africa",
+  "region-east-africa": "africa",
+  "region-southern-africa": "africa",
+  "region-americas": "americas",
+  "region-oceania": "oceania"
 };
 
 /** 将经度规范到 [-180, 180] 区间，避免跨反经线拖拽时累积溢出。 */

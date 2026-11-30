@@ -70,8 +70,8 @@ describe("atlasCamera", () => {
     });
   });
 
-  it("提供 7 个大区飞镜预设，并根据观测地区范围与点位推导镜头", () => {
-    expect(ATLAS_CAMERA_PRESETS).toHaveLength(7);
+  it("提供 8 个大区飞镜预设，并根据观测地区范围与点位推导镜头", () => {
+    expect(ATLAS_CAMERA_PRESETS).toHaveLength(8);
     for (const preset of ATLAS_CAMERA_PRESETS) {
       const globe = getAtlasPresetCamera(preset.id, "globe");
       const mercator = getAtlasPresetCamera(preset.id, "mercator");
@@ -83,6 +83,15 @@ describe("atlasCamera", () => {
     expect(getPresetIdForRegionScope({ mode: "global" })).toBe("global");
     expect(getPresetIdForRegionScope({ mode: "custom", regionIds: ["region-europe"] })).toBe(
       "europe"
+    );
+    expect(
+      getPresetIdForRegionScope({ mode: "custom", regionIds: ["region-central-africa"] })
+    ).toBe("africa");
+    expect(getPresetIdForRegionScope({ mode: "custom", regionIds: ["region-north-africa"] })).toBe(
+      "africa"
+    );
+    expect(getPresetIdForRegionScope({ mode: "custom", regionIds: ["region-oceania"] })).toBe(
+      "oceania"
     );
     expect(
       getPresetIdForRegionScope({ mode: "custom", regionIds: ["region-europe", "region-africa"] })
@@ -392,5 +401,73 @@ describe("atlasCamera", () => {
         expect(projected.y, `${point.name}@${vp.width}`).toBeLessThanOrEqual(vp.maxY);
       }
     }
+  });
+
+  it("大洋洲预设在 3D 球面与 2D 墨卡托降级画布下正确容纳 ±180° 附近的拉帕哈、檀香山与拉海纳且拖拽不撕裂", () => {
+    const oceaniaGlobe = getAtlasPresetCamera("oceania", "globe");
+    const oceaniaMerc = getAtlasPresetCamera("oceania", "mercator");
+    expect(oceaniaGlobe.longitude).toBe(-170);
+    expect(oceaniaMerc.longitude).toBe(-170);
+
+    const pacificPoints = [
+      { name: "Lapaha", latitude: -21.1774, longitude: -175.1172 },
+      { name: "Honolulu", latitude: 21.3069, longitude: -157.8583 },
+      { name: "Lahaina", latitude: 20.8753, longitude: -156.6798 }
+    ];
+
+    for (const proj of ["globe", "mercator"] as const) {
+      const cam = proj === "globe" ? oceaniaGlobe : oceaniaMerc;
+      for (const vp of [
+        { width: 1280, height: 800, minY: 96, maxY: 675 },
+        { width: 412, height: 915, minY: 200, maxY: 680 }
+      ]) {
+        for (const point of pacificPoints) {
+          const projected = projectPointForFallback(point, cam, proj, vp);
+          expect(projected.visible, `${point.name}@${proj}@${vp.width}`).toBe(true);
+          expect(projected.x, `${point.name}@${proj}@${vp.width}`).toBeGreaterThan(20);
+          expect(projected.x, `${point.name}@${proj}@${vp.width}`).toBeLessThan(vp.width - 20);
+          expect(projected.y, `${point.name}@${proj}@${vp.width}`).toBeGreaterThanOrEqual(vp.minY);
+          expect(projected.y, `${point.name}@${proj}@${vp.width}`).toBeLessThanOrEqual(vp.maxY);
+        }
+      }
+    }
+
+    // 围绕 -170° 向西越过 ±180° 经线拖拽应平滑包裹至东经正值区间，不出现越界或 NaN。
+    const pannedWest = panFallbackCamera(oceaniaMerc, 120, 0, "mercator", {
+      width: 1280,
+      height: 800
+    });
+    expect(pannedWest.longitude).toBeGreaterThan(150);
+    expect(pannedWest.longitude).toBeLessThanOrEqual(180);
+
+    // 跨越 ±180° 的汤加周边闭合测地环在居中 -170° 的降级墨卡托下保持单一闭合环（Z），在居中 0° 下自动断段无横穿错线。
+    const transDatelineRing = [
+      [-175.1, -14.0],
+      [-179.5, -21.2],
+      [177.2, -21.2],
+      [-179.5, -28.4],
+      [-175.1, -28.4],
+      [-167.4, -21.2],
+      [-175.1, -14.0]
+    ];
+    const centeredPath = projectGeoRingToFallbackPath(
+      transDatelineRing,
+      oceaniaMerc,
+      "mercator",
+      { width: 1280, height: 800 },
+      true
+    );
+    expect(centeredPath.match(/M/g)).toHaveLength(1);
+    expect(centeredPath.endsWith(" Z")).toBe(true);
+
+    const primeMeridianSplitPath = projectGeoRingToFallbackPath(
+      transDatelineRing,
+      { longitude: 0, latitude: 0, zoom: 1.5, pitch: 0, bearing: 0 },
+      "mercator",
+      { width: 1280, height: 800 },
+      true
+    );
+    expect(primeMeridianSplitPath.match(/M/g)!.length).toBeGreaterThanOrEqual(2);
+    expect(primeMeridianSplitPath.endsWith(" Z")).toBe(false);
   });
 });

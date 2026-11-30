@@ -1,0 +1,77 @@
+[
+  {
+    "id": "event-bornu-embassy-marrakesh-1582",
+    "type": "diplomatic",
+    "title": "卡涅姆-博尔努使团抵马拉喀什谒见艾哈迈德·曼苏尔",
+    "periods": [
+      {
+        "start": { "year": 1582, "precision": "exact" },
+        "end": { "year": 1583, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-kanem-bornu-empire", "polity-saadi-sultanate"],
+    "regionIds": ["region-west-africa", "region-north-africa"],
+    "summary": "1582—1583年间，卡涅姆-博尔努帝国君主迈伊德里斯·阿拉乌马遣使横越撒哈拉抵达萨阿德都城马拉喀什，向苏丹艾哈迈德·曼苏尔谋求火器援助与外交结好；曼苏尔以要求博尔努宣誓承认其哈里发权威为条件回函交涉，折射出16世纪末跨撒哈拉火器外交与伊斯兰正统竞争。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-dewiere-borno-2017",
+        "locator": "Partie II (La bataille pour le Sahara, 1574–1585)：1582–1583 Borno diplomatic mission to Marrakesh"
+      },
+      {
+        "sourceId": "source-cory-saadi-caliphate-2016",
+        "locator": "Foreign diplomacy & sub-Saharan bay'a correspondence：reception of Mai Idris Alauma's embassy in Marrakesh"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-saadi-tondibi-gao-1591",
+    "type": "battle",
+    "title": "通迪比之战与萨阿德远征军攻占桑海都城加奥",
+    "periods": [
+      {
+        "start": { "year": 1591, "precision": "exact" },
+        "end": { "year": 1591, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-saadi-sultanate", "polity-songhai-empire"],
+    "regionIds": ["region-north-africa", "region-west-africa"],
+    "summary": "1591年3月，萨阿德王朝焦达尔帕夏统率的跨撒哈拉火枪远征军在尼日尔河畔通迪比（Tondibi）击败桑海帝国阿斯基亚·伊沙克二世主力，随即攻占桑海都城加奥并北入廷巴克图，标志着统一桑海帝国终结与跨撒哈拉商路控制权剧变。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-kaba-tondibi-1981",
+        "locator": "pp. 457–475：March 1591 Battle of Tondibi and capture of Gao ending unified Songhai rule"
+      },
+      {
+        "sourceId": "source-abun-nasr-maghrib-1987",
+        "locator": "Ch. 5 (pp. 217–219)：Judar Pasha's 1591 victory at Tondibi and entry into Gao"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "event-saadi-embassy-london-1600",
+    "type": "diplomatic",
+    "title": "萨阿德大使阿卜杜勒·瓦希德出使伦敦谒见伊丽莎白一世",
+    "periods": [
+      {
+        "start": { "year": 1600, "precision": "exact" },
+        "end": { "year": 1600, "precision": "exact" }
+      }
+    ],
+    "participantEntityIds": ["polity-saadi-sultanate", "polity-kingdom-of-england"],
+    "regionIds": ["region-north-africa", "region-europe"],
+    "summary": "1600年8月至次年初，萨阿德苏丹艾哈迈德·曼苏尔派遣首席秘书阿卜杜勒·瓦希德·本·马苏德率十六人使团抵伦敦，获英格兰女王伊丽莎白一世接见并就联合反击西班牙及跨大西洋商贸展开历时半年的秘密外交磋商，成为近代早期北非与西欧外交史的标志性事件。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-matar-morocco-elizabeth-2008",
+        "locator": "pp. 55–76：August 1600 Moroccan embassy to Queen Elizabeth I in London"
+      },
+      {
+        "sourceId": "source-errazzouki-mansur-elizabeth-2021",
+        "locator": "pp. 509–516：1600 London negotiations between Abd al-Wahid ibn Mas'ud and Elizabeth I's council"
+      }
+    ],
+    "confidence": "high"
+  }
+]

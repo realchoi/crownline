@@ -90,7 +90,12 @@ export const WORLD_MAP_POLITY_IDS = [
   "polity-bukhara-khanate",
   "polity-zapotec-monte-alban",
   "polity-tiwanaku-state",
-  "polity-wari-empire"
+  "polity-wari-empire",
+  "polity-kongo-kingdom",
+  "polity-ndongo-kingdom",
+  "polity-tui-tonga-empire",
+  "polity-hawaiian-kingdom",
+  "polity-saadi-sultanate"
 ] as const;
 
 export const CHINA_MAP_POLITY_IDS = [

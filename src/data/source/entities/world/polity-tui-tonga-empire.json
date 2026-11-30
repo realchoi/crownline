@@ -1,0 +1,91 @@
+{
+  "order": 1340,
+  "entities": [
+    {
+      "id": "polity-tui-tonga-empire",
+      "entityKind": "polity",
+      "polityForms": ["empire", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "汤加帝国（图伊汤加王朝）",
+        "aliases": [
+          "汤加帝国",
+          "图伊汤加帝国",
+          "图伊汤加王朝",
+          "Tuʻi Tonga Empire",
+          "Tongan Maritime Empire",
+          "Tu'i Tonga"
+        ]
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1200, "precision": "circa" },
+          "end": { "year": 1865, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "主存续口径采用当代太平洋考古学（Burley 1998；Clark, Burley & Murray 2008；Clark & Reepmeyer 2014；Clark et al. 2014, 2018）基于汤加塔布岛赫凯塔与拉帕哈巨石王陵（langi）放射性碳测年及外来玄武岩工具地球化学溯源建立的约1200—1865年口径：13世纪初图伊汤加形成跨岛屿的中央化航海国家与贡赋体系，至1865年第39代图伊汤加拉乌菲利通加去世、头衔正式废止并由图伊卡诺库波卢系乔治·图普一世统一近代汤加王国。另在替代口径披露按后世口传39代世系回推之约950—1865年传统口径（首任图伊汤加阿霍埃图），以及约1300—1865年拉帕哈都城大规模填海建陵口径。因19世纪前汤加无文字记录，口传世系无法安全换算为绝对起讫年份，且18—19世纪晚期图伊汤加已与图伊哈阿塔卡拉瓦、图伊卡诺库波卢分权并存，故统治者任期保持缺省并标注资料尚未校订，绝不倒推口传年份；Tuʻi Tonga 系神圣君主头衔而非同期领土国号，原名栏同步保持缺省。",
+      "alternativeChronologies": [
+        {
+          "label": "口传阿霍埃图世系传统口径（约950—1865年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 950, "precision": "circa" },
+              "end": { "year": 1865, "precision": "exact" }
+            }
+          ],
+          "note": "依据后世记录的39代图伊汤加口传世系估算第一代神圣领袖阿霍埃图（ʻAhoʻeitu）约活跃于公元10世纪中叶，但缺乏同期考古或文字绝对测年直接锚定。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-burley-tonga-archaeology-1998",
+              "locator": "pp. 368–376：oral genealogy c. 950 CE vs. archaeological chronology c. 1200 CE"
+            }
+          ]
+        },
+        {
+          "label": "拉帕哈巨石王都整合期口径（约1300—1865年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1300, "precision": "circa" },
+              "end": { "year": 1865, "precision": "exact" }
+            }
+          ],
+          "note": "依据拉帕哈（Lapaha / Muʻa）珊瑚礁填海工程、环壕土城与阶梯巨石王陵测年，标定以拉帕哈为稳定政治宗教中枢的时期。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-clark-burley-murray-tonga-2008",
+              "locator": "pp. 994–1008：Lapaha monumental tomb construction and maritime state consolidation from c. 1300 CE"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-oceania"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "约公元13至19世纪以汤加塔布岛（Tongatapu）赫凯塔及拉帕哈/穆阿（Lapaha / Muʻa）为核心的波利尼西亚跨海国家，代表大洋洲前殖民时期规模最宏大的远洋航运与贡赋网络。依托双体远洋独木舟（kalia）与高度集中的神圣王权「图伊汤加」（Tuʻi Tonga），其政治影响、联姻联盟与物产贡赋（ʻinasi 收获祭贡）鼎盛时辐射萨摩亚、斐济东部、瓦利斯（乌韦阿）、富图纳、纽埃乃至罗图马等中太平洋诸多群岛；拉帕哈遗址出土的石锛地球化学分析直接证实了跨数千公里海域的物产汇流。15世纪前后起世俗行政权渐由图伊哈阿塔卡拉瓦与图伊卡诺库波卢支系分掌，形成神圣与世俗分立结构，直至1865年末代图伊汤加拉乌菲利通加逝世后头衔终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-burley-tonga-archaeology-1998",
+          "locator": "pp. 368–383：rise and trajectory of the Tongan maritime state (c. 1200–1865) and 1865 death of Laufilitonga"
+        },
+        {
+          "sourceId": "source-clark-reepmeyer-tonga-2014",
+          "locator": "pp. 1244–1260：stone architecture, monumentality, and emergence of the Tongan state"
+        },
+        {
+          "sourceId": "source-clark-pnas-tonga-2014",
+          "locator": "pp. 10491–10496：geochemical evidence of Central Pacific interaction and tribute network at Lapaha"
+        },
+        {
+          "sourceId": "source-clark-parton-lapaha-2018",
+          "locator": "pp. 405–419：14th-century Lapaha Kolotau earthwork fortification and early state conflict"
+        }
+      ],
+      "confidence": "disputed",
+      "confidenceNote": "拉帕哈巨石王陵群、土城防御工事与跨岛玄武岩石锛地球化学分析确证公元1200—1300年后汤加形成中央化航海国家，但早期起年存在口传（约950年）与考古（约1200/1300年）分歧，且各外围岛屿控制深度呈贡赋与联盟网络形态而非现代领土边界。"
+    }
+  ],
+  "persons": [],
+  "reigns": [],
+  "reignVacancies": []
+}

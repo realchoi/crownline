@@ -1,0 +1,70 @@
+[
+  {
+    "id": "geo-hawaii-honolulu",
+    "polityId": "polity-hawaiian-kingdom",
+    "periods": [
+      {
+        "start": { "year": 1804, "precision": "exact" },
+        "end": { "year": 1812, "precision": "exact" }
+      },
+      {
+        "start": { "year": 1845, "precision": "exact" },
+        "end": { "year": 1893, "precision": "exact" }
+      }
+    ],
+    "placeName": "Honolulu",
+    "role": "capital",
+    "coordinates": { "latitude": 21.3069, "longitude": -157.8583 },
+    "positionPrecision": "exact",
+    "positionNote": "檀香山（Honolulu）位于瓦胡岛南岸天然深水港。卡美哈梅哈一世于1804—1812年间驻跸此地并统理太平洋远洋贸易（1812年返驻夏威夷岛凯鲁瓦-科纳），1845年卡美哈梅哈三世正式将王国永久首都由毛伊岛拉海纳迁回檀香山，成为伊奥拉尼宫与立宪政府所在地直至1893年王国被推翻。坐标采用 GeoNames 5856195（21.30694, -157.85833）并经 OSM Relation 119231 交叉核对，不代表海域主权边界。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-kuykendall-hawaii-v1-1938",
+        "locator": "Ch. 3 & 14：Kamehameha I residence in Honolulu (1804–1812) and 1845 permanent capital transfer to Honolulu"
+      },
+      {
+        "sourceId": "source-geonames-honolulu",
+        "locator": "GeoNames 5856195 (Honolulu)：21.30694, -157.85833"
+      },
+      {
+        "sourceId": "source-osm-honolulu",
+        "locator": "OSM Relation 119231 (Honolulu)：21.3045470, -157.8556760"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "geo-hawaii-lahaina",
+    "polityId": "polity-hawaiian-kingdom",
+    "periods": [
+      {
+        "start": { "year": 1820, "precision": "exact" },
+        "end": { "year": 1845, "precision": "exact" }
+      }
+    ],
+    "placeName": "Lahaina",
+    "role": "capital",
+    "coordinates": { "latitude": 20.8753, "longitude": -156.6798 },
+    "positionPrecision": "exact",
+    "positionNote": "拉海纳（Lahaina）位于毛伊岛西岸，1820年卡美哈梅哈二世将王廷重心迁此，在卡阿胡马努、基瑙摄政与卡美哈梅哈三世前期作为夏威夷王国正式首都（1840年首部成文宪法于此颁布），直至1845年正式迁都檀香山。坐标采用 GeoNames 5849996（20.87526, -156.67982）并经 OSM Relation 119167 交叉核对，不代表海域主权边界。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-kuykendall-hawaii-v1-1938",
+        "locator": "Ch. 5 & 14：Lahaina as royal capital of the Hawaiian Kingdom (1820–1845)"
+      },
+      {
+        "sourceId": "source-arista-kingdom-republic-2018",
+        "locator": "Ch. 4–5：Lahaina court governance and maritime lawmaking"
+      },
+      {
+        "sourceId": "source-geonames-lahaina",
+        "locator": "GeoNames 5849996 (Lahaina)：20.87526, -156.67982"
+      },
+      {
+        "sourceId": "source-osm-lahaina",
+        "locator": "OSM Relation 119167 (Lahaina)：20.8871774, -156.6748024"
+      }
+    ],
+    "confidence": "high"
+  }
+]

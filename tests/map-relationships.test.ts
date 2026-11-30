@@ -203,4 +203,108 @@ describe("地图已校订政权关系弧线", () => {
       )
     ).toEqual([]);
   });
+
+  it("跨 ±180° 太平洋关系（夏威夷—清朝檀香木贸易）在经典平面地图上沿东西边线无缝切分为两段弧线而非横穿欧亚", () => {
+    const hawaii = entityById("polity-hawaiian-kingdom");
+    const qing = entityById("polity-cn-qing");
+    const points1820 = selectMapSnapshots([hawaii, qing], data.geographicSnapshots, 1820).points;
+    const hawaiiDetail = detailById("polity-hawaiian-kingdom");
+
+    const globalArcs = buildMapRelationshipArcs(
+      points1820,
+      [hawaiiDetail],
+      GLOBAL_MAP_VIEWPORT,
+      ["polity-hawaiian-kingdom"],
+      1820
+    );
+    const tradeArc = globalArcs.find(
+      (arc) => arc.relationship.id === "relationship-hawaii-qing-sandalwood-trade"
+    );
+    expect(tradeArc).toBeDefined();
+    // 在全球 2D 平面图上拆成左边缘 (x=0) 与右边缘 (x=100) 两段 M ... Q ...，避免画成横穿美洲与欧亚的错误长线。
+    expect(tradeArc!.path.match(/M /g)).toHaveLength(2);
+    expect(tradeArc!.path).toContain(" 0 ");
+    expect(tradeArc!.path).toContain("M 100 ");
+    expect(tradeArc!.path).not.toContain("NaN");
+
+    // 切入大洋洲视野时仅保留西半段可见弧线（不渲染东亚段幻影），切入东亚视野时保留东半段。
+    const oceaniaViewport = viewportFromBounds(
+      MAP_VIEWPORT_PRESETS.find(({ id }) => id === "oceania")!.bounds
+    );
+    const oceaniaArcs = buildMapRelationshipArcs(
+      points1820,
+      [hawaiiDetail],
+      oceaniaViewport,
+      ["polity-hawaiian-kingdom"],
+      1820
+    );
+    expect(oceaniaArcs).toHaveLength(1);
+    expect(oceaniaArcs[0]!.path.match(/M /g)).toHaveLength(1);
+
+    const eastAsiaViewport = viewportFromBounds(
+      MAP_VIEWPORT_PRESETS.find(({ id }) => id === "east-asia")!.bounds
+    );
+    const eastAsiaArcs = buildMapRelationshipArcs(
+      points1820,
+      [hawaiiDetail],
+      eastAsiaViewport,
+      ["polity-hawaiian-kingdom"],
+      1820
+    );
+    expect(eastAsiaArcs).toHaveLength(1);
+    expect(eastAsiaArcs[0]!.path.match(/M /g)).toHaveLength(1);
+  });
+
+  it("跨反经线端点恰好落于 ±180° 边界时不生成反向退化回环弧段", () => {
+    const hawaii = entityById("polity-hawaiian-kingdom");
+    const qing = entityById("polity-cn-qing");
+    const hawaiiDetail = detailById("polity-hawaiian-kingdom");
+    const period = {
+      start: { year: 1810, precision: "exact" as const },
+      end: { year: 1830, precision: "exact" as const }
+    };
+
+    for (const [hawaiiLng, qingLng, expectedStartPrefix] of [
+      [-180, 175, "M 100 "],
+      [180, -175, "M 0 "]
+    ] as const) {
+      const snaps = [
+        {
+          id: "geo-test-hawaii-edge",
+          polityId: hawaii.id,
+          periods: [period],
+          placeName: "Edge West",
+          role: "capital" as const,
+          coordinates: { latitude: -20, longitude: hawaiiLng },
+          positionPrecision: "exact" as const,
+          positionNote: "边界测试用例锚点（西）",
+          sourceRefs: [{ sourceId: "source-crownline-coverage" }],
+          confidence: "high" as const
+        },
+        {
+          id: "geo-test-qing-edge",
+          polityId: qing.id,
+          periods: [period],
+          placeName: "Edge East",
+          role: "capital" as const,
+          coordinates: { latitude: -18, longitude: qingLng },
+          positionPrecision: "exact" as const,
+          positionNote: "边界测试用例锚点（东）",
+          sourceRefs: [{ sourceId: "source-crownline-coverage" }],
+          confidence: "high" as const
+        }
+      ];
+      const pts = selectMapSnapshots([hawaii, qing], snaps, 1820).points;
+      const arcs = buildMapRelationshipArcs(
+        pts,
+        [hawaiiDetail],
+        GLOBAL_MAP_VIEWPORT,
+        [hawaii.id],
+        1820
+      );
+      expect(arcs).toHaveLength(1);
+      expect(arcs[0]!.path.match(/M /g)).toHaveLength(1);
+      expect(arcs[0]!.path.startsWith(expectedStartPrefix)).toBe(true);
+    }
+  });
 });

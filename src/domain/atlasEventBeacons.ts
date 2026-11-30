@@ -246,6 +246,28 @@ export const EVENT_BEACON_ANCHORS: readonly EventBeaconAnchorSpec[] = [
     anchorEntityId: "polity-timurid-empire",
     years: [1507],
     anchorNote: "昔班尼汗渡阿姆河攻陷帖木儿帝国末都赫拉特，复用已校订赫拉特都城地理快照"
+  },
+  {
+    eventId: "event-bornu-embassy-marrakesh-1582",
+    snapshotId: "geo-saadi-marrakesh",
+    anchorEntityId: "polity-saadi-sultanate",
+    years: [1582, 1583],
+    anchorNote: "博尔努迈伊德里斯·阿拉乌马使团横越撒哈拉抵萨阿德都城马拉喀什，复用马拉喀什地理快照"
+  },
+  {
+    eventId: "event-saadi-tondibi-gao-1591",
+    snapshotId: "geo-songhai-gao",
+    anchorEntityId: "polity-songhai-empire",
+    years: [1591],
+    anchorNote:
+      "萨阿德焦达尔帕夏远征军于通迪比击败桑海主力并随即攻占都城加奥，复用已校订加奥地理快照"
+  },
+  {
+    eventId: "event-saadi-embassy-london-1600",
+    snapshotId: "geo-england-london",
+    anchorEntityId: "polity-kingdom-of-england",
+    years: [1600],
+    anchorNote: "萨阿德大使阿卜杜勒·瓦希德率团赴伦敦谒见伊丽莎白一世，复用英格兰都城伦敦地理快照"
   }
 ];
 

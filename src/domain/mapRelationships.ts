@@ -90,6 +90,55 @@ function isArcVisibleInViewport(
   return isPointInsideViewport(midX, midY);
 }
 
+/** 求解二次贝塞尔曲线 x(t) = (1-t)^2*x0 + 2(1-t)t*cx + t^2*x2 穿越边界 edgeX 的参数 t ∈ [0, 1]。 */
+function solveQuadraticBezierXCrossing(x0: number, cx: number, x2: number, edgeX: number): number {
+  if (Math.abs(x0 - edgeX) < 1e-6) return 0;
+  if (Math.abs(x2 - edgeX) < 1e-6) return 1;
+  const a = x0 - 2 * cx + x2;
+  const b = 2 * (cx - x0);
+  const c = x0 - edgeX;
+  if (Math.abs(a) < 1e-9) {
+    if (Math.abs(b) < 1e-9) return 0.5;
+    return Math.max(0.01, Math.min(0.99, -c / b));
+  }
+  const disc = Math.max(0, b * b - 4 * a * c);
+  const sqrtDisc = Math.sqrt(disc);
+  const roots = [(-b - sqrtDisc) / (2 * a), (-b + sqrtDisc) / (2 * a)];
+  const inUnit = roots.find((t) => t > 0 && t < 1);
+  if (inUnit !== undefined) return inUnit;
+  return Math.max(0.01, Math.min(0.99, roots[0]!));
+}
+
+function computeQuadraticControlPoint(
+  x1: number,
+  y1: number,
+  x2: number,
+  y2: number,
+  pairIndex: number
+): { cx: number; cy: number } {
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  // 地图画布为 2:1，按屏幕比例计算垂直法线方向使弧线形态均衡。
+  const screenDist = Math.hypot(dx * 2, dy);
+  if (screenDist < 0.01) {
+    return { cx: x1, cy: Math.max(2, y1 - 8 - pairIndex * 3) };
+  }
+  let nxScreen = -dy / screenDist;
+  let nyScreen = (dx * 2) / screenDist;
+  // 默认向上（偏北）轻度拱起；同一对政权有多条关系时交错分开。
+  if (nyScreen > 0) {
+    nxScreen = -nxScreen;
+    nyScreen = -nyScreen;
+  }
+  const direction = pairIndex % 2 === 1 ? -1 : 1;
+  const spread = 1 + Math.floor(pairIndex / 2) * 0.45 + (pairIndex % 2 === 1 ? 0.15 : 0);
+  const curve = Math.min(20, Math.max(4.5, screenDist * 0.22)) * spread * direction;
+  return {
+    cx: (x1 + x2) / 2 + (nxScreen / 2) * curve,
+    cy: (y1 + y2) / 2 + nyScreen * curve
+  };
+}
+
 /**
  * 仅从已校订的 Relationship 记录中提取涉及关注政权且双方均有有效地图点位的关系弧线。
  * 绝不根据时间重叠、距离或疆域邻近推断关系。
@@ -173,30 +222,92 @@ export function buildMapRelationshipArcs(
 
       const start = projectToViewport(leftPoint, viewport);
       const end = projectToViewport(rightPoint, viewport);
-      const dx = end.xPercent - start.xPercent;
-      const dy = end.yPercent - start.yPercent;
-      // 地图画布为 2:1，按屏幕比例计算垂直法线方向使弧线形态均衡。
-      const screenDist = Math.hypot(dx * 2, dy);
+      const rawWorldDx = rightPoint.xPercent - leftPoint.xPercent;
 
-      let rawCx: number;
-      let rawCy: number;
-      if (screenDist < 0.01) {
-        rawCx = start.xPercent;
-        rawCy = Math.max(2, start.yPercent - 8 - pairIndex * 3);
-      } else {
-        let nxScreen = -dy / screenDist;
-        let nyScreen = (dx * 2) / screenDist;
-        // 默认向上（偏北）轻度拱起；同一对政权有多条关系时交错分开。
-        if (nyScreen > 0) {
-          nxScreen = -nxScreen;
-          nyScreen = -nyScreen;
-        }
-        const direction = pairIndex % 2 === 1 ? -1 : 1;
-        const spread = 1 + Math.floor(pairIndex / 2) * 0.45 + (pairIndex % 2 === 1 ? 0.15 : 0);
-        const curve = Math.min(20, Math.max(4.5, screenDist * 0.22)) * spread * direction;
-        rawCx = (start.xPercent + end.xPercent) / 2 + (nxScreen / 2) * curve;
-        rawCy = (start.yPercent + end.yPercent) / 2 + nyScreen * curve;
+      // 当两地经差超过 180°（世界底图横向距离 > 50%，如夏威夷↔北京跨太平洋贸易）时，
+      // 通过 de Casteljau 算法在 ±180° 地图边缘（x=0 / x=100）无缝切分为东西两段切线连续弧线。
+      if (Math.abs(rawWorldDx) > 50) {
+        const shift = rawWorldDx > 0 ? -100 : 100;
+        const edgeWorldX = rawWorldDx > 0 ? 0 : 100;
+        const wrappedEdgeWorldX = rawWorldDx > 0 ? 100 : 0;
+        const virtualEndX = rightPoint.xPercent + shift;
+        const virtualEndY = rightPoint.yPercent;
+        const worldCtrl = computeQuadraticControlPoint(
+          leftPoint.xPercent,
+          leftPoint.yPercent,
+          virtualEndX,
+          virtualEndY,
+          pairIndex
+        );
+        const t = solveQuadraticBezierXCrossing(
+          leftPoint.xPercent,
+          worldCtrl.cx,
+          virtualEndX,
+          edgeWorldX
+        );
+        const q0x = leftPoint.xPercent + (worldCtrl.cx - leftPoint.xPercent) * t;
+        const q0y = leftPoint.yPercent + (worldCtrl.cy - leftPoint.yPercent) * t;
+        const q1x = worldCtrl.cx + (virtualEndX - worldCtrl.cx) * t;
+        const q1y = worldCtrl.cy + (virtualEndY - worldCtrl.cy) * t;
+        const crossY = q0y + (q1y - q0y) * t;
+
+        const seg1Ctrl = projectToViewport({ xPercent: q0x, yPercent: q0y }, viewport);
+        const seg1End = projectToViewport({ xPercent: edgeWorldX, yPercent: crossY }, viewport);
+        const seg2Start = projectToViewport(
+          { xPercent: wrappedEdgeWorldX, yPercent: crossY },
+          viewport
+        );
+        const seg2Ctrl = projectToViewport({ xPercent: q1x - shift, yPercent: q1y }, viewport);
+
+        const x1 = roundCoord(start.xPercent);
+        const y1 = roundCoord(start.yPercent);
+        const c1x = roundCoord(seg1Ctrl.xPercent);
+        const c1y = roundCoord(seg1Ctrl.yPercent);
+        const e1x = roundCoord(seg1End.xPercent);
+        const e1y = roundCoord(seg1End.yPercent);
+        const s2x = roundCoord(seg2Start.xPercent);
+        const s2y = roundCoord(seg2Start.yPercent);
+        const c2x = roundCoord(seg2Ctrl.xPercent);
+        const c2y = roundCoord(seg2Ctrl.yPercent);
+        const x2 = roundCoord(end.xPercent);
+        const y2 = roundCoord(end.yPercent);
+
+        const seg1Visible = t > 1e-6 && isArcVisibleInViewport(x1, y1, c1x, c1y, e1x, e1y);
+        const seg2Visible = t < 1 - 1e-6 && isArcVisibleInViewport(s2x, s2y, c2x, c2y, x2, y2);
+        if (!seg1Visible && !seg2Visible) return;
+
+        const pathParts: string[] = [];
+        if (seg1Visible) pathParts.push(`M ${x1} ${y1} Q ${c1x} ${c1y} ${e1x} ${e1y}`);
+        if (seg2Visible) pathParts.push(`M ${s2x} ${s2y} Q ${c2x} ${c2y} ${x2} ${y2}`);
+
+        arcs.push({
+          id: arcId,
+          relationship,
+          type: relationship.type,
+          typeLabel: RELATIONSHIP_TYPE_LABELS[relationship.type],
+          leftEntityId,
+          rightEntityId,
+          leftName: leftPoint.entity.names.primary,
+          rightName: rightPoint.entity.names.primary,
+          periodLabel: formatPeriods(relationship.periods),
+          x1,
+          y1,
+          cx: seg1Visible ? c1x : c2x,
+          cy: seg1Visible ? c1y : c2y,
+          x2,
+          y2,
+          path: pathParts.join(" ")
+        });
+        return;
       }
+
+      const { cx: rawCx, cy: rawCy } = computeQuadraticControlPoint(
+        start.xPercent,
+        start.yPercent,
+        end.xPercent,
+        end.yPercent,
+        pairIndex
+      );
 
       const x1 = roundCoord(start.xPercent);
       const y1 = roundCoord(start.yPercent);

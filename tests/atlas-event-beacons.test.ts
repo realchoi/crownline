@@ -654,4 +654,55 @@ describe("历史事件时空信标领域逻辑", () => {
     expect(box.right - box.left).toBeGreaterThanOrEqual(44);
     expect(box.bottom - box.top).toBeGreaterThanOrEqual(44);
   });
+
+  it("在近代早期北非—西非—欧洲关键年份（1582、1591、1600）精准锚定三个新事件信标且不为丹德河战役虚构坐标", async () => {
+    const polities = data.entities.filter((entity) => entity.entityKind === "polity");
+    const cases = [
+      {
+        year: 1582,
+        expectedEventId: "event-bornu-embassy-marrakesh-1582",
+        expectedSnapshotId: "geo-saadi-marrakesh",
+        prefetchIds: ["polity-saadi-sultanate"],
+        detailIds: ["polity-saadi-sultanate", "polity-kanem-bornu-empire"]
+      },
+      {
+        year: 1591,
+        expectedEventId: "event-saadi-tondibi-gao-1591",
+        expectedSnapshotId: "geo-songhai-gao",
+        prefetchIds: ["polity-songhai-empire"],
+        detailIds: ["polity-songhai-empire", "polity-saadi-sultanate"]
+      },
+      {
+        year: 1600,
+        expectedEventId: "event-saadi-embassy-london-1600",
+        expectedSnapshotId: "geo-england-london",
+        prefetchIds: ["polity-kingdom-of-england"],
+        detailIds: ["polity-kingdom-of-england", "polity-saadi-sultanate"]
+      }
+    ] as const;
+
+    for (const tc of cases) {
+      const sel = selectMapSnapshots(polities, data.geographicSnapshots, tc.year);
+      expect(selectEventBeaconPrefetchEntityIds(sel.points, tc.year), String(tc.year)).toEqual(
+        tc.prefetchIds
+      );
+      const details = await loadDetailsMap(tc.detailIds);
+      const beacons = buildAtlasEventBeacons(
+        data.entities,
+        sel.points,
+        data.geographicSnapshots,
+        details,
+        [],
+        { timeRange: "year", currentYear: tc.year, relationMode: "off" }
+      );
+      expect(beacons.map((b) => b.id)).toEqual([tc.expectedEventId]);
+      const snap = data.geographicSnapshots.find((s) => s.id === tc.expectedSnapshotId)!;
+      expect(beacons[0]!.coordinates).toEqual(snap.coordinates);
+      expect(beacons[0]!.sources.every((item) => item.locator !== "全文未分节")).toBe(true);
+    }
+
+    // 1556 年刚果—恩东戈丹德河战役缺乏既有都城快照承载点，绝不虚构事件坐标信标。
+    const sel1556 = selectMapSnapshots(polities, data.geographicSnapshots, 1556);
+    expect(selectEventBeaconPrefetchEntityIds(sel1556.points, 1556)).toEqual([]);
+  });
 });

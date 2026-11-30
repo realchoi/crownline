@@ -2465,23 +2465,18 @@ export function AtlasView({
       const isDirectPreset =
         entry.region.id === "region-east-asia" ||
         entry.region.id === "region-europe" ||
-        entry.region.id === "region-americas";
+        entry.region.id === "region-americas" ||
+        entry.region.id === "region-oceania";
       setActivePresetId(isDirectPreset ? entry.cameraPresetId : null);
-      const regionZoom =
-        entry.region.id === "region-americas"
-          ? projection === "globe"
-            ? 2.45
-            : 2.35
-          : projection === "globe"
-            ? 3.35
-            : 3.25;
-      const baseCam = clampAtlasCamera({
-        longitude: entry.anchor.longitude,
-        latitude: entry.anchor.latitude,
-        zoom: regionZoom,
-        pitch: projection === "globe" ? 16 : 0,
-        bearing: 0
-      });
+      const baseCam = isDirectPreset
+        ? getAtlasPresetCamera(entry.cameraPresetId, projection)
+        : clampAtlasCamera({
+            longitude: entry.anchor.longitude,
+            latitude: entry.anchor.latitude,
+            zoom: projection === "globe" ? 3.35 : 3.25,
+            pitch: projection === "globe" ? 16 : 0,
+            bearing: 0
+          });
       issueCameraFly(
         frameCameraForMobileDrawer(
           strataRenderMode === "3d-columns" ? getStrataCamera(baseCam, projection) : baseCam

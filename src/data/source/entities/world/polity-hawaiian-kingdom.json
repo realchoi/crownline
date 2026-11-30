@@ -1,0 +1,454 @@
+{
+  "order": 1350,
+  "entities": [
+    {
+      "id": "polity-hawaiian-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "夏威夷王国",
+        "aliases": [
+          "Kingdom of Hawaiʻi",
+          "Kingdom of Hawaii",
+          "Hawaiian Kingdom",
+          "Aupuni Mōʻī o Hawaiʻi"
+        ],
+        "local": "Ko Hawaiʻi Pae ʻĀina",
+        "localLanguageTag": "haw"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1795, "precision": "exact" },
+          "end": { "year": 1893, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "chronologyNote": "采用国际与夏威夷史学界通行的1795—1893年精确口径：1795年卡美哈梅哈一世于瓦胡岛努阿努战役统一夏威夷岛、毛伊岛、摩洛凯岛、拉奈岛与瓦胡岛奠定王国主体；1810年考艾岛国王考穆阿里伊和平归附完成全群岛统一（已列为替代口径）；1893年1月17日在美籍种植园主派系与美国海军陆战队干预下，莉莉乌欧卡拉尼女王被迫交出政权。夏威夷语官方自称 Ko Hawaiʻi Pae ʻĀina（见19世纪夏威夷王国宪法与官报）采用 BCP 47 标签 haw 标注。本王表完整收录1795—1893年全部8位在位君主，并增录1824—1839年卡美哈梅哈三世幼冲期间具宪法摄政实权的辅政太后/宰相（Kuhina Nui）卡阿胡马努与基瑙。",
+      "alternativeChronologies": [
+        {
+          "label": "全群岛统一口径（1810—1893年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1810, "precision": "exact" },
+              "end": { "year": 1893, "precision": "exact" }
+            }
+          ],
+          "note": "以1810年考艾岛与尼豪岛君主考穆阿里伊正式向卡美哈梅哈一世称臣归附、夏威夷全部主要有人岛纳入单一主权体系为起点。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-kuykendall-hawaii-v1-1938",
+              "locator": "Ch. 3：1810 cession of Kauaʻi by Kaumualiʻi completing archipelago unification"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-oceania"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "1795至1893年统治夏威夷群岛的波利尼西亚主权君主国，由夏威夷岛酋长卡美哈梅哈一世经军事统一与外交整合并借远洋贸易与近代立宪逐步转型而成。1819年废除旧卡普（kapu）宗教禁律后，王国在拉海纳与檀香山先后建立成文法制与印刷教育体系；1840年颁布首部成文宪法确立君主立宪与议会架构，1843年获英、法正式承认独立主权，成为19世纪大洋洲罕见的获欧美及亚洲多国条约承认的现代独立国家。王国早期借跨太平洋檀香木贸易与清代广州口岸及北美商船紧密相连，中后期转型为太平洋捕鲸补给与蔗糖经济枢纽，最终于1893年在美籍商界与美军干预下的政变中被推翻。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kirch-hawaii-kings-2010",
+          "locator": "Ch. 2–3：transition from island archaic states to Kamehameha I's 1795 kingdom"
+        },
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 3–18：unification (1795/1810), constitutional monarchy (1840), and international recognition (1843)"
+        },
+        {
+          "sourceId": "source-osorio-dismembering-lahui-2002",
+          "locator": "Ch. 1–7：Ko Hawaiʻi Pae ʻĀina constitutional evolution, Māhele, and sovereignty to 1887"
+        },
+        {
+          "sourceId": "source-kuykendall-hawaii-v3-1967",
+          "locator": "Ch. 19–21 (pp. 479–650)：Liliʻuokalani reign and January 1893 overthrow"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-hawaii-kamehameha-i",
+      "names": {
+        "primary": "卡美哈梅哈一世",
+        "aliases": ["Kamehameha I", "Kamehameha the Great", "Paiʻea"]
+      },
+      "description": "夏威夷王国缔造者（1795—1819年在位）。1795年通过努阿努战役统一瓦胡、毛伊与夏威夷等主要岛屿，1810年和平收服考艾岛完成全群岛统一；颁布保护平民的《断桨法》（Kānāwai Māmalahoe）并主导早期檀香木对华贸易与近代外交。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 3–4：Kamehameha I (1795–1819), unification, and statecraft"
+        },
+        {
+          "sourceId": "source-kirch-hawaii-kings-2010",
+          "locator": "Ch. 3 (Native Hawaiian Political History)：Kamehameha I consolidation of Hawaiian kingship"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kamehameha-ii",
+      "names": {
+        "primary": "卡美哈梅哈二世（利霍利霍）",
+        "aliases": ["Kamehameha II", "Liholiho"]
+      },
+      "description": "夏威夷王国第二任国王（1819—1824年在位），卡美哈梅哈一世之子。即位同年与卡阿胡马努、凯奥普奥拉尼共同废除旧卡普（kapu）宗教禁律，1820年将王宫重心移驻拉海纳，1823年末赴英访求外交保护，1824年7月因麻疹病逝于伦敦。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 4–5：Kamehameha II (1819–1824), abolition of kapu, and 1824 death in London"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kaahumanu",
+      "names": {
+        "primary": "卡阿胡马努",
+        "aliases": ["Kaʻahumanu", "Queen Kaʻahumanu", "Kuhina Nui Kaʻahumanu"]
+      },
+      "description": "夏威夷王国首位辅政太后/宰相（Kuhina Nui），卡美哈梅哈一世宠妃。1819年推动废除卡普禁律，1824年卡美哈梅哈二世逝世后作为幼主卡美哈梅哈三世的实际摄政者主持国政直至1832年去世，大力推广夏威夷语读写教育并颁布早期成文法令。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 8：Kaʻahumanu regency as Kuhina Nui (1824–1832)"
+        },
+        {
+          "sourceId": "source-arista-kingdom-republic-2018",
+          "locator": "Ch. 4–5：Kaʻahumanu legal decrees and governance of Lahaina and Honolulu"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kinau",
+      "names": {
+        "primary": "基瑙（卡阿胡马努二世）",
+        "aliases": ["Kīnaʻu", "Kaʻahumanu II", "Elizabeth Kīnaʻu"]
+      },
+      "description": "夏威夷王国第二任辅政太后/宰相（Kuhina Nui，1832—1839年），卡美哈梅哈一世之女。在卡美哈梅哈三世亲政过渡期内掌理行政、港口法制与涉外谈判直至1839年去世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 9：Kīnaʻu as Kuhina Nui / regent (1832–1839)"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kamehameha-iii",
+      "names": {
+        "primary": "卡美哈梅哈三世（考伊凯奥乌利）",
+        "aliases": ["Kamehameha III", "Kauikeaouli"]
+      },
+      "description": "夏威夷王国在位最久的君主（1825—1854年），卡美哈梅哈一世幼子。1840年颁布夏威夷首部宪法，1843年争取英法正式承认王国独立主权，1845年正式将永久都城自拉海纳迁回檀香山，1848年推行大马赫莱（Māhele）土地制度改革，1852年颁行新宪法。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 8–19：Kamehameha III (1825–1854), 1840 Constitution, 1843 recognition, and 1845 capital move to Honolulu"
+        },
+        {
+          "sourceId": "source-osorio-dismembering-lahui-2002",
+          "locator": "Ch. 2–3：Kamehameha III constitutionalism and the 1848 Māhele"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kamehameha-iv",
+      "names": {
+        "primary": "卡美哈梅哈四世（亚历山大·利霍利霍）",
+        "aliases": ["Kamehameha IV", "Alexander Liholiho"]
+      },
+      "description": "夏威夷王国第四任国王（1854—1863年在位），基瑙之子、卡美哈梅哈三世养子。致力于制衡美国吞并压力，与王后艾玛共同创立女王医院以应对外来传染病导致的人口锐减。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 2–4：Kamehameha IV (1854–1863) foreign policy and public health reforms"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kamehameha-v",
+      "names": {
+        "primary": "卡美哈梅哈五世（洛特·卡普艾瓦）",
+        "aliases": ["Kamehameha V", "Lot Kapuāiwa"]
+      },
+      "description": "卡美哈梅哈王朝末代直系君主（1863—1872年在位），卡美哈梅哈四世之兄。1864年废止1852年宪法并颁布强化王权与废除 Kuhina Nui 职位的1864年宪法，卒于1872年且未立嗣。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 4 (pp. 115–134) & Ch. 7 (pp. 196–238)：Kamehameha V (1863–1872) and the 1864 Constitution"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-lunalilo",
+      "names": {
+        "primary": "卢纳利洛",
+        "aliases": ["Lunalilo", "William Charles Lunalilo"]
+      },
+      "description": "夏威夷王国首位经全民意向投票并由立法议会选出的君主（1873—1874年在位），力主扩大选举权并拒绝以割让珍珠港换取美国互惠条约，在位仅一年余因肺结核病逝。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 8 (pp. 239–262)：Election and brief reign of Lunalilo (1873–1874)"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-kalakaua",
+      "names": {
+        "primary": "卡拉卡瓦",
+        "aliases": ["Kalākaua", "David Kalākaua"]
+      },
+      "description": "夏威夷王国第七任国王（1874—1891年在位），1874年经议会选举即位。复兴夏威夷传统呼啦舞与本土文化，兴建伊奥拉尼宫，1881年成为首位环球出访的在位君主；1887年被迫签署削夺王权的《刺刀宪法》，1891年卒于旧金山。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v3-1967",
+          "locator": "Ch. 1–18：Kalākaua (1874–1891), 1881 world tour, and 1887 Bayonet Constitution"
+        },
+        {
+          "sourceId": "source-osorio-dismembering-lahui-2002",
+          "locator": "Ch. 6–7：Kalākaua reign and the 1887 constitutional crisis"
+        }
+      ]
+    },
+    {
+      "id": "person-hawaii-liliuokalani",
+      "names": {
+        "primary": "莉莉乌欧卡拉尼女王",
+        "aliases": ["Liliʻuokalani", "Lydia Liliʻu Loloku Walania Kamakaʻeha"]
+      },
+      "description": "夏威夷王国第八任暨末代君主（1891—1893年在位），唯一女性在位国王，卡拉卡瓦之妹。尝试颁布新宪法恢复王权与原住民选举权，1893年1月17日在美籍政变派与美国海军陆战队介入下为避免流血被迫抗议交权。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v3-1967",
+          "locator": "Ch. 19–21 (pp. 479–650)：Liliʻuokalani (1891–1893) constitutional proposal and January 1893 overthrow"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-hawaii-kamehameha-i",
+      "personId": "person-hawaii-kamehameha-i",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1795, "precision": "exact" },
+          "end": { "year": 1819, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 3–4：Kamehameha I (1795–May 1819)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kamehameha-ii",
+      "personId": "person-hawaii-kamehameha-ii",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1819, "precision": "exact" },
+          "end": { "year": 1824, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 4–5：Kamehameha II (May 1819–July 1824)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kaahumanu-regent",
+      "personId": "person-hawaii-kaahumanu",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["辅政太后（摄政王）"],
+      "localTitles": ["Kuhina Nui"],
+      "role": "regent",
+      "periods": [
+        {
+          "start": { "year": 1824, "precision": "exact" },
+          "end": { "year": 1832, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "卡阿胡马努自1819年起即任共治宰相（Kuhina Nui），1824年卡美哈梅哈二世逝世后作为幼主卡美哈梅哈三世之摄政执掌最高实权至1832年逝世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 8：Kaʻahumanu regency (1824–June 1832)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kamehameha-iii",
+      "personId": "person-hawaii-kamehameha-iii",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1825, "precision": "exact" },
+          "end": { "year": 1854, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1825年6月正式受立为王，幼年时期先后由辅政太后卡阿胡马努（1824—1832）与基瑙（1832—1839）摄理政事。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 8–19：Kamehameha III (June 1825–December 1854)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kinau-regent",
+      "personId": "person-hawaii-kinau",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["辅政太后（摄政王）"],
+      "localTitles": ["Kuhina Nui"],
+      "role": "regent",
+      "periods": [
+        {
+          "start": { "year": 1832, "precision": "exact" },
+          "end": { "year": 1839, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v1-1938",
+          "locator": "Ch. 9：Kīnaʻu as Kuhina Nui / regent (July 1832–April 1839)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kamehameha-iv",
+      "personId": "person-hawaii-kamehameha-iv",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1854, "precision": "exact" },
+          "end": { "year": 1863, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 2–4：Kamehameha IV (December 1854–November 1863)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kamehameha-v",
+      "personId": "person-hawaii-kamehameha-v",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1863, "precision": "exact" },
+          "end": { "year": 1872, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 4 (pp. 115–134) & Ch. 7 (pp. 196–238)：Kamehameha V (November 1863–December 1872)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-lunalilo",
+      "personId": "person-hawaii-lunalilo",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1873, "precision": "exact" },
+          "end": { "year": 1874, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v2-1953",
+          "locator": "Ch. 8 (pp. 239–262)：Lunalilo (January 1873–February 1874)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-kalakaua",
+      "personId": "person-hawaii-kalakaua",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷国王"],
+      "localTitles": ["Mōʻī"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1874, "precision": "exact" },
+          "end": { "year": 1891, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v3-1967",
+          "locator": "Ch. 1–18：Kalākaua (February 1874–January 1891)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-hawaii-liliuokalani",
+      "personId": "person-hawaii-liliuokalani",
+      "polityId": "polity-hawaiian-kingdom",
+      "titles": ["夏威夷女王"],
+      "localTitles": ["Mōʻī Wahine"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1891, "precision": "exact" },
+          "end": { "year": 1893, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-kuykendall-hawaii-v3-1967",
+          "locator": "Ch. 19–21 (pp. 479–650)：Liliʻuokalani (January 1891–January 1893)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

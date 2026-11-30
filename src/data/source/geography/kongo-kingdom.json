@@ -1,0 +1,36 @@
+[
+  {
+    "id": "geo-kongo-mbanza-kongo",
+    "polityId": "polity-kongo-kingdom",
+    "periods": [
+      {
+        "start": { "year": 1390, "precision": "circa" },
+        "end": { "year": 1857, "precision": "exact" }
+      }
+    ],
+    "placeName": "Mbanza-Kongo",
+    "role": "capital",
+    "coordinates": { "latitude": -6.2689, "longitude": 14.2497 },
+    "positionPrecision": "exact",
+    "positionNote": "姆班扎刚果（Mbanza-Kongo，葡称圣萨尔瓦多 São Salvador）坐落于今安哥拉北部扎伊尔省高原，自约14世纪末起长期为刚果王国政治与精神都城（1665—1709年内战间一度残毁弃守，1709年佩德罗四世重归复建）。坐标采用 UNESCO 第 1511 号世界遗产「前刚果王国都城姆班扎刚果遗址」官方登录点（S6 16 08 E14 14 59），并经 OSM Node 668897842 与 GeoNames 2239520 交叉核对，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-unesco-mbanza-kongo",
+        "locator": "Ref. 1511 Description：Mbanza Kongo as political and spiritual capital of the Kingdom of Kongo"
+      },
+      {
+        "sourceId": "source-unesco-mbanza-kongo-maps",
+        "locator": "Ref. 1511 Maps：S6 16 08 E14 14 59 (-6.2689, 14.2497)"
+      },
+      {
+        "sourceId": "source-osm-mbanza-kongo",
+        "locator": "OSM Node 668897842 (Mbanza-Kongo)：-6.2678204, 14.2417957"
+      },
+      {
+        "sourceId": "source-geonames-mbanza-kongo",
+        "locator": "GeoNames 2239520 (Mbanza Congo)：-6.26667, 14.23833"
+      }
+    ],
+    "confidence": "high"
+  }
+]

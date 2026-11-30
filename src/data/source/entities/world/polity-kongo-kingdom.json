@@ -1,0 +1,498 @@
+{
+  "order": 1320,
+  "entities": [
+    {
+      "id": "polity-kongo-kingdom",
+      "entityKind": "polity",
+      "polityForms": ["kingdom", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "刚果王国",
+        "aliases": ["Kingdom of Kongo", "Kongo Kingdom", "Reino do Congo", "刚果"],
+        "local": "Kongo dia Ntotila",
+        "localLanguageTag": "kg-Latn"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1390, "precision": "circa" },
+          "end": { "year": 1857, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "chronologyNote": "主存续口径采用 John Thornton (1982, 2001, 2020) 结合早期葡萄牙记录与本土传统重建的约1390年建国至1857年恩里克二世去世（随后佩德罗五世借葡萄牙军力即位并正式效忠葡萄牙王室、王国丧失独立主权）口径。刚果语（Kikongo）历史自称 Kongo dia Ntotila（意为「王者之刚果」）使用标准拉丁正字法 kg-Latn 标注。学界另常按1665年姆布维拉战役前夕作为统一强盛期止年，或将1857年后葡萄牙宗主下的王位延续计至1914年葡萄牙废黜刚果王位，均已列为替代口径。1390—1490年建国早期（卢凯尼·卢阿·尼米至恩津加·恩库武受洗前）仅存后世口传谱系，缺乏同期独立绝对纪年，本条目严禁倒推精确年份，仅收录1491年葡萄牙—刚果同期书信确证的代表国王。",
+      "alternativeChronologies": [
+        {
+          "label": "统一强盛期口径（至1665年姆布维拉战役）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1390, "precision": "circa" },
+              "end": { "year": 1665, "precision": "exact" }
+            }
+          ],
+          "note": "1665年10月安东尼奥一世于姆布维拉战役阵亡后，刚果陷入长达四十余年的王室内战与地方分立，部分研究以此划定古典统一王国阶段的终结。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-thornton-kongo-1982",
+              "locator": "pp. 325–342：Kingdom of Kongo c. 1390–1678 and post-1665 Mbwila civil wars"
+            }
+          ]
+        },
+        {
+          "label": "含葡萄牙宗主期延展口径（至1914年废黜王位）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1390, "precision": "circa" },
+              "end": { "year": 1914, "precision": "exact" }
+            }
+          ],
+          "note": "将1857—1859年后在葡萄牙宗主保护下存续的刚果王室一并计入，直至1914年刚果起义后葡萄牙殖民当局正式取消刚果王号。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-bostoen-brinkman-kongo-2018",
+              "locator": "Introduction：Kongo Kingdom historical trajectory from c. 1390 to 1914"
+            },
+            {
+              "sourceId": "source-unesco-mbanza-kongo",
+              "locator": "Ref. 1511 Description：Mbanza Kongo as capital of the Kingdom of Kongo (14th–19th/early 20th c.)"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-central-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "14至19世纪雄踞刚果河下游与今安哥拉北部、刚果（金）西部的中部非洲核心王国，以高原名城姆班扎刚果（Mbanza-Kongo，葡称圣萨尔瓦多）为政治与精神都城。约1390年前后通过联邦兼并整合姆彭巴、索约、恩桑迪等诸省，建立以恩津布（nzimbu）贝币税收与王室选任省督为核心的中央化官僚体制。1483年与葡萄牙航海家迪奥戈·康接触、1491年国王恩津加·恩库武受洗为若昂一世后，在阿方索一世推动下形成独具特色的本土天主教王权、读写葡萄牙语的外交档案体系与直通里斯本、罗马及荷兰的跨大西洋外交网络。1665年姆布维拉战役重创中央权威后历经内战并于1709年在佩德罗四世任内复统，至19世纪中叶渐受葡萄牙殖民体制收编。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-origins-2001",
+          "locator": "pp. 89–120：origins c. 1390, provincial structure, and early Kongo-Portugal documentary boundary"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 1–8 & Epilogue：Kingdom of Kongo institutions, diplomacy, civil wars, and evolution to 1850"
+        },
+        {
+          "sourceId": "source-bostoen-brinkman-kongo-2018",
+          "locator": "Introduction & Ch. 1–3, 10：Kongo dia Ntotila linguistic, archaeological, and 19th-century synthesis"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-kongo-joao-i",
+      "names": {
+        "primary": "恩津加·恩库武（若昂一世）",
+        "aliases": ["Nzinga a Nkuwu", "João I of Kongo", "Joao I"]
+      },
+      "description": "刚果王国首位进入同期欧洲文献与书信纪年的君主（1483年迪奥戈·康抵刚果河口时已在位，即位确年无同期文献记载）。1491年5月于姆班扎刚果受洗并取教名若昂一世，开启刚果与葡萄牙王室的正式外交、传教与商贸往来，卒于约1509年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-origins-2001",
+          "locator": "pp. 108–118：Nzinga a Nkuwu / João I baptism in 1491 and reign to c. 1509"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 3–6：1491 baptism of João I and opening of Portuguese-Kongo relations"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-afonso-i",
+      "names": {
+        "primary": "姆文巴·恩津加（阿方索一世）",
+        "aliases": ["Mvemba a Nzinga", "Afonso I of Kongo", "Dom Afonso I"]
+      },
+      "description": "刚果王国最具影响力的改革君主（约1509—1543年在位），若昂一世之子。确立天主教为王国官方宗教，在姆班扎刚果兴办学校并培育读写拉丁文与葡萄牙文的本土精英，留存二十余封致葡萄牙国王曼努埃尔一世与若昂三世的亲笔书信，力图以主权国家地位规范大西洋奴隶贸易并限制葡商私掠刚果臣民。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-origins-2001",
+          "locator": "pp. 114–120：Afonso I accession (c. 1509), correspondence, and state consolidation"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 5–10：Afonso I letters (1514–1540) protesting illegal enslavement of Kongo subjects"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-pedro-i",
+      "names": {
+        "primary": "佩德罗一世（恩坎加·姆文巴）",
+        "aliases": ["Pedro I of Kongo", "Nkanga a Mvemba"]
+      },
+      "description": "阿方索一世之子，1543年继位为刚果国王，1545年遭侄子迪奥戈一世废黜，流亡庇护教堂期间仍保留相关档案记载。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 2：Pedro I (1543–1545) succession and overthrow by Diogo I"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-diogo-i",
+      "names": {
+        "primary": "迪奥戈一世（恩昆比·姆普迪）",
+        "aliases": ["Diogo I of Kongo", "Nkumbi a Mpudi"]
+      },
+      "description": "阿方索一世之外孙，1545年夺取王位并在位至1561年。着力强化王室对教会与葡商的管辖，1556年率刚果大军南征脱离名义宗属的恩东戈王国，在丹德河战役中受挫，确立此后刚果与恩东戈长期并立的格局。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 2：Diogo I (1545–1561), church policy, and 1556 Dande River campaign against Ndongo"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 10–12：Diogo I rule and royal control over trade"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-alvaro-i",
+      "names": {
+        "primary": "阿尔瓦罗一世（尼米·卢凯尼）",
+        "aliases": ["Álvaro I of Kongo", "Alvaro I", "Nimi a Lukeni lua Mbemba"]
+      },
+      "description": "刚果王国奎卢王室（House of Kwilu）开创者（1568—1587年在位）。在1568—1570年「雅加」（Jaga）动乱危机中借葡萄牙援军收复姆班扎刚果，随后重建中央集权，并于1575年前后协调刚果与葡萄牙在罗安达的利益边界。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Álvaro I (1568–1587), Jaga crisis recovery, and founding of House of Kwilu"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 12–14：Álvaro I stabilization and diplomatic ties with Portugal"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-alvaro-ii",
+      "names": {
+        "primary": "阿尔瓦罗二世",
+        "aliases": ["Álvaro II of Kongo", "Alvaro II", "Nimi a Nkanga"]
+      },
+      "description": "阿尔瓦罗一世之子（1587—1614年在位），在位期间积极谋求摆脱葡萄牙对刚果教务的垄断，于1596年促成圣萨尔瓦多独立教区设立，并遣使节安东尼奥·曼努埃尔（Nsaku ne Vunda）出使罗马教廷，开启刚果直接对欧外交新阶段。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Álvaro II (1587–1614), bishopric of São Salvador, and embassy to Rome"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-garcia-ii",
+      "names": {
+        "primary": "加西亚二世（恩坎加·卢凯尼）",
+        "aliases": ["Garcia II of Kongo", "Nkanga a Lukeni a Nzenze a Ntumba"]
+      },
+      "description": "金拉扎王室（House of Kinlaza）代表君主（1641—1661年在位）。面对葡萄牙安哥拉殖民当局的扩张压力，1641—1648年间积极与占领罗安达的荷兰西印度公司及恩东戈女王津加结成反葡同盟，被公认为17世纪刚果最具手腕的政治家之一。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-thirty-years-war-2016",
+          "locator": "pp. 195–210：Garcia II (1641–1661) alliance with the Dutch and Queen Njinga against Portugal"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 5：Garcia II reign and consolidation of Kinlaza rule"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-antonio-i",
+      "names": {
+        "primary": "安东尼奥一世（维塔·恩坎加）",
+        "aliases": ["António I of Kongo", "Antonio I", "Vita a Nkanga"]
+      },
+      "description": "加西亚二世之子（1661—1665年在位），拒绝葡萄牙对采矿权与边境的苛刻要求。1665年10月29日率刚果主力在姆布维拉（Mbwila）战役与葡军决战阵亡，其逝世引发持续四十余年的刚果内战。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-1982",
+          "locator": "pp. 336–340：António I (1661–1665) and the Battle of Mbwila"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 5：António I reign and 1665 defeat at Mbwila"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-pedro-iv",
+      "names": {
+        "primary": "佩德罗四世（阿瓜·罗萨达）",
+        "aliases": ["Pedro IV of Kongo", "Nusamu a Mvemba", "Água Rosada"]
+      },
+      "description": "阿瓜·罗萨达王室（House of Água Rosada）奠基君主（1695—1718年在位），1709年击败敌对王族势力重夺姆班扎刚果，结束自1665年以来的长期内战，重建轮流选王制使刚果在18世纪保持和平共治。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 6：Pedro IV (1695–1718) and 1709 reunification of Mbanza Kongo"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 16–20：Pedro IV restoration of the kingdom after the civil wars"
+        }
+      ]
+    },
+    {
+      "id": "person-kongo-henrique-ii",
+      "names": {
+        "primary": "恩里克二世（姆潘祖·恩辛迪）",
+        "aliases": [
+          "Henrique II of Kongo",
+          "Henrique III of Kongo",
+          "Mpanzu a Nsindi a Nimi a Lukeni"
+        ]
+      },
+      "description": "19世纪中叶刚果王国最后一位保持事实独立地位的君主（1842—1857年在位，部分王表将1793—1803年同名君主计入而序作恩里克三世），刚果语本名 Mpanzu a Nsindi a Nimi a Lukeni。其1857年去世后引发王位继承危机，竞争者佩德罗五世（埃莱洛）遂于1859年宣誓效忠葡萄牙王室并借葡军进驻姆班扎刚果。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-bostoen-brinkman-kongo-2018",
+          "locator": "Ch. 10 (Jelmer Vos, Kongo Cosmopolitans in the Nineteenth Century)：Henrique II (1842–1857) and 1857–1859 transition to Portuguese vassalage"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 8 & Epilogue：Henrique II accession (1842) and mid-19th-century Kongo kingship"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-kongo-joao-i",
+      "personId": "person-kongo-joao-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1491, "precision": "circa" },
+          "end": { "year": 1509, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "恩津加·恩库武于1483年迪奥戈·康抵刚果时已在位，但接触前即位年份无同期文字记载；此处以1491年受洗称若昂一世并开始与葡萄牙王室直接通信作为确证起年，1491年前早期口传建国谱系诚实保留为「资料尚未校订」。卒年据 John Thornton 档案考证取约1509年（旧说作1506年）。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-origins-2001",
+          "locator": "pp. 108–118：1491 baptism and death date c. 1509 (revising older 1506 date)"
+        },
+        {
+          "sourceId": "source-heywood-kongo-slavery-2009",
+          "locator": "pp. 3–6：João I documented reign from 1491"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "reign-kongo-afonso-i",
+      "personId": "person-kongo-afonso-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo", "Manikongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1509, "precision": "circa" },
+          "end": { "year": 1543, "precision": "circa" }
+        }
+      ],
+      "chronologyStatus": "disputed",
+      "note": "即位年据 Thornton (2001, 2020) 考订为约1509年（旧说作1506年），卒年位于1542年末或1543年初。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-origins-2001",
+          "locator": "pp. 114–120：Afonso I reign c. 1509–1542/1543"
+        },
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 1–2：Afonso I (1509–1543) royal correspondence and Christian state"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-pedro-i",
+      "personId": "person-kongo-pedro-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1543, "precision": "exact" },
+          "end": { "year": 1545, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 2：Pedro I (1543–1545)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-diogo-i",
+      "personId": "person-kongo-diogo-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1545, "precision": "exact" },
+          "end": { "year": 1561, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1561—1568年间在位较短的阿方索二世、贝尔纳多一世与恩里克一世未逐一单列。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 2：Diogo I (1545–1561)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-alvaro-i",
+      "personId": "person-kongo-alvaro-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1568, "precision": "exact" },
+          "end": { "year": 1587, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Álvaro I (1568–1587)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-alvaro-ii",
+      "personId": "person-kongo-alvaro-ii",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1587, "precision": "exact" },
+          "end": { "year": 1614, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1614—1641年间更迭较频的贝尔纳多二世、阿尔瓦罗三世、佩德罗二世、加西亚一世、安布罗西奥、阿尔瓦罗四至六世等未逐一列入代表序列。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 3：Álvaro II (1587–1614)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-garcia-ii",
+      "personId": "person-kongo-garcia-ii",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1641, "precision": "exact" },
+          "end": { "year": 1661, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-thirty-years-war-2016",
+          "locator": "pp. 195–210：Garcia II (1641–1661)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-antonio-i",
+      "personId": "person-kongo-antonio-i",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1661, "precision": "exact" },
+          "end": { "year": 1665, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1665年姆布维拉战后至1695年间金拉扎与金潘祖两系并立割据，无公认统一君主，未强行并列单一正统序列。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-kongo-1982",
+          "locator": "pp. 336–340：António I (1661–1665)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-pedro-iv",
+      "personId": "person-kongo-pedro-iv",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1695, "precision": "exact" },
+          "end": { "year": 1718, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1695年在基班古即位并主张王权，1709年攻复姆班扎刚果实现全国复统。1718—1842年间曼努埃尔二世、加西亚四世、佩德罗五世（18世纪）、阿方索五世、加西亚五世等代表轮任国王未逐一列入。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-thornton-west-central-africa-2020",
+          "locator": "Ch. 6：Pedro IV (1695–1718) and 1709 reunification"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-kongo-henrique-ii",
+      "personId": "person-kongo-henrique-ii",
+      "polityId": "polity-kongo-kingdom",
+      "titles": ["刚果国王"],
+      "localTitles": ["Mwene Kongo"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1842, "precision": "exact" },
+          "end": { "year": 1857, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "又称恩里克三世（视是否计入1793—1803年同名君主）。恩里克二世1857年去世后，佩德罗五世（埃莱洛）在葡萄牙军力介入下于1859年接受宗主权并延续王位至1891年。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-bostoen-brinkman-kongo-2018",
+          "locator": "Ch. 10 (Jelmer Vos, Kongo Cosmopolitans in the Nineteenth Century)：Henrique II (1842–1857)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

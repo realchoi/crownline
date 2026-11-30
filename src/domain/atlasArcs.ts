@@ -523,12 +523,51 @@ export function projectGreatCircleArcToScreen(
 
   const first = projected[0]!;
   const last = projected[projected.length - 1]!;
-  const chordDx = last.x - first.x;
-  const chordDy = last.y - first.y;
+  const jumpThreshold = Math.max(viewport.width, viewport.height) * 0.45;
+
+  // 若平面降级投影在视口反经线切缝处产生整幅跨屏跳变，或 3D 球面有一端旋转至背面半球（含 WebGL 哨兵值 -9999），
+  // 改用累加非跳变可见微段求真实展开弦向量，避免弧线法向反转、拱起高度跳变或被不可见端点坐标污染。
+  const endpointsVisible =
+    first.visible &&
+    last.visible &&
+    Number.isFinite(first.x) &&
+    Number.isFinite(first.y) &&
+    Number.isFinite(last.x) &&
+    Number.isFinite(last.y);
+  let chordDx = endpointsVisible ? last.x - first.x : 0;
+  let chordDy = endpointsVisible ? last.y - first.y : 0;
+  let hasScreenJump = false;
+  let unwrappedDx = 0;
+  let unwrappedDy = 0;
+  let prevValid: AtlasScreenPosition | null = null;
+  for (const pt of projected) {
+    if (!pt.visible || !Number.isFinite(pt.x) || !Number.isFinite(pt.y)) {
+      prevValid = null;
+      continue;
+    }
+    if (prevValid) {
+      const stepDx = pt.x - prevValid.x;
+      const stepDy = pt.y - prevValid.y;
+      if (Math.hypot(stepDx, stepDy) > jumpThreshold) {
+        hasScreenJump = true;
+      } else {
+        unwrappedDx += stepDx;
+        unwrappedDy += stepDy;
+      }
+    }
+    prevValid = pt;
+  }
+  if ((hasScreenJump || !endpointsVisible) && Math.hypot(unwrappedDx, unwrappedDy) > 1) {
+    chordDx = unwrappedDx;
+    chordDy = unwrappedDy;
+  }
   const chordLen = Math.hypot(chordDx, chordDy);
 
   // 同城或极近端点（例如 1453 年君士坦丁堡与伊斯坦布尔重合点）：绘制克制的顶部拱环。
-  if (angularDistanceRad < 0.008 || (first.visible && last.visible && chordLen < 8)) {
+  if (
+    angularDistanceRad < 0.008 ||
+    (!hasScreenJump && first.visible && last.visible && chordLen < 8)
+  ) {
     if (!first.visible) {
       return { path: "", midpoint: null, visible: false, segmentCount: 0 };
     }
@@ -547,7 +586,6 @@ export function projectGreatCircleArcToScreen(
 
   const centerX = viewport.width / 2;
   const centerY = viewport.height / 2;
-  const jumpThreshold = Math.max(viewport.width, viewport.height) * 0.45;
 
   // 计算垂直于屏幕弦的单位法向量（默认偏北向上拱起；同一政权对多条关系左右交错分开）。
   let perpX = 0;

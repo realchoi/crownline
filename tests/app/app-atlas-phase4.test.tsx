@@ -1,6 +1,7 @@
-import { act, fireEvent, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
+import { AtlasVectorOverlay } from "../../src/components/atlas/AtlasVectorOverlay";
 import { installAppTestLifecycle, renderApp } from "../helpers/renderApp";
 import { setupUser } from "../helpers/user";
 
@@ -458,5 +459,121 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     expect(heratPanel).toHaveTextContent("帖木儿帝国");
     await user.click(within(heratPanel).getByRole("button", { name: "对比参与政权" }));
     expect(screen.getByRole("dialog", { name: /对比/ })).toBeInTheDocument();
+  });
+
+  it("1591 年萨阿德—桑海通迪比事件信标、大洋洲飞镜预设与跨 180° 太平洋贸易弧线均可按需展开", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1591");
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元 1591 年");
+
+    // 切入非洲飞镜预设，验证萨阿德远征通迪比攻占加奥事件信标按需加载并展示参与方与精确出处。
+    const presetNav = within(atlas).getByRole("navigation", { name: "大区飞镜预设" });
+    await user.click(within(presetNav).getByRole("button", { name: "非洲" }));
+
+    const tondibiBeacon = await within(atlas).findByRole("button", {
+      name: /历史事件信标：通迪比之战与萨阿德远征军攻占桑海都城加奥/
+    });
+    await user.click(tondibiBeacon);
+
+    const tondibiPanel = screen.getByRole("complementary", {
+      name: "历史事件时空信标：通迪比之战与萨阿德远征军攻占桑海都城加奥"
+    });
+    expect(tondibiPanel).toHaveTextContent("Gao");
+    expect(tondibiPanel).toHaveTextContent("萨阿德王朝");
+    expect(tondibiPanel).toHaveTextContent("桑海帝国");
+    expect(tondibiPanel).toHaveTextContent("March 1591 Battle of Tondibi");
+    await user.keyboard("{Escape}");
+
+    // 切入「大洋洲」飞镜预设并滑至 1820 年，验证拉帕哈与拉海纳标点落屏、且跨 ±180° 夏威夷—清朝贸易弧线可见。
+    await user.click(within(presetNav).getByRole("button", { name: /大洋洲/ }));
+    const slider = within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" });
+    fireEvent.change(slider, { target: { value: "1820" } });
+    await waitFor(() => expect(atlas).toHaveTextContent("公元 1820 年"));
+
+    expect(
+      await within(atlas).findByRole("button", { name: /夏威夷王国.*Lahaina/ })
+    ).toBeInTheDocument();
+    expect(
+      await within(atlas).findByRole("button", { name: /汤加帝国（图伊汤加王朝）.*Lapaha/ })
+    ).toBeInTheDocument();
+
+    // 开启全局关系弧线，验证跨太平洋贸易弧线渲染。
+    await user.click(within(atlas).getByRole("button", { name: "全局关系网" }));
+    expect(
+      await within(atlas).findByRole("button", {
+        name: /对比夏威夷王国与清：贸易|对比清与夏威夷王国：贸易/
+      })
+    ).toBeInTheDocument();
+  });
+
+  it("覆盖度透镜点击「大洋洲」时同步高亮「大洋洲」预设并在 3D 球面与 2D 墨卡托下同时框住汤加与夏威夷", async () => {
+    mockMediaQueries({ mobile: false, dark: false });
+    for (const proj of ["globe", "mercator"] as const) {
+      window.history.replaceState(null, "", `/?view=atlas&mode=point&year=1820&proj=${proj}&cov=1`);
+      const user = setupUser();
+      const { unmount } = renderApp();
+
+      const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+      const covPanel = await screen.findByRole("complementary", { name: "数据覆盖诚实度透镜" });
+      await user.click(within(covPanel).getByRole("button", { name: /^大洋洲/ }));
+
+      const oceaniaPresetBtn = within(
+        within(atlas).getByRole("navigation", { name: "大区飞镜预设" })
+      ).getByRole("button", { name: /大洋洲/ });
+      expect(oceaniaPresetBtn).toHaveAttribute("aria-pressed", "true");
+
+      expect(
+        await within(atlas).findByRole("button", { name: /夏威夷王国.*Lahaina/ })
+      ).toBeInTheDocument();
+      expect(
+        await within(atlas).findByRole("button", { name: /汤加帝国（图伊汤加王朝）.*Lapaha/ })
+      ).toBeInTheDocument();
+      unmount();
+    }
+  });
+
+  it("3D 球面测地钻芯圆环起始采样点被球缘裁切时不得误闭合为虚假 Z 弦", () => {
+    const { container } = render(
+      <AtlasVectorOverlay
+        viewport={{ width: 800, height: 600 }}
+        projection="globe"
+        camera={{ longitude: -175, latitude: -21, zoom: 1.5, pitch: 8, bearing: 0 }}
+        projectPolyline={(coords) => {
+          if (coords.length === 1) {
+            return [{ x: 400, y: 300, visible: true }];
+          }
+          // 模拟起始若干点落于球背不可见，其余弧段起止点屏幕距离 < 30px。
+          return coords.map((_, index) => {
+            if (index < 6) {
+              return { x: -9999, y: -9999, visible: false };
+            }
+            const angle = (index / (coords.length - 1)) * Math.PI * 2;
+            return {
+              x: 400 + Math.cos(angle) * 20,
+              y: 300 + Math.sin(angle) * 20,
+              visible: true
+            };
+          });
+        }}
+        relationshipArcs={[]}
+        activeMigration={null}
+        activeMigrationStopIndex={null}
+        migrationPulses={[]}
+        coreSample={{
+          center: { latitude: -21.18, longitude: -175.12 },
+          radiusKm: 800,
+          polityCount: 1
+        }}
+      />
+    );
+
+    const ringPath = container.querySelector("path.atlas-core-lens-ring")?.getAttribute("d") ?? "";
+    expect(ringPath).not.toBe("");
+    expect(ringPath.endsWith(" Z")).toBe(false);
+    expect(container.querySelector("path.atlas-core-lens-fill")).toBeNull();
   });
 });

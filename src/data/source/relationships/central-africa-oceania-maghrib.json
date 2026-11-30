@@ -1,0 +1,214 @@
+[
+  {
+    "id": "relationship-kongo-ndongo-dande-war-1556",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-kongo-kingdom", "role": "南征企图重申宗主权方" },
+      { "entityId": "polity-ndongo-kingdom", "role": "击退进攻并确立独立方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1556, "precision": "exact" },
+        "end": { "year": 1556, "precision": "exact" }
+      }
+    ],
+    "summary": "1556年，刚果国王迪奥戈一世为阻止南邻恩东戈王国直接与葡萄牙商船开展大西洋贸易并重申传统名义宗属，率军南征恩东戈；恩东戈军在丹德河（Dande River）一线大败刚果军。此役彻底确立恩东戈作为独立王国的政治地位，并重塑下刚果—宽扎河流域的地缘格局。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-thornton-west-central-africa-2020",
+        "locator": "Ch. 2：1556 Battle of the Dande River between Diogo I of Kongo and Ndongo"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-kongo-ndongo-anti-portuguese-alliance",
+    "type": "alliance",
+    "participants": [
+      { "entityId": "polity-kongo-kingdom", "role": "加西亚二世主盟与派兵协防方" },
+      { "entityId": "polity-ndongo-kingdom", "role": "津加女王抗葡联军主力方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1641, "precision": "exact" },
+        "end": { "year": 1648, "precision": "exact" }
+      }
+    ],
+    "summary": "1641年荷兰西印度公司占领罗安达后，刚果国王加西亚二世与退据马坦巴仍持恩东戈合法王权的安娜·津加女王结成正式反葡军事同盟，并与荷兰军队协同夹击退守内陆马桑加诺的葡萄牙殖民军，直至1648年葡萄牙从巴西遣舰队收复罗安达后同盟解体。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-thornton-kongo-thirty-years-war-2016",
+        "locator": "pp. 195–210：1641–1648 military alliance of Garcia II of Kongo, Queen Njinga, and the Dutch"
+      },
+      {
+        "sourceId": "source-thornton-njinga-1991",
+        "locator": "pp. 35–38：Njinga wartime coalition with Kongo and the Dutch against Portugal"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-hawaii-qing-sandalwood-trade",
+    "type": "trade",
+    "participants": [
+      { "entityId": "polity-hawaiian-kingdom", "role": "王室垄断檀香木采伐与出口方" },
+      { "entityId": "polity-cn-qing", "role": "广州口岸进口消费与丝瓷回流市场" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1810, "precision": "circa" },
+        "end": { "year": 1829, "precision": "exact" }
+      }
+    ],
+    "summary": "19世纪10至20年代，夏威夷王国在卡美哈梅哈一世与二世统治下将群岛高山檀香木（ʻiliahi）纳入王室与大酋长贸易体系，经跨太平洋商船大量输往清代广州口岸以换取生丝、瓷器、茶叶、白银与西式船械；夏威夷王室亦于1817年自派商船「卡胡马努号」直航广州，华侨史称夏威夷为「檀香山」即源于此。至1829年岛内檀香木资源近乎枯竭、博基远航南太平洋寻林失踪后，该贸易迅速衰落。此系跨洋商业贸易网络，并非双边官方条约或政治臣属。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-kuykendall-hawaii-v1-1938",
+        "locator": "Ch. 6：Hawaiian sandalwood trade with Canton (c. 1810–1829) and the 1817 voyage of the Kaahumanu"
+      },
+      {
+        "sourceId": "source-rosenthal-boki-sandalwood-2018",
+        "locator": "Ch. 1 (Boki's Predicament: Sandalwood and the China Trade)：Pacific sandalwood economy linking Hawaiʻi and Qing Canton"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-saadi-ottoman-maghrib-war",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-saadi-sultanate", "role": "摩洛哥本土守御与反击方" },
+      { "entityId": "polity-ottoman-empire", "role": "阿尔及尔行省西进干预方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1554, "precision": "exact" },
+        "end": { "year": 1576, "precision": "exact" }
+      }
+    ],
+    "summary": "1554至1576年间，奥斯曼帝国经由阿尔及尔行省多次武装干预摩洛哥政局以迫使萨阿德王朝称臣：1554年奥斯曼阿尔及尔总督萨利赫·赖斯攻入菲斯短暂复立瓦塔斯末主，1557年奥斯曼刺客暗杀穆罕默德·谢赫，1558年阿卜杜拉·加利卜于瓦迪·拉班战役击退奥斯曼攻势，1576年奥斯曼再派火枪部队助阿卜杜勒·马利克一世夺取菲斯与马拉喀什。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-hess-forgotten-frontier-1978",
+        "locator": "Ch. 5–6 (pp. 71–126)：1554 Ottoman capture of Fez, 1558 Wadi al-Laban, and 1576 Ottoman-backed accession of Abd al-Malik I"
+      },
+      {
+        "sourceId": "source-el-moudden-morocco-ottomans-1995",
+        "locator": "pp. 103–108：16th-century military and dynastic confrontations between Saadis and Ottomans"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-saadi-ottoman-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-saadi-sultanate", "role": "独立主权与哈里发名号竞逐方" },
+      { "entityId": "polity-ottoman-empire", "role": "伊斯坦布尔与阿尔及尔外交谈判方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1578, "precision": "exact" },
+        "end": { "year": 1603, "precision": "exact" }
+      }
+    ],
+    "summary": "1578年瓦迪·马哈津之战后，萨阿德苏丹艾哈迈德·曼苏尔凭借战胜葡萄牙赢得的威望与财力摆脱奥斯曼监护，在1578—1603年间与奥斯曼苏丹穆拉德三世、穆罕默德三世反复互派使节往复书信：双方一方面借外交礼节维持特莱姆森一带停战边界以共同应对西班牙压力，另一方面围绕「信士长官 / 哈里发」最高宗教政治头衔展开持续象征博弈。",
+    "eventIds": [],
+    "sourceRefs": [
+      {
+        "sourceId": "source-el-moudden-morocco-ottomans-1995",
+        "locator": "pp. 106–112：1578–1603 diplomatic correspondence and competing caliphal claims between Ahmad al-Mansur and the Ottoman Porte"
+      },
+      {
+        "sourceId": "source-cory-saadi-caliphate-2016",
+        "locator": "Introduction & Ch. 1 (The Revival of the Western Caliphate)：Ahmad al-Mansur diplomatic balance with Istanbul and Algiers"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-saadi-kanem-bornu-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-kanem-bornu-empire", "role": "迈伊德里斯·阿拉乌马遣使求援方" },
+      { "entityId": "polity-saadi-sultanate", "role": "艾哈迈德·曼苏尔受使并索求哈里发宣誓方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1582, "precision": "exact" },
+        "end": { "year": 1583, "precision": "exact" }
+      }
+    ],
+    "summary": "1582—1583年间，卡涅姆-博尔努帝国君主迈伊德里斯·阿拉乌马遣使横越撒哈拉抵达马拉喀什，向萨阿德苏丹艾哈迈德·曼苏尔请求火枪军事援助与外交合作；曼苏尔以要求博尔努正式宣誓效忠其哈里发（bayʻa）地位为前提回应并互致国书。此系跨撒哈拉双边高级外交与宗教合法性谈判，不代表博尔努沦为摩洛哥领土属国。",
+    "eventIds": ["event-bornu-embassy-marrakesh-1582"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-dewiere-borno-2017",
+        "locator": "Partie II (La bataille pour le Sahara, 1574–1585)：1582–1583 Borno embassy from Mai Idris Alauma to Ahmad al-Mansur in Marrakesh"
+      },
+      {
+        "sourceId": "source-cory-saadi-caliphate-2016",
+        "locator": "Foreign diplomacy & sub-Saharan bay'a correspondence：al-Mansur's diplomatic exchange with Mai Idris Alauma of Bornu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-saadi-songhai-war-1591",
+    "type": "war",
+    "participants": [
+      { "entityId": "polity-saadi-sultanate", "role": "跨撒哈拉远征进攻方" },
+      { "entityId": "polity-songhai-empire", "role": "尼日尔河弯守御与解体方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1590, "precision": "exact" },
+        "end": { "year": 1591, "precision": "exact" }
+      }
+    ],
+    "summary": "在围绕塔加扎盐矿与撒哈拉黄金商路的长期冲突后，萨阿德苏丹艾哈迈德·曼苏尔于1590年10月派焦达尔帕夏率约四千名配备火绳枪与野炮的远征军自马拉喀什横越撒哈拉南下。1591年3月摩洛哥火枪军于通迪比（Tondibi）战役击溃阿斯基亚·伊沙克二世统率的桑海大军，随即进占都城加奥与廷巴克图，终结统一桑海帝国并引发西非萨赫勒政治格局重组。",
+    "eventIds": ["event-saadi-tondibi-gao-1591"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-kaba-tondibi-1981",
+        "locator": "pp. 457–475：1590–1591 Moroccan expedition across the Sahara, Battle of Tondibi, and occupation of Gao and Timbuktu"
+      },
+      {
+        "sourceId": "source-abun-nasr-maghrib-1987",
+        "locator": "Ch. 5 (pp. 217–219)：Ahmad al-Mansur 1590–1591 conquest of the Songhai Empire"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "relationship-saadi-england-diplomacy",
+    "type": "diplomacy",
+    "participants": [
+      { "entityId": "polity-saadi-sultanate", "role": "遣使缔约与蔗糖—军火贸易方" },
+      { "entityId": "polity-kingdom-of-england", "role": "伊丽莎白一世反西班牙外交伙伴方" }
+    ],
+    "periods": [
+      {
+        "start": { "year": 1585, "precision": "exact" },
+        "end": { "year": 1603, "precision": "exact" }
+      }
+    ],
+    "summary": "面对腓力二世治下西班牙帝国的共同海上威胁，萨阿德苏丹艾哈迈德·曼苏尔与英格兰女王伊丽莎白一世在1585—1603年间保持密切外交与商贸协作：1585年英格兰设立特许巴伯里公司（Barbary Company）开展毛呢、军火与摩洛哥蔗糖、硝石贸易，1600年曼苏尔遣大使阿卜杜勒·瓦希德·本·马苏德率团常驻伦敦半年商议联合抗西方案，直至1603年两位君主同年辞世。",
+    "eventIds": ["event-saadi-embassy-london-1600"],
+    "sourceRefs": [
+      {
+        "sourceId": "source-matar-morocco-elizabeth-2008",
+        "locator": "pp. 55–76：1585–1603 Anglo-Moroccan diplomacy and the 1600 London embassy of Abd al-Wahid ibn Mas'ud"
+      },
+      {
+        "sourceId": "source-errazzouki-mansur-elizabeth-2021",
+        "locator": "pp. 501–518：1585 Barbary Company charter, arms-sugar trade, and anti-Spanish correspondence"
+      }
+    ],
+    "confidence": "high"
+  }
+]

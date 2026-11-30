@@ -142,7 +142,7 @@ function mappedTopLevelRegionIds(): Set<string> {
 describe("生产历史数据", () => {
   it("保留中国七个阶段和七十三个时间轴实体，并扩展全球总实体数量", () => {
     expect(data.timelineSections).toHaveLength(7);
-    expect(data.entities).toHaveLength(166);
+    expect(data.entities).toHaveLength(171);
     expect(data.timelineSections.flatMap((section) => section.entityIds)).toHaveLength(73);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([
@@ -158,7 +158,7 @@ describe("生产历史数据", () => {
   });
 
   it("收录全球均衡样本政权并为每条政权接入任期", () => {
-    expect(data.entities).toHaveLength(166);
+    expect(data.entities).toHaveLength(171);
     expect(data.entities.map(({ id }) => id)).toEqual(
       expect.arrayContaining([...GLOBAL_SAMPLE_POLITY_IDS])
     );
@@ -175,14 +175,14 @@ describe("生产历史数据", () => {
       return entityKind === "polity" && !historicalRegionIds.includes("region-china");
     });
 
-    expect(worldPolities).toHaveLength(92);
+    expect(worldPolities).toHaveLength(97);
     expect(worldPolities.every(({ displayCategory }) => displayCategory === "regional")).toBe(true);
   });
 
   it("有本地名称的实体均携带有效语言标签", () => {
     const localizedEntities = data.entities.filter(({ names }) => names.local !== undefined);
 
-    expect(localizedEntities).toHaveLength(65);
+    expect(localizedEntities).toHaveLength(68);
     for (const entity of localizedEntities) {
       expect(entity.names.localLanguageTag, entity.id).toBeTruthy();
       expect(
@@ -192,12 +192,12 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为九十二个世界样本政权提供一百四十二条可追溯地理快照", () => {
+  it("为九十七个世界样本政权提供一百四十九条可追溯地理快照", () => {
     const worldSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return WORLD_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(worldSnapshots).toHaveLength(142);
+    expect(worldSnapshots).toHaveLength(149);
     expect(worldSnapshots.every(({ sourceRefs }) => sourceRefs.length > 0)).toBe(true);
     for (const polityId of WORLD_MAP_POLITY_IDS) {
       expect(
@@ -207,13 +207,13 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为七十个中国政权提供九十九条地理快照并覆盖十一个顶层地区", () => {
+  it("为七十个中国政权提供九十九条地理快照并覆盖十三个顶层地区", () => {
     const chinaSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return CHINA_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
     expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(241);
+    expect(data.geographicSnapshots).toHaveLength(248);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -232,7 +232,9 @@ describe("生产历史数据", () => {
         "region-west-africa",
         "region-americas",
         "region-east-africa",
-        "region-southern-africa"
+        "region-southern-africa",
+        "region-central-africa",
+        "region-oceania"
       ])
     );
   });
@@ -436,16 +438,16 @@ describe("生产历史数据", () => {
 
   it("通过结构和跨记录校验", () => {
     expect(validateCrownlineData(data)).toEqual({ valid: true, issues: [] });
-    expect(data.entities).toHaveLength(166);
+    expect(data.entities).toHaveLength(171);
   });
 
   it("结构化关系覆盖七种类型并保持事件与来源闭合", () => {
     expect(new Set(data.relationships.map(({ type }) => type))).toEqual(
       new Set(RELATIONSHIP_TYPES)
     );
-    expect(data.relationships).toHaveLength(182);
-    expect(data.events).toHaveLength(55);
-    expect(data.sources).toHaveLength(528);
+    expect(data.relationships).toHaveLength(190);
+    expect(data.events).toHaveLength(58);
+    expect(data.sources).toHaveLength(577);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -680,7 +682,7 @@ describe("生产历史数据", () => {
     ).toBe(true);
   });
 
-  it("固定七个统治者缺口的正式审查状态而不制造任期", async () => {
+  it("固定八个统治者缺口的正式审查状态而不制造任期", async () => {
     const { loadCoverageReviewData } = await import("../scripts/coverage-review");
     const review = await loadCoverageReviewData(undefined, data);
     expect(review.entries.filter(({ dimension }) => dimension === "rulerDetails")).toEqual([
@@ -711,6 +713,10 @@ describe("生产历史数据", () => {
       expect.objectContaining({
         entityId: "polity-wari-empire",
         status: "reviewed-unavailable"
+      }),
+      expect.objectContaining({
+        entityId: "polity-tui-tonga-empire",
+        status: "reviewed-unavailable"
       })
     ]);
     for (const id of [
@@ -720,7 +726,8 @@ describe("生产历史数据", () => {
       "polity-mapungubwe-kingdom",
       "polity-zapotec-monte-alban",
       "polity-tiwanaku-state",
-      "polity-wari-empire"
+      "polity-wari-empire",
+      "polity-tui-tonga-empire"
     ]) {
       expect(
         data.reigns.some(({ polityId }) => polityId === id),
@@ -2457,6 +2464,218 @@ describe("生产历史数据", () => {
     expect(uthman.description).toContain("约1202—1212年");
     expect(sourceById.get("source-carter-stark-angkor-borei-2020")?.citation).toContain("2021");
     expect(sourceById.get("source-unesco-muaro-jambi")?.title).toBe("Muarajambi Temple Compound");
+  });
+
+  it("阶段 6 · 中部非洲与大洋洲顶层地区、五个代表政权、跨180°关系与北非萨阿德收口满足全部历史口径与来源约束", () => {
+    // 1. 新增两个顶层历史地区均使用 sample 状态且具备非空 locator，绝不将早期考古文化拔高为统一国家。
+    const regionById = new Map(data.regions.map((region) => [region.id, region]));
+    for (const regionId of ["region-central-africa", "region-oceania"] as const) {
+      const region = regionById.get(regionId);
+      expect(region, regionId).toBeDefined();
+      expect(region!.parentRegionId).toBeUndefined();
+      expect(region!.coverage.status).toBe("sample");
+      expect(region!.sourceRefs.length).toBeGreaterThanOrEqual(2);
+      expect(
+        region!.sourceRefs.every(
+          (ref) => typeof ref.locator === "string" && ref.locator.length > 0
+        ),
+        regionId
+      ).toBe(true);
+    }
+
+    const entityById = new Map(data.entities.map((entity) => [entity.id, entity]));
+    const batchPolityIds = [
+      "polity-kongo-kingdom",
+      "polity-ndongo-kingdom",
+      "polity-tui-tonga-empire",
+      "polity-hawaiian-kingdom",
+      "polity-saadi-sultanate"
+    ] as const;
+
+    for (const polityId of batchPolityIds) {
+      const entity = entityById.get(polityId)!;
+      expect(entity, polityId).toBeDefined();
+      expect(entity.entityKind).toBe("polity");
+      expect(entity.description.length, polityId).toBeGreaterThanOrEqual(100);
+      expect(
+        entity.sourceRefs.every((ref) => typeof ref.locator === "string" && ref.locator.length > 0),
+        polityId
+      ).toBe(true);
+      expect(entity.alternativeChronologies?.length, polityId).toBeGreaterThanOrEqual(1);
+    }
+
+    // 2. 原名与 BCP 47 边界：刚果(kg-Latn)、夏威夷(haw)、萨阿德(ar)成对有效；恩东戈与汤加帝国如实保持缺省。
+    expect(entityById.get("polity-kongo-kingdom")?.names.local).toBe("Kongo dia Ntotila");
+    expect(entityById.get("polity-kongo-kingdom")?.names.localLanguageTag).toBe("kg-Latn");
+    expect(entityById.get("polity-hawaiian-kingdom")?.names.local).toBe("Ko Hawaiʻi Pae ʻĀina");
+    expect(entityById.get("polity-hawaiian-kingdom")?.names.localLanguageTag).toBe("haw");
+    expect(entityById.get("polity-saadi-sultanate")?.names.local).toBe("الدولة السعدية");
+    expect(entityById.get("polity-saadi-sultanate")?.names.localLanguageTag).toBe("ar");
+    expect(entityById.get("polity-ndongo-kingdom")?.names.local).toBeUndefined();
+    expect(entityById.get("polity-tui-tonga-empire")?.names.local).toBeUndefined();
+
+    // 3. 刚果王国 1491 年前早期口传阶段绝不倒推精确年份，1491 年起葡萄牙—刚果书信确证君主准确命中。
+    expect(rulerSnapshot("polity-kongo-kingdom", 1400).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-kongo-kingdom", 1490).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-kongo-kingdom", 1491).entries[0]?.person.names.primary).toContain(
+      "若昂一世"
+    );
+    expect(rulerSnapshot("polity-kongo-kingdom", 1520).entries[0]?.person.names.primary).toContain(
+      "阿方索一世"
+    );
+    expect(rulerSnapshot("polity-kongo-kingdom", 1644).entries[0]?.person.names.primary).toContain(
+      "加西亚二世"
+    );
+    expect(rulerSnapshot("polity-kongo-kingdom", 1857).entries[0]?.person.names.primary).toContain(
+      "恩里克二世"
+    );
+
+    // 4. 恩东戈王国 1575 年前保留资料缺口，1644 年如实并列津加女王与朋戈·安东戈菲利佩一世。
+    expect(rulerSnapshot("polity-ndongo-kingdom", 1556).status).toBe("unrecorded");
+    const ndongo1644 = rulerSnapshot("polity-ndongo-kingdom", 1644).entries.map(
+      (entry) => entry.person.id
+    );
+    expect(ndongo1644).toEqual(
+      expect.arrayContaining(["person-ndongo-njinga", "person-ndongo-filipe-i"])
+    );
+    expect(activePlaces("polity-ndongo-kingdom", 1556)).toEqual([]);
+    expect(activePlaces("polity-ndongo-kingdom", 1644)).toEqual(["Pungo Andongo"]);
+
+    // 5. 汤加帝国严禁倒推口传图伊汤加年份（零任期、零人物），仅保留拉帕哈实测地理快照。
+    expect(data.reigns.filter(({ polityId }) => polityId === "polity-tui-tonga-empire")).toEqual(
+      []
+    );
+    expect(rulerSnapshot("polity-tui-tonga-empire", 1400).status).toBe("unrecorded");
+    expect(activePlaces("polity-tui-tonga-empire", 1500)).toEqual(["Lapaha (Muʻa)"]);
+
+    // 6. 夏威夷王国 1795—1893 完整精确王表（含辅政太后 Kuhina Nui 摄政）与拉海纳↔檀香山迁都。
+    expect(rulerSnapshot("polity-hawaiian-kingdom", 1795).entries[0]?.person.id).toBe(
+      "person-hawaii-kamehameha-i"
+    );
+    const hawaii1828 = rulerSnapshot("polity-hawaiian-kingdom", 1828).entries;
+    expect(hawaii1828.map((e) => e.person.id)).toEqual(
+      expect.arrayContaining(["person-hawaii-kamehameha-iii", "person-hawaii-kaahumanu"])
+    );
+    expect(hawaii1828.find((e) => e.person.id === "person-hawaii-kaahumanu")?.reign.role).toBe(
+      "regent"
+    );
+    expect(rulerSnapshot("polity-hawaiian-kingdom", 1893).entries[0]?.person.id).toBe(
+      "person-hawaii-liliuokalani"
+    );
+    expect(activePlaces("polity-hawaiian-kingdom", 1810)).toEqual(["Honolulu"]);
+    expect(activePlaces("polity-hawaiian-kingdom", 1830)).toEqual(["Lahaina"]);
+    expect(activePlaces("polity-hawaiian-kingdom", 1850)).toEqual(["Honolulu"]);
+
+    // 7. 萨阿德王朝补齐北非 1500 年以后空白，完整精确王表 + 马拉喀什/菲斯双都 + 8 条关系与 3 个事件全闭合。
+    expect(rulerSnapshot("polity-saadi-sultanate", 1549).entries[0]?.person.id).toBe(
+      "person-saadi-muhammad-al-shaykh"
+    );
+    expect(rulerSnapshot("polity-saadi-sultanate", 1591).entries[0]?.person.id).toBe(
+      "person-saadi-ahmad-al-mansur"
+    );
+    expect(rulerSnapshot("polity-saadi-sultanate", 1659).entries[0]?.person.id).toBe(
+      "person-saadi-ahmad-al-abbas"
+    );
+    expect(activePlaces("polity-saadi-sultanate", 1591)).toEqual(["Marrakesh", "Fez"]);
+    expect(activePlaces("polity-saadi-sultanate", 1644)).toEqual(["Marrakesh"]);
+
+    const newRelationshipIds = [
+      "relationship-kongo-ndongo-dande-war-1556",
+      "relationship-kongo-ndongo-anti-portuguese-alliance",
+      "relationship-hawaii-qing-sandalwood-trade",
+      "relationship-saadi-ottoman-maghrib-war",
+      "relationship-saadi-ottoman-diplomacy",
+      "relationship-saadi-kanem-bornu-diplomacy",
+      "relationship-saadi-songhai-war-1591",
+      "relationship-saadi-england-diplomacy"
+    ] as const;
+    const newEventIds = [
+      "event-bornu-embassy-marrakesh-1582",
+      "event-saadi-tondibi-gao-1591",
+      "event-saadi-embassy-london-1600"
+    ] as const;
+    expect(data.relationships.map(({ id }) => id)).toEqual(
+      expect.arrayContaining([...newRelationshipIds])
+    );
+    expect(data.events.map(({ id }) => id)).toEqual(expect.arrayContaining([...newEventIds]));
+
+    const relById = new Map(data.relationships.map((rel) => [rel.id, rel]));
+    expect(relById.get("relationship-hawaii-qing-sandalwood-trade")?.summary).toMatch(
+      /并非双边官方条约或政治臣属/
+    );
+    expect(relById.get("relationship-saadi-kanem-bornu-diplomacy")?.summary).toMatch(
+      /不代表博尔努沦为摩洛哥领土属国/
+    );
+    expect(relById.get("relationship-saadi-songhai-war-1591")?.summary).toContain(
+      "阿斯基亚·伊沙克二世"
+    );
+    const eventById = new Map(data.events.map((event) => [event.id, event]));
+    expect(eventById.get("event-saadi-tondibi-gao-1591")?.summary).toContain("阿斯基亚·伊沙克二世");
+
+    // 7b. 核验刚果代表国王刚果语本名精确校订，不混用或拟构。
+    const personById = new Map(data.persons.map((person) => [person.id, person]));
+    expect(personById.get("person-kongo-alvaro-ii")?.names.aliases).toContain("Nimi a Nkanga");
+    expect(personById.get("person-kongo-alvaro-ii")?.names.aliases).not.toContain("Mpanzu a Nimi");
+    expect(personById.get("person-kongo-henrique-ii")?.names.aliases).toContain(
+      "Mpanzu a Nsindi a Nimi a Lukeni"
+    );
+    expect(personById.get("person-kongo-henrique-ii")?.names.aliases).not.toContain(
+      "Henrique Lenga"
+    );
+
+    // 8. 核验关键 Crossref DOI、UNESCO 与 GeoNames/OSM 权威链接且 7 条新地理快照全部满定位。
+    const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+    expect(sourceById.get("source-thornton-kongo-1982")?.url).toBe(
+      "https://doi.org/10.3406/cea.1982.3380"
+    );
+    expect(sourceById.get("source-thornton-njinga-1991")?.url).toBe(
+      "https://doi.org/10.1017/S0021853700025329"
+    );
+    expect(sourceById.get("source-clark-pnas-tonga-2014")?.url).toBe(
+      "https://doi.org/10.1073/pnas.1406165111"
+    );
+    expect(sourceById.get("source-clark-parton-lapaha-2018")?.authors).toContain("David Burley");
+    expect(sourceById.get("source-kuykendall-hawaii-v1-1938")?.url).toBe(
+      "https://doi.org/10.1515/9780824843229"
+    );
+    expect(sourceById.get("source-abun-nasr-maghrib-1987")?.url).toBe(
+      "https://doi.org/10.1017/CBO9780511608100"
+    );
+    expect(sourceById.get("source-kaba-tondibi-1981")?.url).toBe(
+      "https://doi.org/10.1017/S0021853700019861"
+    );
+    expect(sourceById.get("source-unesco-mbanza-kongo-maps")?.url).toBe(
+      "https://whc.unesco.org/en/list/1511/maps/"
+    );
+    expect(sourceById.get("source-unesco-mbanza-kongo-maps")?.citation).toContain(
+      "S6 16 08 E14 14 59"
+    );
+    expect(sourceById.get("source-geonames-lapaha")?.url).toBe("https://www.geonames.org/4032543");
+    expect(sourceById.get("source-geonames-honolulu")?.url).toBe(
+      "https://www.geonames.org/5856195"
+    );
+    expect(sourceById.get("source-geonames-lahaina")?.url).toBe("https://www.geonames.org/5849996");
+
+    const mbanzaSnap = data.geographicSnapshots.find((s) => s.id === "geo-kongo-mbanza-kongo")!;
+    expect(mbanzaSnap.coordinates).toEqual({ latitude: -6.2689, longitude: 14.2497 });
+
+    const newSnapshotIds = [
+      "geo-kongo-mbanza-kongo",
+      "geo-ndongo-pungo-andongo",
+      "geo-tui-tonga-lapaha",
+      "geo-hawaii-honolulu",
+      "geo-hawaii-lahaina",
+      "geo-saadi-marrakesh",
+      "geo-saadi-fez"
+    ];
+    for (const snapId of newSnapshotIds) {
+      const snap = data.geographicSnapshots.find((s) => s.id === snapId)!;
+      expect(snap, snapId).toBeDefined();
+      expect(
+        snap.sourceRefs.every((ref) => typeof ref.locator === "string" && ref.locator.length > 0),
+        snapId
+      ).toBe(true);
+    }
   });
 
   it("为全部七十一个中国政权提供统治者详情", () => {

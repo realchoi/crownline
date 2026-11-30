@@ -1,0 +1,545 @@
+{
+  "order": 1360,
+  "entities": [
+    {
+      "id": "polity-saadi-sultanate",
+      "entityKind": "polity",
+      "polityForms": ["dynasty", "state"],
+      "displayCategory": "regional",
+      "names": {
+        "primary": "萨阿德王朝",
+        "aliases": [
+          "萨阿德苏丹国",
+          "萨阿迪王朝",
+          "Saadi Sultanate",
+          "Saadi dynasty",
+          "Saadian dynasty",
+          "Saadi Sultanate of Morocco"
+        ],
+        "local": "الدولة السعدية",
+        "localLanguageTag": "ar"
+      },
+      "existencePeriods": [
+        {
+          "start": { "year": 1549, "precision": "exact" },
+          "end": { "year": 1659, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "chronologyNote": "主存续口径采用1549—1659年：1549年1月穆罕默德·谢赫攻占菲斯推翻瓦塔斯王朝实现全摩洛哥统一，至1659年末代苏丹艾哈迈德·阿巴斯于马拉喀什遇弑王朝终结。学界另常将1510年谢里夫家族阿布·阿卜杜拉·卡伊姆在摩洛哥南部苏斯与德拉河谷受推举抗葡作为王朝起势起点（1524年已入主马拉喀什），已列为1510—1659年替代口径。本王表完整收录1549—1659年历代萨阿德苏丹，并如实并列1603—1627年艾哈迈德·曼苏尔去世后马拉喀什与菲斯两支内战并立君主。",
+      "alternativeChronologies": [
+        {
+          "label": "含苏斯—德拉河谷早期起势口径（1510—1659年）",
+          "existencePeriods": [
+            {
+              "start": { "year": 1510, "precision": "circa" },
+              "end": { "year": 1659, "precision": "exact" }
+            }
+          ],
+          "note": "将1510年阿布·阿卜杜拉·卡伊姆在摩洛哥南部号召抗击葡萄牙据点及1524年占据马拉喀什的早期谢里夫地方政权阶段一并计入。",
+          "sourceRefs": [
+            {
+              "sourceId": "source-garcia-arenal-saadi-1990",
+              "locator": "pp. 77–114：early Saadi emergence in Sous and Draa (c. 1510) prior to 1549 conquest of Fez"
+            }
+          ]
+        }
+      ],
+      "historicalRegionIds": ["region-north-africa"],
+      "culturalSphereIds": [],
+      "modernAreaIds": [],
+      "description": "16至17世纪统治摩洛哥的阿拉伯圣裔（谢里夫）王朝，也是近代早期北非西部唯一成功抵御奥斯曼帝国兼并并保持完全独立的强大伊斯兰国家，上承穆瓦希德—马林以来的马格里布王权传统，下启阿拉维王朝。1549年攻取菲斯统一摩洛哥，1578年在瓦迪·马哈津（三王）之战中大败葡萄牙国王塞巴斯蒂昂并一举跃居地中海—大西洋强国。苏丹艾哈迈德·曼苏尔（1578—1603）在位期间达于极盛，自称哈里发，在马拉喀什大兴巴迪宫与萨阿德王陵，一方面以跨撒哈拉火枪远征军于1591年通迪比之战覆灭桑海帝国，另一方面同卡涅姆-博尔努帝国及英格兰伊丽莎白一世宫廷展开广泛外交与商贸合作。1603年曼苏尔病逝后陷入长期内战与地方分裂，1659年终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 206–227)：The Sa'diyans (1510–1603) and Morocco dismembered (1603–68)"
+        },
+        {
+          "sourceId": "source-garcia-arenal-saadi-1990",
+          "locator": "pp. 77–114：Sharifian legitimacy and Saadi unification of Morocco in 1549"
+        },
+        {
+          "sourceId": "source-cory-saadi-caliphate-2016",
+          "locator": "Introduction & Ch. 1 (The Revival of the Western Caliphate)：Ahmad al-Mansur caliphal ideology and international diplomacy"
+        },
+        {
+          "sourceId": "source-hess-forgotten-frontier-1978",
+          "locator": "Ch. 4–6 (pp. 45–126)：Saadi-Ottoman frontier conflict and 1578 Battle of Wadi al-Makhazin"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "persons": [
+    {
+      "id": "person-saadi-muhammad-al-shaykh",
+      "names": {
+        "primary": "穆罕默德·谢赫",
+        "aliases": ["Muhammad al-Shaykh", "Mohammed ash-Sheikh"]
+      },
+      "description": "萨阿德王朝统一摩洛哥的奠基苏丹（1549—1557年统治全境；1544年起统辖摩洛哥南部）。1549年攻克菲斯推翻瓦塔斯王朝，1554年两度与奥斯曼阿尔及尔援军争夺菲斯并最终收复，1557年10月遭奥斯曼刺客暗杀。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-garcia-arenal-saadi-1990",
+          "locator": "pp. 102–114：Muhammad al-Shaykh conquest of Fez (1549) and consolidation"
+        },
+        {
+          "sourceId": "source-hess-forgotten-frontier-1978",
+          "locator": "Ch. 5：1554 Ottoman intervention in Fez and 1557 assassination of Muhammad al-Shaykh"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-abdallah-al-ghalib",
+      "names": {
+        "primary": "阿卜杜拉·加利卜",
+        "aliases": ["Abdallah al-Ghalib", "Moulay Abdallah al-Ghalib"]
+      },
+      "description": "穆罕默德·谢赫之子（1557—1574年在位），1558年于瓦迪·拉班战役击退奥斯曼阿尔及尔进攻，将马拉喀什营建为宏伟都城并维持近十七年稳定统治。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 211–213)：Abdallah al-Ghalib (1557–1574) consolidation of Marrakesh"
+        },
+        {
+          "sourceId": "source-hess-forgotten-frontier-1978",
+          "locator": "Ch. 5 (pp. 71–99)：1558 Battle of Wadi al-Laban"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-abu-abdallah-muhammad-ii",
+      "names": {
+        "primary": "阿布·阿卜杜拉·穆罕默德二世",
+        "aliases": ["Abu Abdallah Muhammad II", "Al-Mutawakkil", "Muhammad al-Mutawakkil"]
+      },
+      "description": "阿卜杜拉·加利卜之子（1574—1576年在位），1576年被借助奥斯曼军力的叔父阿卜杜勒·马利克一世推翻后流亡求援葡萄牙，1578年随葡萄牙塞巴斯蒂昂一世反攻并溺亡于瓦迪·马哈津之战。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 213–215)：Abu Abdallah Muhammad II (1574–1576) deposition and 1578 Battle of Three Kings"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-abd-al-malik-i",
+      "names": {
+        "primary": "阿卜杜勒·马利克一世",
+        "aliases": ["Abd al-Malik I", "Abu Marwan Abd al-Malik I"]
+      },
+      "description": "穆罕默德·谢赫之子（1576—1578年在位）。流亡奥斯曼阿尔及尔多年并于1576年借奥斯曼火枪兵重夺王位，实行军事近代化改革；1578年8月带病指挥摩洛哥军在瓦迪·马哈津战役大胜葡萄牙军，战局甫定即病逝营中。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 214–215)：Abd al-Malik I (1576–1578) Ottoman-backed accession and 1578 victory"
+        },
+        {
+          "sourceId": "source-hess-forgotten-frontier-1978",
+          "locator": "Ch. 6 (pp. 100–126)：Abd al-Malik I (1576–1578) military reforms and Wadi al-Makhazin"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-ahmad-al-mansur",
+      "names": {
+        "primary": "艾哈迈德·曼苏尔",
+        "aliases": ["Ahmad al-Mansur", "Ahmad al-Mansur al-Dhahabi", "黄金王曼苏尔"]
+      },
+      "description": "萨阿德王朝鼎盛时期苏丹（1578—1603年在位），阿卜杜勒·马利克一世之弟。凭三王之战巨额葡萄牙赎金与蔗糖贸易兴建巴迪宫，自称哈里发与奥斯曼抗衡，1591年遣军横越撒哈拉覆灭桑海帝国夺取跨撒哈拉商路，1582年接待博尔努使团，1600年遣使出访英格兰女王伊丽莎白一世，1603年卒于瘟疫。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 215–219)：Ahmad al-Mansur (1578–1603) reign, fiscal expansion, and death"
+        },
+        {
+          "sourceId": "source-cory-saadi-caliphate-2016",
+          "locator": "Introduction & Ch. 1 (The Revival of the Western Caliphate)：Ahmad al-Mansur (1578–1603) caliphal claim, El Badi Palace, and diplomacy"
+        },
+        {
+          "sourceId": "source-kaba-tondibi-1981",
+          "locator": "pp. 457–475：Ahmad al-Mansur 1590–1591 Saharan expedition against Songhai"
+        },
+        {
+          "sourceId": "source-errazzouki-mansur-elizabeth-2021",
+          "locator": "pp. 501–518：Ahmad al-Mansur diplomatic partnership with Queen Elizabeth I"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-abu-faris-abdallah",
+      "names": {
+        "primary": "阿布·法里斯·阿卜杜拉",
+        "aliases": ["Abu Faris Abdallah"]
+      },
+      "description": "艾哈迈德·曼苏尔之子（1603—1608年据有马拉喀什），在父王卒后的继承内战中与兄长马蒙、弟齐丹混战多年，1609年遇害。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–223, Morocco dismembered, 1603–68)：Abu Faris Abdallah (1603–1608) in Marrakesh"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-muhammad-al-mamun",
+      "names": {
+        "primary": "穆罕默德·谢赫·马蒙",
+        "aliases": ["Muhammad al-Shaykh al-Ma'mun", "Mohammed esh-Sheikh el-Mamun"]
+      },
+      "description": "艾哈迈德·曼苏尔长子（1604—1613年据有菲斯支系），在内战中为换取西班牙援助割让拉腊什港而尽失民心，1613年遇刺身亡。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–223, Morocco dismembered, 1603–68)：Muhammad al-Shaykh al-Ma'mun (1604–1613) Fez branch"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-zidan-al-nasir",
+      "names": {
+        "primary": "齐丹·纳赛尔",
+        "aliases": ["Zidan al-Nasir", "Zaydan Abu Maali"]
+      },
+      "description": "艾哈迈德·曼苏尔之子（1603—1627年在位），自1603年争位并于1608—1609年起长期控制马拉喀什主支，在各地教团割据与海盗横行的动荡中维系萨阿德正统直至1627年去世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–225, Morocco dismembered, 1603–68)：Zidan al-Nasir (1603–1627) Marrakesh line"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-abd-al-malik-ii",
+      "names": {
+        "primary": "阿卜杜勒·马利克二世",
+        "aliases": ["Abd al-Malik II", "Abu Marwan Abd al-Malik II"]
+      },
+      "description": "齐丹·纳赛尔之子（1627—1631年在位），1627年菲斯萨阿德支系覆亡后成为萨阿德王朝唯一在位苏丹，实际管辖已收缩至马拉喀什及周边，1631年遇弑。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Abd al-Malik II (1627–1631)"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-al-walid",
+      "names": {
+        "primary": "瓦利德·伊本·齐丹",
+        "aliases": ["Al-Walid ibn Zidan"]
+      },
+      "description": "齐丹·纳赛尔之子、阿卜杜勒·马利克二世之弟（1631—1636年在位），在马拉喀什统治期间与法国及荷兰维持条约往来，1636年遭亲兵弑杀。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Al-Walid ibn Zidan (1631–1636)"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-muhammad-al-shaykh-al-saghir",
+      "names": {
+        "primary": "穆罕默德·谢赫·萨吉尔",
+        "aliases": ["Muhammad al-Shaykh al-Saghir"]
+      },
+      "description": "齐丹·纳赛尔之子（1636—1655年在位），统治期间中部迪拉教团与塔菲拉勒特阿拉维家族相继崛起，萨阿德权威退缩至马拉喀什一带，1655年去世。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Muhammad al-Shaykh al-Saghir (1636–1655)"
+        }
+      ]
+    },
+    {
+      "id": "person-saadi-ahmad-al-abbas",
+      "names": {
+        "primary": "艾哈迈德·阿巴斯",
+        "aliases": ["Ahmad al-Abbas"]
+      },
+      "description": "萨阿德王朝末代苏丹（1655—1659年在位），穆罕默德·谢赫·萨吉尔之子，1659年在马拉喀什遇弑，萨阿德王朝正式终结。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 225–227, Morocco dismembered, 1603–68)：Ahmad al-Abbas (1655–1659) and end of the Saadi dynasty"
+        }
+      ]
+    }
+  ],
+  "reigns": [
+    {
+      "id": "reign-saadi-muhammad-al-shaykh",
+      "personId": "person-saadi-muhammad-al-shaykh",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1549, "precision": "exact" },
+          "end": { "year": 1557, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1544年起已在摩洛哥南部称王，此处按1549年攻占菲斯统一摩洛哥起算。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-garcia-arenal-saadi-1990",
+          "locator": "pp. 102–114：Muhammad al-Shaykh (1549–1557)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-abdallah-al-ghalib",
+      "personId": "person-saadi-abdallah-al-ghalib",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1557, "precision": "exact" },
+          "end": { "year": 1574, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 211–213)：Abdallah al-Ghalib (1557–1574)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-abu-abdallah-muhammad-ii",
+      "personId": "person-saadi-abu-abdallah-muhammad-ii",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1574, "precision": "exact" },
+          "end": { "year": 1576, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 213–215)：Abu Abdallah Muhammad II (1574–1576)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-abd-al-malik-i",
+      "personId": "person-saadi-abd-al-malik-i",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1576, "precision": "exact" },
+          "end": { "year": 1578, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 214–215)：Abd al-Malik I (1576–August 1578)"
+        },
+        {
+          "sourceId": "source-hess-forgotten-frontier-1978",
+          "locator": "Ch. 6 (pp. 100–126)：Abd al-Malik I (1576–August 1578)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-ahmad-al-mansur",
+      "personId": "person-saadi-ahmad-al-mansur",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹", "哈里发（自称）"],
+      "localTitles": ["Sultan", "Amir al-Mu'minin"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1578, "precision": "exact" },
+          "end": { "year": 1603, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 215–219)：Ahmad al-Mansur (August 1578–August 1603)"
+        },
+        {
+          "sourceId": "source-cory-saadi-caliphate-2016",
+          "locator": "Introduction & Ch. 1 (The Revival of the Western Caliphate)：Ahmad al-Mansur (1578–1603)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-abu-faris-abdallah",
+      "personId": "person-saadi-abu-faris-abdallah",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹（马拉喀什）"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1603, "precision": "exact" },
+          "end": { "year": 1608, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1603年艾哈迈德·曼苏尔去世后，三子在马拉喀什与菲斯长期分立混战。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–223, Morocco dismembered, 1603–68)：Abu Faris Abdallah (1603–1608)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-muhammad-al-mamun",
+      "personId": "person-saadi-muhammad-al-mamun",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹（菲斯）"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1604, "precision": "exact" },
+          "end": { "year": 1613, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "note": "1613—1627年间菲斯支系尚由其子阿卜杜拉二世及阿卜杜勒·马利克延续，此处以马拉喀什主支齐丹·纳赛尔为主线。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–223, Morocco dismembered, 1603–68)：Muhammad al-Shaykh al-Ma'mun (1604–1613)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-zidan-al-nasir",
+      "personId": "person-saadi-zidan-al-nasir",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹（马拉喀什主支）"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1603, "precision": "exact" },
+          "end": { "year": 1627, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 219–225, Morocco dismembered, 1603–68)：Zidan al-Nasir (1603–1627)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-abd-al-malik-ii",
+      "personId": "person-saadi-abd-al-malik-ii",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1627, "precision": "exact" },
+          "end": { "year": 1631, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Abd al-Malik II (1627–1631)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-al-walid",
+      "personId": "person-saadi-al-walid",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1631, "precision": "exact" },
+          "end": { "year": 1636, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Al-Walid ibn Zidan (1631–1636)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-muhammad-al-shaykh-al-saghir",
+      "personId": "person-saadi-muhammad-al-shaykh-al-saghir",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1636, "precision": "exact" },
+          "end": { "year": 1655, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 224–227, Morocco dismembered, 1603–68)：Muhammad al-Shaykh al-Saghir (1636–1655)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "reign-saadi-ahmad-al-abbas",
+      "personId": "person-saadi-ahmad-al-abbas",
+      "polityId": "polity-saadi-sultanate",
+      "titles": ["萨阿德苏丹"],
+      "localTitles": ["Sultan"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": { "year": 1655, "precision": "exact" },
+          "end": { "year": 1659, "precision": "exact" }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-abun-nasr-maghrib-1987",
+          "locator": "Ch. 5 (pp. 225–227, Morocco dismembered, 1603–68)：Ahmad al-Abbas (1655–1659)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "reignVacancies": []
+}

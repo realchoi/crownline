@@ -1,0 +1,32 @@
+[
+  {
+    "id": "geo-ndongo-pungo-andongo",
+    "polityId": "polity-ndongo-kingdom",
+    "periods": [
+      {
+        "start": { "year": 1626, "precision": "exact" },
+        "end": { "year": 1671, "precision": "exact" }
+      }
+    ],
+    "placeName": "Pungo Andongo",
+    "role": "political-center",
+    "coordinates": { "latitude": -9.6695, "longitude": 15.5893 },
+    "positionPrecision": "approximate",
+    "positionNote": "朋戈·安东戈（Pungo Andongo）位于今安哥拉马兰热省宽扎河北岸天然黑石岩堡群，1626—1671年间作为恩东戈王国菲利佩一世与若昂·哈里二世支系的都城与最后防线，1671年为葡军攻陷。恩东戈早期首都卡巴萨（Kabasa）考古确址尚存分歧，暂不虚构坐标。本坐标采用 GeoNames 2238832（-9.66952, 15.58926）并经 OSM Node 2123967335 交叉核对，不代表政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-thornton-west-central-africa-2020",
+        "locator": "Ch. 4–5：Pungo Andongo fortress capital of Ndongo (1626–1671)"
+      },
+      {
+        "sourceId": "source-geonames-pungo-andongo",
+        "locator": "GeoNames 2238832 (Pungo Andongo)：-9.66952, 15.58926"
+      },
+      {
+        "sourceId": "source-osm-pungo-andongo",
+        "locator": "OSM Node 2123967335 (Pungo Andongo)：-9.6694289, 15.5891821"
+      }
+    ],
+    "confidence": "high"
+  }
+]
