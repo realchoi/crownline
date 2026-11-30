@@ -27,6 +27,7 @@ interface ReviewDocument {
     correctedThisReview: number;
     pendingEvidence: number;
   };
+  maintenanceNotes?: string[];
   groups: Array<{ id: string; entries: ReviewEntry[] }>;
 }
 
@@ -146,21 +147,44 @@ describe("点位 locator 证据审查档案", () => {
     }
   });
 
-  it("世界政权基线点位已全部闭环，剩余 25 条待补证据仅限中国历史点位且本批新增来源零悬空", () => {
+  it("全库地理快照无定位已清零、100 条基线审查账本全部闭环、全部中国历史点位 100% 全引用定位且本批新增来源零悬空零重复 URL", () => {
     const pendingEntries = entries.filter(
       ({ reviewStatus }) => reviewStatus === "pending-evidence"
     );
-    expect(pendingEntries).toHaveLength(25);
-    const chinaGroupIds = new Set(
-      review.groups.find(({ id }) => id === "china")?.entries.map(({ recordId }) => recordId) ?? []
+    expect(pendingEntries).toHaveLength(0);
+    expect(review.summary.verifiedThisReview).toBe(100);
+    expect(review.summary.pendingEvidence).toBe(0);
+
+    // 全库 249 条地理快照无一缺少定位引用
+    const unlocatedSnapshots = data.geographicSnapshots.filter(
+      ({ sourceRefs }) => !sourceRefs.some(isLocated)
     );
-    for (const entry of pendingEntries) {
-      expect(chinaGroupIds.has(entry.recordId), entry.recordId).toBe(true);
+    expect(unlocatedSnapshots).toEqual([]);
+
+    // 全库全部中国历史地理快照（100 条）100% 全引用已定位，零 source-geonames 与零纪年表残留
+    const entityById = new Map(data.entities.map((entity) => [entity.id, entity]));
+    const chinaSnapshots = data.geographicSnapshots.filter(({ polityId }) =>
+      entityById.get(polityId)?.historicalRegionIds.includes("region-china")
+    );
+    expect(chinaSnapshots).toHaveLength(100);
+    for (const snapshot of chinaSnapshots) {
+      expect(snapshot.sourceRefs.every(isLocated), snapshot.id).toBe(true);
+      expect(
+        snapshot.sourceRefs.some(({ sourceId }) => sourceId === GENERIC_GEONAMES_SOURCE_ID),
+        snapshot.id
+      ).toBe(false);
+      expect(
+        snapshot.sourceRefs.some(({ sourceId }) => sourceId === CHRONOLOGY_TABLE_SOURCE_ID),
+        snapshot.id
+      ).toBe(false);
     }
 
-    const batchSources = JSON.parse(
+    const batchWorldSources = JSON.parse(
       readFileSync("src/data/source/sources/evidence-governance-world-geo-vacancies.json", "utf8")
     ) as Array<{ id: string }>;
+    const batchChinaSources = JSON.parse(
+      readFileSync("src/data/source/sources/evidence-governance-china-geo-closure.json", "utf8")
+    ) as Array<{ id: string; url?: string }>;
     const referencedSourceIds = new Set<string>();
     const collectRefs = (records: Array<{ sourceRefs?: SourceRef[] }>) => {
       for (const record of records) {
@@ -176,8 +200,68 @@ describe("点位 locator 证据审查档案", () => {
     collectRefs(data.events);
     collectRefs(data.geographicSnapshots);
     collectRefs(data.boundarySnapshots);
-    for (const source of batchSources) {
+    for (const source of [...batchWorldSources, ...batchChinaSources]) {
       expect(referencedSourceIds.has(source.id), `悬空未使用来源: ${source.id}`).toBe(true);
     }
+
+    // 本批新增来源与全库无重复 URL
+    const batchChinaIds = new Set(batchChinaSources.map(({ id }) => id));
+    const urlOwners = new Map<string, string[]>();
+    for (const source of data.sources) {
+      if (!source.url) continue;
+      const normalized = source.url.toLowerCase().replace(/\/$/, "");
+      const owners = urlOwners.get(normalized) ?? [];
+      owners.push(source.id);
+      urlOwners.set(normalized, owners);
+    }
+    for (const [url, owners] of urlOwners) {
+      if (owners.some((id) => batchChinaIds.has(id))) {
+        expect(owners, `重复 URL: ${url}`).toHaveLength(1);
+      }
+    }
+
+    // 审查档案维护注记与正史引用回归检查
+    expect(review.maintenanceNotes?.join("\n")).not.toContain("全部99条中国历史地理快照");
+    const snapById = new Map(data.geographicSnapshots.map((s) => [s.id, s]));
+    const linanRef = snapById.get("geo-southern-song-linan")?.sourceRefs[0]?.locator ?? "";
+    expect(linanRef).toContain("秋七月辛卯升杭州为临安府");
+    expect(linanRef).not.toContain("二月辛卯");
+
+    const nwLuoyangRef = snapById.get("geo-northern-wei-luoyang")?.sourceRefs[0]?.locator ?? "";
+    expect(nwLuoyangRef).toContain("卷十二·孝静纪");
+
+    const qingShengjingRef = snapById.get("geo-qing-shengjing")?.sourceRefs[0]?.locator ?? "";
+    expect(qingShengjingRef).toContain("八月乙亥车驾发盛京");
+
+    const balhaeZhongjingRef = snapById.get("geo-balhae-zhongjing")?.sourceRefs[0]?.locator ?? "";
+    expect(balhaeZhongjingRef).not.toContain("由中京徙上京");
+    expect(balhaeZhongjingRef).toContain("以肃慎故地为上京，曰龙泉府");
+    expect(balhaeZhongjingRef).not.toContain("其王所居曰上京");
+
+    const daliRef = snapById.get("geo-dali-capital")?.sourceRefs[0]?.locator ?? "";
+    expect(daliRef).toContain("卷六十一·地理志四·大理路");
+    expect(daliRef).toContain("卷四·世祖本纪一");
+
+    const songKaifengRef = snapById.get("geo-northern-song-kaifeng")?.sourceRefs[0]?.locator ?? "";
+    expect(songKaifengRef).toContain("三月丁巳上皇北行、四月庚申朔钦宗北归");
+    expect(songKaifengRef).not.toContain("三月二帝北狩");
+
+    const jinBianjingRef = snapById.get("geo-jin-bianjing")?.sourceRefs[0]?.locator ?? "";
+    expect(jinBianjingRef).toContain("卷十八·哀宗本纪下");
+    expect(jinBianjingRef).not.toContain("卷十七至十八");
+
+    const jinHuiningNote = snapById.get("geo-jin-huining")?.positionNote ?? "";
+    expect(jinHuiningNote).not.toContain("北偏北");
+
+    const jiangling = snapById.get("geo-jingnan-jiangling");
+    expect(jiangling?.positionPrecision).toBe("approximate");
+    expect(jiangling?.confidenceNote ?? "").not.toContain("区域级定位");
+
+    const tibetBeckwithRef =
+      snapById
+        .get("geo-tibet-lhasa")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-beckwith-tibetan-empire-1987")
+        ?.locator ?? "";
+    expect(tibetBeckwithRef).toContain("Ch. 6 (The Late Empire, pp. 143–172)");
   });
 });

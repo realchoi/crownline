@@ -3,12 +3,33 @@
     "id": "geo-byzantine-constantinople",
     "polityId": "polity-byzantine-empire",
     "periods": [
-      { "start": { "year": 330, "precision": "exact" }, "end": { "year": 1203, "precision": "exact" } },
-      { "start": { "year": 1261, "precision": "exact" }, "end": { "year": 1453, "precision": "exact" } }
+      {
+        "start": {
+          "year": 330,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1203,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 1261,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1453,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "Constantinople",
     "role": "capital",
-    "coordinates": { "latitude": 41.006381, "longitude": 28.9758715 },
+    "coordinates": {
+      "latitude": 41.006381,
+      "longitude": 28.9758715
+    },
     "positionPrecision": "approximate",
     "positionNote": "大都会博物馆资料区分1204年失守与1261年恢复拜占庭统治，UNESCO资料核对历史半岛位置；坐标取现代伊斯坦布尔OSM城市节点，只表示君士坦丁堡区域，不表示古城范围或政权疆域。",
     "sourceRefs": [
@@ -30,10 +51,24 @@
   {
     "id": "geo-byzantine-nicaea",
     "polityId": "polity-byzantine-empire",
-    "periods": [{ "start": { "year": 1204, "precision": "exact" }, "end": { "year": 1261, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1204,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1261,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Nicaea",
     "role": "political-center",
-    "coordinates": { "latitude": 40.4303445, "longitude": 29.7223732 },
+    "coordinates": {
+      "latitude": 40.4303445,
+      "longitude": 29.7223732
+    },
     "positionPrecision": "approximate",
     "positionNote": "大都会博物馆资料确认1204年后尼西亚成为流亡拜占庭国家的首都，并由该政权在1261年恢复君士坦丁堡；坐标取现代伊兹尼克OSM城镇关系中心，只作区域锚点，不表示疆域。",
     "sourceRefs": [
@@ -52,12 +87,33 @@
     "id": "geo-abbasid-baghdad",
     "polityId": "polity-abbasid-caliphate",
     "periods": [
-      { "start": { "year": 762, "precision": "exact" }, "end": { "year": 835, "precision": "exact" } },
-      { "start": { "year": 893, "precision": "exact" }, "end": { "year": 1258, "precision": "exact" } }
+      {
+        "start": {
+          "year": 762,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 835,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 893,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1258,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "Baghdad",
     "role": "capital",
-    "coordinates": { "latitude": 33.3061701, "longitude": 44.3872213 },
+    "coordinates": {
+      "latitude": 33.3061701,
+      "longitude": 44.3872213
+    },
     "positionPrecision": "approximate",
     "positionNote": "大都会博物馆资料确认762年营建巴格达，萨迈拉在836—892年间取代其首都地位，因此本记录保留两段并排除萨迈拉时期；坐标取现代巴格达OSM城市关系中心，只作区域锚点，不表示疆域。",
     "sourceRefs": [
@@ -75,10 +131,24 @@
   {
     "id": "geo-hre-aachen",
     "polityId": "polity-holy-roman-empire",
-    "periods": [{ "start": { "year": 962, "precision": "exact" }, "end": { "year": 1024, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 962,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1024,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Aachen",
     "role": "representative-center",
-    "coordinates": { "latitude": 50.7747, "longitude": 6.0839 },
+    "coordinates": {
+      "latitude": 50.7747,
+      "longitude": 6.0839
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至亚琛主教座堂（UNESCO Ref. 3，原查理曼宫廷礼拜堂），仅作为奥托王朝时期（962—1024年）加冕与加洛林正统象征中心的浏览定位点，不表示固定首都或政权疆域；1025—1662年巡回宫廷阶段保留未知。",
     "sourceRefs": [
@@ -100,10 +170,24 @@
   {
     "id": "geo-chola-thanjavur",
     "polityId": "polity-chola-empire",
-    "periods": [{ "start": { "year": 850, "precision": "exact" }, "end": { "year": 1024, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 850,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1024,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Thanjavur",
     "role": "capital",
-    "coordinates": { "latitude": 10.78258, "longitude": 79.1313819 },
+    "coordinates": {
+      "latitude": 10.78258,
+      "longitude": 79.1313819
+    },
     "positionPrecision": "approximate",
     "positionNote": "INFLIBNET课程材料支持维阇耶洛耶约850年夺取坦贾武尔及罗阇因陀罗一世约1025年另建新都；坐标取坦贾武尔大寺OSM对象中心作为旧都锚点，不表示都城范围或政权疆域。",
     "sourceRefs": [
@@ -121,10 +205,24 @@
   {
     "id": "geo-chola-gangaikonda",
     "polityId": "polity-chola-empire",
-    "periods": [{ "start": { "year": 1025, "precision": "exact" }, "end": { "year": 1275, "precision": "circa" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1025,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1275,
+          "precision": "circa"
+        }
+      }
+    ],
     "placeName": "Gangaikonda Cholapuram",
     "role": "capital",
-    "coordinates": { "latitude": 11.2062208, "longitude": 79.4486436 },
+    "coordinates": {
+      "latitude": 11.2062208,
+      "longitude": 79.4486436
+    },
     "positionPrecision": "approximate",
     "positionNote": "泰米尔纳德邦考古部门将恒河科达朱罗补罗描述为罗阇因陀罗一世营建、延续约250年的次都；因此终点采用约1275年，不把王朝1279年终结直接等同于都城适用期。坐标取当地大寺OSM对象中心，不表示都城范围或政权疆域。",
     "sourceRefs": [
@@ -143,12 +241,33 @@
     "id": "geo-goryeo-gaegyeong",
     "polityId": "polity-goryeo",
     "periods": [
-      { "start": { "year": 918, "precision": "exact" }, "end": { "year": 1231, "precision": "exact" } },
-      { "start": { "year": 1270, "precision": "exact" }, "end": { "year": 1392, "precision": "exact" } }
+      {
+        "start": {
+          "year": 918,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1231,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 1270,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1392,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "Gaegyeong",
     "role": "capital",
-    "coordinates": { "latitude": 37.9858974, "longitude": 126.5425051 },
+    "coordinates": {
+      "latitude": 37.9858974,
+      "longitude": 126.5425051
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认开城为918—1392年高丽统治基础，韩国国家遗产资料确认1232年迁都江华、1270年还都开京；坐标取开城满月台宫址OSM对象中心，不表示都城范围或政权疆域。",
     "sourceRefs": [
@@ -170,10 +289,24 @@
   {
     "id": "geo-goryeo-ganghwa",
     "polityId": "polity-goryeo",
-    "periods": [{ "start": { "year": 1232, "precision": "exact" }, "end": { "year": 1270, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1232,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1270,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Ganghwa",
     "role": "political-center",
-    "coordinates": { "latitude": 37.7513968, "longitude": 126.4851303 },
+    "coordinates": {
+      "latitude": 37.7513968,
+      "longitude": 126.4851303
+    },
     "positionPrecision": "approximate",
     "positionNote": "韩国国家遗产资料确认高丽于1232年迁都江华、1270年还都开京；迁都年按闭区间与开京并列，坐标取江华高丽宫址OSM节点，只表示宫址区域，不表示政权疆域。",
     "sourceRefs": [
@@ -191,10 +324,24 @@
   {
     "id": "geo-tokugawa-edo",
     "polityId": "polity-tokugawa-shogunate",
-    "periods": [{ "start": { "year": 1603, "precision": "exact" }, "end": { "year": 1868, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1603,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1868,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Edo",
     "role": "political-center",
-    "coordinates": { "latitude": 35.6883735, "longitude": 139.754407 },
+    "coordinates": {
+      "latitude": 35.6883735,
+      "longitude": 139.754407
+    },
     "positionPrecision": "approximate",
     "positionNote": "NCSU课程材料支持1603年德川幕府建立、江户作为幕府政治中心及1868年体制终结；坐标取江户城OSM节点，不表示城市范围、固定全国首都或政权疆域。",
     "sourceRefs": [
@@ -212,10 +359,24 @@
   {
     "id": "geo-khmer-angkor",
     "polityId": "polity-khmer-empire",
-    "periods": [{ "start": { "year": 802, "precision": "exact" }, "end": { "year": 1431, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 802,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1431,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Angkor",
     "role": "political-center",
-    "coordinates": { "latitude": 13.412521, "longitude": 103.8665896 },
+    "coordinates": {
+      "latitude": 13.412521,
+      "longitude": 103.8665896
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认吴哥保存高棉帝国9至15世纪历代首都遗存，802—1431年是本项目采用的高棉帝国策展区间；坐标取吴哥窟OSM对象中心，只作吴哥区域锚点，不表示单一固定首都或政权疆域。",
     "sourceRefs": [
@@ -233,10 +394,24 @@
   {
     "id": "geo-majapahit-trowulan",
     "polityId": "polity-majapahit",
-    "periods": [{ "start": { "year": 1293, "precision": "exact" }, "end": { "year": 1527, "precision": "circa" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1293,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1527,
+          "precision": "circa"
+        }
+      }
+    ],
     "placeName": "Trowulan",
     "role": "political-center",
-    "coordinates": { "latitude": -7.5609, "longitude": 112.3777 },
+    "coordinates": {
+      "latitude": -7.5609,
+      "longitude": 112.3777
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用 GeoNames 1623224 东爪哇特罗乌兰（Trowulan）遗址区坐标，仅表示满者伯夷帝国核心王宫与城市遗址大致位置，不表示政权疆域；15世纪末政治重心可能局部移往达哈/谏义里（Daha），终年沿用政权约1527年口径。",
     "sourceRefs": [
@@ -258,10 +433,24 @@
   {
     "id": "geo-kushan-begram",
     "polityId": "polity-kushan-empire",
-    "periods": [{ "start": { "year": 50, "precision": "circa" }, "end": { "year": 230, "precision": "circa" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 50,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 230,
+          "precision": "circa"
+        }
+      }
+    ],
     "placeName": "Begram",
     "role": "representative-center",
-    "coordinates": { "latitude": 34.9926, "longitude": 69.3105 },
+    "coordinates": {
+      "latitude": 34.9926,
+      "longitude": 69.3105
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至阿富汗帕尔万省贝格拉姆（Begram，古迦毕试 Kapisa）考古遗址（OSM node 10920136479），仅作为贵霜帝国重要夏都/王室中心之一的代表性浏览定位点，不表示单一固定首都或政权疆域；贵霜同时以巴克特拉、布路沙布逻（白沙瓦）与秣菟罗为区域中心。适用期起讫精度已与政权约年口径对齐。",
     "sourceRefs": [
@@ -283,10 +472,24 @@
   {
     "id": "geo-timurid-samarkand",
     "polityId": "polity-timurid-empire",
-    "periods": [{ "start": { "year": 1370, "precision": "exact" }, "end": { "year": 1404, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1370,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1404,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Samarkand",
     "role": "capital",
-    "coordinates": { "latitude": 39.6550017, "longitude": 66.9756954 },
+    "coordinates": {
+      "latitude": 39.6550017,
+      "longitude": 66.9756954
+    },
     "positionPrecision": "approximate",
     "positionNote": "大都会博物馆资料记载帖木儿于1370年确立撒马尔罕为首都，UNESCO确认其14至15世纪帖木儿时期地位；坐标取现代撒马尔罕OSM行政关系中心，只作区域锚点，不表示古城范围或政权疆域。",
     "sourceRefs": [
@@ -308,10 +511,24 @@
   {
     "id": "geo-timurid-herat",
     "polityId": "polity-timurid-empire",
-    "periods": [{ "start": { "year": 1405, "precision": "exact" }, "end": { "year": 1507, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1405,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1507,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Herat",
     "role": "political-center",
-    "coordinates": { "latitude": 34.3482, "longitude": 62.1997 },
+    "coordinates": {
+      "latitude": 34.3482,
+      "longitude": 62.1997
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用 GeoNames 1140026 赫拉特城市级坐标，仅表示1405年帖木儿逝世后沙哈鲁以赫拉特为核心整合呼罗珊与帖木儿帝国、延续至1507年昔班尼汗攻陷赫拉特期间的政治中心大致位置，不表示帝国疆域；同期撒马尔罕仍为河中副都。",
     "sourceRefs": [
@@ -333,10 +550,24 @@
   {
     "id": "geo-maurya-pataliputra",
     "polityId": "polity-maurya-empire",
-    "periods": [{ "start": { "year": -322, "precision": "circa" }, "end": { "year": -185, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -322,
+          "precision": "circa"
+        },
+        "end": {
+          "year": -185,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Pataliputra",
     "role": "capital",
-    "coordinates": { "latitude": 25.5991, "longitude": 85.1847 },
+    "coordinates": {
+      "latitude": 25.5991,
+      "longitude": 85.1847
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至印度比哈尔邦巴特那库姆拉尔（Kumhrar）古华氏城（Pataliputra）孔雀列柱厅考古遗址，仅用于标示孔雀帝国都城遗址大致位置，不表示政权疆域；起年精度已与政权约前322年口径对齐。",
     "sourceRefs": [
@@ -359,13 +590,43 @@
     "id": "geo-mughal-agra",
     "polityId": "polity-mughal-empire",
     "periods": [
-      { "start": { "year": 1526, "precision": "exact" }, "end": { "year": 1540, "precision": "exact" } },
-      { "start": { "year": 1555, "precision": "exact" }, "end": { "year": 1571, "precision": "exact" } },
-      { "start": { "year": 1598, "precision": "exact" }, "end": { "year": 1648, "precision": "exact" } }
+      {
+        "start": {
+          "year": 1526,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1540,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 1555,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1571,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 1598,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1648,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "Agra",
     "role": "capital",
-    "coordinates": { "latitude": 27.1798, "longitude": 78.0215 },
+    "coordinates": {
+      "latitude": 27.1798,
+      "longitude": 78.0215
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至阿格拉红堡（UNESCO Ref. 251），仅用于标示莫卧儿帝国都城大致位置，不表示政权疆域。适用期已排除1541—1554年苏尔王朝间歇期（胡马雍流亡），分作1526—1540、1555—1571（迁法泰赫普尔西格里）及1598—1648（自拉合尔还都至沙贾汗启用德里沙贾汗纳巴德）三段。",
     "sourceRefs": [
@@ -387,10 +648,24 @@
   {
     "id": "geo-mughal-fatehpur-sikri",
     "polityId": "polity-mughal-empire",
-    "periods": [{ "start": { "year": 1571, "precision": "exact" }, "end": { "year": 1585, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1571,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1585,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Fatehpur Sikri",
     "role": "capital",
-    "coordinates": { "latitude": 27.0911655, "longitude": 77.6623984 },
+    "coordinates": {
+      "latitude": 27.0911655,
+      "longitude": 77.6623984
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO将法泰赫普尔西格里的主要建造和首都阶段定为1571—1585年，因此把原终年1584修正为1585；坐标取现代城镇OSM节点，只表示历史都城区域，不表示政权疆域。",
     "sourceRefs": [
@@ -408,10 +683,24 @@
   {
     "id": "geo-mughal-lahore",
     "polityId": "polity-mughal-empire",
-    "periods": [{ "start": { "year": 1585, "precision": "exact" }, "end": { "year": 1598, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1585,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1598,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Lahore",
     "role": "political-center",
-    "coordinates": { "latitude": 31.5884, "longitude": 74.3154 },
+    "coordinates": {
+      "latitude": 31.5884,
+      "longitude": 74.3154
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标已由现代拉合尔南部市区纠正至拉合尔古堡（UNESCO Ref. 171），仅表示1585—1598年阿克巴为经略西北边疆驻跸拉合尔期间的帝国政治中心大致位置，不表示政权疆域；终年按1598年11月离城还都阿格拉校正为1598。",
     "sourceRefs": [
@@ -433,10 +722,24 @@
   {
     "id": "geo-mughal-delhi",
     "polityId": "polity-mughal-empire",
-    "periods": [{ "start": { "year": 1648, "precision": "exact" }, "end": { "year": 1857, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1648,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1857,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Delhi",
     "role": "capital",
-    "coordinates": { "latitude": 28.6556, "longitude": 77.2408 },
+    "coordinates": {
+      "latitude": 28.6556,
+      "longitude": 77.2408
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标已由现代新德里中心纠正至旧德里红堡（沙贾汗纳巴德皇城，UNESCO Ref. 231），仅用于标示1648年4月沙贾汗正式定都沙贾汗纳巴德至1857年帝国终结期间的莫卧儿帝都大致位置，不表示政权疆域。",
     "sourceRefs": [
@@ -462,10 +765,24 @@
   {
     "id": "geo-seljuk-nishapur",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1038, "precision": "exact" }, "end": { "year": 1043, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1038,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1043,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Nishapur",
     "role": "political-center",
-    "coordinates": { "latitude": 36.2106, "longitude": 58.7922 },
+    "coordinates": {
+      "latitude": 36.2106,
+      "longitude": 58.7922
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至伊朗呼罗珊内沙布尔（OSM relation 9518162），仅表示1038年图赫里勒进驻并称苏丹至1043年西移雷伊期间塞尔柱早期呼罗珊政治中心的大致位置，不表示固定首都或政权疆域；大塞尔柱宫廷具巡行特征，1037年建国初年起兵阶段留作未知。",
     "sourceRefs": [
@@ -487,10 +804,24 @@
   {
     "id": "geo-seljuk-ray",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1043, "precision": "exact" }, "end": { "year": 1073, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1043,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1073,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Ray",
     "role": "political-center",
-    "coordinates": { "latitude": 35.5904, "longitude": 51.4367 },
+    "coordinates": {
+      "latitude": 35.5904,
+      "longitude": 51.4367
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至伊朗德黑兰省雷伊（Shahr-e Rey，OSM relation 8775293），仅表示1043年图赫里勒整修雷伊为西部重镇至1073年马立克沙确立伊斯法罕为核心期间的塞尔柱政治中心大致位置，不表示固定首都或政权疆域。",
     "sourceRefs": [
@@ -512,10 +843,24 @@
   {
     "id": "geo-seljuk-isfahan",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1073, "precision": "exact" }, "end": { "year": 1118, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1073,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1118,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Isfahan",
     "role": "capital",
-    "coordinates": { "latitude": 32.6697, "longitude": 51.6853 },
+    "coordinates": {
+      "latitude": 32.6697,
+      "longitude": 51.6853
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至伊斯法罕聚礼清真寺（UNESCO Ref. 1397，塞尔柱马立克沙与尼扎姆·穆尔克穹顶扩建核心），仅用于标示1073年马立克沙确立伊斯法罕为帝国都城至1118年穆罕默德一世逝世期间的大致位置，不表示政权疆域。",
     "sourceRefs": [
@@ -541,10 +886,24 @@
   {
     "id": "geo-seljuk-merv",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1118, "precision": "exact" }, "end": { "year": 1157, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1118,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1157,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Merv",
     "role": "political-center",
-    "coordinates": { "latitude": 37.6648, "longitude": 62.1749 },
+    "coordinates": {
+      "latitude": 37.6648,
+      "longitude": 62.1749
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至土库曼斯坦古梅尔夫苏丹卡拉（UNESCO Ref. 886 核心城址），仅表示1118—1157年最高苏丹桑贾尔以梅尔夫为大塞尔柱东部帝国统治中心的大致位置，不表示政权疆域（桑贾尔早自1097年起即镇守呼罗珊，1118年起成为塞尔柱最高苏丹并与西部哈马丹并存）。",
     "sourceRefs": [
@@ -570,10 +929,24 @@
   {
     "id": "geo-seljuk-hamadan",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1118, "precision": "exact" }, "end": { "year": 1194, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1118,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1194,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Hamadan",
     "role": "political-center",
-    "coordinates": { "latitude": 34.7993, "longitude": 48.5152 },
+    "coordinates": {
+      "latitude": 34.7993,
+      "longitude": 48.5152
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至伊朗哈马丹（OSM relation 8188090），仅表示1118年伊拉克/西部塞尔柱苏丹系形成以来（前期与桑贾尔梅尔夫并存，1157年后为塞尔柱主体核心）直至1194年图赫里勒三世战死期间的西部政治中心大致位置，不表示政权疆域；起年已由原1158年校回1118年以如实反映东西双中心格局。",
     "sourceRefs": [
@@ -595,10 +968,24 @@
   {
     "id": "geo-ottoman-sogut",
     "polityId": "polity-ottoman-empire",
-    "periods": [{ "start": { "year": 1299, "precision": "circa" }, "end": { "year": 1326, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1299,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 1326,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Söğüt",
     "role": "political-center",
-    "coordinates": { "latitude": 40.0156, "longitude": 30.1814 },
+    "coordinates": {
+      "latitude": 40.0156,
+      "longitude": 30.1814
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至土耳其比莱吉克省瑟于特（OSM relation 1238966），仅表示约1299年奥斯曼贝伊国兴起至1326年4月攻克布尔萨迁都期间早期比提尼亚政治据点的大致位置，不表示固定首都或政权疆域；起年精度已与政权约1299年口径对齐，终年按1326年攻占布尔萨校正。",
     "sourceRefs": [
@@ -620,10 +1007,24 @@
   {
     "id": "geo-ottoman-bursa",
     "polityId": "polity-ottoman-empire",
-    "periods": [{ "start": { "year": 1326, "precision": "exact" }, "end": { "year": 1364, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1326,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1364,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Bursa",
     "role": "capital",
-    "coordinates": { "latitude": 40.1825734, "longitude": 29.0675039 },
+    "coordinates": {
+      "latitude": 40.1825734,
+      "longitude": 29.0675039
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认布尔萨是14世纪初奥斯曼帝国第一座首都与苏丹驻地，1326—1364年采用现有首都序列口径；坐标取现代布尔萨OSM城市节点，只作历史城市区域锚点，不表示政权疆域。",
     "sourceRefs": [
@@ -645,10 +1046,24 @@
   {
     "id": "geo-ottoman-edirne",
     "polityId": "polity-ottoman-empire",
-    "periods": [{ "start": { "year": 1365, "precision": "exact" }, "end": { "year": 1452, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1365,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1452,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Edirne",
     "role": "capital",
-    "coordinates": { "latitude": 41.6759327, "longitude": 26.5587225 },
+    "coordinates": {
+      "latitude": 41.6759327,
+      "longitude": 26.5587225
+    },
     "positionPrecision": "approximate",
     "positionNote": "土耳其文化和旅游部资料确认1365年奥斯曼由布尔萨迁都埃迪尔内，1453年后由君士坦丁堡接替；坐标取现代埃迪尔内OSM城市关系中心，只作区域锚点，不表示都城范围或疆域。",
     "sourceRefs": [
@@ -666,10 +1081,24 @@
   {
     "id": "geo-ottoman-istanbul",
     "polityId": "polity-ottoman-empire",
-    "periods": [{ "start": { "year": 1453, "precision": "exact" }, "end": { "year": 1922, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1453,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1922,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Istanbul",
     "role": "capital",
-    "coordinates": { "latitude": 41.006381, "longitude": 28.9758715 },
+    "coordinates": {
+      "latitude": 41.006381,
+      "longitude": 28.9758715
+    },
     "positionPrecision": "approximate",
     "positionNote": "资料确认1453年后该城作为奥斯曼都城延续至1923年；记录按政权终点止于1922年，OSM城市节点只作区域锚点，不表示都城范围或疆域。",
     "sourceRefs": [
@@ -687,10 +1116,24 @@
   {
     "id": "geo-frankish-aachen",
     "polityId": "polity-frankish-kingdom",
-    "periods": [{ "start": { "year": 794, "precision": "exact" }, "end": { "year": 843, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 794,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 843,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Aachen",
     "role": "representative-center",
-    "coordinates": { "latitude": 50.7747, "longitude": 6.0839 },
+    "coordinates": {
+      "latitude": 50.7747,
+      "longitude": 6.0839
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至亚琛主教座堂（UNESCO Ref. 3，原查理曼宫廷礼拜堂），仅表示794年查理曼以亚琛为主要冬宫驻地至843年《凡尔登条约》期间加洛林法兰克王国核心王宫的大致位置，不表示固定单一首都或政权疆域；此前墨洛温及早期加洛林巡回统治阶段留作未知。",
     "sourceRefs": [
@@ -712,10 +1155,24 @@
   {
     "id": "geo-england-winchester",
     "polityId": "polity-kingdom-of-england",
-    "periods": [{ "start": { "year": 927, "precision": "exact" }, "end": { "year": 1065, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 927,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1065,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Winchester",
     "role": "political-center",
-    "coordinates": { "latitude": 51.0613, "longitude": -1.3132 },
+    "coordinates": {
+      "latitude": 51.0613,
+      "longitude": -1.3132
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至英格兰汉普郡温彻斯特（OSM node 1610961669），仅表示927年埃塞尔斯坦统一英格兰至1065年忏悔者爱德华兴建威斯敏斯特前温彻斯特作为王室驻地与国库中心的大致位置，不表示固定首都或政权疆域（诺曼征服初期温彻斯特仍保留部分财政与礼仪职能）。",
     "sourceRefs": [
@@ -738,12 +1195,33 @@
     "id": "geo-england-london",
     "polityId": "polity-kingdom-of-england",
     "periods": [
-      { "start": { "year": 1066, "precision": "exact" }, "end": { "year": 1649, "precision": "exact" } },
-      { "start": { "year": 1660, "precision": "exact" }, "end": { "year": 1707, "precision": "exact" } }
+      {
+        "start": {
+          "year": 1066,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1649,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 1660,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1707,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "London",
     "role": "capital",
-    "coordinates": { "latitude": 51.4994, "longitude": -0.1245 },
+    "coordinates": {
+      "latitude": 51.4994,
+      "longitude": -0.1245
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至伦敦威斯敏斯特宫（OSM relation 1567699 / UNESCO Ref. 426），仅用于标示1066年征服者威廉在威斯敏斯特加冕后至1707年《联合法案》期间（排除1649—1660年英格兰共和国中断期）伦敦—威斯敏斯特作为英格兰王室与议会都城的大致位置，不表示政权疆域。",
     "sourceRefs": [
@@ -765,10 +1243,24 @@
   {
     "id": "geo-fatimid-mahdia",
     "polityId": "polity-fatimid-caliphate",
-    "periods": [{ "start": { "year": 921, "precision": "exact" }, "end": { "year": 948, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 921,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 948,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Mahdia",
     "role": "capital",
-    "coordinates": { "latitude": 35.5047, "longitude": 11.0622 },
+    "coordinates": {
+      "latitude": 35.5047,
+      "longitude": 11.0622
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用 GeoNames 2473572 突尼斯马赫迪耶城市级坐标，仅用于标示法蒂玛王朝海滨都城马赫迪耶（al-Mahdiyya）的大致位置，不表示政权疆域。适用期依 Halm (1996) 与 Brett (2017) 由原照抄政权起年的909—947年纠正为921年马赫迪正式迁入至948年迁往曼苏里亚；909—920年拉卡达（Raqqada）初期驻地留作待补。",
     "sourceRefs": [
@@ -790,10 +1282,24 @@
   {
     "id": "geo-fatimid-mansuriya",
     "polityId": "polity-fatimid-caliphate",
-    "periods": [{ "start": { "year": 948, "precision": "exact" }, "end": { "year": 972, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 948,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 972,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Mansuriya",
     "role": "capital",
-    "coordinates": { "latitude": 35.6574, "longitude": 10.0901 },
+    "coordinates": {
+      "latitude": 35.6574,
+      "longitude": 10.0901
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标已由凯鲁万老城中心微调至凯鲁万南郊萨布拉片区（OSM node 2105795919，Mosquée de Sabra），仅用于标示948年曼苏尔正式迁入萨布拉·曼苏里亚至972年末穆伊兹启程迁赴开罗期间的法蒂玛都城大致位置，不表示政权疆域。",
     "sourceRefs": [
@@ -815,10 +1321,24 @@
   {
     "id": "geo-fatimid-cairo",
     "polityId": "polity-fatimid-caliphate",
-    "periods": [{ "start": { "year": 973, "precision": "exact" }, "end": { "year": 1171, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 973,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1171,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Cairo",
     "role": "capital",
-    "coordinates": { "latitude": 30.0487472, "longitude": 31.2637754 },
+    "coordinates": {
+      "latitude": 30.0487472,
+      "longitude": 31.2637754
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认开罗于969年作为法蒂玛哈里发国统治中心建立，Iranica记载973年宫廷迁入及1171年王朝终结；坐标取Islamic Cairo的OSM地点，只表示法蒂玛城市核心区域，不表示政权疆域。",
     "sourceRefs": [
@@ -840,10 +1360,24 @@
   {
     "id": "geo-mali-niani",
     "polityId": "polity-mali-empire",
-    "periods": [{ "start": { "year": 1235, "precision": "circa" }, "end": { "year": 1610, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1235,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 1610,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Niani",
     "role": "representative-center",
-    "coordinates": { "latitude": 11.3775, "longitude": -8.3849 },
+    "coordinates": {
+      "latitude": 11.3775,
+      "longitude": -8.3849
+    },
     "positionPrecision": "regional",
     "positionNote": "坐标定位至几内亚曼迪亚纳省尼亚尼（OSM node 3095123995），仅作为马里帝国传统曼丁腹地的代表性浏览定位点，不表示单一固定首都或帝国疆域。Conrad (1994) 与 Gomez (2019) 等学者指出今几内亚尼亚尼是否全程对应中世纪阿拉伯史籍所记马里王都仍有学术争议；起年精度已与政权约1235年口径对齐。",
     "sourceRefs": [
@@ -865,10 +1399,24 @@
   {
     "id": "geo-aztec-tenochtitlan",
     "polityId": "polity-aztec-empire",
-    "periods": [{ "start": { "year": 1428, "precision": "exact" }, "end": { "year": 1521, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1428,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1521,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Tenochtitlan",
     "role": "capital",
-    "coordinates": { "latitude": 19.4350622, "longitude": -99.1314324 },
+    "coordinates": {
+      "latitude": 19.4350622,
+      "longitude": -99.1314324
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认现代墨西哥城建立在阿兹特克首都特诺奇蒂特兰遗址上，帝国阶段端点沿用专题来源；坐标取大神庙遗址OSM对象中心，只表示首都核心遗址，不表示城市或政权疆域。",
     "sourceRefs": [
@@ -890,10 +1438,24 @@
   {
     "id": "geo-inca-cusco",
     "polityId": "polity-inca-empire",
-    "periods": [{ "start": { "year": 1438, "precision": "exact" }, "end": { "year": 1533, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1438,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1533,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "Cusco",
     "role": "capital",
-    "coordinates": { "latitude": -13.5170887, "longitude": -71.9785356 },
+    "coordinates": {
+      "latitude": -13.5170887,
+      "longitude": -71.9785356
+    },
     "positionPrecision": "approximate",
     "positionNote": "UNESCO确认库斯科在帕查库蒂统治下成为具有行政与宗教职能的印加城市中心，帝国阶段端点沿用专题来源；坐标取现代库斯科OSM城市节点，只作历史核心区域锚点，不表示政权疆域。",
     "sourceRefs": [
@@ -915,46 +1477,153 @@
   {
     "id": "geo-shang-yin",
     "polityId": "polity-cn-shang",
-    "periods": [{ "start": { "year": -1250, "precision": "exact" }, "end": { "year": -1046, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -1300,
+          "precision": "circa"
+        },
+        "end": {
+          "year": -1046,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "殷",
     "role": "capital",
-    "coordinates": { "latitude": 36.0996, "longitude": 114.3924 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "coordinates": {
+      "latitude": 36.122,
+      "longitude": 114.3252
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1114-001 殷墟宫殿宗庙区（今安阳小屯）官方登记坐标，纠正旧坐标误落现代安阳市区偏差；适用期采用晚商殷墟约前1300—前1046年（盘庚迁殷至牧野之战；甲骨文纪年自武丁约前1250年起尤为密集），盘庚以前早中商都邑留作未知。点位仅标示晚商都城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-shiji",
+        "locator": "卷三·殷本纪第三：帝盘庚渡河迁殷及晚商至帝辛（纣）牧野之战终局"
+      },
+      {
+        "sourceId": "source-cambridge-ancient-china",
+        "locator": "Ch. 3 Bagley (Shang Archaeology, pp. 124–231) & Ch. 4 Keightley (The Shang, pp. 232–291)：晚商安阳殷墟考古遗址与武丁至帝辛都城年代"
+      },
+      {
+        "sourceId": "source-unesco-yinxu",
+        "locator": "World Heritage List Ref. 1114（Short description）：殷墟为晚商都城（1300–1046 BC）"
+      },
+      {
+        "sourceId": "source-unesco-yinxu-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1114-001（Palace and Royal Ancestral Shrines Area）；36.121978, 114.325162；2026-11-30检索"
+      }
+    ],
     "confidence": "medium"
   },
   {
     "id": "geo-western-zhou-haojing",
     "polityId": "polity-cn-western-zhou",
-    "periods": [{ "start": { "year": -1046, "precision": "exact" }, "end": { "year": -771, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -1046,
+          "precision": "exact"
+        },
+        "end": {
+          "year": -771,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "镐京",
     "role": "capital",
-    "coordinates": { "latitude": 34.22, "longitude": 108.72 },
+    "coordinates": {
+      "latitude": 34.2174,
+      "longitude": 108.7526
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM relation 20037777（陕西西安长安区斗门街道，沣河东岸西周镐京遗址核心所在片区），纠正旧坐标偏西落入沣西之偏误；西周兼营丰镐（宗周）与东都成周，本条以镐京为主都（前1046—前771年，前1046年为本库采用的武王克商纪年）。点位仅作区域级浏览定位，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-shiji",
+        "locator": "卷四·周本纪第四：文王作丰邑、武王居镐京（宗周）至幽王十一年（前771）犬戎破镐京"
+      },
+      {
+        "sourceId": "source-cambridge-ancient-china",
+        "locator": "Ch. 5 Shaughnessy (Western Zhou History, pp. 292–351) & Ch. 6 Rawson (Western Zhou Archaeology, pp. 352–449)：丰镐双邑格局与宗周镐京考古定位"
+      },
+      {
+        "sourceId": "source-li-feng-western-zhou-2006",
+        "locator": "Ch. 1 (pp. 27–90) & Ch. 4 (pp. 193–232)：西周宗周镐京政治空间建构与前771年西周崩溃"
+      },
+      {
+        "sourceId": "source-osm-haojing-doumen",
+        "locator": "OSM relation 20037777（斗门街道，沣河东岸镐京遗址核心区）；34.217416, 108.752591；2026-11-30检索"
+      }
+    ],
     "confidence": "medium"
   },
   {
     "id": "geo-qin-xianyang",
     "polityId": "polity-cn-qin",
-    "periods": [{ "start": { "year": -221, "precision": "exact" }, "end": { "year": -206, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -221,
+          "precision": "exact"
+        },
+        "end": {
+          "year": -206,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "咸阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.3296, "longitude": 108.708 },
+    "coordinates": {
+      "latitude": 34.4143,
+      "longitude": 108.8575
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM node 11486478893（陕西咸阳渭城区窑店街道秦咸阳城遗址，渭水北岸咸阳原南缘），纠正旧坐标误落现代咸阳市区西南约16.6公里之偏差；秦统一后（前221—前206年）继续以咸阳为帝都，前207年末子婴降汉、前206年初项羽火烧咸阳宫室。点位仅标示秦咸阳城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-shiji",
+        "locator": "卷六·秦始皇本纪第六：始皇二十六年（前221）并天下都咸阳、作宫室于咸阳北阪上，至前207—前206年子婴降汉与秦亡"
+      },
+      {
+        "sourceId": "source-cambridge-china-v1-1986",
+        "locator": "Ch. 1 Bodde (The state and empire of Ch'in, pp. 20–102)：秦统一帝国以咸阳为都城之营建与终结"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 2 (Beginnings, pp. 29–53)：秦咸阳渭北宫城遗址与规划考述"
+      },
+      {
+        "sourceId": "source-osm-qin-xianyang",
+        "locator": "OSM node 11486478893（秦咸阳城遗址，historic=archaeological_site）；34.414349, 108.857529；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-western-han-changan",
     "polityId": "polity-cn-western-han",
-    "periods": [{ "start": { "year": -200, "precision": "exact" }, "end": { "year": 8, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -200,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 8,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.25833, "longitude": 108.92861 },
+    "coordinates": {
+      "latitude": 34.25833,
+      "longitude": 108.92861
+    },
     "positionPrecision": "regional",
     "positionNote": "《西安市长安区志》记载西汉高祖七年（前200）从栎阳迁都长安，因此不把汉政权起年直接当作长安适用起年。坐标取 GeoNames 西安城市记录作区域锚点，不表示汉长安城遗址中心、范围或政权疆域。",
     "sourceRefs": [
@@ -972,79 +1641,256 @@
   {
     "id": "geo-eastern-han-luoyang",
     "polityId": "polity-cn-eastern-han",
-    "periods": [{ "start": { "year": 25, "precision": "exact" }, "end": { "year": 189, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 25,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 190,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6197, "longitude": 112.454 },
+    "coordinates": {
+      "latitude": 34.7311,
+      "longitude": 112.6214
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址（今洛阳城东白马寺一带）官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；建武元年（25）十月光武帝入雒阳定都，至初平元年（190）二月董卓挟献帝西迁长安、焚毁洛阳宫庙（196年秋献帝曾短暂返抵残破洛阳旋迁许都）。点位仅标示东汉都城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷一上·光武帝纪上（建武元年/25年十月车驾入雒阳定都）& 卷九·孝献帝纪（初平元年/190年二月丁亥董卓迁都长安）"
+      },
+      {
+        "sourceId": "source-cambridge-china-v1-1986",
+        "locator": "Ch. 3 Bielenstein (pp. 223–290) & Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：东汉定都洛阳与190年迁长安始末"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-eastern-han-changan",
     "polityId": "polity-cn-eastern-han",
-    "periods": [{ "start": { "year": 190, "precision": "exact" }, "end": { "year": 195, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 190,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 195,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "political-center",
-    "coordinates": { "latitude": 34.2658, "longitude": 108.9541 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标，纠正旧坐标误落现代西安城区偏东南约9.9公里之偏差；初平元年（190）二至三月董卓挟献帝西迁汉长安城，至兴平二年（195）七月献帝东归脱险。此时朝廷受军阀挟制，采用 political-center 角色；点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷九·孝献帝纪：初平元年（190）二月丁亥迁都长安、三月车驾入长安；兴平二年（195）七月车驾东归出长安"
+      },
+      {
+        "sourceId": "source-cambridge-china-v1-1986",
+        "locator": "Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：190—195年献帝朝廷驻留长安及李傕、郭汜之乱"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-001）：Site of Weiyang Palace in Chang'an City of the Western Han Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-eastern-han-xuchang",
     "polityId": "polity-cn-eastern-han",
-    "periods": [{ "start": { "year": 196, "precision": "exact" }, "end": { "year": 220, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 196,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 220,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "许昌",
     "role": "political-center",
-    "coordinates": { "latitude": 34.0357, "longitude": 113.8523 },
-    "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "coordinates": {
+      "latitude": 33.9927,
+      "longitude": 113.99
+    },
+    "positionPrecision": "regional",
+    "positionNote": "坐标取自 OSM node 6828357215（河南许昌建安区张潘镇，汉魏许都故城遗址所在镇域），纠正旧坐标误落现代许昌市区偏西约13.6公里之偏差；东汉时名许县（许都），建安元年（196）八月庚申曹操迎献帝迁都许，至延康元年（220）十月献帝禅位于曹丕（曹魏黄初二年改称许昌）。点位仅作区域级浏览定位，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-hou-hanshu",
+        "locator": "卷九·孝献帝纪：建安元年（196）八月庚申迁都许，至延康元年（220）十月乙卯禅位于魏王丕"
+      },
+      {
+        "sourceId": "source-cambridge-china-v1-1986",
+        "locator": "Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：196年曹操迎汉献帝迁许（许都）至220年东汉终结"
+      },
+      {
+        "sourceId": "source-osm-xudu-zhangpan",
+        "locator": "OSM node 6828357215（张潘镇，汉魏许都故城遗址所在片区）；33.992700, 113.990000；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-cao-wei-luoyang",
     "polityId": "polity-cn-cao-wei",
-    "periods": [{ "start": { "year": 220, "precision": "exact" }, "end": { "year": 265, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 220,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 265,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6197, "longitude": 112.454 },
+    "coordinates": {
+      "latitude": 34.7311,
+      "longitude": 112.6214
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-zgbk-three-kingdoms" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；黄初元年（220）十月曹丕受禅建魏、十二月初营洛阳宫并定都洛阳，延用至咸熙二年（265）十二月魏元帝禅晋。点位仅标示曹魏都城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-sanguozhi",
+        "locator": "魏书·卷二·文帝纪（黄初元年/220年十二月初营洛阳宫定都）& 魏书·卷四·三少帝纪（咸熙二年/265年十二月禅位于晋）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 1 de Crespigny (Wei, pp. 27–49)：220—265年曹魏以汉魏洛阳为国都"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-shu-han-chengdu",
     "polityId": "polity-cn-shu-han",
-    "periods": [{ "start": { "year": 221, "precision": "exact" }, "end": { "year": 263, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 221,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 263,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "成都",
     "role": "capital",
-    "coordinates": { "latitude": 30.5728, "longitude": 104.0668 },
+    "coordinates": {
+      "latitude": 30.659867,
+      "longitude": 104.063315
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-zgbk-three-kingdoms" }],
+    "positionNote": "坐标取自 OSM relation 2110264（成都市历史中心区，与成汉、前后蜀成都点位一致），纠正旧坐标（30.5728, 104.0668）误落现代城南高新区偏南约9.7公里之偏差；章武元年（221）四月刘备在成都武担之南即帝位，至炎兴元年（263）十一月刘禅出降曹魏。点位仅标示蜀汉都城大致城心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-sanguozhi",
+        "locator": "蜀书·卷三十二·先主传（章武元年/221年四月即位于成都）& 卷三十三·后主传（炎兴元年/263年十一月邓艾至成都、后主降）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 3 Farmer (Shu-Han, pp. 66–78)：221—263年蜀汉定都成都及政权覆亡"
+      },
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-eastern-wu-wuchang",
     "polityId": "polity-cn-eastern-wu",
     "periods": [
-      { "start": { "year": 222, "precision": "exact" }, "end": { "year": 229, "precision": "exact" } },
-      { "start": { "year": 265, "precision": "exact" }, "end": { "year": 266, "precision": "exact" } }
+      {
+        "start": {
+          "year": 222,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 229,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 265,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 266,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "武昌",
     "role": "political-center",
-    "coordinates": { "latitude": 30.4, "longitude": 114.88 },
+    "coordinates": {
+      "latitude": 30.4,
+      "longitude": 114.88
+    },
     "positionPrecision": "approximate",
     "positionNote": "三国时期武昌在今湖北鄂州，并非今武汉市武昌区。联合国地名资料所列鄂州现代城市坐标仅作区域浏览锚点；221年迁鄂早于本政权采用的222年起点，故点位从222年显示。229年迁都年及265—266年复都期间均可显示，不表示全年唯一中心或政权疆域。",
     "sourceRefs": [
-      { "sourceId": "source-p0-4-hubei-wuchang", "locator": "正文首段及建都史简表：武昌在今鄂州，孙权221年迁鄂、229年迁建业，孙皓265年再次迁都" },
-      { "sourceId": "source-p0-4-ezhou-wuchang", "locator": "引语：221年4月孙权迁鄂、229年迁建业、265年9月孙皓复都、266年12月还都建业" },
-      { "sourceId": "source-p0-4-ungegn-ezhou", "locator": "City Details - 鄂州 - Ezhou：Latitude 30.4，Longitude 114.88；坐标来源中国地名研究所" }
+      {
+        "sourceId": "source-p0-4-hubei-wuchang",
+        "locator": "正文首段及建都史简表：武昌在今鄂州，孙权221年迁鄂、229年迁建业，孙皓265年再次迁都"
+      },
+      {
+        "sourceId": "source-p0-4-ezhou-wuchang",
+        "locator": "引语：221年4月孙权迁鄂、229年迁建业、265年9月孙皓复都、266年12月还都建业"
+      },
+      {
+        "sourceId": "source-p0-4-ungegn-ezhou",
+        "locator": "City Details - 鄂州 - Ezhou：Latitude 30.4，Longitude 114.88；坐标来源中国地名研究所"
+      }
     ],
     "confidence": "medium",
     "confidenceNote": "湖北省文旅厅表格将第二次建都写为265—267年，鄂州市政府记为265年9月至266年12月；本条采用后者的还都年份，年度展示仍按闭区间包含交接年。"
@@ -1052,61 +1898,198 @@
   {
     "id": "geo-eastern-wu-jianye",
     "polityId": "polity-cn-eastern-wu",
-    "periods": [{ "start": { "year": 229, "precision": "exact" }, "end": { "year": 280, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 229,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 280,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建业",
     "role": "capital",
-    "coordinates": { "latitude": 32.0603, "longitude": 118.7969 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-zgbk-three-kingdoms" }],
+    "positionNote": "坐标采用 GeoNames Feature 1799962（南京历史城区参照，与东晋及南朝建康点位统一）；黄龙元年（229）九月孙权自武昌迁都建业，延续至天纪四年（280）三月西晋灭吴（甘露元年/265年九月至宝鼎元年/266年十二月孙皓曾短迁武昌，因265年迁出前与266年十二月还都后年内均都建业，按年度闭区间口径合为229—280，短迁期另见武昌点位）。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-sanguozhi",
+        "locator": "吴书·卷四十七·吴主传（黄龙元年/229年九月迁都建业）& 卷四十八·三嗣主传（甘露元年/265年九月徙武昌、宝鼎元年/266年十二月还都建业，至天纪四年/280年三月降晋）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 2 de Crespigny (Wu, pp. 50–65)：229年孙权定都建业及孙吴直至280年覆亡之都城脉络"
+      },
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-northern-wei-shengle",
     "polityId": "polity-cn-northern-wei",
-    "periods": [{ "start": { "year": 386, "precision": "exact" }, "end": { "year": 397, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 386,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 398,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "盛乐",
     "role": "political-center",
-    "coordinates": { "latitude": 40.54, "longitude": 111.82 },
+    "coordinates": {
+      "latitude": 40.4665,
+      "longitude": 111.7759
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-shanxi-yungang-chronology" }],
+    "positionNote": "坐标取自 OSM way 1344277766（内蒙古和林格尔县盛乐镇盛乐博物馆，紧邻土城子盛乐古城遗址），纠正旧坐标偏东北约9.0公里之粗估偏差；登国元年（386）二月拓跋珪徙居定襄之盛乐，至天兴元年（398）七月正式迁都平城（迁都年按闭区间保留）。点位仅作遗址片区浏览定位，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-weishu",
+        "locator": "卷二·太祖纪：登国元年（386）二月幸定襄之盛乐，至天兴元年（398）七月迁都平城"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：386—398年拓跋珪建国初期以盛乐为据点及398年迁平城"
+      },
+      {
+        "sourceId": "source-osm-shengle-museum",
+        "locator": "OSM way 1344277766（盛乐博物馆，紧邻和林格尔土城子盛乐古城遗址）；40.466524, 111.775869；2026-11-30检索"
+      }
+    ],
     "confidence": "medium"
   },
   {
     "id": "geo-northern-wei-pingcheng",
     "polityId": "polity-cn-northern-wei",
-    "periods": [{ "start": { "year": 398, "precision": "exact" }, "end": { "year": 493, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 398,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 494,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "平城",
     "role": "capital",
-    "coordinates": { "latitude": 40.0768, "longitude": 113.3001 },
+    "coordinates": {
+      "latitude": 40.064,
+      "longitude": 113.3035
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-shanxi-yungang-chronology" }],
+    "positionNote": "坐标取自 OSM way 711555376（山西大同平城区明堂公园，北魏平城明堂礼制遗址所在地），锚定北魏平城遗址区而非现代大同行政中心；天兴元年（398）七月道武帝迁都平城，至太和十七年（493）定议迁洛、太和十八年（494）正式迁都洛阳（迁都年按闭区间保留）。点位仅标示北魏平城遗址核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-weishu",
+        "locator": "卷二·太祖纪（天兴元年/398年七月迁都平城，始营宫室）& 卷七下·高祖纪下（太和十七年/493年定议、太和十八年/494年正式迁都洛阳）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：398—494年北魏平城时代都城史"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 4 (Period of Disunion A.D. 220–589, pp. 72–92)：北魏平城宫城与明堂遗址格局"
+      },
+      {
+        "sourceId": "source-osm-pingcheng-mingtang",
+        "locator": "OSM way 711555376（大同明堂公园，北魏平城明堂遗址）；40.064044, 113.303494；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-northern-wei-luoyang",
     "polityId": "polity-cn-northern-wei",
-    "periods": [{ "start": { "year": 494, "precision": "exact" }, "end": { "year": 534, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 494,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 534,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6197, "longitude": 112.454 },
+    "coordinates": {
+      "latitude": 34.7311,
+      "longitude": 112.6214
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-shanxi-yungang-chronology" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；太和十八年（494）孝文帝正式迁都洛阳，至永熙三年（534）七月孝武帝西奔长安、十月高欢立元善见迁邺，北魏分裂为东西魏。点位仅标示北魏洛阳都城遗址，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-weishu",
+        "locator": "卷七下·高祖纪下（太和十八年/494年正式迁都洛阳）、卷十一·出帝纪（永熙三年/534年七月孝武帝西奔长安）& 卷十二·孝静纪（天平元年/534年十月丙寅立孝静帝、丙子迁都于邺）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：494年孝文帝迁都洛阳至534年洛阳政权瓦解"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-tang-changan",
     "polityId": "polity-cn-tang",
     "periods": [
-      { "start": { "year": 618, "precision": "exact" }, "end": { "year": 690, "precision": "exact" } },
-      { "start": { "year": 705, "precision": "exact" }, "end": { "year": 904, "precision": "exact" } }
+      {
+        "start": {
+          "year": 618,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 690,
+          "precision": "exact"
+        }
+      },
+      {
+        "start": {
+          "year": 705,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 904,
+          "precision": "exact"
+        }
+      }
     ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.25833, "longitude": 108.92861 },
+    "coordinates": {
+      "latitude": 34.25833,
+      "longitude": 108.92861
+    },
     "positionPrecision": "regional",
     "positionNote": "西安市地方志资料确认唐长安城承继隋大兴城；陕州区政府资料记载904年唐昭宗被迫迁都洛阳，因此不把唐政权终年907直接当作长安适用终年。坐标只作西安区域锚点；武周中断期依实体分段保留为空。",
     "sourceRefs": [
@@ -1128,34 +2111,110 @@
   {
     "id": "geo-northern-song-kaifeng",
     "polityId": "polity-cn-northern-song",
-    "periods": [{ "start": { "year": 960, "precision": "exact" }, "end": { "year": 1127, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 960,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1127,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "开封",
     "role": "capital",
-    "coordinates": { "latitude": 34.7973, "longitude": 114.3076 },
+    "coordinates": {
+      "latitude": 34.8077,
+      "longitude": 114.3448
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM relation 9905551（河南开封龙亭公园，北宋东京皇城/大内核心遗址区），纠正旧坐标偏西约3.6公里之现代市区点位；建隆元年（960）正月赵匡胤建宋仍都开封府（东京汴梁），至靖康二年（1127）三至四月金军胁徽钦二帝北去、北宋亡。点位仅标示北宋东京皇城遗址核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷一·太祖本纪一（建隆元年/960年正月建国都开封）& 卷二十三·钦宗本纪（靖康二年/1127年三月丁巳上皇北行、四月庚申朔钦宗北归，北宋终）"
+      },
+      {
+        "sourceId": "source-cambridge-china-v5p1-2009",
+        "locator": "Ch. 3 Lau & Huang (pp. 206–278) & Ch. 7 Levine (pp. 556–643)：960年建宋定都开封至1127年靖康之变陷落"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 7 (From Bianliang to Dadu, pp. 137–160)：北宋东京汴梁三重城垣与大内皇城遗址格局"
+      },
+      {
+        "sourceId": "source-osm-kaifeng-longting",
+        "locator": "OSM relation 9905551（开封龙亭公园，北宋东京皇城遗址区）；34.807677, 114.344807；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-song-linan",
     "polityId": "polity-cn-southern-song",
-    "periods": [{ "start": { "year": 1129, "precision": "exact" }, "end": { "year": 1279, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1129,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1276,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "临安",
     "role": "capital",
-    "coordinates": { "latitude": 30.2741, "longitude": 120.1551 },
+    "coordinates": {
+      "latitude": 30.2414,
+      "longitude": 120.1685
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM way 1060426556（杭州上城区德寿宫遗址，南宋临安皇城北侧太上皇宫遗址），纠正旧坐标误落武林广场偏北约3.9公里之偏差；建炎三年（1129）二月高宗驻跸杭州、秋七月辛卯升杭州为临安府（绍兴八年/1138年正式定为行在），至德祐二年（1276）正至二月元军伯颜逼临安、宋恭帝奉表出降。旧记录误将临安延至1279年；1127—1128年商丘/扬州流动期与1277—1279年闽广崖山流亡期均留作未知不误标临安。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷二十五·高宗本纪二（建炎三年/1129年二月高宗如杭州、秋七月辛卯升杭州为临安府）& 卷四十七·瀛国公本纪（德祐二年/1276年正至二月元军伯颜逼临安、宋廷奉表出降）"
+      },
+      {
+        "sourceId": "source-cambridge-china-v5p1-2009",
+        "locator": "Ch. 8 Tao (pp. 644–709) & Ch. 12 Davis (pp. 913–962)：南宋驻跸临安行在（1129/1138）与1276年临安降元后东南沿海流亡阶段"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 7 (From Bianliang to Dadu, pp. 137–160)：南宋临安皇城与行在城市格局"
+      },
+      {
+        "sourceId": "source-osm-linan-deshou",
+        "locator": "OSM way 1060426556（德寿宫遗址，historic=ruins，南宋临安行宫区）；30.241398, 120.168541；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-yuan-dadu",
     "polityId": "polity-cn-yuan",
-    "periods": [{ "start": { "year": 1272, "precision": "exact" }, "end": { "year": 1368, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1272,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1368,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "大都",
     "role": "capital",
-    "coordinates": { "latitude": 39.9075, "longitude": 116.39723 },
+    "coordinates": {
+      "latitude": 39.9075,
+      "longitude": 116.39723
+    },
     "positionPrecision": "regional",
     "positionNote": "北京市政府资料明确记载1272年迁都燕京并称大都，因此不再把元政权建立年1271直接当作大都适用起年。坐标取 GeoNames 北京城市记录，仅作区域锚点，不表示元大都城址中心或范围。",
     "sourceRefs": [
@@ -1173,10 +2232,24 @@
   {
     "id": "geo-ming-nanjing",
     "polityId": "polity-cn-ming",
-    "periods": [{ "start": { "year": 1368, "precision": "exact" }, "end": { "year": 1420, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1368,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1420,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "南京",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "regional",
     "positionNote": "南京市政府历史页记载1368年明朝在应天府建立并以南京为首都，1421年迁主要都城到北京。坐标取 GeoNames 南京城市记录，仅作区域锚点，不表示明南京城核心或范围。",
     "sourceRefs": [
@@ -1194,10 +2267,24 @@
   {
     "id": "geo-ming-beijing",
     "polityId": "polity-cn-ming",
-    "periods": [{ "start": { "year": 1421, "precision": "exact" }, "end": { "year": 1644, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1421,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1644,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "北京",
     "role": "capital",
-    "coordinates": { "latitude": 39.9075, "longitude": 116.39723 },
+    "coordinates": {
+      "latitude": 39.9075,
+      "longitude": 116.39723
+    },
     "positionPrecision": "regional",
     "positionNote": "南京市政府历史页记载1421年明朝迁主要都城到北京；坐标取 GeoNames 北京城市记录作区域锚点，不表示明北京城核心、宫城或范围。",
     "sourceRefs": [
@@ -1215,58 +2302,196 @@
   {
     "id": "geo-qing-shengjing",
     "polityId": "polity-cn-qing",
-    "periods": [{ "start": { "year": 1636, "precision": "exact" }, "end": { "year": 1643, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1636,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1644,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "盛京",
     "role": "capital",
-    "coordinates": { "latitude": 41.8057, "longitude": 123.4315 },
+    "coordinates": {
+      "latitude": 41.7972,
+      "longitude": 123.4559
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-later-jin" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 439-002 沈阳故宫官方登记坐标；崇德元年（1636）四月皇太极在盛京改国号大清、称帝，至顺治元年（1644）八月乙亥（公历9月）顺治帝车驾发盛京、九月入关抵京师、十月乙卯朔定鼎燕京（迁都年1644按闭区间同时保留盛京与北京；此后盛京改留都陪京）。点位仅标示盛京皇宫核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-qing-shi-gao",
+        "locator": "卷三·太宗本纪二（崇德元年/1636年四月建国号大清都盛京）& 卷四·世祖本纪一（顺治元年/1644年八月乙亥车驾发盛京、九月入山海关抵京师、十月乙卯朔定鼎燕京）"
+      },
+      {
+        "sourceId": "source-cambridge-china-v9p1-2002",
+        "locator": "Ch. 1 Roth Li (State Building before 1644, pp. 9–72) & Ch. 2 Dennerline (The Shun-chih Reign, pp. 73–119)：1636—1644年清廷以盛京为都及1644年迁都北京"
+      },
+      {
+        "sourceId": "source-unesco-imperial-palaces",
+        "locator": "World Heritage List Ref. 439（Component 439-002）：The Imperial Palace of the Qing Dynasty in Shenyang"
+      },
+      {
+        "sourceId": "source-unesco-imperial-palaces-maps",
+        "locator": "UNESCO WHC Open Data Ref. 439-002（沈阳故宫）；41.797163, 123.455942；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-qing-beijing",
     "polityId": "polity-cn-qing",
-    "periods": [{ "start": { "year": 1644, "precision": "exact" }, "end": { "year": 1912, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1644,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1912,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "北京",
     "role": "capital",
-    "coordinates": { "latitude": 39.9042, "longitude": 116.4074 },
+    "coordinates": {
+      "latitude": 39.9171,
+      "longitude": 116.3972
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-later-jin" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 439-001 北京故宫（紫禁城）官方登记坐标；顺治元年（1644）十月乙卯朔清廷定鼎燕京（京师），延续至宣统三年十二月（1912年2月）清帝退位。点位仅标示紫禁城皇宫核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-qing-shi-gao",
+        "locator": "卷四·世祖本纪一（顺治元年/1644年十月乙卯朔定鼎燕京）& 卷二十五·宣统皇帝本纪（1912年2月颁布退位诏书）"
+      },
+      {
+        "sourceId": "source-cambridge-china-v9p1-2002",
+        "locator": "Ch. 2 Dennerline (The Shun-chih Reign, pp. 73–119)：1644年清廷定鼎北京并确立京师统治中枢"
+      },
+      {
+        "sourceId": "source-unesco-imperial-palaces",
+        "locator": "World Heritage List Ref. 439（Component 439-001）：The Imperial Palace in Beijing (Forbidden City)"
+      },
+      {
+        "sourceId": "source-unesco-imperial-palaces-maps",
+        "locator": "UNESCO WHC Open Data Ref. 439-001（北京故宫）；39.917118, 116.397151；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-liao-shangjing",
     "polityId": "polity-cn-liao",
-    "periods": [{ "start": { "year": 916, "precision": "exact" }, "end": { "year": 1125, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 918,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1120,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "上京临潢府",
     "role": "capital",
-    "coordinates": { "latitude": 43.993, "longitude": 119.376 },
+    "coordinates": {
+      "latitude": 43.9631,
+      "longitude": 119.3905
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM way 416533409（内蒙古巴林左旗辽上京遗址，historic=archaeological_site），纠正旧坐标偏北落入现代林东镇区约3.5公里之偏差；据《辽史》，神册三年（918）二月始城皇都（天显十三年/938年改称上京临潢府），天庆十年（1120）五月金太祖亲克上京。辽实行五京制与四季捺钵流动朝政，本条定位上京核心期 918—1120，建城前（916—917）与失陷后天祚帝流亡期（1121—1125）均留作未知。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-liao-shi",
+        "locator": "卷一·太祖本纪上（神册三年/918年二月城皇都）、卷三十七·地理志一（天显十三年改上京临潢府）& 卷二十八·天祚皇帝本纪二（天庆十年/1120年五月金主克上京）"
+      },
+      {
+        "sourceId": "source-cambridge-alien-regimes",
+        "locator": "Ch. 1 Twitchett & Tietze (The Liao, pp. 43–153)：918年筑皇都上京、辽五京捺钵制度及1120年金攻陷上京"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 6 (At China's Borders, pp. 122–136)：辽上京皇城与汉城双城遗址规划"
+      },
+      {
+        "sourceId": "source-osm-liao-shangjing",
+        "locator": "OSM way 416533409（辽上京遗址 / Shangjing Archaeological Site）；43.963135, 119.390523；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-jin-huining",
     "polityId": "polity-cn-jin",
-    "periods": [{ "start": { "year": 1115, "precision": "exact" }, "end": { "year": 1153, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1115,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1153,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "会宁府",
     "role": "capital",
-    "coordinates": { "latitude": 45.548, "longitude": 126.967 },
+    "coordinates": {
+      "latitude": 45.4863,
+      "longitude": 126.9695
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM way 1182463844（黑龙江哈尔滨阿城区阿什河街道金上京会宁府遗址），纠正旧坐标误落现代阿城区中心偏北约6.9公里之偏差；收国元年（1115）完颜阿骨打于按出虎水（阿什河）畔建国称帝（天眷元年/1138年号上京会宁府），至海陵王贞元元年（1153）三月正式迁都中都燕京。点位仅标示金上京会宁府遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jin-shi",
+        "locator": "卷二·太祖本纪（收国元年/1115年正月建国称帝）& 卷二十四·地理志上·上京路（天眷元年号上京会宁府，海陵贞元元年/1153年迁都于燕）"
+      },
+      {
+        "sourceId": "source-cambridge-alien-regimes",
+        "locator": "Ch. 3 Franke (The Chin dynasty, pp. 215–320)：1115—1153年金朝上京会宁府早期都城期及1153年迁都中都"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 6 (At China's Borders, pp. 122–136)：金上京会宁府南北双城与皇城遗址格局"
+      },
+      {
+        "sourceId": "source-osm-jin-huining",
+        "locator": "OSM way 1182463844（金上京会宁府遗址）；45.486287, 126.969482；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-jin-zhongdu",
     "polityId": "polity-cn-jin",
-    "periods": [{ "start": { "year": 1153, "precision": "exact" }, "end": { "year": 1214, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1153,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1214,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "中都",
     "role": "capital",
-    "coordinates": { "latitude": 39.9075, "longitude": 116.39723 },
+    "coordinates": {
+      "latitude": 39.9075,
+      "longitude": 116.39723
+    },
     "positionPrecision": "regional",
     "positionNote": "北京市文物局资料明确记载1153年金迁都燕京并称中都，1214年金宣宗弃中都迁汴，1215年蒙古军攻破中都。点位以迁都年1214为适用终点；坐标取 GeoNames 北京城市记录，仅作区域锚点，不表示金中都遗址中心或城址范围。",
     "sourceRefs": [
@@ -1284,34 +2509,106 @@
   {
     "id": "geo-jin-bianjing",
     "polityId": "polity-cn-jin",
-    "periods": [{ "start": { "year": 1214, "precision": "exact" }, "end": { "year": 1234, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1214,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1233,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "汴京",
     "role": "capital",
-    "coordinates": { "latitude": 34.7973, "longitude": 114.3076 },
+    "coordinates": {
+      "latitude": 34.8077,
+      "longitude": 114.3448
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM relation 9905551（河南开封龙亭公园，金南京汴京承继北宋东京皇城遗址核心），纠正旧坐标偏西约3.6公里之偏差；贞祐二年（1214）五月金宣宗自中都南迁南京开封府（汴京），至天兴元年十二月庚子（公历1233年2月）金哀宗出奔归德、天兴二年（1233）正月崔立以汴京降蒙古、四月蒙古军入城。旧终年1234年误把蔡州末年归入汴京，已修正至1233年（1234年蔡州守城阶段留作未知）。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jin-shi",
+        "locator": "卷十四·宣宗本纪上（贞祐二年/1214年五月南迁南京）& 卷十八·哀宗本纪下（天兴元年十二月/公历1233年初出奔归德、天兴二年/1233年崔立降蒙及六月迁蔡州）"
+      },
+      {
+        "sourceId": "source-cambridge-alien-regimes",
+        "locator": "Ch. 3 Franke (The Chin dynasty, pp. 215–320)：1214年金廷南迁汴京至1233年汴京陷落与1234年蔡州覆亡"
+      },
+      {
+        "sourceId": "source-osm-kaifeng-longting",
+        "locator": "OSM relation 9905551（开封龙亭公园，北宋东京与金南京汴京皇城遗址区）；34.807677, 114.344807；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-western-xia-xingqing",
     "polityId": "polity-cn-western-xia",
-    "periods": [{ "start": { "year": 1038, "precision": "exact" }, "end": { "year": 1227, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1038,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1227,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "兴庆府",
     "role": "capital",
-    "coordinates": { "latitude": 38.487, "longitude": 106.23 },
+    "coordinates": {
+      "latitude": 38.4617,
+      "longitude": 106.2774
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM way 632872589（宁夏银川兴庆老城，historic=district，对应西夏兴庆府/中兴府城址核心区），纠正旧坐标误落现代银川城西金凤片区约5.0公里之偏差；大庆三年/天授礼法延祚元年（1038）李元昊称帝定都兴庆府（1205年前后改称中兴府），延续至宝义二年（1227）六月末主李睍出降蒙古。点位仅标示兴庆老城历史核心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-song-shi",
+        "locator": "卷四百八十五·外国传一·夏国上（景祐至宝元间元昊建兴庆府为都、1038年称帝）& 卷四百八十六·夏国下（1227年亡于蒙古）"
+      },
+      {
+        "sourceId": "source-cambridge-alien-regimes",
+        "locator": "Ch. 2 Dunnell (The Hsi Hsia, pp. 154–214)：1038—1227年西夏以兴庆府/中兴府为都城及1227年围城陷落"
+      },
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Ch. 6 (At China's Borders, pp. 122–136)：边疆王朝都城传统与西夏城址形制比较"
+      },
+      {
+        "sourceId": "source-osm-xingqing-old-city",
+        "locator": "OSM way 632872589（银川兴庆老城，historic=district）；38.461730, 106.277393；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-sui-daxing",
     "polityId": "polity-cn-sui",
-    "periods": [{ "start": { "year": 583, "precision": "exact" }, "end": { "year": 618, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 583,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 618,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "大兴城",
     "role": "capital",
-    "coordinates": { "latitude": 34.25833, "longitude": 108.92861 },
+    "coordinates": {
+      "latitude": 34.25833,
+      "longitude": 108.92861
+    },
     "positionPrecision": "regional",
     "positionNote": "西安市地方志资料记载582年营建大兴城、583年隋王朝迁入新都，因此不把隋政权建立年581直接当作大兴城适用起年。坐标取 GeoNames 西安城市记录作区域锚点，不表示大兴城遗址中心、范围或政权疆域。",
     "sourceRefs": [
@@ -1329,22 +2626,67 @@
   {
     "id": "geo-western-jin-luoyang",
     "polityId": "polity-cn-western-jin",
-    "periods": [{ "start": { "year": 265, "precision": "exact" }, "end": { "year": 316, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 265,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 311,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6197, "longitude": 112.454 },
+    "coordinates": {
+      "latitude": 34.7311,
+      "longitude": 112.6214
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-002 汉魏洛阳故城遗址官方坐标，纠正旧坐标误落现代洛阳市区偏西南约19.7公里之偏差；泰始元年（265）十二月司马炎受禅定都洛阳，至永嘉五年（311）六月汉赵军攻陷洛阳、俘晋怀帝（永嘉之乱）。旧记录误将洛阳延续至316年；312—316年西晋残余流亡及晋愍帝长安阶段留作未知不误标洛阳。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jinshu",
+        "locator": "卷三·武帝纪（泰始元年/265年十二月即洛阳宫受禅）& 卷五·孝怀帝纪（永嘉五年/311年六月刘曜等攻陷洛阳、帝蒙尘平阳）"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Ch. 4 Chaussende (Western Jin, pp. 79–95)：265—311年西晋定都洛阳与311年永嘉之乱陷落"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads",
+        "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-eastern-jin-jiankang",
     "polityId": "polity-cn-eastern-jin",
-    "periods": [{ "start": { "year": 317, "precision": "exact" }, "end": { "year": 420, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 317,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 420,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建康",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "regional",
     "positionNote": "南京市政府历史页明确记载当时称建康的南京继续作为东晋首都；坐标取 GeoNames 南京城市记录作区域锚点，不表示东晋建康城核心、范围或政权疆域。",
     "sourceRefs": [
@@ -1360,60 +2702,260 @@
     "confidence": "medium"
   },
   {
+    "id": "geo-balhae-zhongjing",
+    "polityId": "polity-balhae",
+    "periods": [
+      {
+        "start": {
+          "year": 742,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 755,
+          "precision": "circa"
+        }
+      }
+    ],
+    "placeName": "中京显德府",
+    "role": "capital",
+    "coordinates": {
+      "latitude": 42.7101,
+      "longitude": 129.1489
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM node 12803569682（吉林延边和龙市西城镇渤海中京城遗址 / 西古城）；《新唐书·渤海传》记中京显德府位于上京之南并载天宝末迁都上京，现代考古发掘与文献综合研究（Song Yubin 2010；Lu & Wang 2022）将渤海文王大钦茂于唐天宝年间（约742—755/756年）驻跸之中京显德府定位于和龙西古城遗址。点位仅标示渤海中京显德府遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-xin-tangshu",
+        "locator": "卷二百一十九·北狄传·渤海：记渤海五京「以肃慎故地为上京，曰龙泉府……其南为中京，曰显德府」，并载天宝末大钦茂徙上京"
+      },
+      {
+        "sourceId": "source-song-bohai-capitals-2010",
+        "locator": "pp. 83–90：渤海国中京显德府（今吉林和龙西古城遗址）考古格局及约742—755年都城期"
+      },
+      {
+        "sourceId": "source-lu-wang-bohai-shangjing-2022",
+        "locator": "pp. 11–19：据丙申（756年）纪年陶片与文献论证渤海于天宝末（约755/756年）迁往上京龙泉府之年代界标"
+      },
+      {
+        "sourceId": "source-osm-balhae-zhongjing",
+        "locator": "OSM node 12803569682（渤海中京城遗址 / 西古城）；42.710112, 129.148908；2026-11-30检索"
+      }
+    ],
+    "confidence": "medium",
+    "confidenceNote": "中京显德府（和龙西古城遗址）建都与迁往上京的具体年份系结合《新唐书》与考古断代综合推定，采用约年口径。"
+  },
+  {
     "id": "geo-balhae-shangjing",
     "polityId": "polity-balhae",
-    "periods": [{ "start": { "year": 698, "precision": "exact" }, "end": { "year": 926, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 755,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 785,
+          "precision": "circa"
+        }
+      },
+      {
+        "start": {
+          "year": 794,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 926,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "上京龙泉府",
     "role": "capital",
-    "coordinates": { "latitude": 44.34, "longitude": 129.47 },
+    "coordinates": {
+      "latitude": 44.1325,
+      "longitude": 129.1428
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-history-korea-balhae-culture" }],
+    "positionNote": "坐标取自 OSM way 680739966（黑龙江宁安市渤海镇渤海国上京龙泉府遗址，historic=ruins），纠正旧坐标（44.34, 129.47）偏东北逾34.8公里之重大偏差；据《新唐书·渤海传》及考古断代，渤海文王大钦茂于天宝末（约755年）始迁都上京龙泉府，贞元初（约785年）东南徙东京龙原府，成王大华玙于794年复还上京直至926年契丹攻灭渤海。旧记录将698—754年旧国/中京期与786—793年东京期一并错标上京，现已拆为两段并诚实留白。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-xin-tangshu",
+        "locator": "卷二百一十九·北狄传·渤海：天宝末大钦茂徙上京（忽汗河之东，龙泉府），贞元时东南徙东京，成王华玙复还上京改年中兴"
+      },
+      {
+        "sourceId": "source-lu-wang-bohai-shangjing-2022",
+        "locator": "pp. 11–19：结合文献与丙申（756年）纪年陶片论证渤海初迁上京（约755/756年）与794年复都上京年代"
+      },
+      {
+        "sourceId": "source-song-bohai-capitals-2010",
+        "locator": "pp. 83–90：渤海国上京龙泉府（今宁安渤海镇）城址格局与多都迁徙分期（约755—785、794—926）"
+      },
+      {
+        "sourceId": "source-osm-balhae-shangjing",
+        "locator": "OSM way 680739966（渤海国上京龙泉府遗址 / Shangjing Longquanfu）；44.132469, 129.142832；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-dali-capital",
     "polityId": "polity-dali",
-    "periods": [{ "start": { "year": 937, "precision": "exact" }, "end": { "year": 1253, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 937,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1253,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "羊苴咩城",
     "role": "capital",
-    "coordinates": { "latitude": 25.606, "longitude": 100.267 },
+    "coordinates": {
+      "latitude": 25.7011,
+      "longitude": 100.1458
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM node 9883580615（云南大理古城片区阳苴咩城遗址，historic=archaeological_site），纠正旧坐标（25.606, 100.267）误落东南约16.1公里现代下关市区之重大偏差；937年段思平建大理国仍都羊苴咩城（1094—1096年高升泰短暂改称大中国后段氏复国仍都于此），至蒙古宪宗三年（1253）忽必烈率蒙古军攻破大理城。点位仅标示羊苴咩城遗址位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-yuan-shi",
+        "locator": "卷六十一·地理志四·大理路（异牟寻迁于羊苴咩城、后段氏更名大理，元世祖征大理降其王段氏）& 卷四·世祖本纪一（宪宗三年/1253年十二月丙辰忽必烈军薄大理城）"
+      },
+      {
+        "sourceId": "source-hayashi-nanzhao-dali-1999",
+        "locator": "pp. 28–54：大理国承继羊苴咩城为首都与都城行政体系"
+      },
+      {
+        "sourceId": "source-bryson-goddess-frontier-2016",
+        "locator": "Introduction (pp. 1–20) & Ch. 1 (Baijie's Background, pp. 21–50)：937—1253年大理国以洱海盆地羊苴咩城为政治中心"
+      },
+      {
+        "sourceId": "source-osm-dali-yangjumie",
+        "locator": "OSM node 9883580615（阳苴咩城遗址 / Yangjumei City Ruins）；25.701128, 100.145825；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-nanzhao-taihe",
     "polityId": "polity-nanzhao",
-    "periods": [{ "start": { "year": 738, "precision": "exact" }, "end": { "year": 902, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 738,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 779,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "太和城",
     "role": "capital",
-    "coordinates": { "latitude": 25.7, "longitude": 100.18 },
+    "coordinates": {
+      "latitude": 25.6348,
+      "longitude": 100.1978
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标取自 OSM node 1506012235（云南大理太和村南诏德化碑，屹立于南诏太和城遗址核心），纠正旧坐标（25.70, 100.18）误落以北约7.5公里大理古城一带之偏差；据《资治通鉴》与《新唐书》，开元二十六年（738）皮逻阁并六诏徙居大和城（太和城），至大历十四年（779）异牟寻北迁羊苴咩城。旧记录误将太和城延至902年，现修正为738—779年，780—902年南诏羊苴咩城阶段暂留未知。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-xin-tangshu",
+        "locator": "卷二百二十二上·南蛮传上·南诏上：开元末皮逻阁取大和城（太和城），后世王都羊苴咩城"
+      },
+      {
+        "sourceId": "source-wikisource-zizhi-tongjian",
+        "locator": "卷二百一十四（开元二十六年/738年皮逻阁徙居大和城）& 卷二百二十六（大历十四年/779年异牟寻筑苴咩城徙居之）"
+      },
+      {
+        "sourceId": "source-hayashi-nanzhao-dali-1999",
+        "locator": "pp. 28–54：南诏前期都太和城（738—779）与异牟寻迁都羊苴咩城之都城演变"
+      },
+      {
+        "sourceId": "source-osm-nanzhao-taihe",
+        "locator": "OSM node 1506012235（南诏德化碑 / 太和城遗址核心）；25.634761, 100.197780；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-tibet-lhasa",
     "polityId": "polity-tibet-empire",
-    "periods": [{ "start": { "year": 618, "precision": "exact" }, "end": { "year": 842, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 633,
+          "precision": "circa"
+        },
+        "end": {
+          "year": 842,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "逻些",
-    "role": "capital",
-    "coordinates": { "latitude": 29.654, "longitude": 91.117 },
+    "role": "political-center",
+    "coordinates": {
+      "latitude": 29.6555,
+      "longitude": 91.1184
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-li-tang-tibet-treaty" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 707-001 拉萨布达拉宫官方登记坐标；《旧唐书》称吐蕃国都为逻些城，但《吐蕃编年史》研究表明吐蕃赞普实行冬夏迁徙的流动王廷（pho brang）体制，拉萨/逻些（Ra sa）自松赞干布约633年起作为核心礼仪、盟誓（如821—822年唐蕃会盟碑）与政治中心而非全年固定都城，故角色定为 political-center，618—632年雅隆河谷早期阶段诚实留白。点位不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-wikisource-jiu-tangshu",
+        "locator": "卷一百九十六上·吐蕃传上：其国都城号为逻些城"
+      },
+      {
+        "sourceId": "source-dotson-old-tibetan-annals-2009",
+        "locator": "Introduction & Annotated Translation：吐蕃帝国流动王廷（pho brang）体制与逻些（Ra sa / Lhasa）作为宗教政治核心节点"
+      },
+      {
+        "sourceId": "source-beckwith-tibetan-empire-1987",
+        "locator": "Prologue (pp. 3–10), Ch. 1 (pp. 11–36) & Ch. 6 (The Late Empire, pp. 143–172)：7世纪松赞干布整合吐蕃至842年帝国瓦解之核心政治中心脉络"
+      },
+      {
+        "sourceId": "source-li-tang-tibet-treaty",
+        "locator": "pp. 1–99：821—822年唐蕃长庆会盟碑立于逻些（拉萨）大昭寺前之实证"
+      },
+      {
+        "sourceId": "source-unesco-potala",
+        "locator": "World Heritage List Ref. 707（Short description）：自7世纪起布达拉宫与大昭寺所在拉萨的传统行政与宗教中心地位"
+      },
+      {
+        "sourceId": "source-unesco-potala-maps",
+        "locator": "UNESCO WHC Open Data Ref. 707-001（Potala Palace, Lhasa）；29.655485, 91.118418；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-mongol-karakorum",
     "polityId": "polity-mongol-empire",
-    "periods": [{ "start": { "year": 1235, "precision": "exact" }, "end": { "year": 1260, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1235,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1260,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "哈拉和林",
     "role": "capital",
-    "coordinates": { "latitude": 47.2147, "longitude": 102.8488 },
+    "coordinates": {
+      "latitude": 47.2147,
+      "longitude": 102.8488
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标定位至蒙古国鄂尔浑河谷哈拉和林古城考古遗址（OSM way 245259484），仅用于标示1235年窝阔台筑城定都至1260年忽必烈与阿里不哥争位、帝国政治中心南移开平/大都期间大蒙古国都城遗址大致位置，不表示政权疆域。",
     "sourceRefs": [
@@ -1439,302 +2981,872 @@
   {
     "id": "geo-eastern-zhou-luoyi",
     "polityId": "polity-cn-eastern-zhou",
-    "periods": [{ "start": { "year": -770, "precision": "exact" }, "end": { "year": -256, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": -770,
+          "precision": "exact"
+        },
+        "end": {
+          "year": -256,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛邑",
     "role": "capital",
-    "coordinates": { "latitude": 34.6196539, "longitude": 112.4477046 },
+    "coordinates": {
+      "latitude": 34.6196539,
+      "longitude": 112.4477046
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今洛阳的历史都城定位；洛邑与周王室东迁后的王城遗址并非现代行政中心本身，点位仅表示都城位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索" }, { "sourceId": "source-accws-ancient-capitals", "locator": "The Ancient Capital Cities: Luoyang served as the capital of Eastern Zhou" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-accws-ancient-capitals",
+        "locator": "The Ancient Capital Cities: Luoyang served as the capital of Eastern Zhou"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-xin-changan",
     "polityId": "polity-cn-xin",
-    "periods": [{ "start": { "year": 9, "precision": "exact" }, "end": { "year": 23, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 9,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 23,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应汉长安城所在的今西安区域；历史都城遗址与现代城市范围不完全重合，点位仅作浏览定位，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-ccdi-xin-fall", "locator": "公元20年代：王莽新朝与长安政局" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里落入现代城北之偏差）；王莽新朝沿用汉长安城（改称常安）。点位仅作历史都城遗址定位，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-ccdi-xin-fall",
+        "locator": "公元20年代：王莽新朝与长安政局"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-former-liang-guzang",
     "polityId": "polity-cn-former-liang",
-    "periods": [{ "start": { "year": 301, "precision": "exact" }, "end": { "year": 376, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 301,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 376,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "姑臧",
     "role": "capital",
-    "coordinates": { "latitude": 37.9277838, "longitude": 102.6348615 },
+    "coordinates": {
+      "latitude": 37.9277838,
+      "longitude": 102.6348615
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今武威的历史姑臧城区域；现代武威城区与古城遗址并非同一边界，点位仅表示前凉都城，不表示河西政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244082207（Wuwei）；37.9277838, 102.6348615；2026-09-16检索" }, { "sourceId": "source-dpm-sixteen-kingdoms", "locator": "十六国：前凉政权与姑臧" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244082207（Wuwei）；37.9277838, 102.6348615；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-dpm-sixteen-kingdoms",
+        "locator": "十六国：前凉政权与姑臧"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-cheng-han-chengdu",
     "polityId": "polity-cn-cheng-han",
-    "periods": [{ "start": { "year": 304, "precision": "exact" }, "end": { "year": 347, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 304,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 347,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "成都",
     "role": "capital",
-    "coordinates": { "latitude": 30.659867, "longitude": 104.063315 },
+    "coordinates": {
+      "latitude": 30.659867,
+      "longitude": 104.063315
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今成都的历史城市区域；古代成都城与现代市区不完全重合，点位仅表示成汉政治中心，不表示蜀地政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索" }, { "sourceId": "source-dpm-sixteen-kingdoms", "locator": "十六国：成汉政权与成都" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-dpm-sixteen-kingdoms",
+        "locator": "十六国：成汉政权与成都"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-han-zhao-pingyang",
     "polityId": "polity-cn-han-zhao",
-    "periods": [{ "start": { "year": 304, "precision": "exact" }, "end": { "year": 318, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 304,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 318,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "平阳",
     "role": "capital",
-    "coordinates": { "latitude": 36.088, "longitude": 111.519 },
+    "coordinates": {
+      "latitude": 36.0833,
+      "longitude": 111.5083
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今临汾的平阳历史区域；古平阳城址与现代行政范围不完全重合，采用 regional 精度，点位仅表示汉赵早期都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-sixteen-kingdoms", "locator": "十六国：汉赵早期都城平阳" }],
+    "positionNote": "坐标取自 OSM node 6160828809（山西临汾市尧都区，古平阳历史城市核心）；古平阳城址与现代行政范围不完全重合，采用 regional 精度，点位仅表示汉赵早期都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-dpm-sixteen-kingdoms",
+        "locator": "十六国：汉赵早期都城平阳"
+      },
+      {
+        "sourceId": "source-osm-linfen-pingyang",
+        "locator": "OSM node 6160828809（临汾市尧都区，古平阳历史核心）；36.083306, 111.508320；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "平阳的历史城址与现代临汾的对应为区域性定位；本条只表达早期政治中心，不把坐标当作精确遗址边界。"
   },
   {
     "id": "geo-han-zhao-changan",
     "polityId": "polity-cn-han-zhao",
-    "periods": [{ "start": { "year": 319, "precision": "exact" }, "end": { "year": 329, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 319,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 329,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应汉长安城所在的今西安区域；点位只表示汉赵后期迁都后的都城位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-sixteen-kingdoms", "locator": "十六国：汉赵后期长安政治中心" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；点位只表示319年刘曜迁都后的汉赵（前赵）后期都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-dpm-sixteen-kingdoms",
+        "locator": "十六国：汉赵后期长安政治中心"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-former-qin-changan",
     "polityId": "polity-cn-former-qin",
-    "periods": [{ "start": { "year": 351, "precision": "exact" }, "end": { "year": 394, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 351,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 394,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今西安的长安历史都城区域；现代城市范围不等于前秦控制范围，点位仅表示政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-sixteen-kingdoms", "locator": "十六国：前秦以长安为都" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；前秦以汉长安城为都，点位仅表示政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-dpm-sixteen-kingdoms",
+        "locator": "十六国：前秦以长安为都"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-eastern-wei-ye",
     "polityId": "polity-cn-eastern-wei",
-    "periods": [{ "start": { "year": 534, "precision": "exact" }, "end": { "year": 550, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 534,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 550,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "邺城",
     "role": "capital",
-    "coordinates": { "latitude": 36.34, "longitude": 114.61 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今河北临漳邺城遗址区域；遗址范围和现代行政区不等同，采用 regional 精度，点位仅表示东魏都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-steinhardt-imperial-capitals", "locator": "Plan of Ye of the Eastern Wei (534–550)" }, { "sourceId": "source-unesco-ancient-capital-sites", "locator": "Site of Yecheng City" }],
+    "coordinates": {
+      "latitude": 36.2883,
+      "longitude": 114.4142
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 587955769（河北临漳县西南邺城博物馆，位于邺城考古遗址区内），纠正旧坐标（36.34, 114.61）误落现代临漳县城偏东约18.5公里之偏差；点位仅表示东魏邺城都城遗址，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "Plan of Ye of the Eastern Wei (534–550)"
+      },
+      {
+        "sourceId": "source-unesco-ancient-capital-sites",
+        "locator": "Site of Yecheng City"
+      },
+      {
+        "sourceId": "source-osm-yecheng-museum",
+        "locator": "OSM way 587955769（邺城博物馆，临漳邺城考古遗址区）；36.288328, 114.414201；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-western-wei-changan",
     "polityId": "polity-cn-western-wei",
-    "periods": [{ "start": { "year": 535, "precision": "exact" }, "end": { "year": 557, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 535,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 557,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今西安的长安历史都城区域；历史城址与现代城市不完全重合，点位仅表示西魏都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-steinhardt-imperial-capitals", "locator": "From 535 to 557, Chang’an was the Western Wei capital" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；西魏沿用汉长安城，点位仅表示西魏都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-steinhardt-imperial-capitals",
+        "locator": "From 535 to 557, Chang’an was the Western Wei capital"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-liu-song-jiankang",
     "polityId": "polity-cn-liu-song",
-    "periods": [{ "start": { "year": 420, "precision": "exact" }, "end": { "year": 479, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 420,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 479,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建康",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用GeoNames南京Feature 1799962作为建康城区域参照；历史城址与现代市区不完全重合，点位仅表示刘宋都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-locator-review-geonames-nanjing", "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照" }, { "sourceId": "source-cambridge-six-dynasties-capitals", "locator": "Jiankang (modern Nanjing) served as the capital of the Song" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties-capitals",
+        "locator": "Jiankang (modern Nanjing) served as the capital of the Song"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-qi-jiankang",
     "polityId": "polity-cn-southern-qi",
-    "periods": [{ "start": { "year": 479, "precision": "exact" }, "end": { "year": 502, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 479,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 502,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建康",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用GeoNames南京Feature 1799962作为建康城区域参照；历史城址与现代市区不完全重合，点位仅表示南齐都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-locator-review-geonames-nanjing", "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照" }, { "sourceId": "source-cambridge-six-dynasties-capitals", "locator": "Jiankang (modern Nanjing) served as the capital of Qi" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties-capitals",
+        "locator": "Jiankang (modern Nanjing) served as the capital of Qi"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-liang-jiankang",
     "polityId": "polity-cn-liang",
-    "periods": [{ "start": { "year": 502, "precision": "exact" }, "end": { "year": 557, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 502,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 557,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建康",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用GeoNames南京Feature 1799962作为建康城区域参照；历史城址与现代市区不完全重合，点位仅表示梁都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-locator-review-geonames-nanjing", "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照" }, { "sourceId": "source-cambridge-six-dynasties-capitals", "locator": "Jiankang (modern Nanjing) served as the capital of Liang" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties-capitals",
+        "locator": "Jiankang (modern Nanjing) served as the capital of Liang"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-chen-jiankang",
     "polityId": "polity-cn-chen",
-    "periods": [{ "start": { "year": 557, "precision": "exact" }, "end": { "year": 589, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 557,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 589,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "建康",
     "role": "capital",
-    "coordinates": { "latitude": 32.06167, "longitude": 118.77778 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标采用GeoNames南京Feature 1799962作为建康城区域参照；历史城址与现代市区不完全重合，点位仅表示陈都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-locator-review-geonames-nanjing", "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照" }, { "sourceId": "source-cambridge-six-dynasties-capitals", "locator": "Jiankang (modern Nanjing) served as the capital of Chen" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties-capitals",
+        "locator": "Jiankang (modern Nanjing) served as the capital of Chen"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-wu-zhou-luoyang",
     "polityId": "polity-cn-wu-zhou",
-    "periods": [{ "start": { "year": 690, "precision": "exact" }, "end": { "year": 705, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 690,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 705,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6196539, "longitude": 112.4477046 },
+    "coordinates": {
+      "latitude": 34.6196539,
+      "longitude": 112.4477046
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今洛阳的历史都城区域；武周时期洛阳承担帝都功能，点位仅表示都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索" }, { "sourceId": "source-accws-ancient-capitals", "locator": "The Ancient Capital Cities: Luoyang served as capital during the Wuzhou era" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-accws-ancient-capitals",
+        "locator": "The Ancient Capital Cities: Luoyang served as capital during the Wuzhou era"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-liang-kaifeng",
     "polityId": "polity-cn-later-liang-zhu",
-    "periods": [{ "start": { "year": 907, "precision": "exact" }, "end": { "year": 923, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 907,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 923,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "开封",
     "role": "capital",
-    "coordinates": { "latitude": 34.7990966, "longitude": 114.3054796 },
+    "coordinates": {
+      "latitude": 34.7990966,
+      "longitude": 114.3054796
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今开封的汴州—开封历史城市区域；现代城区不等同于后梁疆域，点位仅表示都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索" }, { "sourceId": "source-accws-ancient-capitals", "locator": "The Ancient Capital Cities: Kaifeng served as the capital of Later Liang" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-accws-ancient-capitals",
+        "locator": "The Ancient Capital Cities: Kaifeng served as the capital of Later Liang"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-tang-luoyang",
     "polityId": "polity-cn-later-tang",
-    "periods": [{ "start": { "year": 923, "precision": "exact" }, "end": { "year": 936, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 923,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 936,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "洛阳",
     "role": "capital",
-    "coordinates": { "latitude": 34.6196539, "longitude": 112.4477046 },
+    "coordinates": {
+      "latitude": 34.6196539,
+      "longitude": 112.4477046
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今洛阳的历史都城区域；后唐都城遗址与现代城市范围不完全重合，点位仅表示都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索" }, { "sourceId": "source-accws-ancient-capitals", "locator": "The Ancient Capital Cities: Luoyang served as the capital of Later Tang" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 3246491（Luoyang）；34.6196539, 112.4477046；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-accws-ancient-capitals",
+        "locator": "The Ancient Capital Cities: Luoyang served as the capital of Later Tang"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-wuyue-qiantang",
     "polityId": "polity-cn-wuyue",
-    "periods": [{ "start": { "year": 907, "precision": "exact" }, "end": { "year": 978, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 907,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 978,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "钱塘",
     "role": "capital",
-    "coordinates": { "latitude": 30.2741, "longitude": 120.1551 },
+    "coordinates": {
+      "latitude": 30.22,
+      "longitude": 120.1626
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今杭州的钱塘—杭州历史城市区域；历史钱塘城与现代杭州行政范围不完全重合，点位仅表示吴越政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mdpi-wuyue-qiantang", "locator": "The Flourishing of Wuyue: Qiantang and Hangzhou" }],
+    "positionNote": "坐标取自 OSM node 11542293992（杭州凤凰山南麓吴越乾德三年/965年梵天寺经幢，紧邻吴越王宫遗址区），纠正旧坐标误落城北武林广场偏北约6.1公里之偏差；点位仅表示吴越政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mdpi-wuyue-qiantang",
+        "locator": "The Flourishing of Wuyue: Qiantang and Hangzhou"
+      },
+      {
+        "sourceId": "source-osm-wuyue-fantiansi",
+        "locator": "OSM node 11542293992（梵天寺经幢，吴越钱塘凤凰山宫城片区）；30.220026, 120.162568；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-tang-jinling",
     "polityId": "polity-cn-southern-tang",
-    "periods": [{ "start": { "year": 937, "precision": "exact" }, "end": { "year": 976, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 937,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 976,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "金陵",
     "role": "capital",
-    "coordinates": { "latitude": 32.0603, "longitude": 118.7969 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今南京的金陵—建康历史城市区域；现代南京行政范围不等同于南唐控制范围，点位仅表示都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-ucsd-five-dynasties", "locator": "Ten Kingdoms: Southern Tang and Jinling" }],
+    "positionNote": "坐标采用既有核实的 GeoNames Feature 1799962（南京历史城区参照，与东晋、南朝、明代南京点位一致）；现代南京行政范围不等同于南唐控制范围，点位仅表示金陵都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-ucsd-five-dynasties",
+        "locator": "Ten Kingdoms: Southern Tang and Jinling"
+      },
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "南唐都城在不同资料中常以金陵、江宁或建康等名称表达；本条统一为中文界面可理解的历史地点名，并用现代南京作近似定位。"
   },
   {
     "id": "geo-later-jin-jurchen-hetuala",
     "polityId": "polity-cn-later-jin-jurchen",
-    "periods": [{ "start": { "year": 1616, "precision": "exact" }, "end": { "year": 1621, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1616,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1621,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "赫图阿拉",
     "role": "capital",
-    "coordinates": { "latitude": 41.73, "longitude": 125.04 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今辽宁新宾永陵镇赫图阿拉遗址区域；遗址位置只能作 regional 浏览定位，点位仅表示后金早期都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-brill-manchu-capitals", "locator": "The Manchu Capital Cities before the Conquest of China: Hetu Ala" }],
+    "coordinates": {
+      "latitude": 41.7023,
+      "longitude": 124.8591
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 689692795（辽宁抚顺新宾满族自治县赫图阿拉城遗址，historic=archaeological_site），纠正旧坐标（41.73, 125.04）偏东约15.3公里之重大偏差；点位仅表示后金1616—1621年早期都城赫图阿拉遗址，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-brill-manchu-capitals",
+        "locator": "The Manchu Capital Cities before the Conquest of China: Hetu Ala"
+      },
+      {
+        "sourceId": "source-osm-hetuala",
+        "locator": "OSM way 689692795（赫图阿拉城 / Hetu Ala 考古遗址）；41.702262, 124.859076；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-jin-jurchen-shengjing",
     "polityId": "polity-cn-later-jin-jurchen",
-    "periods": [{ "start": { "year": 1625, "precision": "exact" }, "end": { "year": 1636, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1625,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1636,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "盛京",
     "role": "capital",
-    "coordinates": { "latitude": 41.8057, "longitude": 123.4315 },
+    "coordinates": {
+      "latitude": 41.7972,
+      "longitude": 123.4559
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今沈阳的盛京历史城市区域；现代沈阳行政范围不等同于后金疆域，点位仅表示1625年迁都后的政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-brill-manchu-capitals", "locator": "The Manchu Capital Cities before the Conquest of China: Shengjing 1625–1644" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 439-002 沈阳故宫官方登记坐标（与清代盛京点位一致）；点位仅表示1625年努尔哈赤迁都沈阳至1636年改国号大清前之后金盛京政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-brill-manchu-capitals",
+        "locator": "The Manchu Capital Cities before the Conquest of China: Shengjing 1625–1644"
+      },
+      {
+        "sourceId": "source-unesco-imperial-palaces-maps",
+        "locator": "UNESCO WHC Open Data Ref. 439-002（沈阳故宫）；41.797163, 123.455942；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-zhao-xiangguo",
     "polityId": "polity-cn-later-zhao",
-    "periods": [{ "start": { "year": 319, "precision": "exact" }, "end": { "year": 334, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 319,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 334,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "襄国",
     "role": "capital",
-    "coordinates": { "latitude": 37.0706, "longitude": 114.5044 },
+    "coordinates": {
+      "latitude": 37.0661,
+      "longitude": 114.502
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今邢台的襄国历史区域；古城遗址与现代市区并非同一边界，点位仅表示后赵早期都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Later Zhao founded at Xiangguo" }],
+    "positionNote": "坐标取自 OSM way 438781737（河北邢台襄都区清风楼，古襄国城址核心片区）；古城遗址与现代市区并非同一边界，点位仅表示后赵早期都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Later Zhao founded at Xiangguo"
+      },
+      {
+        "sourceId": "source-osm-xingtai-qingfenglou",
+        "locator": "OSM way 438781737（邢台清风楼，古襄国城核心片区）；37.066052, 114.501980；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "襄国故城只采用今邢台的区域级坐标，不把现代城市中心解释为精确遗址位置。"
   },
   {
     "id": "geo-former-yan-longcheng",
     "polityId": "polity-cn-former-yan",
-    "periods": [{ "start": { "year": 342, "precision": "exact" }, "end": { "year": 349, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 342,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 349,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "龙城",
     "role": "capital",
-    "coordinates": { "latitude": 41.5737, "longitude": 120.4504 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今辽宁朝阳的龙城历史区域；古城范围与现代城市不完全重合，点位仅表示前燕迁都后的政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Former Yan capital at Longcheng from 342" }],
+    "coordinates": {
+      "latitude": 41.5791,
+      "longitude": 120.4565
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 1033422167（辽宁朝阳双塔区朝阳北塔，建于三燕龙城和龙宫遗址之上）；点位仅表示前燕342—349年迁都龙城后的政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Former Yan capital at Longcheng from 342"
+      },
+      {
+        "sourceId": "source-osm-chaoyang-beita",
+        "locator": "OSM way 1033422167（朝阳北塔，三燕龙城和龙宫遗址）；41.579144, 120.456457；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-qin-changan",
     "polityId": "polity-cn-later-qin",
-    "periods": [{ "start": { "year": 384, "precision": "exact" }, "end": { "year": 417, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 384,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 417,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今西安的长安历史都城区域；历史城址与现代城市不完全重合，点位仅表示后秦政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Later Qin court at Chang'an" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；后秦沿用汉长安故城，点位仅表示政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Later Qin court at Chang'an"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-yan-zhongshan",
     "polityId": "polity-cn-later-yan",
-    "periods": [{ "start": { "year": 386, "precision": "exact" }, "end": { "year": 396, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 386,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 396,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "中山",
     "role": "capital",
-    "coordinates": { "latitude": 38.5163, "longitude": 114.9904 },
+    "coordinates": {
+      "latitude": 38.5112,
+      "longitude": 114.997
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今河北定州的中山历史区域；古城与现代行政范围不等同，点位仅表示后燕前期都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Later Yan capital at Zhongshan before the Northern Wei invasion" }],
+    "positionNote": "坐标取自 OSM relation 3560111（河北定州市，古中山城址所在区域）；古城与现代行政范围不等同，点位仅表示后燕前期都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Later Yan capital at Zhongshan before the Northern Wei invasion"
+      },
+      {
+        "sourceId": "source-osm-dingzhou-zhongshan",
+        "locator": "OSM relation 3560111（河北定州市，古中山片区）；38.511218, 114.997004；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "中山古城采用今定州的区域级定位；不把现代城市坐标当作宫城遗址坐标。"
   },
   {
     "id": "geo-western-qin-jincheng",
     "polityId": "polity-cn-western-qin",
-    "periods": [{ "start": { "year": 388, "precision": "exact" }, "end": { "year": 395, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 388,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 395,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "金城",
     "role": "capital",
-    "coordinates": { "latitude": 36.05701, "longitude": 103.83987 },
+    "coordinates": {
+      "latitude": 36.05701,
+      "longitude": 103.83987
+    },
     "positionPrecision": "regional",
     "positionNote": "按388年迁都金城、395年六月迁苑川西城的口径；首尾年表示年内曾为都，因此395年与苑川并存。坐标取现代兰州城市记录作金城所在区域的浏览锚点，不表示古城、宫城或政权疆域。",
     "sourceRefs": [
@@ -1753,50 +3865,142 @@
   {
     "id": "geo-later-liang-lu-guzang",
     "polityId": "polity-cn-later-liang-lu",
-    "periods": [{ "start": { "year": 386, "precision": "exact" }, "end": { "year": 403, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 386,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 403,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "姑臧",
     "role": "capital",
-    "coordinates": { "latitude": 37.9277838, "longitude": 102.6348615 },
+    "coordinates": {
+      "latitude": 37.9277838,
+      "longitude": 102.6348615
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今武威的姑臧历史城市区域；现代城区与古城遗址并非同一边界，点位仅表示后凉都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244082207（Wuwei）；37.9277838, 102.6348615；2026-09-16检索" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Later Liang capital at Guzang" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244082207（Wuwei）；37.9277838, 102.6348615；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Later Liang capital at Guzang"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-liang-ledu",
     "polityId": "polity-cn-southern-liang-tufa",
-    "periods": [{ "start": { "year": 410, "precision": "exact" }, "end": { "year": 414, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 410,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 414,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "乐都",
     "role": "capital",
-    "coordinates": { "latitude": 36.4805, "longitude": 102.4017 },
+    "coordinates": {
+      "latitude": 36.4823,
+      "longitude": 102.4013
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今海东市乐都区；南凉曾多次迁都，本条只表示410—414年回迁乐都后的政治中心，不表示其他年份都城或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Southern Liang return to Ledu" }],
+    "positionNote": "坐标取自 OSM node 3308209775（青海海东市乐都区碾伯镇）；南凉曾多次迁都，本条只表示410—414年回迁乐都后的政治中心，不表示其他年份都城或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Southern Liang return to Ledu"
+      },
+      {
+        "sourceId": "source-osm-ledu",
+        "locator": "OSM node 3308209775（海东市乐都区碾伯镇）；36.482327, 102.401252；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "乐都历史城址采用现代区级 regional 坐标，不解释为精确宫城位置。"
   },
   {
     "id": "geo-northern-liang-zhangye",
     "polityId": "polity-cn-northern-liang",
-    "periods": [{ "start": { "year": 398, "precision": "exact" }, "end": { "year": 411, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 398,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 411,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "张掖",
     "role": "capital",
-    "coordinates": { "latitude": 38.9259, "longitude": 100.4498 },
+    "coordinates": {
+      "latitude": 38.9365,
+      "longitude": 100.4556
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今张掖的历史城市区域；北凉后来迁都姑臧，本条仅表示398—411年的都城，不表示整个存续期或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Northern Liang at Zhangye before the move to Guzang" }],
+    "positionNote": "坐标取自 OSM node 244082916（甘肃张掖市甘州区历史城区）；北凉后来迁都姑臧，本条仅表示398—411年的都城，不表示整个存续期或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Northern Liang at Zhangye before the move to Guzang"
+      },
+      {
+        "sourceId": "source-osm-zhangye",
+        "locator": "OSM node 244082916（张掖市甘州区历史城区）；38.936513, 100.455633；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-yan-guanggu",
     "polityId": "polity-cn-southern-yan",
-    "periods": [{ "start": { "year": 399, "precision": "exact" }, "end": { "year": 410, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 399,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 410,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "广固",
     "role": "capital",
-    "coordinates": { "latitude": 36.6846, "longitude": 118.4797 },
+    "coordinates": {
+      "latitude": 36.6774,
+      "longitude": 118.4735
+    },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今山东青州的广固历史区域；古城遗址与现代城区不完全重合，点位仅表示南燕迁入山东后的都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Southern Yan capital at Guanggu" }],
+    "positionNote": "坐标取自 OSM way 587796130（山东青州古城，南燕广固城遗址位于其西北约4公里）；遗址与现代城区不完全重合，采用 regional 精度，点位仅表示南燕迁入山东后的都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Southern Yan capital at Guanggu"
+      },
+      {
+        "sourceId": "source-osm-qingzhou-ancient-city",
+        "locator": "OSM way 587796130（青州古城，广固城遗址东南侧区域参照）；36.677431, 118.473507；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
     "confidenceNote": "广固故城采用今青州的区域级定位，不把现代城市中心解释为精确遗址。"
   },
@@ -1848,194 +4052,562 @@
   {
     "id": "geo-hu-xia-tongwan",
     "polityId": "polity-cn-hu-xia",
-    "periods": [{ "start": { "year": 413, "precision": "exact" }, "end": { "year": 427, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 413,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 427,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "统万城",
     "role": "capital",
-    "coordinates": { "latitude": 38.0005, "longitude": 108.8515 },
+    "coordinates": {
+      "latitude": 37.9992,
+      "longitude": 108.8539
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今陕西靖边统万城遗址区域；点位只表示413年营建后的胡夏都城，不表示建城前政治中心或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Helian Xia capital at Tongwan" }],
+    "positionNote": "坐标取自 OSM way 1378099632（陕西榆林靖边县统万城国家考古遗址公园，historic=archaeological_site）；点位只表示413年营建后的胡夏都城，不表示建城前政治中心或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Helian Xia capital at Tongwan"
+      },
+      {
+        "sourceId": "source-osm-tongwancheng",
+        "locator": "OSM way 1378099632（统万城国家考古遗址公园）；37.999163, 108.853937；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-northern-yan-longcheng",
     "polityId": "polity-cn-northern-yan",
-    "periods": [{ "start": { "year": 409, "precision": "exact" }, "end": { "year": 436, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 409,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 436,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "龙城",
     "role": "capital",
-    "coordinates": { "latitude": 41.5737, "longitude": 120.4504 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今辽宁朝阳的龙城历史区域；古城范围与现代城市不完全重合，点位仅表示北燕都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 6, The Sixteen Kingdoms: Northern Yan court at Longcheng" }],
+    "coordinates": {
+      "latitude": 41.5791,
+      "longitude": 120.4565
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 1033422167（辽宁朝阳双塔区朝阳北塔，建于三燕龙城和龙宫遗址之上）；点位仅表示北燕都城龙城位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 6, The Sixteen Kingdoms: Northern Yan court at Longcheng"
+      },
+      {
+        "sourceId": "source-osm-chaoyang-beita",
+        "locator": "OSM way 1033422167（朝阳北塔，三燕龙城和龙宫遗址）；41.579144, 120.456457；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-northern-qi-yecheng",
     "polityId": "polity-cn-northern-qi",
-    "periods": [{ "start": { "year": 550, "precision": "exact" }, "end": { "year": 577, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 550,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 577,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "邺城",
     "role": "capital",
-    "coordinates": { "latitude": 36.34, "longitude": 114.61 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今河北临漳邺城遗址区域；遗址范围与现代行政区不等同，点位仅表示北齐都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 9, Eastern Wei–Northern Qi, pp. 184–208" }],
+    "coordinates": {
+      "latitude": 36.2883,
+      "longitude": 114.4142
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 587955769（河北临漳县西南邺城博物馆，位于邺城考古遗址区内），纠正旧坐标（36.34, 114.61）误落现代临漳县城偏东约18.5公里之偏差；点位仅表示北齐都城邺城遗址，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 9, Eastern Wei–Northern Qi, pp. 184–208"
+      },
+      {
+        "sourceId": "source-osm-yecheng-museum",
+        "locator": "OSM way 587955769（邺城博物馆，临漳邺城考古遗址区）；36.288328, 114.414201；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-northern-zhou-changan",
     "polityId": "polity-cn-northern-zhou",
-    "periods": [{ "start": { "year": 557, "precision": "exact" }, "end": { "year": 581, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 557,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 581,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长安",
     "role": "capital",
-    "coordinates": { "latitude": 34.3416, "longitude": 108.9398 },
+    "coordinates": {
+      "latitude": 34.3044,
+      "longitude": 108.8572
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今西安的长安历史都城区域；历史城址与现代城市不完全重合，点位仅表示北周都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cambridge-six-dynasties", "locator": "Chapter 10, Western Wei–Northern Zhou, pp. 210–236" }],
+    "positionNote": "坐标取自 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（纠正旧坐标偏东北约8.6公里之偏差）；北周承袭汉长安城（直至隋开皇三年迁大兴城），点位仅表示北周都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cambridge-six-dynasties",
+        "locator": "Chapter 10, Western Wei–Northern Zhou, pp. 210–236"
+      },
+      {
+        "sourceId": "source-unesco-silk-roads-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-jin-kaifeng",
     "polityId": "polity-cn-later-jin",
-    "periods": [{ "start": { "year": 936, "precision": "exact" }, "end": { "year": 947, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 936,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 947,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "开封",
     "role": "capital",
-    "coordinates": { "latitude": 34.7990966, "longitude": 114.3054796 },
+    "coordinates": {
+      "latitude": 34.7990966,
+      "longitude": 114.3054796
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今开封的汴州—开封历史城市区域；现代城区与五代都城遗址不完全重合，点位仅表示后晋都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Jin at Kaifeng" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Jin at Kaifeng"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-han-kaifeng",
     "polityId": "polity-cn-later-han",
-    "periods": [{ "start": { "year": 947, "precision": "exact" }, "end": { "year": 951, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 947,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 951,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "开封",
     "role": "capital",
-    "coordinates": { "latitude": 34.7990966, "longitude": 114.3054796 },
+    "coordinates": {
+      "latitude": 34.7990966,
+      "longitude": 114.3054796
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今开封的汴州—开封历史城市区域；现代城区与五代都城遗址不完全重合，点位仅表示后汉都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Han at Kaifeng" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Han at Kaifeng"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-zhou-kaifeng",
     "polityId": "polity-cn-later-zhou",
-    "periods": [{ "start": { "year": 951, "precision": "exact" }, "end": { "year": 960, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 951,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 960,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "开封",
     "role": "capital",
-    "coordinates": { "latitude": 34.7990966, "longitude": 114.3054796 },
+    "coordinates": {
+      "latitude": 34.7990966,
+      "longitude": 114.3054796
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今开封的汴州—开封历史城市区域；现代城区与五代都城遗址不完全重合，点位仅表示后周都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Zhou at Kaifeng" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM node 244080911（Kaifeng）；34.7990966, 114.3054796；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties, pp. 3–30: Later Zhou at Kaifeng"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-yang-wu-guangling",
     "polityId": "polity-cn-yang-wu",
-    "periods": [{ "start": { "year": 902, "precision": "exact" }, "end": { "year": 937, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 902,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 937,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "广陵",
     "role": "capital",
-    "coordinates": { "latitude": 32.3942, "longitude": 119.4129 },
+    "coordinates": {
+      "latitude": 32.4229,
+      "longitude": 119.4126
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今扬州的广陵历史城市区域；现代城市范围不等同于吴国控制范围，点位仅表示杨吴政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Wu at Guangling" }],
+    "positionNote": "坐标取自 OSM way 1319465137（江苏扬州蜀冈唐城遗址，杨吴广陵城承继唐代扬州子城与罗城格局），纠正旧坐标偏南约3.2公里之现代市区点位；点位仅表示杨吴政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Wu at Guangling"
+      },
+      {
+        "sourceId": "source-osm-yangzhou-tangcheng",
+        "locator": "OSM way 1319465137（扬州唐城遗址，杨吴广陵城遗址片区）；32.422866, 119.412635；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-min-changle",
     "polityId": "polity-cn-min",
-    "periods": [{ "start": { "year": 909, "precision": "exact" }, "end": { "year": 945, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 909,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 945,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长乐府",
     "role": "capital",
-    "coordinates": { "latitude": 26.0745, "longitude": 119.2965 },
+    "coordinates": {
+      "latitude": 26.06139,
+      "longitude": 119.30611
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今福州的长乐府历史城市区域；现代福州行政范围不等同于闽国疆域，点位仅表示主要都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Min at Changle (Fuzhou)" }],
+    "positionNote": "坐标采用既有核实的 GeoNames Feature 1810821（福州历史城市区域参照，与南明福州点位一致）；现代福州行政范围不等同于闽国疆域，点位仅表示长乐府主要都城，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Min at Changle (Fuzhou)"
+      },
+      {
+        "sourceId": "source-geonames-temporal-fuzhou",
+        "locator": "Feature 1810821：26.06139, 119.30611；城市级区域参照"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-ma-chu-changsha",
     "polityId": "polity-cn-ma-chu",
-    "periods": [{ "start": { "year": 907, "precision": "exact" }, "end": { "year": 951, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 907,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 951,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "长沙",
     "role": "capital",
-    "coordinates": { "latitude": 28.2282, "longitude": 112.9388 },
+    "coordinates": {
+      "latitude": 28.2001,
+      "longitude": 112.9717
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今长沙的历史城市区域；古城与现代市区不完全重合，点位仅表示马楚政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Chu at Changsha" }],
+    "positionNote": "坐标取自 OSM node 2277730366（湖南长沙市湘江东岸芙蓉区历史城心），纠正旧坐标（28.2282, 112.9388）误落湘江西岸岳麓片区偏西北约4.5公里之偏差；点位仅表示马楚政治中心，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: concurrent Ten States, Chu at Changsha"
+      },
+      {
+        "sourceId": "source-osm-changsha-furong",
+        "locator": "OSM node 2277730366（长沙市湘江东岸芙蓉区历史城心）；28.200149, 112.971718；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-former-shu-chengdu",
     "polityId": "polity-cn-former-shu",
-    "periods": [{ "start": { "year": 907, "precision": "exact" }, "end": { "year": 925, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 907,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 925,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "成都",
     "role": "capital",
-    "coordinates": { "latitude": 30.659867, "longitude": 104.063315 },
+    "coordinates": {
+      "latitude": 30.659867,
+      "longitude": 104.063315
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今成都的历史城市区域；古代成都城与现代市区不完全重合，点位仅表示前蜀政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: Former Shu at Chengdu" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: Former Shu at Chengdu"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-later-shu-chengdu",
     "polityId": "polity-cn-later-shu",
-    "periods": [{ "start": { "year": 934, "precision": "exact" }, "end": { "year": 965, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 934,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 965,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "成都",
     "role": "capital",
-    "coordinates": { "latitude": 30.659867, "longitude": 104.063315 },
+    "coordinates": {
+      "latitude": 30.659867,
+      "longitude": 104.063315
+    },
     "positionPrecision": "approximate",
     "positionNote": "坐标取自具体 OSM 对象，用于标示今成都的历史城市区域；古代成都城与现代市区不完全重合，点位仅表示后蜀政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-p2-osm-nominatim", "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: Later Shu at Chengdu" }],
+    "sourceRefs": [
+      {
+        "sourceId": "source-p2-osm-nominatim",
+        "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: Later Shu at Chengdu"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-han-xingwang",
     "polityId": "polity-cn-southern-han",
-    "periods": [{ "start": { "year": 917, "precision": "exact" }, "end": { "year": 971, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 917,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 971,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "兴王府",
     "role": "capital",
-    "coordinates": { "latitude": 23.1291, "longitude": 113.2644 },
+    "coordinates": {
+      "latitude": 23.1263,
+      "longitude": 113.2608
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今广州的兴王府历史城市区域；历史城址与现代城市不完全重合，点位仅表示南汉都城，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: Southern Han at Xingwang (Guangzhou)" }],
+    "positionNote": "坐标取自 OSM node 4735438826（广东广州越秀区药洲遗址，南汉高祖刘龑兴王府皇家园林遗存）；历史城址与现代城市不完全重合，点位仅表示南汉都城兴王府，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: Southern Han at Xingwang (Guangzhou)"
+      },
+      {
+        "sourceId": "source-osm-guangzhou-yaozhou",
+        "locator": "OSM node 4735438826（广州越秀区药洲遗址，南汉兴王府遗存）；23.126280, 113.260751；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-jingnan-jiangling",
     "polityId": "polity-cn-jingnan",
-    "periods": [{ "start": { "year": 924, "precision": "exact" }, "end": { "year": 963, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 924,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 963,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "江陵",
     "role": "capital",
-    "coordinates": { "latitude": 30.3269, "longitude": 112.2397 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应今荆州的江陵历史区域；古城与现代行政范围不等同，点位仅表示荆南（南平）政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: Jingnan at Jiangling" }],
+    "coordinates": {
+      "latitude": 30.3538,
+      "longitude": 112.1901
+    },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标取自 OSM way 87316208（湖北荆州市荆州区荆州古城），纠正旧坐标（30.3269, 112.2397）误落现代沙市区偏东南约5.6公里之偏差；点位仅表示荆南（南平）都城江陵，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: Jingnan at Jiangling"
+      },
+      {
+        "sourceId": "source-osm-jingzhou-ancient-city",
+        "locator": "OSM way 87316208（荆州古城，古江陵城核心）；30.353832, 112.190099；2026-11-30检索"
+      }
+    ],
     "confidence": "medium",
-    "confidenceNote": "江陵历史城址采用今荆州的区域级定位，不把现代行政中心解释为精确宫城位置。"
+    "confidenceNote": "江陵故城锚定今荆州古城片区（approximate 精度），古城边界涵盖后世明清城垣，不解释为五代宫城精确位置。"
   },
   {
     "id": "geo-northern-han-taiyuan",
     "polityId": "polity-cn-northern-han",
-    "periods": [{ "start": { "year": 951, "precision": "exact" }, "end": { "year": 979, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 951,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 979,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "太原",
     "role": "capital",
-    "coordinates": { "latitude": 37.8706, "longitude": 112.5489 },
+    "coordinates": {
+      "latitude": 37.7296,
+      "longitude": 112.4936
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今太原的历史城市区域；古城与现代市区不完全重合，点位仅表示北汉政治中心，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mote-imperial-china", "locator": "Chapter 1, The Five Dynasties: Northern Han at Taiyuan" }],
+    "positionNote": "坐标取自 OSM way 1447441261（山西太原晋源区晋阳古城遗址），纠正旧坐标（37.8706, 112.5489）误落宋太宗982年另建之北城现代太原市区偏东北约16.4公里之重大偏差；北汉都城太原实际即晋阳古城（979年毁于宋军）。点位仅表示北汉都城遗址，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Chapter 1, The Five Dynasties: Northern Han at Taiyuan"
+      },
+      {
+        "sourceId": "source-osm-jinyang-site",
+        "locator": "OSM way 1447441261（晋阳古城遗址，全国重点文物保护单位 5-0010-1-010）；37.729629, 112.493567；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-southern-ming-nanjing",
     "polityId": "polity-cn-southern-ming",
-    "periods": [{ "start": { "year": 1644, "precision": "exact" }, "end": { "year": 1645, "precision": "exact" } }],
+    "periods": [
+      {
+        "start": {
+          "year": 1644,
+          "precision": "exact"
+        },
+        "end": {
+          "year": 1645,
+          "precision": "exact"
+        }
+      }
+    ],
     "placeName": "南京",
     "role": "political-center",
-    "coordinates": { "latitude": 32.0603, "longitude": 118.7969 },
+    "coordinates": {
+      "latitude": 32.06167,
+      "longitude": 118.77778
+    },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应今南京的历史城市区域；南明由多个并立或相继政权构成，本条只定位1644—1645年弘光政权，不把南京写成整个南明时期的唯一都城，也不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dpm-southern-ming", "locator": "南明诸政权：1644年福王朱由崧在南京称帝，1645年南京失守" }],
+    "positionNote": "坐标采用既有核实的 GeoNames Feature 1799962（南京历史城区参照，与明代南京点位一致）；南明由多个并立或相继政权构成，本条只定位1644—1645年弘光政权，不把南京写成整个南明时期的唯一都城，也不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-dpm-southern-ming",
+        "locator": "南明诸政权：1644年福王朱由崧在南京称帝，1645年南京失守"
+      },
+      {
+        "sourceId": "source-locator-review-geonames-nanjing",
+        "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+      }
+    ],
     "confidence": "high"
   }
 ]

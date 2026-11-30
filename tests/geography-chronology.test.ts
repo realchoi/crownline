@@ -105,7 +105,31 @@ const CAPITAL_TRANSITIONS: Array<[polityId: string, year: number, places: string
   ["polity-seljuk-empire", 1037, []],
   ["polity-seljuk-empire", 1038, ["Nishapur"]],
   ["polity-seljuk-empire", 1118, ["Hamadan", "Isfahan", "Merv"]],
-  ["polity-seljuk-empire", 1157, ["Hamadan", "Merv"]]
+  ["polity-seljuk-empire", 1157, ["Hamadan", "Merv"]],
+  ["polity-cn-eastern-han", 190, ["洛阳", "长安"]],
+  ["polity-cn-western-jin", 311, ["洛阳"]],
+  ["polity-cn-western-jin", 312, []],
+  ["polity-cn-northern-wei", 398, ["平城", "盛乐"]],
+  ["polity-cn-northern-wei", 494, ["洛阳", "平城"]],
+  ["polity-cn-southern-song", 1276, ["临安"]],
+  ["polity-cn-southern-song", 1277, []],
+  ["polity-cn-qing", 1644, ["北京", "盛京"]],
+  ["polity-cn-liao", 917, []],
+  ["polity-cn-liao", 918, ["上京临潢府"]],
+  ["polity-cn-liao", 1120, ["上京临潢府"]],
+  ["polity-cn-liao", 1121, []],
+  ["polity-cn-jin", 1233, ["汴京"]],
+  ["polity-cn-jin", 1234, []],
+  ["polity-balhae", 741, []],
+  ["polity-balhae", 751, ["中京显德府"]],
+  ["polity-balhae", 755, ["上京龙泉府", "中京显德府"]],
+  ["polity-balhae", 785, ["上京龙泉府"]],
+  ["polity-balhae", 786, []],
+  ["polity-balhae", 794, ["上京龙泉府"]],
+  ["polity-nanzhao", 779, ["太和城"]],
+  ["polity-nanzhao", 780, []],
+  ["polity-tibet-empire", 632, []],
+  ["polity-tibet-empire", 633, ["逻些"]]
 ];
 
 /** 流动、流亡、巡回宫廷或缺少直接证据的阶段刻意保留为未知，不以相邻点位填补。 */
@@ -118,7 +142,31 @@ const RETAINED_GEOGRAPHY_GAPS: Array<
   ["polity-cn-sui", []],
   ["polity-cn-tang", []],
   ["polity-cn-yuan", []],
-  ["polity-cn-southern-song", [{ startYear: 1127, endYear: 1128 }]],
+  [
+    "polity-cn-southern-song",
+    [
+      { startYear: 1127, endYear: 1128 },
+      { startYear: 1277, endYear: 1279 }
+    ]
+  ],
+  ["polity-cn-western-jin", [{ startYear: 312, endYear: 316 }]],
+  [
+    "polity-cn-liao",
+    [
+      { startYear: 916, endYear: 917 },
+      { startYear: 1121, endYear: 1125 }
+    ]
+  ],
+  ["polity-cn-jin", [{ startYear: 1234, endYear: 1234 }]],
+  [
+    "polity-balhae",
+    [
+      { startYear: 698, endYear: 741 },
+      { startYear: 786, endYear: 793 }
+    ]
+  ],
+  ["polity-nanzhao", [{ startYear: 780, endYear: 902 }]],
+  ["polity-tibet-empire", [{ startYear: 618, endYear: 632 }]],
   [
     "polity-cn-southern-ming",
     [
@@ -138,10 +186,38 @@ const RETAINED_GEOGRAPHY_GAPS: Array<
 
 /** 纠正过“点位区间直接照抄政权存续期”或误配城市的记录，保留采用的直接证据年份。 */
 const CORRECTED_PERIODS: Array<[snapshotId: string, periods: GeographicSnapshot["periods"]]> = [
+  [
+    "geo-shang-yin",
+    [{ start: { year: -1300, precision: "circa" }, end: { year: -1046, precision: "exact" } }]
+  ],
   ["geo-western-han-changan", [exactPeriod(-200, 8)]],
+  ["geo-eastern-han-luoyang", [exactPeriod(25, 190)]],
+  ["geo-western-jin-luoyang", [exactPeriod(265, 311)]],
+  ["geo-northern-wei-shengle", [exactPeriod(386, 398)]],
+  ["geo-northern-wei-pingcheng", [exactPeriod(398, 494)]],
   ["geo-sui-daxing", [exactPeriod(583, 618)]],
   ["geo-tang-changan", [exactPeriod(618, 690), exactPeriod(705, 904)]],
+  ["geo-southern-song-linan", [exactPeriod(1129, 1276)]],
+  ["geo-liao-shangjing", [exactPeriod(918, 1120)]],
+  ["geo-jin-bianjing", [exactPeriod(1214, 1233)]],
   ["geo-yuan-dadu", [exactPeriod(1272, 1368)]],
+  ["geo-qing-shengjing", [exactPeriod(1636, 1644)]],
+  [
+    "geo-balhae-zhongjing",
+    [{ start: { year: 742, precision: "circa" }, end: { year: 755, precision: "circa" } }]
+  ],
+  [
+    "geo-balhae-shangjing",
+    [
+      { start: { year: 755, precision: "circa" }, end: { year: 785, precision: "circa" } },
+      exactPeriod(794, 926)
+    ]
+  ],
+  ["geo-nanzhao-taihe", [exactPeriod(738, 779)]],
+  [
+    "geo-tibet-lhasa",
+    [{ start: { year: 633, precision: "circa" }, end: { year: 842, precision: "exact" } }]
+  ],
   ["geo-abbasid-baghdad", [exactPeriod(762, 835), exactPeriod(893, 1258)]],
   [
     "geo-ethiopian-gondar",
@@ -234,5 +310,91 @@ describe("关键都城与政治中心分期口径", () => {
     expect(zvongombe?.positionPrecision).toBe("regional");
     expect(zvongombe?.coordinates.latitude).toBeCloseTo(-16.72, 2);
     expect(zvongombe?.coordinates.longitude).toBeCloseTo(31.11, 2);
+  });
+
+  it("纠正后的中国历史故城点位准确锚定实测遗址坐标并区分吐蕃流动王廷角色", () => {
+    // 殷墟宫殿宗庙区（UNESCO 1114-001），而非现代安阳市区（36.10, 114.39）
+    const yinxu = snapshotById("geo-shang-yin");
+    expect(yinxu?.positionPrecision).toBe("approximate");
+    expect(yinxu?.coordinates.latitude).toBeCloseTo(36.122, 4);
+    expect(yinxu?.coordinates.longitude).toBeCloseTo(114.3252, 4);
+
+    // 秦咸阳城遗址（渭北窑店），而非现代咸阳市区（34.33, 108.71）
+    const qinXianyang = snapshotById("geo-qin-xianyang");
+    expect(qinXianyang?.coordinates.latitude).toBeCloseTo(34.4143, 4);
+    expect(qinXianyang?.coordinates.longitude).toBeCloseTo(108.8575, 4);
+
+    // 汉魏洛阳故城 4 条统一锚定 UNESCO 1442-002（34.7311, 112.6214），而非现代洛阳市区
+    for (const id of [
+      "geo-eastern-han-luoyang",
+      "geo-cao-wei-luoyang",
+      "geo-western-jin-luoyang",
+      "geo-northern-wei-luoyang"
+    ]) {
+      const snap = snapshotById(id);
+      expect(snap?.coordinates.latitude, id).toBeCloseTo(34.7311, 4);
+      expect(snap?.coordinates.longitude, id).toBeCloseTo(112.6214, 4);
+    }
+
+    // 汉长安城 7 条统一锚定 UNESCO 1442-001 未央宫遗址（34.3044, 108.8572）
+    for (const id of [
+      "geo-eastern-han-changan",
+      "geo-xin-changan",
+      "geo-han-zhao-changan",
+      "geo-former-qin-changan",
+      "geo-later-qin-changan",
+      "geo-western-wei-changan",
+      "geo-northern-zhou-changan"
+    ]) {
+      const snap = snapshotById(id);
+      expect(snap?.coordinates.latitude, id).toBeCloseTo(34.3044, 4);
+      expect(snap?.coordinates.longitude, id).toBeCloseTo(108.8572, 4);
+    }
+
+    // 渤海上京龙泉府（宁安渤海镇，纠正约 34.8 km 偏差）与中京显德府（和龙西古城遗址）
+    const balhaeShangjing = snapshotById("geo-balhae-shangjing");
+    expect(balhaeShangjing?.coordinates.latitude).toBeCloseTo(44.1325, 4);
+    expect(balhaeShangjing?.coordinates.longitude).toBeCloseTo(129.1428, 4);
+    const balhaeZhongjing = snapshotById("geo-balhae-zhongjing");
+    expect(balhaeZhongjing?.positionPrecision).toBe("approximate");
+    expect(balhaeZhongjing?.confidence).toBe("medium");
+    expect(balhaeZhongjing?.coordinates.latitude).toBeCloseTo(42.7101, 4);
+    expect(balhaeZhongjing?.coordinates.longitude).toBeCloseTo(129.1489, 4);
+
+    // 复用同一坐标来源对象的历史点位保持完全一致坐标，避免微小舍入抖动
+    expect(snapshotById("geo-shu-han-chengdu")?.coordinates).toEqual(
+      snapshotById("geo-cheng-han-chengdu")?.coordinates
+    );
+    for (const id of [
+      "geo-eastern-wu-jianye",
+      "geo-southern-tang-jinling",
+      "geo-southern-ming-nanjing"
+    ]) {
+      expect(snapshotById(id)?.coordinates, id).toEqual(
+        snapshotById("geo-eastern-jin-jiankang")?.coordinates
+      );
+    }
+    expect(snapshotById("geo-min-changle")?.coordinates).toEqual(
+      snapshotById("geo-southern-ming-fuzhou")?.coordinates
+    );
+
+    // 南诏太和城与大理羊苴咩城纠偏，不再错位至大理古城/下关现代城区
+    const taihe = snapshotById("geo-nanzhao-taihe");
+    expect(taihe?.coordinates.latitude).toBeCloseTo(25.6348, 4);
+    expect(taihe?.coordinates.longitude).toBeCloseTo(100.1978, 4);
+    const dali = snapshotById("geo-dali-capital");
+    expect(dali?.coordinates.latitude).toBeCloseTo(25.7011, 4);
+    expect(dali?.coordinates.longitude).toBeCloseTo(100.1458, 4);
+
+    // 北汉太原锚定晋阳古城遗址（37.7296, 112.4936），而非宋代另建之现代太原城
+    const jinyang = snapshotById("geo-northern-han-taiyuan");
+    expect(jinyang?.coordinates.latitude).toBeCloseTo(37.7296, 4);
+    expect(jinyang?.coordinates.longitude).toBeCloseTo(112.4936, 4);
+
+    // 吐蕃逻些按流动王廷（pho brang）史学口径细化为 political-center
+    const lhasa = snapshotById("geo-tibet-lhasa");
+    expect(lhasa?.role).toBe("political-center");
+    expect(lhasa?.coordinates.latitude).toBeCloseTo(29.6555, 4);
+    expect(lhasa?.coordinates.longitude).toBeCloseTo(91.1184, 4);
   });
 });

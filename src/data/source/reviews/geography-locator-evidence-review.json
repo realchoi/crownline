@@ -10,14 +10,15 @@
   ],
   "summary": {
     "baselineRecords": 100,
-    "verifiedThisReview": 75,
-    "correctedThisReview": 36,
-    "pendingEvidence": 25
+    "verifiedThisReview": 100,
+    "correctedThisReview": 59,
+    "pendingEvidence": 0
   },
   "maintenanceNotes": [
     "polity-maya-city-states 保留原稳定 ID，但已改为历史分期；其旧 Tikal 点位迁到 polity-maya-tikal。",
     "person-maya-k-ahk 与 reign-maya-k-ahk 保留稳定 ID；人物已由误混的基里瓜 Cauac Sky 更正为科潘第11位君主 Buts’ Chan / K’ak’ Chan Yopaat。",
-    "2026-11-30 阶段6数据证据治理收口（一）：全量闭环33条世界政权无定位点位，剩余25条 pending-evidence 全部为中国历史点位；同期完成桑海帝国阿斯基亚·伊沙克二世与阿斯基亚·伊斯梅尔历史勘误。"
+    "2026-11-30 阶段6数据证据治理收口（一）：全量闭环33条世界政权无定位点位，剩余25条 pending-evidence 全部为中国历史点位；同期完成桑海帝国阿斯基亚·伊沙克二世与阿斯基亚·伊斯梅尔历史勘误。",
+    "2026-11-30 阶段6数据证据治理收口（二）：全量闭环余下25条中国历史无定位基线点位（100条基线账本100% verified / 0 pending-evidence），并同步清除全部28条中国历史部分定位点位的通用 source-geonames 引用，同时补入渤海国751年真实都城中京显德府（geo-balhae-zhongjing，约742—755年），实现全库全部100条中国历史地理快照（全库249条）100%全引用已定位。"
   ],
   "groups": [
     {
@@ -29,8 +30,31 @@
           "polityId": "polity-balhae",
           "placeName": "上京龙泉府",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-xin-tangshu",
+              "locator": "卷二百一十九·北狄传·渤海：天宝末大钦茂徙上京（忽汗河之东，龙泉府），贞元时东南徙东京，成王华玙复还上京改年中兴"
+            },
+            {
+              "sourceId": "source-lu-wang-bohai-shangjing-2022",
+              "locator": "pp. 11–19：结合文献与丙申（756年）纪年陶片论证渤海初迁上京（约755/756年）与794年复都上京年代"
+            },
+            {
+              "sourceId": "source-song-bohai-capitals-2010",
+              "locator": "pp. 83–90：渤海国上京龙泉府（今宁安渤海镇）城址格局与多都迁徙分期（约755—785、794—926）"
+            },
+            {
+              "sourceId": "source-osm-balhae-shangjing",
+              "locator": "OSM way 680739966（渤海国上京龙泉府遗址 / Shangjing Longquanfu）；44.132469, 129.142832；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（44.34, 129.47）偏离今黑龙江宁安渤海镇上京龙泉府遗址达34.8公里；已纠正为 OSM way 680739966（渤海国上京龙泉府遗址，44.132469, 129.142832）。",
+            "historicalIdentity": "《新唐书·卷二百一十九·渤海传》、Lu & Wang (2022) 与 Song Yubin (2010) 确认宁安渤海镇遗址即渤海上京龙泉府。",
+            "temporalApplicability": "旧区间 698—926 照抄渤海存续期，忽略前期旧国/中京（698—754）与中期迁东京（786—793）；现已按正史与考古研究修正为 755(circa)—785(circa) 与 794—926 两段，其余阶段诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -38,12 +62,7 @@
               "sourceId": "source-history-korea-balhae-culture"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“上京龙泉府”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-cao-wei-luoyang",
@@ -51,8 +70,31 @@
           "polityId": "polity-cn-cao-wei",
           "placeName": "洛阳",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-sanguozhi",
+              "locator": "魏书·卷二·文帝纪（黄初元年/220年十二月初营洛阳宫定都）& 魏书·卷四·三少帝纪（咸熙二年/265年十二月禅位于晋）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 1 de Crespigny (Wei, pp. 27–49)：220—265年曹魏以汉魏洛阳为国都"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads",
+              "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.6197, 112.454）误落现代洛阳市区，偏离汉魏洛阳故城约19.7公里；已纠正为 UNESCO WHC Ref. 1442-002 官方坐标（34.731111, 112.621389）。",
+            "historicalIdentity": "《三国志·魏书·文帝纪》、de Crespigny (2019) 与 UNESCO Ref. 1442-002 确认曹魏承袭汉魏洛阳故城为都。",
+            "temporalApplicability": "220—265年覆盖黄初元年定都洛阳至咸熙二年禅晋，全期连续无迁都。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -60,12 +102,7 @@
               "sourceId": "source-zgbk-three-kingdoms"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“洛阳”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-dali-capital",
@@ -73,8 +110,31 @@
           "polityId": "polity-dali",
           "placeName": "羊苴咩城",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-yuan-shi",
+              "locator": "卷六十一·地理志四·大理路（异牟寻迁于羊苴咩城、后段氏更名大理，元世祖征大理降其王段氏）& 卷四·世祖本纪一（宪宗三年/1253年十二月丙辰忽必烈军薄大理城）"
+            },
+            {
+              "sourceId": "source-hayashi-nanzhao-dali-1999",
+              "locator": "pp. 28–54：大理国承继羊苴咩城为首都与都城行政体系"
+            },
+            {
+              "sourceId": "source-bryson-goddess-frontier-2016",
+              "locator": "Introduction (pp. 1–20) & Ch. 1 (Baijie's Background, pp. 21–50)：937—1253年大理国以洱海盆地羊苴咩城为政治中心"
+            },
+            {
+              "sourceId": "source-osm-dali-yangjumie",
+              "locator": "OSM node 9883580615（阳苴咩城遗址 / Yangjumei City Ruins）；25.701128, 100.145825；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（25.606, 100.267）误落现代大理市下关城区，偏离古城遗址约16.1公里；已纠正为 OSM node 9883580615（阳苴咩城遗址，25.701128, 100.145825）。",
+            "historicalIdentity": "《元史·卷四/卷六十一》、Hayashi (1999) 与 Bryson (2016) 确认大理古城片区阳苴咩城遗址为大理国首都。",
+            "temporalApplicability": "937—1253年严格对应段思平建国至1253年蒙古灭大理（说明中一并披露1094—1096年高升泰大中国插曲）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -82,12 +142,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“羊苴咩城”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-eastern-han-changan",
@@ -95,8 +150,31 @@
           "polityId": "polity-cn-eastern-han",
           "placeName": "长安",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-hou-hanshu",
+              "locator": "卷九·孝献帝纪：初平元年（190）二月丁亥迁都长安、三月车驾入长安；兴平二年（195）七月车驾东归出长安"
+            },
+            {
+              "sourceId": "source-cambridge-china-v1-1986",
+              "locator": "Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：190—195年献帝朝廷驻留长安及李傕、郭汜之乱"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads",
+              "locator": "World Heritage List Ref. 1442（Component 1442-001）：Site of Weiyang Palace in Chang'an City of the Western Han Dynasty"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1442-001（汉长安城未央宫遗址）；34.304444, 108.857222；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.2658, 108.9541）误落现代西安市中心，偏离汉长安城遗址约9.9公里；已纠正为 UNESCO WHC Ref. 1442-001 汉长安城未央宫遗址官方坐标（34.304444, 108.857222）。",
+            "historicalIdentity": "《后汉书·卷九·孝献帝纪》与 Mansvelt Beck (1986) 确认东汉末献帝朝廷在董卓及李郭控制下驻跸汉长安城，适用 political-center 角色。",
+            "temporalApplicability": "190—195年严格对应初平元年三月入长安至兴平二年七月车驾东归。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -104,12 +182,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“长安”在所列区间担任political-center的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-eastern-han-luoyang",
@@ -117,8 +190,31 @@
           "polityId": "polity-cn-eastern-han",
           "placeName": "洛阳",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-hou-hanshu",
+              "locator": "卷一上·光武帝纪上（建武元年/25年十月车驾入雒阳定都）& 卷九·孝献帝纪（初平元年/190年二月丁亥董卓迁都长安）"
+            },
+            {
+              "sourceId": "source-cambridge-china-v1-1986",
+              "locator": "Ch. 3 Bielenstein (pp. 223–290) & Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：东汉定都洛阳与190年迁长安始末"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads",
+              "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.6197, 112.454）误落现代洛阳市区，偏离汉魏洛阳故城约19.7公里；已纠正为 UNESCO WHC Ref. 1442-002 官方坐标（34.731111, 112.621389）。",
+            "historicalIdentity": "《后汉书》、Bielenstein (1986) 与 UNESCO Ref. 1442-002 确认汉魏洛阳故城遗址即东汉首都雒阳。",
+            "temporalApplicability": "旧终年189年遗漏迁都年；据《后汉书·卷九·孝献帝纪》初平元年（190）二月丁亥迁都长安，按迁都年闭区间口径修正为 25—190。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -126,12 +222,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“洛阳”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-eastern-han-xuchang",
@@ -139,8 +230,27 @@
           "polityId": "polity-cn-eastern-han",
           "placeName": "许昌",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-hou-hanshu",
+              "locator": "卷九·孝献帝纪：建安元年（196）八月庚申迁都许，至延康元年（220）十月乙卯禅位于魏王丕"
+            },
+            {
+              "sourceId": "source-cambridge-china-v1-1986",
+              "locator": "Ch. 5 Mansvelt Beck (The fall of Han, pp. 317–376)：196年曹操迎汉献帝迁许（许都）至220年东汉终结"
+            },
+            {
+              "sourceId": "source-osm-xudu-zhangpan",
+              "locator": "OSM node 6828357215（张潘镇，汉魏许都故城遗址所在片区）；33.992700, 113.990000；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.0357, 113.8523）误落现代许昌市区，偏离汉魏许都故城约13.6公里；已改用 OSM node 6828357215（张潘镇，33.992700, 113.990000）并将精度诚实调整为 regional。",
+            "historicalIdentity": "《后汉书·卷九·孝献帝纪》与 Mansvelt Beck (1986) 确认东汉末称许/许都（曹魏始改许昌），为曹操挟天子时期朝廷驻地（political-center）。",
+            "temporalApplicability": "196—220年严格对应建安元年八月迁许至延康元年十月禅魏。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -148,12 +258,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“许昌”在所列区间担任political-center的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-eastern-jin-jiankang",
@@ -193,8 +298,27 @@
           "polityId": "polity-cn-eastern-wu",
           "placeName": "建业",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-sanguozhi",
+              "locator": "吴书·卷四十七·吴主传（黄龙元年/229年九月迁都建业）& 卷四十八·三嗣主传（甘露元年/265年九月徙武昌、宝鼎元年/266年十二月还都建业，至天纪四年/280年三月降晋）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 2 de Crespigny (Wu, pp. 50–65)：229年孙权定都建业及孙吴直至280年覆亡之都城脉络"
+            },
+            {
+              "sourceId": "source-locator-review-geonames-nanjing",
+              "locator": "Feature 1799962：Nanjing，32.06167, 118.77778；城市级区域参照"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已改用既有核实的 GeoNames Feature 1799962（Nanjing，32.06167, 118.77778），与东晋、南朝建康点位口径一致。",
+            "historicalIdentity": "《三国志·吴书·吴主传/三嗣主传》与 de Crespigny (2019) 确认建业（今南京）为孙吴主都。",
+            "temporalApplicability": "229—280年严格对应黄龙元年九月迁都建业至天纪四年三月灭亡；265年九月至266年十二月孙皓短迁武昌因起讫两年年内均在建业，按闭区间合段并在说明中与武昌点位互参。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -202,12 +326,7 @@
               "sourceId": "source-zgbk-three-kingdoms"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“建业”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-eastern-wu-wuchang",
@@ -242,8 +361,27 @@
           "polityId": "polity-cn-jin",
           "placeName": "汴京",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-jin-shi",
+              "locator": "卷十四·宣宗本纪上（贞祐二年/1214年五月南迁南京）& 卷十八·哀宗本纪下（天兴元年十二月/公历1233年初出奔归德、天兴二年/1233年崔立降蒙及六月迁蔡州）"
+            },
+            {
+              "sourceId": "source-cambridge-alien-regimes",
+              "locator": "Ch. 3 Franke (The Chin dynasty, pp. 215–320)：1214年金廷南迁汴京至1233年汴京陷落与1234年蔡州覆亡"
+            },
+            {
+              "sourceId": "source-osm-kaifeng-longting",
+              "locator": "OSM relation 9905551（开封龙亭公园，北宋东京与金南京汴京皇城遗址区）；34.807677, 114.344807；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.7973, 114.3076）落于开封城西现代市区，偏离皇城遗址约3.6公里；已与北宋东京统一纠正为 OSM relation 9905551（开封龙亭公园，34.807677, 114.344807）。",
+            "historicalIdentity": "《金史·卷十四/卷十八》与 Franke (1994) 确认南京开封府（汴京）为金后期都城。",
+            "temporalApplicability": "旧终年1234年误将金哀宗迁蔡州后的1234年计入汴京；据《金史·卷十八》与公历换算，哀宗出奔（1233年2月）与崔立献汴京降蒙均在1233年，已修正为 1214—1233，1234年蔡州末年诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -251,12 +389,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“汴京”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-jin-huining",
@@ -264,8 +397,31 @@
           "polityId": "polity-cn-jin",
           "placeName": "会宁府",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-jin-shi",
+              "locator": "卷二·太祖本纪（收国元年/1115年正月建国称帝）& 卷二十四·地理志上·上京路（天眷元年号上京会宁府，海陵贞元元年/1153年迁都于燕）"
+            },
+            {
+              "sourceId": "source-cambridge-alien-regimes",
+              "locator": "Ch. 3 Franke (The Chin dynasty, pp. 215–320)：1115—1153年金朝上京会宁府早期都城期及1153年迁都中都"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 6 (At China's Borders, pp. 122–136)：金上京会宁府南北双城与皇城遗址格局"
+            },
+            {
+              "sourceId": "source-osm-jin-huining",
+              "locator": "OSM way 1182463844（金上京会宁府遗址）；45.486287, 126.969482；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（45.548, 126.967）误落现代阿城区中心，偏离金上京遗址约6.9公里；已纠正为 OSM way 1182463844（金上京会宁府遗址，45.486287, 126.969482）。",
+            "historicalIdentity": "《金史·卷二/卷二十四》、Franke (1994) 与 Steinhardt (1990) 确认哈尔滨阿城金上京会宁府遗址为金初都城。",
+            "temporalApplicability": "1115—1153年与金中都起点1153年闭区间衔接一致，严格符合《金史·地理志上》。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -273,12 +429,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“会宁府”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-jin-zhongdu",
@@ -318,8 +469,31 @@
           "polityId": "polity-cn-liao",
           "placeName": "上京临潢府",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-liao-shi",
+              "locator": "卷一·太祖本纪上（神册三年/918年二月城皇都）、卷三十七·地理志一（天显十三年改上京临潢府）& 卷二十八·天祚皇帝本纪二（天庆十年/1120年五月金主克上京）"
+            },
+            {
+              "sourceId": "source-cambridge-alien-regimes",
+              "locator": "Ch. 1 Twitchett & Tietze (The Liao, pp. 43–153)：918年筑皇都上京、辽五京捺钵制度及1120年金攻陷上京"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 6 (At China's Borders, pp. 122–136)：辽上京皇城与汉城双城遗址规划"
+            },
+            {
+              "sourceId": "source-osm-liao-shangjing",
+              "locator": "OSM way 416533409（辽上京遗址 / Shangjing Archaeological Site）；43.963135, 119.390523；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（43.993, 119.376）误落现代林东镇城区，偏北约3.5公里；已纠正为 OSM way 416533409（辽上京遗址，43.963135, 119.390523）。",
+            "historicalIdentity": "《辽史》、Twitchett & Tietze (1994) 与 Steinhardt (1990) 确认巴林左旗辽上京遗址为辽代五京之首上京临潢府（并披露四季捺钵体制）。",
+            "temporalApplicability": "旧区间 916—1125 直接照抄辽存续期；据《辽史·卷一/卷二十八/卷三十七》，上京始筑于神册三年（918）且于天庆十年（1120）五月为金军攻陷，已修正为 918—1120，916—917与1121—1125年诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -327,12 +501,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“上京临潢府”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-ming-beijing",
@@ -444,8 +613,31 @@
           "polityId": "polity-nanzhao",
           "placeName": "太和城",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-xin-tangshu",
+              "locator": "卷二百二十二上·南蛮传上·南诏上：开元末皮逻阁取大和城（太和城），后世王都羊苴咩城"
+            },
+            {
+              "sourceId": "source-wikisource-zizhi-tongjian",
+              "locator": "卷二百一十四（开元二十六年/738年皮逻阁徙居大和城）& 卷二百二十六（大历十四年/779年异牟寻筑苴咩城徙居之）"
+            },
+            {
+              "sourceId": "source-hayashi-nanzhao-dali-1999",
+              "locator": "pp. 28–54：南诏前期都太和城（738—779）与异牟寻迁都羊苴咩城之都城演变"
+            },
+            {
+              "sourceId": "source-osm-nanzhao-taihe",
+              "locator": "OSM node 1506012235（南诏德化碑 / 太和城遗址核心）；25.634761, 100.197780；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（25.70, 100.18）误落北侧约7.5公里的大理古城一带；已纠正为 OSM node 1506012235（南诏德化碑，太和城遗址核心，25.634761, 100.197780）。",
+            "historicalIdentity": "《新唐书·卷二百二十二上》《资治通鉴》与 Hayashi (1999) 确认太和村大和城遗址为南诏前期国都。",
+            "temporalApplicability": "旧区间 738—902 照抄南诏存续期，忽略大历十四年（779）异牟寻迁都羊苴咩城；已据《资治通鉴·卷二百一十四/二百二十六》修正为 738—779，780—902年诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -453,12 +645,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“太和城”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-northern-song-kaifeng",
@@ -466,8 +653,31 @@
           "polityId": "polity-cn-northern-song",
           "placeName": "开封",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-song-shi",
+              "locator": "卷一·太祖本纪一（建隆元年/960年正月建国都开封）& 卷二十三·钦宗本纪（靖康二年/1127年三月丁巳上皇北行、四月庚申朔钦宗北归，北宋终）"
+            },
+            {
+              "sourceId": "source-cambridge-china-v5p1-2009",
+              "locator": "Ch. 3 Lau & Huang (pp. 206–278) & Ch. 7 Levine (pp. 556–643)：960年建宋定都开封至1127年靖康之变陷落"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 7 (From Bianliang to Dadu, pp. 137–160)：北宋东京汴梁三重城垣与大内皇城遗址格局"
+            },
+            {
+              "sourceId": "source-osm-kaifeng-longting",
+              "locator": "OSM relation 9905551（开封龙亭公园，北宋东京皇城遗址区）；34.807677, 114.344807；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.7973, 114.3076）落于开封城西现代市区，偏离北宋大内皇城遗址约3.6公里；已纠正为 OSM relation 9905551（开封龙亭公园皇城遗址核心，34.807677, 114.344807）。",
+            "historicalIdentity": "《宋史》、Twitchett & Smith (2009) 与 Steinhardt (1990) 确认东京开封府为北宋首都。",
+            "temporalApplicability": "960—1127年严格对应建隆元年立国至靖康二年汴京陷落，全期连续。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -475,12 +685,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“开封”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-northern-wei-luoyang",
@@ -488,8 +693,31 @@
           "polityId": "polity-cn-northern-wei",
           "placeName": "洛阳",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-weishu",
+              "locator": "卷七下·高祖纪下（太和十八年/494年正式迁都洛阳）、卷十一·出帝纪（永熙三年/534年七月孝武帝西奔长安）& 卷十二·孝静纪（天平元年/534年十月丙寅立孝静帝、丙子迁都于邺）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：494年孝文帝迁都洛阳至534年洛阳政权瓦解"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads",
+              "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.6197, 112.454）误落现代洛阳市区，偏离汉魏洛阳故城约19.7公里；已纠正为 UNESCO WHC Ref. 1442-002 官方坐标（34.731111, 112.621389）。",
+            "historicalIdentity": "《魏书》、Pearce (2019) 与 UNESCO Ref. 1442-002 确认汉魏洛阳故城即北魏后期首都。",
+            "temporalApplicability": "494—534年严格对应太和十八年正式迁都洛阳至永熙三年北魏分裂。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -497,12 +725,7 @@
               "sourceId": "source-shanxi-yungang-chronology"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“洛阳”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-northern-wei-pingcheng",
@@ -510,8 +733,31 @@
           "polityId": "polity-cn-northern-wei",
           "placeName": "平城",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-weishu",
+              "locator": "卷二·太祖纪（天兴元年/398年七月迁都平城，始营宫室）& 卷七下·高祖纪下（太和十七年/493年定议、太和十八年/494年正式迁都洛阳）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：398—494年北魏平城时代都城史"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 4 (Period of Disunion A.D. 220–589, pp. 72–92)：北魏平城宫城与明堂遗址格局"
+            },
+            {
+              "sourceId": "source-osm-pingcheng-mingtang",
+              "locator": "OSM way 711555376（大同明堂公园，北魏平城明堂遗址）；40.064044, 113.303494；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（40.0768, 113.3001）为现代大同市区点位；已锚定至 OSM way 711555376（北魏平城明堂遗址公园，40.064044, 113.303494）。",
+            "historicalIdentity": "《魏书》、Pearce (2019) 与 Steinhardt (1990) 确认大同平城遗址为北魏近百年帝都。",
+            "temporalApplicability": "据《魏书·卷七下·高祖纪下》，太和十八年（494）春孝文帝仍北返平城部署迁徙、秋冬正式定都洛阳，按迁都年闭区间口径将终年由493修正为494（398—494）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -519,12 +765,7 @@
               "sourceId": "source-shanxi-yungang-chronology"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“平城”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-northern-wei-shengle",
@@ -532,8 +773,27 @@
           "polityId": "polity-cn-northern-wei",
           "placeName": "盛乐",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-weishu",
+              "locator": "卷二·太祖纪：登国元年（386）二月幸定襄之盛乐，至天兴元年（398）七月迁都平城"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 8 Pearce (Northern Wei, pp. 155–183)：386—398年拓跋珪建国初期以盛乐为据点及398年迁平城"
+            },
+            {
+              "sourceId": "source-osm-shengle-museum",
+              "locator": "OSM way 1344277766（盛乐博物馆，紧邻和林格尔土城子盛乐古城遗址）；40.466524, 111.775869；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（40.54, 111.82）为粗估值，偏离土城子盛乐古城遗址约9.0公里；已纠正为 OSM way 1344277766（盛乐博物馆，40.466524, 111.775869），保持 regional 精度。",
+            "historicalIdentity": "《魏书·卷二·太祖纪》与 Pearce (2019) 确认盛乐为北魏建国初期政治中心（political-center）。",
+            "temporalApplicability": "据《魏书·卷二》天兴元年（398）七月始迁都平城，按迁都年闭区间口径将终年由397修正为398（386—398）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -541,12 +801,7 @@
               "sourceId": "source-shanxi-yungang-chronology"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“盛乐”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-qin-xianyang",
@@ -554,8 +809,31 @@
           "polityId": "polity-cn-qin",
           "placeName": "咸阳",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-shiji",
+              "locator": "卷六·秦始皇本纪第六：始皇二十六年（前221）并天下都咸阳、作宫室于咸阳北阪上，至前207—前206年子婴降汉与秦亡"
+            },
+            {
+              "sourceId": "source-cambridge-china-v1-1986",
+              "locator": "Ch. 1 Bodde (The state and empire of Ch'in, pp. 20–102)：秦统一帝国以咸阳为都城之营建与终结"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 2 (Beginnings, pp. 29–53)：秦咸阳渭北宫城遗址与规划考述"
+            },
+            {
+              "sourceId": "source-osm-qin-xianyang",
+              "locator": "OSM node 11486478893（秦咸阳城遗址，historic=archaeological_site）；34.414349, 108.857529；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.3296, 108.708）误落现代咸阳市区中心，偏离约16.6公里；已纠正为 OSM node 11486478893（秦咸阳城遗址，34.414349, 108.857529）。",
+            "historicalIdentity": "《史记·卷六·秦始皇本纪》、Bodde (1986) 与 Steinhardt (1990) 确认渭北咸阳宫城遗址为秦帝国首都。",
+            "temporalApplicability": "前221—前206年严格对应秦帝国存续期，文献直接支持咸阳为全期首都直至秦亡。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -563,12 +841,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“咸阳”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-qing-beijing",
@@ -576,8 +849,31 @@
           "polityId": "polity-cn-qing",
           "placeName": "北京",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-qing-shi-gao",
+              "locator": "卷四·世祖本纪一（顺治元年/1644年十月乙卯朔定鼎燕京）& 卷二十五·宣统皇帝本纪（1912年2月颁布退位诏书）"
+            },
+            {
+              "sourceId": "source-cambridge-china-v9p1-2002",
+              "locator": "Ch. 2 Dennerline (The Shun-chih Reign, pp. 73–119)：1644年清廷定鼎北京并确立京师统治中枢"
+            },
+            {
+              "sourceId": "source-unesco-imperial-palaces",
+              "locator": "World Heritage List Ref. 439（Component 439-001）：The Imperial Palace in Beijing (Forbidden City)"
+            },
+            {
+              "sourceId": "source-unesco-imperial-palaces-maps",
+              "locator": "UNESCO WHC Open Data Ref. 439-001（北京故宫）；39.917118, 116.397151；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 439-001 北京故宫官方坐标（39.917118, 116.397151）核实紫禁城核心定位。",
+            "historicalIdentity": "《清史稿》、Dennerline (2002) 与 UNESCO Ref. 439-001 确认北京紫禁城为清入关后首都核心。",
+            "temporalApplicability": "1644—1912年严格对应顺治元年十月定鼎燕京至1912年2月清帝退位。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -585,12 +881,7 @@
               "sourceId": "source-dpm-later-jin"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“北京”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-qing-shengjing",
@@ -598,8 +889,31 @@
           "polityId": "polity-cn-qing",
           "placeName": "盛京",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-qing-shi-gao",
+              "locator": "卷三·太宗本纪二（崇德元年/1636年四月建国号大清都盛京）& 卷四·世祖本纪一（顺治元年/1644年八月乙亥车驾发盛京、九月入山海关抵京师、十月乙卯朔定鼎燕京）"
+            },
+            {
+              "sourceId": "source-cambridge-china-v9p1-2002",
+              "locator": "Ch. 1 Roth Li (State Building before 1644, pp. 9–72) & Ch. 2 Dennerline (The Shun-chih Reign, pp. 73–119)：1636—1644年清廷以盛京为都及1644年迁都北京"
+            },
+            {
+              "sourceId": "source-unesco-imperial-palaces",
+              "locator": "World Heritage List Ref. 439（Component 439-002）：The Imperial Palace of the Qing Dynasty in Shenyang"
+            },
+            {
+              "sourceId": "source-unesco-imperial-palaces-maps",
+              "locator": "UNESCO WHC Open Data Ref. 439-002（沈阳故宫）；41.797163, 123.455942；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（41.8057, 123.4315）为现代沈阳市中心点位；已锚定为 UNESCO WHC Ref. 439-002 沈阳故宫官方坐标（41.797163, 123.455942）。",
+            "historicalIdentity": "《清史稿》、Roth Li (2002) 与 UNESCO Ref. 439-002 确认盛京（沈阳故宫）为清入关前首都。",
+            "temporalApplicability": "旧终年1643年遗漏迁都年；据《清史稿·卷四·世祖本纪一》，顺治元年（1644）八月乙亥（公历9月）顺治帝车驾发盛京、九月入关抵京师、十月乙卯朔定鼎北京，按迁都年闭区间口径修正为 1636—1644。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -607,12 +921,7 @@
               "sourceId": "source-dpm-later-jin"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“盛京”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-shang-yin",
@@ -620,8 +929,31 @@
           "polityId": "polity-cn-shang",
           "placeName": "殷",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-shiji",
+              "locator": "卷三·殷本纪第三：帝盘庚渡河迁殷及晚商至帝辛（纣）牧野之战终局"
+            },
+            {
+              "sourceId": "source-cambridge-ancient-china",
+              "locator": "Ch. 3 Bagley (Shang Archaeology, pp. 124–231) & Ch. 4 Keightley (The Shang, pp. 232–291)：晚商安阳殷墟考古遗址与武丁至帝辛都城年代"
+            },
+            {
+              "sourceId": "source-unesco-yinxu",
+              "locator": "World Heritage List Ref. 1114（Short description）：殷墟为晚商都城（1300–1046 BC）"
+            },
+            {
+              "sourceId": "source-unesco-yinxu-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1114-001（Palace and Royal Ancestral Shrines Area）；36.121978, 114.325162；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（36.0996, 114.3924）误落现代安阳市区，偏离约6.5公里；已纠正为 UNESCO WHC Ref. 1114-001 殷墟宫殿宗庙区官方坐标（36.121978, 114.325162），定位精度由 regional 提升为 approximate。",
+            "historicalIdentity": "《史记·卷三·殷本纪》、Loewe & Shaughnessy (1999) Ch. 3–4 与 UNESCO Ref. 1114 共同确认安阳小屯殷墟为晚商都城遗址。",
+            "temporalApplicability": "旧区间 -1250(exact)—-1046(exact) 将约年误标为精确年且未对齐盘庚迁殷口径；现据 UNESCO Ref. 1114 与夏商周断代通行口径修正为 -1300(circa)—-1046(exact)，并在说明中披露武丁约前1250年甲骨文界标与盘庚以前早商都邑留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -629,12 +961,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“殷”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-shu-han-chengdu",
@@ -642,8 +969,27 @@
           "polityId": "polity-cn-shu-han",
           "placeName": "成都",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-sanguozhi",
+              "locator": "蜀书·卷三十二·先主传（章武元年/221年四月即位于成都）& 卷三十三·后主传（炎兴元年/263年十一月邓艾至成都、后主降）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 3 Farmer (Shu-Han, pp. 66–78)：221—263年蜀汉定都成都及政权覆亡"
+            },
+            {
+              "sourceId": "source-p2-osm-nominatim",
+              "locator": "OSM relation 2110264（Chengdu）；30.6598670, 104.0633150；2026-09-16检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（30.5728, 104.0668）误落现代成都城南高新区，偏离历史城心约9.7公里；已统一纠正为既有已核实 OSM relation 2110264 成都历史中心坐标（30.6598670, 104.0633150）。",
+            "historicalIdentity": "《三国志·蜀书·先主传/后主传》与 Farmer (2019) 确认成都为蜀汉唯一国都。",
+            "temporalApplicability": "221—263年覆盖章武元年建国至炎兴元年邓艾兵临成都、后主出降，全期连续。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -651,12 +997,7 @@
               "sourceId": "source-zgbk-three-kingdoms"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“成都”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-southern-song-linan",
@@ -664,8 +1005,31 @@
           "polityId": "polity-cn-southern-song",
           "placeName": "临安",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-song-shi",
+              "locator": "卷二十五·高宗本纪二（建炎三年/1129年二月高宗如杭州、秋七月辛卯升杭州为临安府）& 卷四十七·瀛国公本纪（德祐二年/1276年正至二月元军伯颜逼临安、宋廷奉表出降）"
+            },
+            {
+              "sourceId": "source-cambridge-china-v5p1-2009",
+              "locator": "Ch. 8 Tao (pp. 644–709) & Ch. 12 Davis (pp. 913–962)：南宋驻跸临安行在（1129/1138）与1276年临安降元后东南沿海流亡阶段"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 7 (From Bianliang to Dadu, pp. 137–160)：南宋临安皇城与行在城市格局"
+            },
+            {
+              "sourceId": "source-osm-linan-deshou",
+              "locator": "OSM way 1060426556（德寿宫遗址，historic=ruins，南宋临安行宫区）；30.241398, 120.168541；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（30.2741, 120.1551）落于现代武林广场，偏离南宋临安皇城片区约3.9公里；已纠正为 OSM way 1060426556（德寿宫遗址，30.241398, 120.168541）。",
+            "historicalIdentity": "《宋史》、Tao (2009)、Davis (2009) 与 Steinhardt (1990) 确认临安（今杭州上城/凤凰山一带）为南宋行在都城。",
+            "temporalApplicability": "旧终年1279年误将1276年临安陷落后的1277—1279年流亡阶段继续标在临安；已据《宋史·卷四十七》与 Davis (2009) 修正为 1129—1276，诚实保留 1127—1128 与 1277—1279 两段流动/流亡未知期。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -673,12 +1037,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“临安”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-sui-daxing",
@@ -754,8 +1113,39 @@
           "polityId": "polity-tibet-empire",
           "placeName": "逻些",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-jiu-tangshu",
+              "locator": "卷一百九十六上·吐蕃传上：其国都城号为逻些城"
+            },
+            {
+              "sourceId": "source-dotson-old-tibetan-annals-2009",
+              "locator": "Introduction & Annotated Translation：吐蕃帝国流动王廷（pho brang）体制与逻些（Ra sa / Lhasa）作为宗教政治核心节点"
+            },
+            {
+              "sourceId": "source-beckwith-tibetan-empire-1987",
+              "locator": "Prologue (pp. 3–10), Ch. 1 (pp. 11–36) & Ch. 6 (The Late Empire, pp. 143–172)：7世纪松赞干布整合吐蕃至842年帝国瓦解之核心政治中心脉络"
+            },
+            {
+              "sourceId": "source-li-tang-tibet-treaty",
+              "locator": "pp. 1–99：821—822年唐蕃长庆会盟碑立于逻些（拉萨）大昭寺前之实证"
+            },
+            {
+              "sourceId": "source-unesco-potala",
+              "locator": "World Heritage List Ref. 707（Short description）：自7世纪起布达拉宫与大昭寺所在拉萨的传统行政与宗教中心地位"
+            },
+            {
+              "sourceId": "source-unesco-potala-maps",
+              "locator": "UNESCO WHC Open Data Ref. 707-001（Potala Palace, Lhasa）；29.655485, 91.118418；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已采用 UNESCO WHC Ref. 707-001 布达拉宫官方坐标（29.655485, 91.118418）核实拉萨逻些核心定位。",
+            "historicalIdentity": "结合《旧唐书·吐蕃传上》、Dotson (2009) 流动王廷（pho brang）研究、Li (1956) 长庆会盟碑与 UNESCO Ref. 707，将角色由 capital 细化为 political-center，避免把吐蕃流动王廷简写为静态单一皇都。",
+            "temporalApplicability": "旧区间 618(exact)—842(exact) 既与政权 618(circa) 精度冲突，又将松赞干布早期雅隆河谷阶段归入拉萨；已修正为 633(circa)—842(exact)，618—632年诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -763,12 +1153,7 @@
               "sourceId": "source-li-tang-tibet-treaty"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“逻些”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-western-han-changan",
@@ -808,8 +1193,31 @@
           "polityId": "polity-cn-western-jin",
           "placeName": "洛阳",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-jinshu",
+              "locator": "卷三·武帝纪（泰始元年/265年十二月即洛阳宫受禅）& 卷五·孝怀帝纪（永嘉五年/311年六月刘曜等攻陷洛阳、帝蒙尘平阳）"
+            },
+            {
+              "sourceId": "source-cambridge-six-dynasties",
+              "locator": "Ch. 4 Chaussende (Western Jin, pp. 79–95)：265—311年西晋定都洛阳与311年永嘉之乱陷落"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads",
+              "locator": "World Heritage List Ref. 1442（Component 1442-002）：Site of Luoyang City from the Eastern Han to Northern Wei Dynasty"
+            },
+            {
+              "sourceId": "source-unesco-silk-roads-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1442-002（汉魏洛阳故城遗址）；34.731111, 112.621389；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.6197, 112.454）误落现代洛阳市区，偏离汉魏洛阳故城约19.7公里；已纠正为 UNESCO WHC Ref. 1442-002 官方坐标（34.731111, 112.621389）。",
+            "historicalIdentity": "《晋书·卷三/卷五》、Chaussende (2019) 与 UNESCO Ref. 1442-002 确认汉魏洛阳故城即西晋都城。",
+            "temporalApplicability": "旧区间 265—316 照抄政权存续期，误将311年洛阳陷落后之312—316年（含晋愍帝长安时期）归入洛阳；已按《晋书·卷五》永嘉五年（311）六月陷洛纠正为 265—311，312—316年诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -817,12 +1225,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“洛阳”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-western-xia-xingqing",
@@ -830,8 +1233,31 @@
           "polityId": "polity-cn-western-xia",
           "placeName": "兴庆府",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-song-shi",
+              "locator": "卷四百八十五·外国传一·夏国上（景祐至宝元间元昊建兴庆府为都、1038年称帝）& 卷四百八十六·夏国下（1227年亡于蒙古）"
+            },
+            {
+              "sourceId": "source-cambridge-alien-regimes",
+              "locator": "Ch. 2 Dunnell (The Hsi Hsia, pp. 154–214)：1038—1227年西夏以兴庆府/中兴府为都城及1227年围城陷落"
+            },
+            {
+              "sourceId": "source-steinhardt-imperial-capitals",
+              "locator": "Ch. 6 (At China's Borders, pp. 122–136)：边疆王朝都城传统与西夏城址形制比较"
+            },
+            {
+              "sourceId": "source-osm-xingqing-old-city",
+              "locator": "OSM way 632872589（银川兴庆老城，historic=district）；38.461730, 106.277393；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（38.487, 106.23）落于现代银川城西金凤区一带，偏离历史兴庆老城约5.0公里；已纠正为 OSM way 632872589（兴庆老城，38.461730, 106.277393）。",
+            "historicalIdentity": "《宋史·夏国传》、Dunnell (1994) 与 Steinhardt (1990) 确认今银川兴庆老城对应西夏首都兴庆府（后期称中兴府）。",
+            "temporalApplicability": "1038—1227年覆盖元昊建国称帝至末主李睍出降蒙古，全期连续。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -839,12 +1265,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“兴庆府”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-western-zhou-haojing",
@@ -852,8 +1273,31 @@
           "polityId": "polity-cn-western-zhou",
           "placeName": "镐京",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-wikisource-shiji",
+              "locator": "卷四·周本纪第四：文王作丰邑、武王居镐京（宗周）至幽王十一年（前771）犬戎破镐京"
+            },
+            {
+              "sourceId": "source-cambridge-ancient-china",
+              "locator": "Ch. 5 Shaughnessy (Western Zhou History, pp. 292–351) & Ch. 6 Rawson (Western Zhou Archaeology, pp. 352–449)：丰镐双邑格局与宗周镐京考古定位"
+            },
+            {
+              "sourceId": "source-li-feng-western-zhou-2006",
+              "locator": "Ch. 1 (pp. 27–90) & Ch. 4 (pp. 193–232)：西周宗周镐京政治空间建构与前771年西周崩溃"
+            },
+            {
+              "sourceId": "source-osm-haojing-doumen",
+              "locator": "OSM relation 20037777（斗门街道，沣河东岸镐京遗址核心区）；34.217416, 108.752591；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（34.22, 108.72）偏西落入沣河西岸丰京一带；已改用 OSM relation 20037777（西安长安区斗门街道，34.217416, 108.752591）锚定沣河东岸镐京核心片区，保持 regional 精度。",
+            "historicalIdentity": "《史记·卷四·周本纪》、Shaughnessy & Rawson (1999) 与 Li Feng (2006) 确认丰镐东岸镐京（宗周）为西周王都。",
+            "temporalApplicability": "前1046—前771年与西周实体采用纪年一致，文献支持其自克商立国延续至前771年犬戎攻破宗周。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -861,12 +1305,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "查找直接支持“镐京”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-yuan-dadu",

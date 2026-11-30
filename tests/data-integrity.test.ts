@@ -207,13 +207,13 @@ describe("生产历史数据", () => {
     }
   });
 
-  it("为七十个中国政权提供九十九条地理快照并覆盖十三个顶层地区", () => {
+  it("为七十个中国政权提供一百条地理快照并覆盖十三个顶层地区", () => {
     const chinaSnapshots = data.geographicSnapshots.filter(({ polityId }) => {
       return CHINA_MAP_POLITY_IDS.some((id) => id === polityId);
     });
 
-    expect(chinaSnapshots).toHaveLength(99);
-    expect(data.geographicSnapshots).toHaveLength(248);
+    expect(chinaSnapshots).toHaveLength(100);
+    expect(data.geographicSnapshots).toHaveLength(249);
     for (const polityId of CHINA_MAP_POLITY_IDS) {
       expect(
         chinaSnapshots.some((snapshot) => snapshot.polityId === polityId),
@@ -447,7 +447,7 @@ describe("生产历史数据", () => {
     );
     expect(data.relationships).toHaveLength(190);
     expect(data.events).toHaveLength(58);
-    expect(data.sources).toHaveLength(676);
+    expect(data.sources).toHaveLength(729);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));

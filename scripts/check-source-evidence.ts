@@ -13,12 +13,12 @@ export const SOURCE_EVIDENCE_BUDGET = {
   regions: 0,
   relationships: 0,
   events: 0,
-  geographicSnapshots: 25,
+  geographicSnapshots: 0,
   boundarySnapshots: 0
 } as const;
 
 export const SOURCE_EVIDENCE_PARTIAL_BUDGET = {
-  geographicSnapshots: 54
+  geographicSnapshots: 26
 } as const;
 
 type EvidenceDimension = keyof typeof SOURCE_EVIDENCE_BUDGET;
