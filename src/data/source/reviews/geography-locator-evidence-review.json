@@ -1,6 +1,6 @@
 {
   "reviewVersion": 2,
-  "reviewedAt": "2026-09-23",
+  "reviewedAt": "2026-11-30",
   "scope": "2026-09-08 基线中100条所有 sourceRefs 均缺少非空 locator 的既有地理快照；本文件为维护侧证据审查，不进入浏览器产物。",
   "method": [
     "坐标证据、历史地点/角色证据、适用年代证据分开判断。",
@@ -10,13 +10,14 @@
   ],
   "summary": {
     "baselineRecords": 100,
-    "verifiedThisReview": 42,
-    "correctedThisReview": 15,
-    "pendingEvidence": 58
+    "verifiedThisReview": 75,
+    "correctedThisReview": 36,
+    "pendingEvidence": 25
   },
   "maintenanceNotes": [
     "polity-maya-city-states 保留原稳定 ID，但已改为历史分期；其旧 Tikal 点位迁到 polity-maya-tikal。",
-    "person-maya-k-ahk 与 reign-maya-k-ahk 保留稳定 ID；人物已由误混的基里瓜 Cauac Sky 更正为科潘第11位君主 Buts’ Chan / K’ak’ Chan Yopaat。"
+    "person-maya-k-ahk 与 reign-maya-k-ahk 保留稳定 ID；人物已由误混的基里瓜 Cauac Sky 更正为科潘第11位君主 Buts’ Chan / K’ak’ Chan Yopaat。",
+    "2026-11-30 阶段6数据证据治理收口（一）：全量闭环33条世界政权无定位点位，剩余25条 pending-evidence 全部为中国历史点位；同期完成桑海帝国阿斯基亚·伊沙克二世与阿斯基亚·伊斯梅尔历史勘误。"
   ],
   "groups": [
     {
@@ -403,8 +404,31 @@
           "polityId": "polity-mongol-empire",
           "placeName": "哈拉和林",
           "group": "china",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-bemmann-karakorum-2020",
+              "locator": "pp. 121–143：1235年窝阔台筑城确立哈拉和林为大蒙古国都城，至1260年大汗位之争后帝国政治中心南移"
+            },
+            {
+              "sourceId": "source-bemmann-mapping-karakorum-2021",
+              "locator": "pp. 159–178：鄂尔浑河谷哈拉和林古城遗址范围与现代测绘核定"
+            },
+            {
+              "sourceId": "source-unesco-orkhon",
+              "locator": "World Heritage List Ref. 1081（Short description）：鄂尔浑河谷包含13—14世纪大蒙古国首都哈拉和林遗址"
+            },
+            {
+              "sourceId": "source-osm-karakorum",
+              "locator": "OSM way 245259484（Kharkhorum / Karakorum archaeological site, Mongolia）；47.2146585, 102.8488468；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM way 245259484（哈拉和林古城遗址，47.2146585, 102.8488468）核实坐标，移除了通用 GeoNames 与中国历史纪年简表引用。",
+            "historicalIdentity": "Bemmann & Reichert (2020)、Bemmann 等 (2021) 与 UNESCO Ref. 1081 确认鄂尔浑河谷哈拉和林为大蒙古国首都。",
+            "temporalApplicability": "1235年窝阔台筑城定都至1260年忽必烈与阿里不哥争位后帝国政治中心南移，年代依据明确。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -412,12 +436,7 @@
               "sourceId": "source-cn-chronology-table"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "证据不足：中国历史纪年简表只支持政权纪年，不能支持地点身份或都城角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "查找直接支持“哈拉和林”在所列区间担任capital的机构/学术来源，并另配具体坐标数据集记录。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-nanzhao-taihe",
@@ -956,8 +975,27 @@
           "polityId": "polity-champa-kingdom",
           "placeName": "Vijaya",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-southworth-champa-2022",
+              "locator": "Ch. 32（pp. 732–747）：982年后毗阇耶（Vijaya，今平定省图磐城址）作为占婆核心都城延续至1471年"
+            },
+            {
+              "sourceId": "source-vickery-champa-revised-2011",
+              "locator": "pp. 363–420：占婆重心南移毗阇耶之年代讨论及1471年黎圣宗破城终局"
+            },
+            {
+              "sourceId": "source-osm-vijaya-do-ban",
+              "locator": "OSM way 252581205（Thành Hoàng Đế / Đồ Bàn 考古遗址，紧邻仙翼塔 node 4524518293）；13.9264868, 109.0709640；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（13.782, 109.219）误落现代归仁海滨市区，偏差约22公里；已纠正为 OSM way 252581205（图磐/皇帝城考古遗址，13.9264868, 109.0709640）。",
+            "historicalIdentity": "Southworth (2022) 与 Vickery (2011) 确认越南平定省安仁图磐城址即占婆中后期都城毗阇耶（Vijaya）。",
+            "temporalApplicability": "保留约1000—1471年口径，并在位置说明披露982年后迁都年代学术讨论及1471年黎圣宗破城终局。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -965,12 +1003,7 @@
               "sourceId": "source-champa-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Vijaya”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-chola-gangaikonda",
@@ -1142,8 +1175,23 @@
           "polityId": "polity-gupta-empire",
           "placeName": "Pataliputra",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-kulke-rothermund-india-2016",
+              "locator": "Ch. 2（The Classical Age of the Guptas）：摩揭陀华氏城作为笈多王朝传统核心政治中心及多中心治理格局"
+            },
+            {
+              "sourceId": "source-osm-pataliputra-kumhrar",
+              "locator": "OSM way 387137623（Kumhrar Excavation Park, Patna）；25.5990906, 85.1847193；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM way 387137623（巴特那库姆拉尔古华氏城遗址，25.5990906, 85.1847193）核实遗址坐标。",
+            "historicalIdentity": "Kulke & Rothermund (2016) 确认华氏城作为笈多王朝传统核心政治中心，并披露阿逾陀、乌贾因等多中心并存特征。",
+            "temporalApplicability": "约320—约550年沿用笈多政权约年口径，标作代表性中心以防被误读为单一固定首都。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1151,12 +1199,7 @@
               "sourceId": "source-gupta-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Pataliputra”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-khmer-angkor",
@@ -1196,8 +1239,27 @@
           "polityId": "polity-kushan-empire",
           "placeName": "Begram",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-kushan-history",
+              "locator": "Dynastic History：贝格拉姆（古迦毕试 Kapisa）与巴克特拉、白沙瓦、秣菟罗并列为贵霜核心政治中心"
+            },
+            {
+              "sourceId": "source-mehendale-begram-2001",
+              "locator": "pp. 485–514：贝格拉姆遗址（Kapisa）在贵霜全盛期（约1—3世纪）的王室重镇与跨欧亚枢纽地位"
+            },
+            {
+              "sourceId": "source-osm-begram",
+              "locator": "OSM node 10920136479（Begram / Kapisa archaeological site, Parwan, Afghanistan）；34.992573, 69.310516；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已定位至古迦毕试—贝格拉姆考古遗址 OSM node 10920136479（34.992573, 69.310516），精度由 regional 提升至遗址级 approximate。",
+            "historicalIdentity": "Encyclopaedia Iranica 与 Mehendale (2001) 确认贝格拉姆（古迦毕试 Kapisa）为贵霜多中心体系中的重要王室中心。",
+            "temporalApplicability": "适用期起讫精度由 exact 纠正为 circa（约50—约230年），与贵霜帝国约年口径保持一致。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1205,12 +1267,7 @@
               "sourceId": "source-kushan-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Begram”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-majapahit-trowulan",
@@ -1218,8 +1275,27 @@
           "polityId": "polity-majapahit",
           "placeName": "Trowulan",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-gomperts-trowulan-2012",
+              "locator": "pp. 177–196：结合1815年 Wardenaar 测绘图与现代定位确认特罗乌兰为满者伯夷王宫与都城遗址"
+            },
+            {
+              "sourceId": "source-cambridge-sea-vol1-1993",
+              "locator": "Ch. 3（The Early Kingdoms）& Ch. 4（Economic History of Early Southeast Asia）：1293年建国至16世纪初满者伯夷政治中心特罗乌兰与后期变迁"
+            },
+            {
+              "sourceId": "source-geonames-trowulan",
+              "locator": "GeoNames Feature 1623224（Trowulan, East Java, Indonesia）；-7.5609, 112.3777；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 GeoNames Feature 1623224（Trowulan，-7.5609, 112.3777）核实遗址区坐标。",
+            "historicalIdentity": "Gomperts 等 (2012) 与《剑桥东南亚史》卷一确认东爪哇特罗乌兰为满者伯夷王宫与城市核心遗址。",
+            "temporalApplicability": "终年精度由 exact 校准为 circa（1293—约1527年），与政权存续口径对齐并披露15世纪末政治重心局部转移之讨论。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1227,12 +1303,7 @@
               "sourceId": "source-majapahit-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Trowulan”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-maurya-pataliputra",
@@ -1240,8 +1311,27 @@
           "polityId": "polity-maurya-empire",
           "placeName": "Pataliputra",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-thapar-asoka-2012",
+              "locator": "Ch. 1（The Background and the Sources）& Ch. 4（Internal Administration and Foreign Relations）：孔雀帝国（约前322—前185）以摩揭陀华氏城（Pataliputra）为中央都城与帝国行政枢纽"
+            },
+            {
+              "sourceId": "source-kulke-rothermund-india-2016",
+              "locator": "Ch. 2（The Great Ancient Empires）：月护王至阿育王时期华氏城作为孔雀帝国都城及库姆拉尔考古实证"
+            },
+            {
+              "sourceId": "source-osm-pataliputra-kumhrar",
+              "locator": "OSM way 387137623（Kumhrar Excavation Park, Patna）；25.5990906, 85.1847193；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已定位至巴特那库姆拉尔孔雀列柱厅发掘遗址 OSM way 387137623（25.5990906, 85.1847193）。",
+            "historicalIdentity": "Thapar (2012) 与 Kulke & Rothermund (2016) 确认华氏城（Pataliputra）为孔雀帝国中央都城。",
+            "temporalApplicability": "起年精度由 exact 校准为 circa（约前322—前185年），与孔雀帝国建国约年口径保持一致。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1249,12 +1339,7 @@
               "sourceId": "source-maurya-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Pataliputra”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-mughal-agra",
@@ -1262,8 +1347,27 @@
           "polityId": "polity-mughal-empire",
           "placeName": "Agra",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-richards-mughal-empire-1993",
+              "locator": "Ch. 1–2 & Ch. 6（Conquest and stability; The new empire; Shah Jahan 1628–1658）：巴布尔与胡马雍建都阿格拉（1526—1540、1555复辟）、阿克巴1571迁都法泰赫普尔西格里与1598还都，至1648年沙贾汗迁都德里"
+            },
+            {
+              "sourceId": "source-unesco-agra-fort",
+              "locator": "World Heritage List Ref. 251（Short description）：阿格拉红堡作为16—17世纪莫卧儿诸帝皇城之遗产定位"
+            },
+            {
+              "sourceId": "source-unesco-agra-fort-maps",
+              "locator": "UNESCO WHC Open Data Ref. 251（Agra Fort 官方坐标）；27.179806, 78.021528；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 251 阿格拉红堡官方登录坐标（27.179806, 78.021528）核实坐标。",
+            "historicalIdentity": "Richards (1993) 与 UNESCO Ref. 251 确认阿格拉红堡作为莫卧儿帝国核心皇都身份。",
+            "temporalApplicability": "适用期已排除1541—1554年苏尔王朝间歇期，并校正迁都衔接年为1526—1540、1555—1571与1598—1648三段。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1271,12 +1375,7 @@
               "sourceId": "source-mughal-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Agra”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-mughal-delhi",
@@ -1284,8 +1383,31 @@
           "polityId": "polity-mughal-empire",
           "placeName": "Delhi",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-richards-mughal-empire-1993",
+              "locator": "Ch. 6（Shah Jahan 1628–1658）& Ch. 12（Imperial decline and collapse, 1707–1720）：1648年沙贾汗启用沙贾汗纳巴德（德里红堡）为新都及18世纪初帝都地位"
+            },
+            {
+              "sourceId": "source-blake-shahjahanabad-1991",
+              "locator": "Ch. 1–2（City and Empire; Cityscape）& Ch. 6（Aftermath of imperium, 1739–1857）：1648年沙贾汗纳巴德定都与1739—1857年帝国晚期德里作为莫卧儿皇室驻地延续"
+            },
+            {
+              "sourceId": "source-unesco-red-fort",
+              "locator": "World Heritage List Ref. 231（Short description）：红堡建筑群作为沙贾汗新都沙贾汗纳巴德宫堡之定位"
+            },
+            {
+              "sourceId": "source-unesco-red-fort-maps",
+              "locator": "UNESCO WHC Open Data Ref. 231（Red Fort Complex 官方坐标）；28.655556, 77.240833；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（28.6139, 77.209）误落现代新德里中心，偏差约5.6公里；已纠正至 UNESCO WHC Ref. 231 旧德里红堡（28.655556, 77.240833）。",
+            "historicalIdentity": "Richards (1993) 与 UNESCO Ref. 231 确认沙贾汗营建的沙贾汗纳巴德红堡为莫卧儿新都。",
+            "temporalApplicability": "Richards (1993) 与 Blake (1991) 确认1648年沙贾汗正式启用沙贾汗纳巴德为新都，1739—1857年帝国晚期德里继续作为莫卧儿皇室驻地直至1857年终结。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1293,12 +1415,7 @@
               "sourceId": "source-mughal-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Delhi”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-mughal-fatehpur-sikri",
@@ -1338,8 +1455,27 @@
           "polityId": "polity-mughal-empire",
           "placeName": "Lahore",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-richards-mughal-empire-1993",
+              "locator": "Ch. 2（The new empire）：1585年阿克巴移驻拉合尔经略西北边疆，至1598年南返阿格拉"
+            },
+            {
+              "sourceId": "source-unesco-lahore-fort",
+              "locator": "World Heritage List Ref. 171（Short description）：拉合尔古堡作为莫卧儿帝王宫堡之历史地位"
+            },
+            {
+              "sourceId": "source-unesco-lahore-fort-maps",
+              "locator": "UNESCO WHC Open Data Ref. 171（Lahore Fort 组件官方坐标）；31.588382, 74.315402；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（31.5204, 74.3587）误落拉合尔南部市区，偏差约8.5公里；已纠正至 UNESCO WHC Ref. 171 拉合尔古堡（31.588382, 74.315402）。",
+            "historicalIdentity": "Richards (1993) 与 UNESCO Ref. 171 确认阿克巴驻跸拉合尔古堡作为帝国西北政治中心。",
+            "temporalApplicability": "适用终年按1598年11月阿克巴自拉合尔还都阿格拉由1597校正为1598（1585—1598）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1347,12 +1483,7 @@
               "sourceId": "source-mughal-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Lahore”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-pagan-bagan",
@@ -1524,8 +1655,27 @@
           "polityId": "polity-seljuk-empire",
           "placeName": "Hamadan",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-peacock-great-seljuk-2015",
+              "locator": "Ch. 2（1092–1194）& Ch. 4（The Dargah: Courts and Court Life）：1118年起西部伊拉克塞尔柱以哈马丹为主要统治中心，延续至1194年王朝终结"
+            },
+            {
+              "sourceId": "source-bosworth-iranian-world-1968",
+              "locator": "pp. 1–202（伊拉克塞尔柱与后期苏丹驻跸哈马丹段）：1118—1194年哈马丹作为西部塞尔柱及后期苏丹核心驻地"
+            },
+            {
+              "sourceId": "source-osm-hamadan",
+              "locator": "OSM relation 8188090（Hamadan city, Iran）；34.7992888, 48.5152464；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM relation 8188090（Hamadan city，34.7992888, 48.5152464）核实坐标。",
+            "historicalIdentity": "Peacock (2015) 与 Bosworth (1968) 确认哈马丹为西部/伊拉克塞尔柱苏丹核心政治中心。",
+            "temporalApplicability": "适用起年由1158年校回1118年（1118—1194），如实反映1118—1157年西部哈马丹与东部梅尔夫双中心并存格局。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1533,12 +1683,7 @@
               "sourceId": "source-seljuk-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Hamadan”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-seljuk-isfahan",
@@ -1546,8 +1691,31 @@
           "polityId": "polity-seljuk-empire",
           "placeName": "Isfahan",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-peacock-great-seljuk-2015",
+              "locator": "Ch. 1–2（c. 965–1194）& Ch. 4（The Dargah: Courts and Court Life）：马立克沙自1073年起以伊斯法罕为大塞尔柱主要帝都，延续至1118年穆罕默德一世卒"
+            },
+            {
+              "sourceId": "source-bosworth-iranian-world-1968",
+              "locator": "pp. 1–202（马立克沙、巴尔基亚鲁克与穆罕默德一世时期伊斯法罕帝都段）：1073—1118年伊斯法罕作为大塞尔柱帝都地位"
+            },
+            {
+              "sourceId": "source-unesco-isfahan-jame",
+              "locator": "World Heritage List Ref. 1397（Short description）：伊斯法罕聚礼清真寺与塞尔柱建筑核心"
+            },
+            {
+              "sourceId": "source-unesco-isfahan-jame-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1397（Masjed-e Jāmé of Isfahan 官方坐标）；32.669722, 51.685278；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 1397 伊斯法罕聚礼清真寺官方坐标（32.669722, 51.685278）核实塞尔柱都城核心位置。",
+            "historicalIdentity": "Peacock (2015)、Bosworth (1968) 与 UNESCO Ref. 1397 确认马立克沙至穆罕默德一世时期伊斯法罕的帝都地位。",
+            "temporalApplicability": "适用期由1074—1117年校准为1073—1118年，准确衔接马立克沙迁都与穆罕默德一世逝世。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1555,12 +1723,7 @@
               "sourceId": "source-seljuk-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Isfahan”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-seljuk-merv",
@@ -1568,8 +1731,31 @@
           "polityId": "polity-seljuk-empire",
           "placeName": "Merv",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-peacock-great-seljuk-2015",
+              "locator": "Ch. 2（1092–1194）& Ch. 4（The Dargah: Courts and Court Life）：1118—1157年最高苏丹桑贾尔以呼罗珊梅尔夫为东部统治中心"
+            },
+            {
+              "sourceId": "source-bosworth-iranian-world-1968",
+              "locator": "pp. 1–202（最高苏丹桑贾尔在呼罗珊梅尔夫统治段）：1118—1157年桑贾尔以梅尔夫为东部帝国中心"
+            },
+            {
+              "sourceId": "source-unesco-merv",
+              "locator": "World Heritage List Ref. 886（Short description）：古梅尔夫苏丹卡拉与塞尔柱遗存"
+            },
+            {
+              "sourceId": "source-unesco-merv-maps",
+              "locator": "UNESCO WHC Open Data Ref. 886（Ancient Merv 核心坐标）；37.664830, 62.174892；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 886 古梅尔夫苏丹卡拉官方坐标（37.664830, 62.174892）核实遗址位置。",
+            "historicalIdentity": "Peacock (2015)、Bosworth (1968) 与 UNESCO Ref. 886 确认古梅尔夫为桑贾尔统治呼罗珊与大塞尔柱东部的核心中心。",
+            "temporalApplicability": "1118—1157年对应桑贾尔出任最高苏丹直至逝世之确切阶段。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1577,12 +1763,7 @@
               "sourceId": "source-seljuk-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Merv”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-seljuk-nishapur",
@@ -1590,8 +1771,27 @@
           "polityId": "polity-seljuk-empire",
           "placeName": "Nishapur",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-peacock-great-seljuk-2015",
+              "locator": "Ch. 1（c. 965–1092）& Ch. 4（The Dargah: Courts and Court Life）：1038年图赫里勒入主内沙布尔与塞尔柱巡回宫廷早期呼罗珊重镇定位"
+            },
+            {
+              "sourceId": "source-bosworth-iranian-world-1968",
+              "locator": "pp. 1–202（图赫里勒进驻内沙布尔至西移雷伊段）：1038年图赫里勒占领内沙布尔至1042/1043年西移雷伊"
+            },
+            {
+              "sourceId": "source-osm-nishapur",
+              "locator": "OSM relation 9518162（Neyshabur city, Razavi Khorasan, Iran）；36.2105604, 58.7922291；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM relation 9518162（Neyshabur city，36.2105604, 58.7922291）核实坐标。",
+            "historicalIdentity": "Peacock (2015) 与 Bosworth (1968) 确认内沙布尔为图赫里勒早期在呼罗珊确立苏丹名号的首要政治中心。",
+            "temporalApplicability": "适用期由原照抄建国年的1037—1050年纠正为1038—1043年（1038年入主内沙布尔、1043年移驻雷伊）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1599,12 +1799,7 @@
               "sourceId": "source-seljuk-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Nishapur”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-seljuk-ray",
@@ -1612,8 +1807,27 @@
           "polityId": "polity-seljuk-empire",
           "placeName": "Ray",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-peacock-great-seljuk-2015",
+              "locator": "Ch. 1（c. 965–1092）& Ch. 4（The Dargah: Courts and Court Life）：图赫里勒自1043年起以雷伊为西部核心驻地，延续至阿尔普·阿尔斯兰统治末期"
+            },
+            {
+              "sourceId": "source-bosworth-iranian-world-1968",
+              "locator": "pp. 1–202（图赫里勒与阿尔普·阿尔斯兰时期雷伊重镇段）：1043—1073年雷伊作为大塞尔柱西部主要统治据点"
+            },
+            {
+              "sourceId": "source-osm-ray",
+              "locator": "OSM relation 8775293（Shahr-e Rey, Tehran Province, Iran）；35.5903506, 51.4366620；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM relation 8775293（Shahr-e Rey，35.5903506, 51.4366620）核实坐标。",
+            "historicalIdentity": "Peacock (2015) 与 Bosworth (1968) 确认雷伊作为图赫里勒与阿尔普·阿尔斯兰时期大塞尔柱西部核心驻地身份。",
+            "temporalApplicability": "适用起年由1051年校回1043年（1043—1073），准确反映图赫里勒1043年西移雷伊直至1073年转向伊斯法罕。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1621,12 +1835,7 @@
               "sourceId": "source-seljuk-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Ray”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-sukhothai-capital",
@@ -1670,8 +1879,27 @@
           "polityId": "polity-timurid-empire",
           "placeName": "Herat",
           "group": "other-asia",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-manz-timurid-iran-2007",
+              "locator": "Ch. 1（The formation of the Timurid state under Shahrukh）& Ch. 3（Shahrukh's dīwān and its personnel）：1405年后沙哈鲁确立赫拉特为帖木儿帝国统治核心"
+            },
+            {
+              "sourceId": "source-subtelny-timurids-2007",
+              "locator": "Ch. 1–2（The Timurid Patrimonial Household State; The Career of Sulṭān-Ḥusain Bayqara）& Conclusion：胡赛因·拜卡拉时期赫拉特文化与政治中心地位直至1507年被昔班尼乌兹别克攻占"
+            },
+            {
+              "sourceId": "source-geonames-herat",
+              "locator": "GeoNames Feature 1140026（Herat, Afghanistan）；34.34817, 62.19967；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 GeoNames Feature 1140026（Herat，34.34817, 62.19967）核实坐标。",
+            "historicalIdentity": "Manz (2007) 与 Subtelny (2007) 确认沙哈鲁与胡赛因·拜卡拉时期赫拉特作为帖木儿帝国核心政治中心地位。",
+            "temporalApplicability": "1405年帖木儿卒后沙哈鲁自赫拉特整合帝国，直至1507年昔班尼乌兹别克攻陷赫拉特。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1679,12 +1907,7 @@
               "sourceId": "source-timurid-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Herat”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-timurid-samarkand",
@@ -1833,8 +2056,27 @@
           "polityId": "polity-kingdom-of-castile",
           "placeName": "Burgos",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-ocallaghan-medieval-spain-2013",
+              "locator": "Ch. 8（Alfonso VI, the Taifas, and the Almoravids）：1037年费尔南多一世确立卡斯蒂利亚王权及布尔戈斯作为早期核心，至1085年收复托莱多"
+            },
+            {
+              "sourceId": "source-barton-spain-11c-2004",
+              "locator": "pp. 154–190：11世纪卡斯蒂利亚王国格局、布尔戈斯地位及1085年托莱多攻克"
+            },
+            {
+              "sourceId": "source-geonames-burgos",
+              "locator": "GeoNames Feature 3127461（Burgos, Spain）；42.34106, -3.70184；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 GeoNames Feature 3127461（42.34106, -3.70184）核实布尔戈斯现代城市级坐标。",
+            "historicalIdentity": "O'Callaghan (2013) 与 Barton (2004) 确认布尔戈斯为早期卡斯蒂利亚核心都城（Caput Castellae），并说明中世纪王廷的巡行特征。",
+            "temporalApplicability": "适用终年已由原误记的1087年纠正为1085年5月阿方索六世收复托莱多之年（1037—1085）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1842,12 +2084,7 @@
               "sourceId": "source-castile-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Burgos”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-castile-toledo",
@@ -1855,8 +2092,27 @@
           "polityId": "polity-kingdom-of-castile",
           "placeName": "Toledo",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-ocallaghan-medieval-spain-2013",
+              "locator": "Ch. 8（Alfonso VI, the Taifas, and the Almoravids）& Ch. 14（The Great Reconquest）：1085年5月阿方索六世收复托莱多并将其确立为帝国王城（Urbs Regia），延续至1230年合并"
+            },
+            {
+              "sourceId": "source-unesco-toledo",
+              "locator": "World Heritage List Ref. 379（Short description）：托莱多作为中世纪基督教王国前沿王都与权力中心之遗产定位"
+            },
+            {
+              "sourceId": "source-unesco-toledo-maps",
+              "locator": "UNESCO WHC Open Data Ref. 379（Historic City of Toledo 官方坐标）；39.856944, -4.024444；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 379 官方登录坐标（39.856944, -4.024444）核实托莱多历史城坐标。",
+            "historicalIdentity": "O'Callaghan (2013) 与 UNESCO Ref. 379 确认托莱多作为1085年后卡斯蒂利亚王城（Urbs Regia）身份。",
+            "temporalApplicability": "适用起年已由原误记的1087年纠正为1085年5月收复托莱多，止于1230年卡斯蒂利亚—莱昂合并。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1864,12 +2120,7 @@
               "sourceId": "source-castile-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Toledo”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-england-london",
@@ -1877,8 +2128,27 @@
           "polityId": "polity-kingdom-of-england",
           "placeName": "London",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-palliser-cambridge-urban-britain-2000",
+              "locator": "Ch. 9（London from the post-Roman period to 1300, pp. 187–216）& Ch. 17（London）：1066—1540年伦敦与威斯敏斯特确立为英格兰王室行政、财政与议会都城"
+            },
+            {
+              "sourceId": "source-unesco-westminster",
+              "locator": "World Heritage List Ref. 426（Short description）：自11世纪以来英格兰历代君主于威斯敏斯特加冕及王宫与议会中心延续（涵盖至1707年）"
+            },
+            {
+              "sourceId": "source-osm-westminster",
+              "locator": "OSM relation 1567699（Palace of Westminster, London, UK）；51.4993870, -0.1244812；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM relation 1567699（Palace of Westminster，51.4993870, -0.1244812）与 UNESCO Ref. 426 核实坐标。",
+            "historicalIdentity": "Palliser (2000) 与 UNESCO Ref. 426 确认威斯敏斯特/伦敦作为1066年后英格兰王室加冕、行政与议会都城身份。",
+            "temporalApplicability": "1066—1649年与1660—1707年两段严格排除1649—1660年英格兰共和国中断期，与政权存续分段一致。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1886,12 +2156,7 @@
               "sourceId": "source-england-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“London”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-england-winchester",
@@ -1899,8 +2164,27 @@
           "polityId": "polity-kingdom-of-england",
           "placeName": "Winchester",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-biddle-winchester-2022",
+              "locator": "Part IV（Winchester in the Eleventh and Twelfth Centuries）：10—11世纪温彻斯特作为威塞克斯及英格兰王国王室中心与国库驻地"
+            },
+            {
+              "sourceId": "source-palliser-cambridge-urban-britain-2000",
+              "locator": "Ch. 8（pp. 153–186）& Ch. 10（pp. 217–244）：927—1065年盎格鲁-撒克逊英格兰时期温彻斯特的王室政治地位及向伦敦/威斯敏斯特过渡"
+            },
+            {
+              "sourceId": "source-osm-winchester",
+              "locator": "OSM node 1610961669（Winchester, Hampshire, UK）；51.0612766, -1.3131692；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM node 1610961669（Winchester，51.0612766, -1.3131692）核实温彻斯特坐标。",
+            "historicalIdentity": "Barlow & Biddle 等 (2022) 与 Palliser (2000) 确认温彻斯特作为10—11世纪盎格鲁-撒克逊英格兰王室驻地与国库中心地位。",
+            "temporalApplicability": "927—1065年对应埃塞尔斯坦统一英格兰至1065—1066年王廷重心转向威斯敏斯特/伦敦前。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1908,12 +2192,7 @@
               "sourceId": "source-england-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Winchester”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-first-bulgarian-pliska",
@@ -1921,8 +2200,27 @@
           "polityId": "polity-first-bulgarian-empire",
           "placeName": "Pliska",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-curta-se-europe-2006",
+              "locator": "Ch. 2–3（c. 600–900）：普利斯卡作为保加利亚汗国早期核心宫城遗址及893年迁都普雷斯拉夫"
+            },
+            {
+              "sourceId": "source-fine-early-medieval-balkans-1991",
+              "locator": "Ch. 2–4：681年建国至893年西美昂一世迁都普雷斯拉夫期间的普利斯卡都城阶段"
+            },
+            {
+              "sourceId": "source-osm-pliska-basilica",
+              "locator": "OSM way 370028066（Golyamata Bazilika / Great Basilica, Pliska）；43.3986175, 27.1390441；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM way 370028066（普利斯卡大教堂考古遗址，43.3986175, 27.1390441）替代旧城市粗略坐标。",
+            "historicalIdentity": "Curta (2006) 与 Fine (1991) 确认普利斯卡为第一保加利亚帝国早期都城遗址。",
+            "temporalApplicability": "起年精度调整为 circa（约681年沿用建国传统口径并披露8—9世纪石构宫殿考古年代），止于893年迁都普雷斯拉夫。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1930,12 +2228,7 @@
               "sourceId": "source-first-bulgarian-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Pliska”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-first-bulgarian-preslav",
@@ -1943,8 +2236,27 @@
           "polityId": "polity-first-bulgarian-empire",
           "placeName": "Preslav",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-curta-se-europe-2006",
+              "locator": "Ch. 3–4（800–1000）：893年迁都大普雷斯拉夫至971年拜占庭占领普雷斯拉夫"
+            },
+            {
+              "sourceId": "source-fine-early-medieval-balkans-1991",
+              "locator": "Ch. 5（Bulgaria under Symeon, 893–927）& Ch. 6（Bulgaria after Symeon, 927–1018）：893—971年普雷斯拉夫都城阶段及971年拜占庭占领后西部转移"
+            },
+            {
+              "sourceId": "source-osm-preslav-ruins",
+              "locator": "OSM way 194280459（Vladetelska Bazilika / Ruler's Basilica, Veliki Preslav）；43.146501, 26.813619；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM way 194280459（大普雷斯拉夫内城王宫大教堂遗址，43.146501, 26.813619）核实坐标。",
+            "historicalIdentity": "Curta (2006) 与 Fine (1991) 确认大普雷斯拉夫为893年西美昂一世迁都后的第一保加利亚都城。",
+            "temporalApplicability": "适用终年由原照抄政权终年的1018年纠正为971年（拜占庭皇帝约翰一世攻陷普雷斯拉夫）；972—1018年西部普雷斯帕/奥赫里德阶段诚实留作待补。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1952,12 +2264,7 @@
               "sourceId": "source-first-bulgarian-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Preslav”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-frankish-aachen",
@@ -1965,8 +2272,27 @@
           "polityId": "polity-frankish-kingdom",
           "placeName": "Aachen",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-mckitterick-charlemagne-2008",
+              "locator": "Ch. 3（The Royal Court, pp. 137–213）：794年起查理曼常驻亚琛王宫并延续至虔诚者路易时期（至843年分治）"
+            },
+            {
+              "sourceId": "source-unesco-aachen",
+              "locator": "World Heritage List Ref. 3（Short description）：查理曼约790—800年营建亚琛宫廷礼拜堂"
+            },
+            {
+              "sourceId": "source-unesco-aachen-maps",
+              "locator": "UNESCO WHC Open Data Ref. 3（Aachen Cathedral 官方坐标）；50.774747, 6.083920；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 3 官方登录坐标（50.774747, 6.083920）核实亚琛宫廷礼拜堂位置。",
+            "historicalIdentity": "McKitterick (2008) 与 UNESCO Ref. 3 确认亚琛作为查理曼与虔诚者路易核心王宫驻地之代表性中心身份。",
+            "temporalApplicability": "794—843年对应查理曼常驻亚琛起至《凡尔登条约》分治，此前巡回统治阶段保持未知。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1974,12 +2300,7 @@
               "sourceId": "source-frankish-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Aachen”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-hre-aachen",
@@ -1987,8 +2308,27 @@
           "polityId": "polity-holy-roman-empire",
           "placeName": "Aachen",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-reuter-germany-early-middle-ages-2014",
+              "locator": "Ch. 6–7：奥托王朝（962—1024）巡回王权下亚琛作为德意志国王加冕与象征中心"
+            },
+            {
+              "sourceId": "source-wilson-heart-of-europe-2016",
+              "locator": "Ch. 1（Two Swords）& Ch. 7（Kingship）：亚琛在神圣罗马帝国早期加冕礼仪与帝国象征体系中的核心地位"
+            },
+            {
+              "sourceId": "source-unesco-aachen-maps",
+              "locator": "UNESCO WHC Open Data Ref. 3（Aachen Cathedral 官方坐标）；50.774747, 6.083920；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 3 官方登录坐标（50.774747, 6.083920）核实亚琛主教座堂坐标。",
+            "historicalIdentity": "Reuter (2014) 与 Wilson (2016) 确认奥托王朝巡回王权格局下亚琛作为加冕与加洛林正统象征中心的定位。",
+            "temporalApplicability": "962—1024年对应奥托王朝阶段；1025—1662年巡回宫廷缺口按既有审查口径保留未知。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -1996,12 +2336,7 @@
               "sourceId": "source-dhm-hre"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Aachen”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-kievan-rus-kiev",
@@ -2009,8 +2344,31 @@
           "polityId": "polity-kievan-rus",
           "placeName": "Kiev",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-franklin-shepard-rus-2014",
+              "locator": "Part I Ch. 2–3 & Part II（Kiev and Rus, Ch. 5–8）：882年《往年纪事》基辅立都口径及基辅大公政治中心演进"
+            },
+            {
+              "sourceId": "source-martin-medieval-russia-2007",
+              "locator": "Ch. 1–4（The era of Vladimir I to Kievan Rus': the final century）：基辅作为基辅罗斯大公与东正教大主教驻地延续至1240年蒙古攻陷"
+            },
+            {
+              "sourceId": "source-unesco-kyiv",
+              "locator": "World Heritage List Ref. 527（Short description）：基辅作为11世纪基辅罗斯基督教公国都城之遗产定位"
+            },
+            {
+              "sourceId": "source-unesco-kyiv-maps",
+              "locator": "UNESCO WHC Open Data Ref. 527（Saint-Sophia Cathedral 组件坐标）；50.452856, 30.514328；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 527 圣索菲亚大教堂组件官方坐标（50.452856, 30.514328）核实坐标。",
+            "historicalIdentity": "Franklin & Shepard (2014)、Martin (2007) 与 UNESCO Ref. 527 确认基辅作为基辅罗斯大公与东正教大主教中心身份。",
+            "temporalApplicability": "882—1240年沿用《往年纪事》奥列格据基辅至蒙古破城之通行边界，并披露12世纪中叶后诸公国分立背景。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2018,12 +2376,7 @@
               "sourceId": "source-kievan-rus-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Kiev”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-leon-capital",
@@ -2031,8 +2384,27 @@
           "polityId": "polity-kingdom-of-leon",
           "placeName": "León",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-ocallaghan-medieval-spain-2013",
+              "locator": "Ch. 5、Ch. 7 & Ch. 14（The Great Reconquest）：910年莱昂取代奥维耶多成为王国都城，延续至1230年与卡斯蒂利亚永久联合"
+            },
+            {
+              "sourceId": "source-barton-spain-11c-2004",
+              "locator": "pp. 154–190：莱昂作为莱昂王国王权中心与皇家陵寝所在地"
+            },
+            {
+              "sourceId": "source-geonames-leon",
+              "locator": "GeoNames Feature 3118532（León, Spain）；42.60003, -5.57032；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 GeoNames Feature 3118532（León, Spain，42.60003, -5.57032）核实坐标。",
+            "historicalIdentity": "O'Callaghan (2013) 与 Barton (2004) 确认莱昂作为莱昂王国名义都城与皇家陵寝中心身份。",
+            "temporalApplicability": "910年加西亚一世自奥维耶多迁都莱昂，延续至1230年与卡斯蒂利亚永久合并。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2040,12 +2412,7 @@
               "sourceId": "source-leon-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“León”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-ottoman-bursa",
@@ -2153,8 +2520,27 @@
           "polityId": "polity-ottoman-empire",
           "placeName": "Söğüt",
           "group": "europe",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-imber-ottoman-empire-2009",
+              "locator": "Ch. 1（Chronology: The Ottoman Emirate: from triumph to disaster, 1300–1402）：奥斯曼一世在瑟于特及比提尼亚边疆起势直至1326年奥尔汗攻克布尔萨"
+            },
+            {
+              "sourceId": "source-lindner-anatolia-2009",
+              "locator": "Ch. 4（pp. 102–137）：瑟于特与比提尼亚边疆作为早期奥斯曼据点向1326年布尔萨都城演进"
+            },
+            {
+              "sourceId": "source-osm-sogut",
+              "locator": "OSM relation 1238966（Söğüt, Bilecik, Türkiye）；40.0155518, 30.1814273；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM relation 1238966（Söğüt, Bilecik，40.0155518, 30.1814273）核实坐标。",
+            "historicalIdentity": "Imber (2009) 与 Lindner (2009) 确认瑟于特作为早期奥斯曼贝伊国在比提尼亚边疆的政治据点身份。",
+            "temporalApplicability": "起年精度校准为 circa 以对齐政权口径，终年按1326年4月攻克布尔萨迁都由1325校正为1326（约1299—1326）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2162,12 +2548,7 @@
               "sourceId": "source-ottoman-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Söğüt”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         }
       ]
     },
@@ -2316,8 +2697,27 @@
           "polityId": "polity-fatimid-caliphate",
           "placeName": "Mahdia",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-halm-empire-mahdi-1996",
+              "locator": "Ch. 3（The Caliph Al-Mahdi Billah, 909–934: Al-Mahdiyya, p. 214 ff.）& Ch. 5（New Beginning: Al-Mansur bi-Nasr Allah, 946–953）：916年兴建马赫迪耶、921年2月正式迁都入城，至948年曼苏尔迁往曼苏里亚"
+            },
+            {
+              "sourceId": "source-brett-fatimid-empire-2017",
+              "locator": "Ch. 2（The City of the Mahdī）& Ch. 3（The Conquest of Egypt）：921—948年马赫迪耶作为法蒂玛哈里发国易弗里基耶海滨都城"
+            },
+            {
+              "sourceId": "source-geonames-mahdia",
+              "locator": "GeoNames Feature 2473572（Mahdia, Tunisia）；35.50472, 11.06222；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 GeoNames Feature 2473572（Mahdia，35.50472, 11.06222）核实坐标。",
+            "historicalIdentity": "Halm (1996) 与 Brett (2017) 确认马赫迪耶（al-Mahdiyya）作为法蒂玛易弗里基耶海滨都城身份。",
+            "temporalApplicability": "适用期由原照抄政权起年的909—947年纠正为921—948年（909—920年实驻拉卡达，921年2月正式迁入马赫迪耶，948年迁往曼苏里亚）。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2325,12 +2725,7 @@
               "sourceId": "source-fatimid-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Mahdia”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-fatimid-mansuriya",
@@ -2338,8 +2733,27 @@
           "polityId": "polity-fatimid-caliphate",
           "placeName": "Mansuriya",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-cressier-rammah-mansuriya-2006",
+              "locator": "pp. 613–633：凯鲁万南郊萨布拉·曼苏里亚（Sabra al-Mansuriya）宫城考古位置与948—972年法蒂玛都城阶段"
+            },
+            {
+              "sourceId": "source-halm-empire-mahdi-1996",
+              "locator": "Ch. 5（pp. 305–307）& Ch. 6（The Imam Al-Mu'izz li-Din Allah, 953–975: Al-Mansuriyya, pp. 342–346）：948年曼苏尔迁都曼苏里亚至972年11月穆伊兹启程赴埃及"
+            },
+            {
+              "sourceId": "source-osm-sabra-mansuriya",
+              "locator": "OSM node 2105795919（Mosquée de Sabra, Kairouan El Mansoura, Tunisia）；35.6573589, 10.0901342；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "坐标由凯鲁万老城中心微调至南郊萨布拉·曼苏里亚片区 OSM node 2105795919（35.6573589, 10.0901342）。",
+            "historicalIdentity": "Cressier & Rammah (2006) 与 Halm (1996) 确认凯鲁万南郊萨布拉·曼苏里亚为法蒂玛宫城都城。",
+            "temporalApplicability": "948年曼苏尔迁入至972年末穆伊兹启程迁往开罗，与开罗973年起点衔接。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2347,12 +2761,7 @@
               "sourceId": "source-fatimid-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Mansuriya”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-great-zimbabwe-site",
@@ -2396,8 +2805,27 @@
           "polityId": "polity-kanem-bornu-empire",
           "placeName": "Ngazargamu",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-bivar-shinnie-kanuri-1962",
+              "locator": "pp. 1–10：麦·阿里·加吉约1472年兴建比尔尼·恩加扎尔加穆砖城（Birni Ngazargamu）、约贝州河谷位置及1808年遭攻毁废弃"
+            },
+            {
+              "sourceId": "source-dewiere-borno-2017",
+              "locator": "Prélude（Pour une nouvelle histoire du Borno à l'époque moderne）& Ch. 7–8：16—17世纪博尔努苏丹国以比尔尼·恩加扎尔加穆为王都之政治与外交格局"
+            },
+            {
+              "sourceId": "source-osm-ngazargamu-degaltura",
+              "locator": "OSM relation 3698627（Degaltura Ward, Yunusari LGA, Yobe State, Nigeria）；13.0111054, 12.2838553；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（12.6847, 14.2039）误落乍得湖东侧，偏差逾200公里；已纠正为 OSM relation 3698627（尼日利亚约贝州德加尔图拉选区，13.0111054, 12.2838553）并标注 regional 精度。",
+            "historicalIdentity": "Bivar & Shinnie (1962) 与 Dewière (2017) 确认比尔尼·恩加扎尔加穆砖城遗址位于科马杜古约贝河流域，为博尔努苏丹国都城。",
+            "temporalApplicability": "适用期由原误记的1380—1893年纠正为约1472年麦·阿里·加吉建城至1808年富拉尼圣战攻毁废弃；此前卡涅姆及1814年后库卡瓦阶段暂留待补。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2405,12 +2833,7 @@
               "sourceId": "source-kanem-bornu-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Ngazargamu”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-mali-niani",
@@ -2418,8 +2841,27 @@
           "polityId": "polity-mali-empire",
           "placeName": "Niani",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-conrad-dakajalan-mali-1994",
+              "locator": "pp. 355–377：评述尼亚尼（Niani）作为马里帝国传统王都之定位及都城归属争议"
+            },
+            {
+              "sourceId": "source-gomez-african-dominion-2019",
+              "locator": "Part II, Ch. 5–6（Imperial Mali）：马里帝国曼丁核心区与尼亚尼传统代表性中心讨论"
+            },
+            {
+              "sourceId": "source-osm-mali-niani",
+              "locator": "OSM node 3095123995（Niani, Préfecture de Mandiana, Kankan, Guinea）；11.3775395, -8.3848961；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM node 3095123995（Niani, Guinea，11.3775395, -8.3848961）核实坐标，保持 regional 精度。",
+            "historicalIdentity": "Conrad (1994) 与 Gomez (2019) 评述尼亚尼作为马里传统核心的地位与都城归属争议，点位仅作代表性中心。",
+            "temporalApplicability": "起年精度由 exact 校准为 circa（约1235—1610年），与马里帝国存续口径对齐并诚实披露学术争议。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2427,12 +2869,7 @@
               "sourceId": "source-mali-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：阶段或迁都区间没有可定位依据，不能由政权纪年或地点名称推导。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Niani”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "semantics-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-mutapa-zvongombe",
@@ -2440,8 +2877,27 @@
           "polityId": "polity-mutapa-empire",
           "placeName": "Zvongombe",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-pwiti-northern-zimbabwe-2004",
+              "locator": "pp. 265–282：津巴布韦北部森特纳里附近兹翁贡贝（Zvongombe）石构遗址作为15—16世纪早期穆塔帕国家精英政治中心"
+            },
+            {
+              "sourceId": "source-pikirayi-pwiti-zimbabwe-1999",
+              "locator": "pp. 73–89：穆塔帕早期高原津巴布韦传统石构中心与17—18世纪向北部低地迁移之考古分期"
+            },
+            {
+              "sourceId": "source-geonames-centenary-zw",
+              "locator": "GeoNames Feature 894460（Centenary, Mashonaland Central, Zimbabwe）；-16.72289, 31.11462；作为兹翁贡贝遗址片区区域锚点，2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "旧坐标（-16.5, 31.2）系粗略取整值，偏差约23公里；已改用 GeoNames Feature 894460（森特纳里，-16.72289, 31.11462）作为兹翁贡贝遗址片区 regional 锚点。",
+            "historicalIdentity": "Pwiti (2004) 与 Pikirayi & Pwiti (1999) 确认兹翁贡贝石构遗址为早期穆塔帕国家精英政治中心。",
+            "temporalApplicability": "适用期由原照抄政权存续期的约1430—1760年收窄为考古断代支持的约1430—1600年，17—18世纪迁往北部低地阶段诚实留白。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2449,12 +2905,7 @@
               "sourceId": "source-mutapa-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Zvongombe”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "period-corrected-and-evidence-added"
         },
         {
           "recordId": "geo-songhai-gao",
@@ -2462,8 +2913,31 @@
           "polityId": "polity-songhai-empire",
           "placeName": "Gao",
           "group": "africa",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-hunwick-timbuktu-songhay-1999",
+              "locator": "Introduction & Ch. 12–22：加奥（Gao / Kāghū）作为松尼与阿斯基亚两朝桑海帝国都城延续至1591年"
+            },
+            {
+              "sourceId": "source-kaba-tondibi-1981",
+              "locator": "pp. 457–475：1591年通迪比战役后萨阿德远征军攻占桑海都城加奥"
+            },
+            {
+              "sourceId": "source-unesco-tomb-of-askia",
+              "locator": "World Heritage List Ref. 1139（Short description）：1495年阿斯基亚·穆罕默德在都城加奥兴建阿斯基亚陵"
+            },
+            {
+              "sourceId": "source-unesco-tomb-of-askia-maps",
+              "locator": "UNESCO WHC Open Data Ref. 1139（Tomb of Askia 官方坐标）；16.289800, -0.044560；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 UNESCO WHC Ref. 1139 阿斯基亚陵官方坐标（16.289800, -0.044560）核实加奥遗址坐标。",
+            "historicalIdentity": "Hunwick (1999)、Kaba (1981) 与 UNESCO Ref. 1139 确认加奥为松尼与阿斯基亚两朝桑海帝国都城。",
+            "temporalApplicability": "约1464—1591年覆盖松尼·阿里兴起至1591年萨阿德远征攻占加奥。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2471,12 +2945,7 @@
               "sourceId": "source-songhai-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Gao”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         },
         {
           "recordId": "geo-umayyad-damascus",
@@ -2689,8 +3158,23 @@
           "polityId": "polity-toltec-state",
           "placeName": "Tula",
           "group": "americas",
-          "reviewStatus": "pending-evidence",
+          "reviewStatus": "verified",
           "currentSourceRefs": [
+            {
+              "sourceId": "source-healan-tula-2012",
+              "locator": "pp. 53–115：图拉（Tula / Tollan）在约900—1150年托尔特克鼎盛期的城市规划、政治中心地位与衰落考古测年"
+            },
+            {
+              "sourceId": "source-osm-tula",
+              "locator": "OSM way 27120537（Zona Arqueológica de Tula, Hidalgo, Mexico）；20.0638169, -99.3411080；2026-11-30检索"
+            }
+          ],
+          "findings": {
+            "coordinateEvidence": "已用 OSM way 27120537（Zona Arqueológica de Tula，20.0638169, -99.3411080）核实图拉考古遗址坐标。",
+            "historicalIdentity": "Healan (2012) 确认墨西哥伊达尔戈州图拉（Tollan-Xicocotitlan）遗址作为托尔特克都城之身份。",
+            "temporalApplicability": "约900—约1150年与考古测年所得托尔特克 Tollan 鼎盛期吻合。"
+          },
+          "baselineSourceRefs": [
             {
               "sourceId": "source-geonames"
             },
@@ -2698,12 +3182,7 @@
               "sourceId": "source-toltec-history"
             }
           ],
-          "findings": {
-            "coordinateEvidence": "缺少：source-geonames 只指向通用首页，不能对应本记录的具体 feature 与坐标。",
-            "historicalIdentity": "待定位：现有历史来源引用没有 locator，本轮不能确认其直接支持地点身份与角色。",
-            "temporalApplicability": "待查：点位期间直接等同于政权存续期，尚无证据证明该地点在整个区间持续适用。"
-          },
-          "requiredFollowUp": "定位现有历史来源中直接支持“Tula”身份与适用期的章节/页码；另用具体数据集记录核对坐标。"
+          "outcome": "evidence-added"
         }
       ]
     }

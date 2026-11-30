@@ -780,13 +780,19 @@
       "note": "阿米尔于1130年遇刺后，法蒂玛宫廷在摄政、库泰法特掌权与哈菲兹自立之间经历明确的继承危机；本分片以1131年的空位段表示没有稳定公认哈里发的一整年。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-stern-fatimid-succession-1951",
+          "locator": "pp. 193–255：1130年阿米尔遇刺、维齐尔库泰法特监禁哈菲兹并宣称十二伊玛目派隐遁伊玛目，至1132年哈菲兹自立称哈里发"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-daftary-ismailis-2007",
+          "locator": "Ch. 4（Mustaʿlian Ismāʿīlism）：1130—1132年继承危机与1131年无在位法蒂玛哈里发阶段"
+        },
+        {
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Ch. 11（The Final Failure）：al-Amir 遇刺后至 al-Hafiz 正式即位间的哈里发空位期"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ]
 }

@@ -17,17 +17,19 @@
     "placeName": "Tula",
     "role": "capital",
     "coordinates": {
-      "latitude": 20.0637,
-      "longitude": -99.3414
+      "latitude": 20.0638,
+      "longitude": -99.3411
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用图拉（Tula de Allende）考古遗址中心点；托尔特克传说中的都城 Tollan，仅表示该时期政治中心的大致位置，不表示政权疆域。",
+    "positionNote": "坐标定位至墨西哥伊达尔戈州图拉考古区（Zona Arqueológica de Tula，古 Tollan-Xicocotitlan），仅表示约900—1150年托尔特克鼎盛期（Tollan 期）核心城市遗址大致位置，不表示政权疆域。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-healan-tula-2012",
+        "locator": "pp. 53–115：图拉（Tula / Tollan）在约900—1150年托尔特克鼎盛期的城市规划、政治中心地位与衰落考古测年"
       },
       {
-        "sourceId": "source-toltec-history"
+        "sourceId": "source-osm-tula",
+        "locator": "OSM way 27120537（Zona Arqueológica de Tula, Hidalgo, Mexico）；20.0638169, -99.3411080；2026-11-30检索"
       }
     ],
     "confidence": "medium"

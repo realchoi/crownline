@@ -17,19 +17,25 @@
     "placeName": "León",
     "role": "capital",
     "coordinates": {
-      "latitude": 42.5987,
-      "longitude": -5.5671
+      "latitude": 42.6,
+      "longitude": -5.5703
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代莱昂坐标，仅表示莱昂王国都城的大致位置，不表示政权疆域。",
+    "positionNote": "坐标采用 GeoNames 3118532 现代莱昂城市级坐标，仅表示910年加西亚一世自奥维耶多迁都莱昂至1230年费尔南多三世永久合并莱昂与卡斯蒂利亚期间王国名义都城的大致位置，不表示政权疆域；中世纪伊比利亚王廷在实践中亦具巡行特征。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-ocallaghan-medieval-spain-2013",
+        "locator": "Ch. 5、Ch. 7 & Ch. 14（The Great Reconquest）：910年莱昂取代奥维耶多成为王国都城，延续至1230年与卡斯蒂利亚永久联合"
       },
       {
-        "sourceId": "source-leon-history"
+        "sourceId": "source-barton-spain-11c-2004",
+        "locator": "pp. 154–190：莱昂作为莱昂王国王权中心与皇家陵寝所在地"
+      },
+      {
+        "sourceId": "source-geonames-leon",
+        "locator": "GeoNames Feature 3118532（León, Spain）；42.60003, -5.57032；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

@@ -145,4 +145,39 @@ describe("点位 locator 证据审查档案", () => {
       expect(entryById.get(snapshot.id)?.reviewStatus, snapshot.id).toBe("pending-evidence");
     }
   });
+
+  it("世界政权基线点位已全部闭环，剩余 25 条待补证据仅限中国历史点位且本批新增来源零悬空", () => {
+    const pendingEntries = entries.filter(
+      ({ reviewStatus }) => reviewStatus === "pending-evidence"
+    );
+    expect(pendingEntries).toHaveLength(25);
+    const chinaGroupIds = new Set(
+      review.groups.find(({ id }) => id === "china")?.entries.map(({ recordId }) => recordId) ?? []
+    );
+    for (const entry of pendingEntries) {
+      expect(chinaGroupIds.has(entry.recordId), entry.recordId).toBe(true);
+    }
+
+    const batchSources = JSON.parse(
+      readFileSync("src/data/source/sources/evidence-governance-world-geo-vacancies.json", "utf8")
+    ) as Array<{ id: string }>;
+    const referencedSourceIds = new Set<string>();
+    const collectRefs = (records: Array<{ sourceRefs?: SourceRef[] }>) => {
+      for (const record of records) {
+        for (const ref of record.sourceRefs ?? []) referencedSourceIds.add(ref.sourceId);
+      }
+    };
+    collectRefs(data.entities);
+    collectRefs(data.persons);
+    collectRefs(data.reigns);
+    collectRefs(data.reignVacancies);
+    collectRefs(data.regions);
+    collectRefs(data.relationships);
+    collectRefs(data.events);
+    collectRefs(data.geographicSnapshots);
+    collectRefs(data.boundarySnapshots);
+    for (const source of batchSources) {
+      expect(referencedSourceIds.has(source.id), `悬空未使用来源: ${source.id}`).toBe(true);
+    }
+  });
 });

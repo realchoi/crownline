@@ -1,0 +1,950 @@
+[
+  {
+    "id": "source-holcombe-east-asia-2025",
+    "title": "A History of East Asia: From the Origins of Civilization to the Twenty-First Century",
+    "sourceType": "secondary",
+    "citation": "Charles Holcombe, A History of East Asia: From the Origins of Civilization to the Twenty-First Century (Cambridge: Cambridge University Press, 2025 [3rd ed.])；用于支撑东亚宽粒度历史地区框架及中国、朝鲜半岛、日本与琉球政权脉络。",
+    "authors": ["Charles Holcombe"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781009504829",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-holcombe-cwh-east-asia-2015",
+    "title": "East Asia",
+    "sourceType": "secondary",
+    "citation": "Charles Holcombe, 'East Asia', in The Cambridge World History (Cambridge: Cambridge University Press, 2015), pp. 407–434；用于界定前现代东亚跨区域文明与国家体系范围。",
+    "authors": ["Charles Holcombe"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9781139059251.017",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-ebrey-cambridge-china-2022",
+    "title": "The Cambridge Illustrated History of China",
+    "sourceType": "secondary",
+    "citation": "Patricia Buckley Ebrey, The Cambridge Illustrated History of China (Cambridge: Cambridge University Press, 2022 [3rd ed.])；用于支撑中国历史范围子地区的历代王朝与并立政权通史策展口径。",
+    "authors": ["Patricia Buckley Ebrey"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/9781009151436",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kulke-rothermund-india-2016",
+    "title": "A History of India",
+    "sourceType": "secondary",
+    "citation": "Hermann Kulke and Dietmar Rothermund, A History of India (London & New York: Routledge, 2016 [6th ed.])；用于支撑南亚历史地区框架以及孔雀帝国与笈多帝国以华氏城（Pataliputra）为中心的政权与都城脉络。",
+    "authors": ["Hermann Kulke", "Dietmar Rothermund"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315628806",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-asher-talbot-india-2006",
+    "title": "India before Europe",
+    "sourceType": "secondary",
+    "citation": "Catherine B. Asher and Cynthia Talbot, India before Europe (Cambridge: Cambridge University Press, 2006)；用于支撑南亚中世纪至近代早期历史地区框架以及德里苏丹国、毗奢耶那伽罗、莫卧儿与马拉塔脉络。",
+    "authors": ["Catherine B. Asher", "Cynthia Talbot"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511808586",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cambridge-sea-vol1-1993",
+    "title": "The Cambridge History of Southeast Asia, Volume 1: From Early Times to c. 1800",
+    "sourceType": "secondary",
+    "citation": "Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, Volume 1: From Early Times to c. 1800 (Cambridge: Cambridge University Press, 1993 [orig. 1992])；用于支撑东南亚宽粒度历史地区框架及扶南、占婆、室利佛逝、高棉、蒲甘、满者伯夷、阿瑜陀耶与马六甲脉络。",
+    "authors": ["Nicholas Tarling"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521355056",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-lieberman-strange-parallels-2003",
+    "title": "Strange Parallels: Southeast Asia in Global Context, c. 800–1830, Volume 1: Integration on the Mainland",
+    "sourceType": "secondary",
+    "citation": "Victor Lieberman, Strange Parallels: Southeast Asia in Global Context, c. 800–1830, Volume 1 (Cambridge: Cambridge University Press, 2003)；用于支撑东南亚大陆与群岛前现代政权整合历史框架。",
+    "authors": ["Victor Lieberman"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511512087",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-soucek-inner-asia-2000",
+    "title": "A History of Inner Asia",
+    "sourceType": "secondary",
+    "citation": "Svat Soucek, A History of Inner Asia (Cambridge: Cambridge University Press, 2000)；用于支撑中亚宽粒度历史地区框架，贯通河中绿洲与草原帝国脉络。",
+    "authors": ["Svat Soucek"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511991523",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kuhrt-ancient-near-east-2020",
+    "title": "The Ancient Near East c. 3000–330 BC",
+    "sourceType": "secondary",
+    "citation": "Amélie Kuhrt, The Ancient Near East c. 3000–330 BC (London & New York: Routledge, 2020 [orig. 1995])；用于支撑西亚青铜至铁器时代历史地区框架及古巴比伦、赫梯、新亚述、新巴比伦与阿契美尼德脉络。",
+    "authors": ["Amélie Kuhrt"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9780203436257",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-robinson-new-cambridge-islam-2010",
+    "title": "The New Cambridge History of Islam, Volume 1: The Formation of the Islamic World, Sixth to Eleventh Centuries",
+    "sourceType": "secondary",
+    "citation": "Chase F. Robinson (ed.), The New Cambridge History of Islam, Volume 1 (Cambridge: Cambridge University Press, 2010)；用于支撑中古西亚与近东伊斯兰世界政权框架。",
+    "authors": ["Chase F. Robinson"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521838238",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wickham-medieval-europe-2020",
+    "title": "Medieval Europe",
+    "sourceType": "secondary",
+    "citation": "Chris Wickham, Medieval Europe (New Haven & London: Yale University Press, 2016 [ebook 2020])；用于支撑欧洲宽粒度历史地区框架及古典后期至中世纪西欧、中欧、东南欧与东欧政权格局。",
+    "authors": ["Chris Wickham"],
+    "publisher": "Yale University Press",
+    "url": "https://doi.org/10.12987/9780300222210",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-mckitterick-ncmh2-1995",
+    "title": "The New Cambridge Medieval History, Volume 2: c. 700–c. 900",
+    "sourceType": "secondary",
+    "citation": "Rosamond McKitterick (ed.), The New Cambridge Medieval History, Volume 2: c. 700–c. 900 (Cambridge: Cambridge University Press, 1995)；用于支撑中世纪早期欧洲区域框架及加洛林、拜占庭、伊比利亚与东南欧政权格局。",
+    "authors": ["Rosamond McKitterick"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521362924",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-gomez-african-dominion-2019",
+    "title": "African Dominion: A New History of Empire in Early and Medieval West Africa",
+    "sourceType": "secondary",
+    "citation": "Michael A. Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (Princeton: Princeton University Press, 2018 [online 2019])；用于支撑西非历史地区框架、马里帝国尼亚尼都城学术争议及桑海帝国松尼—阿斯基亚王统勘误。",
+    "authors": ["Michael A. Gomez"],
+    "publisher": "Princeton University Press",
+    "url": "https://doi.org/10.23943/princeton/9780691196824.001.0001",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-adams-macleod-mesoamerica-2000",
+    "title": "The Cambridge History of the Native Peoples of the Americas, Volume 2: Mesoamerica, Part 1",
+    "sourceType": "secondary",
+    "citation": "Richard E. W. Adams and Murdo J. MacLeod (eds.), The Cambridge History of the Native Peoples of the Americas, Volume 2: Mesoamerica, Part 1 (Cambridge: Cambridge University Press, 2000)；用于支撑美洲中美洲历史地区框架，覆盖萨波特克、特奥蒂瓦坎、古典玛雅诸城邦、托尔特克与阿兹特克脉络。",
+    "authors": ["Richard E. W. Adams", "Murdo J. MacLeod"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521351652",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-salomon-schwartz-south-america-1999",
+    "title": "The Cambridge History of the Native Peoples of the Americas, Volume 3: South America, Part 1",
+    "sourceType": "secondary",
+    "citation": "Frank Salomon and Stuart B. Schwartz (eds.), The Cambridge History of the Native Peoples of the Americas, Volume 3: South America, Part 1 (Cambridge: Cambridge University Press, 1999)；用于支撑美洲安第斯与南美历史地区框架，覆盖蒂瓦纳库、瓦里、奇穆与印加脉络。",
+    "authors": ["Frank Salomon", "Stuart B. Schwartz"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521630757",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wynne-jones-swahili-2017",
+    "title": "The Swahili World",
+    "sourceType": "secondary",
+    "citation": "Stephanie Wynne-Jones and Adria LaViolette (eds.), The Swahili World (London & New York: Routledge, 2017)；用于支撑东非斯瓦希里印度洋海岸区域框架及基尔瓦苏丹国等海洋贸易城邦脉络。",
+    "authors": ["Stephanie Wynne-Jones", "Adria LaViolette"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315691459",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-hamilton-cambridge-south-africa-2009",
+    "title": "The Cambridge History of South Africa, Volume 1: From Early Times to 1885",
+    "sourceType": "secondary",
+    "citation": "Carolyn Hamilton, Bernard K. Mbenga, and Robert Ross (eds.), The Cambridge History of South Africa, Volume 1: From Early Times to 1885 (Cambridge: Cambridge University Press, 2009)；用于支撑南部非洲历史地区框架，涵盖早期铁器时代农牧聚落与19世纪祖鲁、恩德贝莱国家形成边界。",
+    "authors": ["Carolyn Hamilton", "Bernard K. Mbenga", "Robert Ross"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521517942",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-stern-fatimid-succession-1951",
+    "title": "The Succession to the Fatimid Imam al-Amir, the Claims of the Later Fatimids to the Imamate, and the Rise of Tayyibi Ismailism",
+    "sourceType": "secondary",
+    "citation": "S. M. Stern, 'The Succession to the Fatimid Imam al-Āmir, the Claims of the Later Fatimids to the Imamate, and the Rise of Ṭayyibī Ismailism', Oriens 4(2) (1951), pp. 193–255；用于核对1130年阿米尔遇刺、库泰法特废黜法蒂玛王室及1132年哈菲兹正式称哈里发之间的1131年空位期。",
+    "authors": ["S. M. Stern"],
+    "publisher": "Brill / JSTOR",
+    "url": "https://doi.org/10.2307/1579511",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-daftary-ismailis-2007",
+    "title": "The Ismāʿīlīs: Their History and Doctrines",
+    "sourceType": "secondary",
+    "citation": "Farhad Daftary, The Ismāʿīlīs: Their History and Doctrines (Cambridge: Cambridge University Press, 2007 [2nd ed.])；用于交叉核对1130—1132年法蒂玛王朝哈里发空位与哈菲兹支系兴起之确切纪年。",
+    "authors": ["Farhad Daftary"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511497551",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-brett-fatimid-empire-2017",
+    "title": "The Fatimid Empire",
+    "sourceType": "secondary",
+    "citation": "Michael Brett, The Fatimid Empire (Edinburgh: Edinburgh University Press, 2017)；用于核对法蒂玛王朝921年定都马赫迪耶、948年迁都曼苏里亚、972—973年迁往开罗及1130—1132年继承空位危机。",
+    "authors": ["Michael Brett"],
+    "publisher": "Edinburgh University Press",
+    "url": "https://doi.org/10.1515/9781474421515",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-halm-empire-mahdi-1996",
+    "title": "The Empire of the Mahdi: The Rise of the Fatimids",
+    "sourceType": "secondary",
+    "citation": "Heinz Halm (trans. Michael Bonner), The Empire of the Mahdi: The Rise of the Fatimids (Leiden: Brill, 1996)；用于核对909—921年拉卡达初期驻地、916—921年营建并迁都马赫迪耶及946—948年营建并迁都萨布拉·曼苏里亚的确切史实。",
+    "authors": ["Heinz Halm", "Michael Bonner"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/9789004492653",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-cressier-rammah-mansuriya-2006",
+    "title": "Sabra al-Mansuriya. Une nouvelle approche archéologique",
+    "sourceType": "secondary",
+    "citation": "Patrice Cressier and Mourad Rammah, 'Sabra al-Mansuriya. Une nouvelle approche archéologique', Comptes-rendus des séances de l'Académie des inscriptions et belles-lettres 150(1) (2006), pp. 613–633；用于核对凯鲁万南郊萨布拉·曼苏里亚（Sabra al-Mansuriya）宫城遗址定位及948—972年法蒂玛都城阶段。",
+    "authors": ["Patrice Cressier", "Mourad Rammah"],
+    "publisher": "PERSEE Program / Académie des inscriptions et belles-lettres",
+    "url": "https://doi.org/10.3406/crai.2006.86973",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wood-merovingian-2014",
+    "title": "The Merovingian Kingdoms 450–751",
+    "sourceType": "secondary",
+    "citation": "Ian Wood, The Merovingian Kingdoms 450–751 (London & New York: Routledge, 2014 [orig. Longman 1994])；用于核对737年狄乌德里克四世逝世后至743年希尔德里克三世立王期间（738—742年完整无王年）查理·马特主政的法兰克王位空缺期。",
+    "authors": ["Ian Wood"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315836539",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-fouracre-charles-martel-2016",
+    "title": "The Age of Charles Martel",
+    "sourceType": "secondary",
+    "citation": "Paul Fouracre, The Age of Charles Martel (London & New York: Routledge, 2016 [orig. Longman 2000])；用于交叉核对737—743年法兰克宫相查理·马特及其子不立墨洛温国王之史料与无王期界定。",
+    "authors": ["Paul Fouracre"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315845647",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-whaley-hre-v2-2011",
+    "title": "Germany and the Holy Roman Empire, Volume II: The Peace of Westphalia to the Dissolution of the Reich, 1648–1806",
+    "sourceType": "secondary",
+    "citation": "Joachim Whaley, Germany and the Holy Roman Empire, Volume II: The Peace of Westphalia to the Dissolution of the Reich, 1648–1806 (Oxford: Oxford University Press, 2011/2012)；用于核对1740年10月查理六世逝世至1742年1月查理七世当选之间1741年全年神圣罗马帝位空缺期。",
+    "authors": ["Joachim Whaley"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199693078.001.0001",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-wilson-heart-of-europe-2016",
+    "title": "Heart of Europe: A History of the Holy Roman Empire",
+    "sourceType": "secondary",
+    "citation": "Peter H. Wilson, Heart of Europe: A History of the Holy Roman Empire (Cambridge, MA: Harvard University Press, 2016)；用于核对奥托王朝时期亚琛作为加冕与象征中心之地位以及1740—1742年帝位空缺期。",
+    "authors": ["Peter H. Wilson"],
+    "publisher": "Harvard University Press",
+    "url": "https://doi.org/10.4159/9780674915909",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-richards-mughal-empire-1993",
+    "title": "The Mughal Empire",
+    "sourceType": "secondary",
+    "citation": "John F. Richards, The Mughal Empire (The New Cambridge History of India, I.5; Cambridge: Cambridge University Press, 1993)；用于核对1540—1555年胡马雍流亡与苏尔王朝间歇期，以及阿格拉（1526—1540、1555—1571、1598—1648）、拉合尔（1585—1598）与沙贾汗1648年迁都德里沙贾汗纳巴德的莫卧儿帝都变迁（至1720年）。",
+    "authors": ["John F. Richards"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511584060",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-blake-shahjahanabad-1991",
+    "title": "Shahjahanabad: The Sovereign City in Mughal India, 1639–1739",
+    "sourceType": "secondary",
+    "citation": "Stephen P. Blake, Shahjahanabad: The Sovereign City in Mughal India, 1639–1739 (Cambridge South Asian Studies 49; Cambridge: Cambridge University Press, 1991)；用于核对沙贾汗营建并启用德里沙贾汗纳巴德皇城（1648年）及1739—1857年帝国晚期德里作为莫卧儿皇室驻地之历史延续。",
+    "authors": ["Stephen P. Blake"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CBO9780511563225",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-kastritsis-sons-bayezid-2007",
+    "title": "The Sons of Bayezid: Empire Building and Representation in the Ottoman Civil War of 1402–13",
+    "sourceType": "secondary",
+    "citation": "Dimitris J. Kastritsis, The Sons of Bayezid: Empire Building and Representation in the Ottoman Civil War of 1402–13 (Leiden: Brill, 2007)；用于核对1402年安卡拉之战后巴耶济德一世被俘至1413年穆罕默德一世统一奥斯曼之间的帝国大空位期（Fetret Devri，1403—1412完整空位年）。",
+    "authors": ["Dimitris J. Kastritsis"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/ej.9789004158368.i-250",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-imber-ottoman-empire-2009",
+    "title": "The Ottoman Empire, 1300–1650: The Structure of Power",
+    "sourceType": "secondary",
+    "citation": "Colin Imber, The Ottoman Empire, 1300–1650: The Structure of Power (Basingstoke: Palgrave Macmillan, 2009 [2nd ed.])；用于核对奥斯曼早期比提尼亚—瑟于特（Söğüt）据点阶段（约1299—1326年攻取布尔萨）与1402—1413年奥斯曼大空位期。",
+    "authors": ["Colin Imber"],
+    "publisher": "Macmillan Education UK",
+    "url": "https://doi.org/10.1007/978-1-137-01406-1",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-lindner-anatolia-2009",
+    "title": "Anatolia, 1300–1451",
+    "sourceType": "secondary",
+    "citation": "Rudi Paul Lindner, 'Anatolia, 1300–1451', in Kate Fleet (ed.), The Cambridge History of Turkey, Volume 1: Byzantium to Turkey, 1071–1453 (Cambridge: Cambridge University Press, 2009), pp. 102–137；用于核对奥斯曼一世在瑟于特及比提尼亚边疆建国初期向1326年攻克布尔萨演进之历史过程。",
+    "authors": ["Rudi Paul Lindner"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521620932.005",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-hunwick-timbuktu-songhay-1999",
+    "title": "Timbuktu and the Songhay Empire: Al-Saʿdī's Taʾrīkh al-Sūdān down to 1613 and Other Contemporary Documents",
+    "sourceType": "secondary",
+    "citation": "John O. Hunwick, Timbuktu and the Songhay Empire: Al-Saʿdī's Taʾrīkh al-Sūdān down to 1613 and Other Contemporary Documents (Leiden: Brill, 1999)；用于依据《苏丹编年史》（Taʾrīkh al-Sūdān）逐位校订桑海松尼与阿斯基亚诸王（含阿斯基亚·伊斯梅尔1537—1539、阿斯基亚·伊沙克一世1539—1549与阿斯基亚·伊沙克二世1588—1591）及都城加奥（Gao）。",
+    "authors": ["John O. Hunwick"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/9789004491137",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-ocallaghan-medieval-spain-2013",
+    "title": "A History of Medieval Spain",
+    "sourceType": "secondary",
+    "citation": "Joseph F. O'Callaghan, A History of Medieval Spain (Ithaca: Cornell University Press, 2013 [orig. 1975])；用于核对910—1230年莱昂王国都城莱昂、1037—1085年卡斯蒂利亚早期核心布尔戈斯与1085年阿方索六世收复并定都托莱多之确切年代。",
+    "authors": ["Joseph F. O'Callaghan"],
+    "publisher": "Cornell University Press",
+    "url": "https://doi.org/10.7591/9780801468728",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-barton-spain-11c-2004",
+    "title": "Spain in the eleventh century",
+    "sourceType": "secondary",
+    "citation": "Simon Barton, 'Spain in the eleventh century', in The New Cambridge Medieval History, Volume 4, Part 2 (Cambridge: Cambridge University Press, 2004), pp. 154–190；用于交叉核对11世纪莱昂、布尔戈斯与1085年收复托莱多的政治格局。",
+    "authors": ["Simon Barton"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521414111.008",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-southworth-champa-2022",
+    "title": "Champa",
+    "sourceType": "secondary",
+    "citation": "William A. Southworth, 'Champa', in The Oxford Handbook of Early Southeast Asia (Oxford: Oxford University Press, 2022), pp. 732–747；用于核对占婆毗阇耶（Vijaya，今越南平定省安仁市社图磐/皇帝城遗址）在约1000年至1471年间的都城身份与年代。",
+    "authors": ["William A. Southworth"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/oxfordhb/9780199355358.013.34",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-vickery-champa-revised-2011",
+    "title": "Champa Revised",
+    "sourceType": "secondary",
+    "citation": "Michael Vickery, 'Champa Revised', in Tran Ky Phuong and Bruce M. Lockhart (eds.), The Cham of Vietnam: History, Society and Art (Singapore: NUS Press, 2011), pp. 363–420；用于交叉核对占婆政治中心南迁毗阇耶（Vijaya）之年代讨论及1471年黎圣宗破城终局。",
+    "authors": ["Michael Vickery"],
+    "publisher": "NUS Press",
+    "url": "https://doi.org/10.2307/j.ctv1qv2rd.20",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-palliser-cambridge-urban-britain-2000",
+    "title": "The Cambridge Urban History of Britain, Volume 1: 600–1540",
+    "sourceType": "secondary",
+    "citation": "D. M. Palliser (ed.), The Cambridge Urban History of Britain, Volume 1: 600–1540 (Cambridge: Cambridge University Press, 2000)；用于核对盎格鲁-撒克逊英格兰温彻斯特（927—1065）的王室财政与政治中心地位，以及1066年诺曼征服后伦敦/威斯敏斯特成为英格兰王室都城的演进。",
+    "authors": ["D. M. Palliser"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521444613",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-biddle-winchester-2022",
+    "title": "Winchester in the Early Middle Ages: An Edition and Discussion of The Winton Domesday",
+    "sourceType": "secondary",
+    "citation": "Frank Barlow, Martin Biddle, Olaf von Feilitzen, and D. J. Keene, Winchester in the Early Middle Ages: An Edition and Discussion of The Winton Domesday (Oxford: Archaeopress, 2022 [orig. Oxford University Press 1976])；用于核对温彻斯特在10—11世纪作为威塞克斯及统一英格兰王国王室驻地与国库中心之历史地位。",
+    "authors": ["Frank Barlow", "Martin Biddle", "Olaf von Feilitzen", "D. J. Keene"],
+    "publisher": "Archaeopress Archaeology",
+    "url": "https://doi.org/10.32028/9781803270166",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-curta-se-europe-2006",
+    "title": "Southeastern Europe in the Middle Ages, 500–1250",
+    "sourceType": "secondary",
+    "citation": "Florin Curta, Southeastern Europe in the Middle Ages, 500–1250 (Cambridge: Cambridge University Press, 2006)；用于核对第一保加利亚帝国普利斯卡（约681—893）与普雷斯拉夫（893—971）都城考古年代及971年拜占庭攻陷普雷斯拉夫后西部重心转移。",
+    "authors": ["Florin Curta"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511815638",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-fine-early-medieval-balkans-1991",
+    "title": "The Early Medieval Balkans: A Critical Survey from the Sixth to the Late Twelfth Century",
+    "sourceType": "secondary",
+    "citation": "John V. A. Fine, The Early Medieval Balkans: A Critical Survey from the Sixth to the Late Twelfth Century (Ann Arbor: University of Michigan Press, 1991)；用于交叉核对681年第一保加利亚建立、893年普雷斯拉夫宗教会议迁都及971年约翰一世攻占普雷斯拉夫（976年后撒母耳转移至普雷斯帕—奥赫里德）之史实。",
+    "authors": ["John V. A. Fine"],
+    "publisher": "University of Michigan Press",
+    "url": "https://doi.org/10.3998/mpub.8108",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-mckitterick-charlemagne-2008",
+    "title": "Charlemagne: The Formation of a European Identity",
+    "sourceType": "secondary",
+    "citation": "Rosamond McKitterick, Charlemagne: The Formation of a European Identity (Cambridge: Cambridge University Press, 2008)；用于核对查理曼自794年起以亚琛（Aachen）为主要王宫驻地直至843年《凡尔登条约》期间法兰克王国政治中心定位。",
+    "authors": ["Rosamond McKitterick"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511803314",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-reuter-germany-early-middle-ages-2014",
+    "title": "Germany in the Early Middle Ages c. 800–1056",
+    "sourceType": "secondary",
+    "citation": "Timothy Reuter, Germany in the Early Middle Ages c. 800–1056 (London & New York: Routledge, 2014 [orig. Longman 1991])；用于核对奥托王朝（962—1024）巡回王权格局下亚琛作为德意志国王加冕与加洛林正统象征中心的定位。",
+    "authors": ["Timothy Reuter"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315836942",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-thapar-asoka-2012",
+    "title": "Aśoka and the Decline of the Mauryas",
+    "sourceType": "secondary",
+    "citation": "Romila Thapar, Aśoka and the Decline of the Mauryas (New Delhi & Oxford: Oxford University Press, 2012 [3rd ed.])；用于核对孔雀帝国（约前322—前185）以摩揭陀华氏城（Pataliputra，今巴特那库姆拉尔遗址一带）为帝国都城的历史与考古依据。",
+    "authors": ["Romila Thapar"],
+    "publisher": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780198077244.001.0001",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bivar-shinnie-kanuri-1962",
+    "title": "Old Kanuri Capitals",
+    "sourceType": "secondary",
+    "citation": "A. D. H. Bivar and P. L. Shinnie, 'Old Kanuri Capitals', The Journal of African History 3(1) (1962), pp. 1–10；用于核对卡涅姆-博尔努帝国麦·阿里·加吉于约1472年兴建比尔尼·恩加扎尔加穆（Birni Ngazargamu）砖城都城、1808年遭富拉尼圣战攻毁废弃以及其位于今尼日利亚约贝州科马杜古约贝河流域之实测方位。",
+    "authors": ["A. D. H. Bivar", "P. L. Shinnie"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/s002185370000270x",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-franklin-shepard-rus-2014",
+    "title": "The Emergence of Rus 750–1200",
+    "sourceType": "secondary",
+    "citation": "Simon Franklin and Jonathan Shepard, The Emergence of Rus 750–1200 (London & New York: Routledge, 2014 [orig. Longman 1996])；用于核对882年奥列格据基辅起基辅罗斯以基辅为大公政治核心之历史框架。",
+    "authors": ["Simon Franklin", "Jonathan Shepard"],
+    "publisher": "Routledge",
+    "url": "https://doi.org/10.4324/9781315836898",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-martin-medieval-russia-2007",
+    "title": "Medieval Russia, 980–1584",
+    "sourceType": "secondary",
+    "citation": "Janet Martin, Medieval Russia, 980–1584 (Cambridge: Cambridge University Press, 2007 [2nd ed.])；用于交叉核对基辅作为基辅罗斯宗主与宗教中心延续至1240年蒙古破城之年代边界。",
+    "authors": ["Janet Martin"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511811074",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-mehendale-begram-2001",
+    "title": "The Begram Ivory and Bone Carvings: Some Observations on Provenance and Chronology",
+    "sourceType": "secondary",
+    "citation": "Sanjyot Mehendale, 'The Begram Ivory and Bone Carvings: some Observations on Provenance and Chronology', Topoi 11(1) (2001), pp. 485–514；用于核对阿富汗帕尔万省贝格拉姆（Begram，古迦毕试 Kapisa）遗址作为贵霜帝国重要夏都/王室中心之考古与年代定位。",
+    "authors": ["Sanjyot Mehendale"],
+    "publisher": "PERSEE Program",
+    "url": "https://doi.org/10.3406/topoi.2001.1946",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-gomperts-trowulan-2012",
+    "title": "Mapping Majapahit: Wardenaar's Archaeological Survey at Trowulan in 1815",
+    "sourceType": "secondary",
+    "citation": "Amrit Gomperts, Arnoud Haag, and Peter Carey, 'Mapping Majapahit: Wardenaar's Archaeological Survey at Trowulan in 1815', Indonesia 93 (2012), pp. 177–196；用于核对东爪哇特罗乌兰（Trowulan）作为满者伯夷帝国王宫与城市核心的考古与地理定位。",
+    "authors": ["Amrit Gomperts", "Arnoud Haag", "Peter Carey"],
+    "publisher": "Cornell SEAP",
+    "url": "https://doi.org/10.5728/indonesia.93.0177",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-conrad-dakajalan-mali-1994",
+    "title": "A Town Called Dakajalan: The Sunjata Tradition and the Question of Ancient Mali's Capital",
+    "sourceType": "secondary",
+    "citation": "David C. Conrad, 'A Town Called Dakajalan: The Sunjata Tradition and the Question of Ancient Mali's Capital', The Journal of African History 35(3) (1994), pp. 355–377；用于核对今几内亚尼亚尼（Niani）作为马里帝国传统代表性中心之定位及其都城归属争议。",
+    "authors": ["David C. Conrad"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/s002185370002675x",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bemmann-karakorum-2020",
+    "title": "Karakorum, the first capital of the Mongol world empire: an imperial city in a non-urban society",
+    "sourceType": "secondary",
+    "citation": "Jan Bemmann and Susanne Reichert, 'Karakorum, the first capital of the Mongol world empire: an imperial city in a non-urban society', Asian Archaeology 4(2) (2020), pp. 121–143；用于核对1235年窝阔台筑城定都哈拉和林至1260年忽必烈南移政治中心期间哈拉和林的帝国首都地位。",
+    "authors": ["Jan Bemmann", "Susanne Reichert"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1007/s41826-020-00039-x",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bemmann-mapping-karakorum-2021",
+    "title": "Mapping Karakorum, the capital of the Mongol Empire",
+    "sourceType": "secondary",
+    "citation": "Jan Bemmann, Sven Linzen, Susanne Reichert, and Lkh. Munkhbayar, 'Mapping Karakorum, the capital of the Mongol Empire', Antiquity 96(385) (2022 [DOI 2021]), pp. 159–178；用于交叉核对蒙古国鄂尔浑河谷哈拉和林古城遗址范围与空间测绘坐标。",
+    "authors": ["Jan Bemmann", "Sven Linzen", "Susanne Reichert", "Lkh. Munkhbayar"],
+    "publisher": "Antiquity Publications / Cambridge University Press",
+    "url": "https://doi.org/10.15184/aqy.2021.153",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-pwiti-northern-zimbabwe-2004",
+    "title": "Economic change, ideology and the development of cultural complexity in northern Zimbabwe",
+    "sourceType": "secondary",
+    "citation": "Gilbert Pwiti, 'Economic change, ideology and the development of cultural complexity in northern Zimbabwe', Azania: Archaeological Research in Africa 39(1) (2004), pp. 265–282；用于核对津巴布韦北部森特纳里（Centenary）以东兹翁贡贝（Zvongombe）石构遗址作为15—16世纪早期穆塔帕国家精英政治中心之考古断代。",
+    "authors": ["Gilbert Pwiti"],
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/00672700409480403",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-pikirayi-pwiti-zimbabwe-1999",
+    "title": "States, traders, and colonists: Historical archaeology in Zimbabwe",
+    "sourceType": "secondary",
+    "citation": "Innocent Pikirayi and Gilbert Pwiti, 'States, traders, and colonists: Historical archaeology in Zimbabwe', Historical Archaeology 33(2) (1999), pp. 73–89；用于交叉核对穆塔帕早期高原石构中心（含Zvongombe）与17—18世纪向赞比西低地迁徙之分期界限。",
+    "authors": ["Innocent Pikirayi", "Gilbert Pwiti"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1007/bf03374294",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-peacock-great-seljuk-2015",
+    "title": "The Great Seljuk Empire",
+    "sourceType": "secondary",
+    "citation": "A. C. S. Peacock, The Great Seljuk Empire (Edinburgh: Edinburgh University Press, 2015)；用于核对大塞尔柱帝国巡回宫廷格局下内沙布尔（1038—1043）、雷伊（1043—1073）、伊斯法罕（1073—1118）、梅尔夫（1118—1157）与哈马丹（1118—1194）的政治中心变迁。",
+    "authors": ["A. C. S. Peacock"],
+    "publisher": "Edinburgh University Press",
+    "url": "https://doi.org/10.1515/9780748638277",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-bosworth-iranian-world-1968",
+    "title": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217)",
+    "sourceType": "secondary",
+    "citation": "C. E. Bosworth, 'The Political and Dynastic History of the Iranian World (A.D. 1000–1217)', in J. A. Boyle (ed.), The Cambridge History of Iran, Volume 5: The Saljuq and Mongol Periods (Cambridge: Cambridge University Press, 1968), pp. 1–202；用于逐段核对图赫里勒、阿尔普·阿尔斯兰、马立克沙、桑贾尔与伊拉克塞尔柱诸苏丹驻跸中心年代。",
+    "authors": ["C. E. Bosworth"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/chol9780521069366.002",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-manz-timurid-iran-2007",
+    "title": "Power, Politics and Religion in Timurid Iran",
+    "sourceType": "secondary",
+    "citation": "Beatrice Forbes Manz, Power, Politics and Religion in Timurid Iran (Cambridge: Cambridge University Press, 2007)；用于核对1405年帖木儿卒后沙哈鲁自赫拉特整合帝国并使赫拉特成为15世纪帖木儿帝国核心都城直至1507年陷落之史实。",
+    "authors": ["Beatrice Forbes Manz"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/cbo9780511497483",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-healan-tula-2012",
+    "title": "The Archaeology of Tula, Hidalgo, Mexico",
+    "sourceType": "secondary",
+    "citation": "Dan M. Healan, 'The Archaeology of Tula, Hidalgo, Mexico', Journal of Archaeological Research 20(1) (2012 [DOI 2011]), pp. 53–115；用于核对墨西哥伊达尔戈州图拉（Tula / Tollan-Xicocotitlan）遗址在约900—1150年托尔特克鼎盛期的都城身份与考古测年。",
+    "authors": ["Dan M. Healan"],
+    "publisher": "Springer",
+    "url": "https://doi.org/10.1007/s10814-011-9052-3",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-toledo",
+    "title": "Historic City of Toledo",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 379): Historic City of Toledo (Spain)；说明托莱多作为中世纪伊比利亚基督教王国与卡斯蒂利亚核心王都的遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/379/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-toledo-maps",
+    "title": "Historic City of Toledo - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 379 Maps): Historic City of Toledo 官方登录坐标 39.856944, -4.024444。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/379/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-westminster",
+    "title": "Palace of Westminster and Westminster Abbey including Saint Margaret's Church",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 426): Palace of Westminster and Westminster Abbey including Saint Margaret's Church (United Kingdom)；说明自11世纪以来英格兰历代君主加冕与王室/议会政治核心地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/426/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-aachen",
+    "title": "Aachen Cathedral",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 3): Aachen Cathedral (Germany)；说明查理曼于约790—800年营建亚琛王宫礼拜堂及其作为法兰克与德意志加冕中心之历史遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/3/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-aachen-maps",
+    "title": "Aachen Cathedral - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 3 Maps): Aachen Cathedral 官方登录坐标 50.774747, 6.083920。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/3/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-kyiv",
+    "title": "Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 527): Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra (Ukraine)；说明基辅作为11世纪基辅罗斯基督教公国核心都城之遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/527/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-kyiv-maps",
+    "title": "Kyiv: Saint-Sophia Cathedral - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 527 Maps): Saint-Sophia Cathedral 组件官方登录坐标 50.452856, 30.514328。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/527/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-orkhon",
+    "title": "Orkhon Valley Cultural Landscape",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 1081): Orkhon Valley Cultural Landscape (Mongolia)；说明鄂尔浑河谷包含13—14世纪大蒙古国首都哈拉和林（Kharkhorum）遗址。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1081/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-agra-fort",
+    "title": "Agra Fort",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 251): Agra Fort (India)；说明阿格拉红堡作为16—17世纪莫卧儿诸帝皇城之历史地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/251/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-agra-fort-maps",
+    "title": "Agra Fort - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 251 Maps): Agra Fort 官方登录坐标 27.179806, 78.021528。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/251/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-lahore-fort",
+    "title": "Fort and Shalamar Gardens in Lahore",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 171): Fort and Shalamar Gardens in Lahore (Pakistan)；说明拉合尔古堡作为阿克巴至沙贾汗时期莫卧儿西北重镇与王廷驻地之遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/171/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-lahore-fort-maps",
+    "title": "Fort and Shalamar Gardens in Lahore - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 171 Maps): Lahore Fort 组件官方登录坐标 31.588382, 74.315402。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/171/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-red-fort",
+    "title": "Red Fort Complex",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 231): Red Fort Complex (India)；说明沙贾汗于德里新建沙贾汗纳巴德（Shahjahanabad）宫堡作为莫卧儿帝国新都之历史地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/231/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-red-fort-maps",
+    "title": "Red Fort Complex - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 231 Maps): Red Fort Complex 官方登录坐标 28.655556, 77.240833。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/231/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-isfahan-jame",
+    "title": "Masjed-e Jāmé of Isfahan",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 1397): Masjed-e Jāmé of Isfahan (Iran)；说明伊斯法罕聚礼清真寺的塞尔柱穹顶扩建与伊斯法罕作为大塞尔柱帝都之核心地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1397/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-isfahan-jame-maps",
+    "title": "Masjed-e Jāmé of Isfahan - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 1397 Maps): Masjed-e Jāmé of Isfahan 官方登录坐标 32.669722, 51.685278。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1397/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-merv",
+    "title": "State Historical and Cultural Park 'Ancient Merv'",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 886): State Historical and Cultural Park 'Ancient Merv' (Turkmenistan)；说明古梅尔夫（苏丹卡拉与桑贾尔陵）作为12世纪塞尔柱苏丹桑贾尔统治中心之遗产地位。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/886/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-merv-maps",
+    "title": "State Historical and Cultural Park 'Ancient Merv' - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 886 Maps): Ancient Merv 核心城址（Sultan Kala）官方登录坐标 37.664830, 62.174892。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/886/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-tomb-of-askia",
+    "title": "Tomb of Askia",
+    "sourceType": "institutional",
+    "citation": "UNESCO World Heritage List (Ref. 1139): Tomb of Askia (Mali)；说明1495年阿斯基亚·穆罕默德在桑海帝国都城加奥（Gao）兴建阿斯基亚陵之历史见证。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1139/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-unesco-tomb-of-askia-maps",
+    "title": "Tomb of Askia - Maps",
+    "sourceType": "dataset",
+    "citation": "UNESCO World Heritage Centre Open Data (Ref. 1139 Maps): Tomb of Askia 官方登录坐标 16.289800, -0.044560。",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1139/maps/",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-burgos",
+    "title": "GeoNames 3127461: Burgos",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 3127461 (Burgos, Castilla y León, Spain)；提供卡斯蒂利亚早期都城布尔戈斯 WGS 84 标准坐标（42.34106, -3.70184）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/3127461",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-vijaya-do-ban",
+    "title": "OpenStreetMap Way 252581205: Thành Hoàng Đế (Vijaya / Đồ Bàn Citadel)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 252581205 (Thành Hoàng Đế / Đồ Bàn archaeological site, An Nhơn, Bình Định, Vietnam)；提供占婆毗阇耶（Vijaya）都城遗址 WGS 84 实测坐标（13.9264868, 109.0709640）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/252581205",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-westminster",
+    "title": "OpenStreetMap Relation 1567699: Palace of Westminster",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 1567699 (Palace of Westminster, London, United Kingdom)；提供英格兰王国威斯敏斯特/伦敦王室与议会中心 WGS 84 实测坐标（51.4993870, -0.1244812）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/1567699",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-winchester",
+    "title": "OpenStreetMap Node 1610961669: Winchester",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 1610961669 (Winchester, Hampshire, United Kingdom)；提供盎格鲁-撒克逊英格兰政治中心温彻斯特 WGS 84 实测坐标（51.0612766, -1.3131692）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/1610961669",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-mahdia",
+    "title": "GeoNames 2473572: Mahdia",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 2473572 (Mahdia, Tunisia)；提供法蒂玛王朝921—948年都城马赫迪耶 WGS 84 标准坐标（35.50472, 11.06222）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/2473572",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-sabra-mansuriya",
+    "title": "OpenStreetMap Node 2105795919: Mosquée de Sabra (Sabra al-Mansuriya, Kairouan)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 2105795919 (Mosquée de Sabra, Kairouan El Mansoura, Tunisia)；提供法蒂玛王朝948—972年都城萨布拉·曼苏里亚片区 WGS 84 实测坐标（35.6573589, 10.0901342）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/2105795919",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-pliska-basilica",
+    "title": "OpenStreetMap Way 370028066: Great Basilica of Pliska",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 370028066 (Golyamata Bazilika / Great Basilica archaeological ruins, Pliska, Shumen, Bulgaria)；提供第一保加利亚帝国普利斯卡考古遗址区 WGS 84 实测坐标（43.3986175, 27.1390441）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/370028066",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-preslav-ruins",
+    "title": "OpenStreetMap Way 194280459: Ruler's Basilica, Veliki Preslav",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 194280459 (Vladetelska Bazilika / Ruler's Basilica inner-city ruins, Veliki Preslav, Shumen, Bulgaria)；提供第一保加利亚帝国普雷斯拉夫宫城遗址 WGS 84 实测坐标（43.146501, 26.813619）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/194280459",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-pataliputra-kumhrar",
+    "title": "OpenStreetMap Way 387137623: Kumhrar Excavation Park (Ancient Pataliputra)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 387137623 (Kumhrar Excavation Park, Patna, Bihar, India)；提供孔雀与笈多时期古华氏城（Pataliputra）考古发掘遗址 WGS 84 实测坐标（25.5990906, 85.1847193）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/387137623",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-ngazargamu-degaltura",
+    "title": "OpenStreetMap Relation 3698627: Degaltura (Birni Ngazargamu Area, Yobe, Nigeria)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 3698627 (Degaltura Ward, Yunusari LGA, Yobe State, Nigeria)；提供包含比尔尼·恩加扎尔加穆砖城遗址所在行政区划之 WGS 84 实测区域锚点坐标（13.0111054, 12.2838553）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/3698627",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-begram",
+    "title": "OpenStreetMap Node 10920136479: Begram / Kapisa Archaeological Site",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 10920136479 (Alexandria pròs Kaukásōi / Begram archaeological site, Parwan, Afghanistan)；提供贵霜帝国古迦毕试—贝格拉姆遗址 WGS 84 实测坐标（34.992573, 69.310516）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/10920136479",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-leon",
+    "title": "GeoNames 3118532: León",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 3118532 (León, Castilla y León, Spain)；提供莱昂王国910—1230年都城莱昂 WGS 84 标准坐标（42.60003, -5.57032）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/3118532",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-trowulan",
+    "title": "GeoNames 1623224: Trowulan",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 1623224 (Trowulan, Mojokerto, East Java, Indonesia)；提供满者伯夷特罗乌兰政治中心遗址区 WGS 84 标准坐标（-7.5609, 112.3777）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/1623224",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-mali-niani",
+    "title": "OpenStreetMap Node 3095123995: Niani (Mandiana, Guinea)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Node 3095123995 (Niani, Préfecture de Mandiana, Kankan, Guinea)；提供传统认定为马里帝国代表性中心的尼亚尼 WGS 84 实测坐标（11.3775395, -8.3848961）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/node/3095123995",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-karakorum",
+    "title": "OpenStreetMap Way 245259484: Karakorum (Kharkhorin) Archaeological Site",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 245259484 (Kharkhorum / Karakorum archaeological site, Övörkhangai, Mongolia)；提供大蒙古国1235—1260年都城哈拉和林城址 WGS 84 实测坐标（47.2146585, 102.8488468）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/245259484",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-centenary-zw",
+    "title": "GeoNames 894460: Centenary (Zvongombe Archaeological Area, Mashonaland Central, Zimbabwe)",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 894460 (Centenary, Mashonaland Central, Zimbabwe)；提供穆塔帕早期兹翁贡贝（Zvongombe，位于森特纳里以东约10公里）石构遗址片区之 WGS 84 标准区域锚点坐标（-16.72289, 31.11462）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/894460",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-sogut",
+    "title": "OpenStreetMap Relation 1238966: Söğüt",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 1238966 (Söğüt, Bilecik, Türkiye)；提供奥斯曼早期政治中心瑟于特 WGS 84 实测坐标（40.0155518, 30.1814273）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/1238966",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-hamadan",
+    "title": "OpenStreetMap Relation 8188090: Hamadan",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 8188090 (Hamadan city, Iran)；提供塞尔柱西部核心哈马丹 WGS 84 实测坐标（34.7992888, 48.5152464）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/8188090",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-nishapur",
+    "title": "OpenStreetMap Relation 9518162: Nishapur",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 9518162 (Neyshabur city, Razavi Khorasan, Iran)；提供塞尔柱早期呼罗珊政治中心内沙布尔 WGS 84 实测坐标（36.2105604, 58.7922291）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/9518162",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-ray",
+    "title": "OpenStreetMap Relation 8775293: Ray (Shahr-e Rey)",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Relation 8775293 (Shahr-e Rey, Tehran Province, Iran)；提供塞尔柱早期西部政治中心雷伊 WGS 84 实测坐标（35.5903506, 51.4366620）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/relation/8775293",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-geonames-herat",
+    "title": "GeoNames 1140026: Herat",
+    "sourceType": "dataset",
+    "citation": "GeoNames Feature ID 1140026 (Herat, Afghanistan)；提供帖木儿帝国1405—1507年核心政治中心赫拉特 WGS 84 标准坐标（34.34817, 62.19967）。",
+    "publisher": "GeoNames",
+    "url": "https://www.geonames.org/1140026",
+    "accessedAt": "2026-11-30"
+  },
+  {
+    "id": "source-osm-tula",
+    "title": "OpenStreetMap Way 27120537: Zona Arqueológica de Tula",
+    "sourceType": "dataset",
+    "citation": "OpenStreetMap Way 27120537 (Zona Arqueológica de Tula, Tula de Allende, Hidalgo, Mexico)；提供托尔特克图拉（Tollan-Xicocotitlan）考古遗址中心 WGS 84 实测坐标（20.0638169, -99.3411080）。",
+    "publisher": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/way/27120537",
+    "accessedAt": "2026-11-30"
+  }
+]

@@ -775,13 +775,15 @@
       "note": "胡马雍在1540年失去德里与阿格拉后长期流亡，至1555年才恢复核心统治；此段按常见王朝口径视为莫卧儿失位期，而不补造并不存在的在位莫卧儿皇帝。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1（Conquest and stability）：1540年卡瑙季战败后胡马雍流亡、苏尔王朝统治北印度至1555年胡马雍复辟（1541—1554年完整失位年）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-asher-talbot-india-2006",
+          "locator": "Ch. 5（Sixteenth-century north India: empire reformulated）：1540—1555年苏尔王朝间歇期与莫卧儿在北印度统治中断"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ]
 }

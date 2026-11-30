@@ -47,7 +47,7 @@
         }
       ],
       "confidence": "medium",
-      "chronologyNote": "本分片采用常见的约1235—1610年帝国口径：早期世系主要依赖伊本·赫勒敦所载王表与后出曼丁口传整理，13世纪中后叶若干交接年只宜作约年处理；1450年前后和16世纪后半叶的君主连续性文献明显稀疏，因此保守保留已知曼萨并以空位段表达缺载期。命名上，阿拉伯文献常写作 Mali，而曼丁语传统常以 Mandé / Manden 指称其核心地区。"
+      "chronologyNote": "本分片采用常见的约1235—1610年帝国口径：早期世系主要依赖伊本·赫勒敦所载王表与后出曼丁口传整理，13世纪中后叶若干交接年只宜作约年处理；1441—1459年与1560—1589年两段君主连续性文献明显稀疏，因此保守保留已知曼萨，按契约将上述缺载年份留作“资料尚未校订”而不误记为明确空位。命名上，阿拉伯文献常写作 Mali，而曼丁语传统常以 Mandé / Manden 指称其核心地区。"
     }
   ],
   "persons": [
@@ -1170,60 +1170,5 @@
       "confidenceNote": "晚期起讫年只见约略写法。"
     }
   ],
-  "reignVacancies": [
-    {
-      "id": "vacancy-mali-mid-15th-century-gap",
-      "polityId": "polity-mali-empire",
-      "periods": [
-        {
-          "start": {
-            "year": 1441,
-            "precision": "exact"
-          },
-          "end": {
-            "year": 1459,
-            "precision": "exact"
-          }
-        }
-      ],
-      "note": "现存王表在穆萨三世后至乌利二世前出现近二十年的缺载；为避免伪造连续曼萨序列，此处把1441—1459年记作资料空白段。",
-      "sourceRefs": [
-        {
-          "sourceId": "source-mali-history"
-        },
-        {
-          "sourceId": "source-mali-rulers"
-        }
-      ],
-      "confidence": "low",
-      "confidenceNote": "这是基于现存王表缺载的保守推断，不是对1441—1459年存在确定政权空位的断言。"
-    },
-    {
-      "id": "vacancy-mali-late-16th-century-gap",
-      "polityId": "polity-mali-empire",
-      "periods": [
-        {
-          "start": {
-            "year": 1560,
-            "precision": "exact"
-          },
-          "end": {
-            "year": 1589,
-            "precision": "exact"
-          }
-        }
-      ],
-      "note": "王表把1559—约1590年写作未知曼萨或空位；此处保守处理为缺载期，并把约1590年起的最后一位已知曼萨单列。",
-      "sourceRefs": [
-        {
-          "sourceId": "source-mali-history"
-        },
-        {
-          "sourceId": "source-mali-rulers"
-        }
-      ],
-      "confidence": "low",
-      "confidenceNote": "这是基于现存王表缺载的保守推断，不是对1560—1589年存在确定政权空位的断言。"
-    }
-  ]
+  "reignVacancies": []
 }

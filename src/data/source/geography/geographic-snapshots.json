@@ -78,10 +78,23 @@
     "periods": [{ "start": { "year": 962, "precision": "exact" }, "end": { "year": 1024, "precision": "exact" } }],
     "placeName": "Aachen",
     "role": "representative-center",
-    "coordinates": { "latitude": 50.7753, "longitude": 6.0839 },
+    "coordinates": { "latitude": 50.7747, "longitude": 6.0839 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅作为该政权的浏览定位点，不表示固定首都、疆域中心或控制范围。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-dhm-hre" }],
+    "positionNote": "坐标定位至亚琛主教座堂（UNESCO Ref. 3，原查理曼宫廷礼拜堂），仅作为奥托王朝时期（962—1024年）加冕与加洛林正统象征中心的浏览定位点，不表示固定首都或政权疆域；1025—1662年巡回宫廷阶段保留未知。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-reuter-germany-early-middle-ages-2014",
+        "locator": "Ch. 6–7：奥托王朝（962—1024）巡回王权下亚琛作为德意志国王加冕与象征中心"
+      },
+      {
+        "sourceId": "source-wilson-heart-of-europe-2016",
+        "locator": "Ch. 1（Two Swords）& Ch. 7（Kingship）：亚琛在神圣罗马帝国早期加冕礼仪与帝国象征体系中的核心地位"
+      },
+      {
+        "sourceId": "source-unesco-aachen-maps",
+        "locator": "UNESCO WHC Open Data Ref. 3（Aachen Cathedral 官方坐标）；50.774747, 6.083920；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -220,25 +233,51 @@
   {
     "id": "geo-majapahit-trowulan",
     "polityId": "polity-majapahit",
-    "periods": [{ "start": { "year": 1293, "precision": "exact" }, "end": { "year": 1527, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1293, "precision": "exact" }, "end": { "year": 1527, "precision": "circa" } }],
     "placeName": "Trowulan",
     "role": "political-center",
-    "coordinates": { "latitude": -7.5599, "longitude": 112.38 },
+    "coordinates": { "latitude": -7.5609, "longitude": 112.3777 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-majapahit-history" }],
+    "positionNote": "坐标采用 GeoNames 1623224 东爪哇特罗乌兰（Trowulan）遗址区坐标，仅表示满者伯夷帝国核心王宫与城市遗址大致位置，不表示政权疆域；15世纪末政治重心可能局部移往达哈/谏义里（Daha），终年沿用政权约1527年口径。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-gomperts-trowulan-2012",
+        "locator": "pp. 177–196：结合1815年 Wardenaar 测绘图与现代定位确认特罗乌兰为满者伯夷王宫与都城遗址"
+      },
+      {
+        "sourceId": "source-cambridge-sea-vol1-1993",
+        "locator": "Ch. 3（The Early Kingdoms）& Ch. 4（Economic History of Early Southeast Asia）：1293年建国至16世纪初满者伯夷政治中心特罗乌兰与后期变迁"
+      },
+      {
+        "sourceId": "source-geonames-trowulan",
+        "locator": "GeoNames Feature 1623224（Trowulan, East Java, Indonesia）；-7.5609, 112.3777；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-kushan-begram",
     "polityId": "polity-kushan-empire",
-    "periods": [{ "start": { "year": 50, "precision": "exact" }, "end": { "year": 230, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 50, "precision": "circa" }, "end": { "year": 230, "precision": "circa" } }],
     "placeName": "Begram",
     "role": "representative-center",
-    "coordinates": { "latitude": 34.9667, "longitude": 69.3 },
-    "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅作为该政权的浏览定位点，不表示固定首都、疆域中心或控制范围。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-kushan-history" }],
+    "coordinates": { "latitude": 34.9926, "longitude": 69.3105 },
+    "positionPrecision": "approximate",
+    "positionNote": "坐标定位至阿富汗帕尔万省贝格拉姆（Begram，古迦毕试 Kapisa）考古遗址（OSM node 10920136479），仅作为贵霜帝国重要夏都/王室中心之一的代表性浏览定位点，不表示单一固定首都或政权疆域；贵霜同时以巴克特拉、布路沙布逻（白沙瓦）与秣菟罗为区域中心。适用期起讫精度已与政权约年口径对齐。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-kushan-history",
+        "locator": "Dynastic History：贝格拉姆（古迦毕试 Kapisa）与巴克特拉、白沙瓦、秣菟罗并列为贵霜核心政治中心"
+      },
+      {
+        "sourceId": "source-mehendale-begram-2001",
+        "locator": "pp. 485–514：贝格拉姆遗址（Kapisa）在贵霜全盛期（约1—3世纪）的王室重镇与跨欧亚枢纽地位"
+      },
+      {
+        "sourceId": "source-osm-begram",
+        "locator": "OSM node 10920136479（Begram / Kapisa archaeological site, Parwan, Afghanistan）；34.992573, 69.310516；2026-11-30检索"
+      }
+    ],
     "confidence": "medium"
   },
   {
@@ -272,37 +311,77 @@
     "periods": [{ "start": { "year": 1405, "precision": "exact" }, "end": { "year": 1507, "precision": "exact" } }],
     "placeName": "Herat",
     "role": "political-center",
-    "coordinates": { "latitude": 34.3529, "longitude": 62.204 },
+    "coordinates": { "latitude": 34.3482, "longitude": 62.1997 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-timurid-history" }],
+    "positionNote": "坐标采用 GeoNames 1140026 赫拉特城市级坐标，仅表示1405年帖木儿逝世后沙哈鲁以赫拉特为核心整合呼罗珊与帖木儿帝国、延续至1507年昔班尼汗攻陷赫拉特期间的政治中心大致位置，不表示帝国疆域；同期撒马尔罕仍为河中副都。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-manz-timurid-iran-2007",
+        "locator": "Ch. 1（The formation of the Timurid state under Shahrukh）& Ch. 3（Shahrukh's dīwān and its personnel）：1405年后沙哈鲁确立赫拉特为帖木儿帝国统治核心"
+      },
+      {
+        "sourceId": "source-subtelny-timurids-2007",
+        "locator": "Ch. 1–2（The Timurid Patrimonial Household State; The Career of Sulṭān-Ḥusain Bayqara）& Conclusion：胡赛因·拜卡拉时期赫拉特文化与政治中心地位直至1507年被昔班尼乌兹别克攻占"
+      },
+      {
+        "sourceId": "source-geonames-herat",
+        "locator": "GeoNames Feature 1140026（Herat, Afghanistan）；34.34817, 62.19967；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-maurya-pataliputra",
     "polityId": "polity-maurya-empire",
-    "periods": [{ "start": { "year": -322, "precision": "exact" }, "end": { "year": -185, "precision": "exact" } }],
+    "periods": [{ "start": { "year": -322, "precision": "circa" }, "end": { "year": -185, "precision": "exact" } }],
     "placeName": "Pataliputra",
     "role": "capital",
-    "coordinates": { "latitude": 25.5941, "longitude": 85.1376 },
+    "coordinates": { "latitude": 25.5991, "longitude": 85.1847 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-maurya-history" }],
+    "positionNote": "坐标定位至印度比哈尔邦巴特那库姆拉尔（Kumhrar）古华氏城（Pataliputra）孔雀列柱厅考古遗址，仅用于标示孔雀帝国都城遗址大致位置，不表示政权疆域；起年精度已与政权约前322年口径对齐。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-thapar-asoka-2012",
+        "locator": "Ch. 1（The Background and the Sources）& Ch. 4（Internal Administration and Foreign Relations）：孔雀帝国（约前322—前185）以摩揭陀华氏城（Pataliputra）为中央都城与帝国行政枢纽"
+      },
+      {
+        "sourceId": "source-kulke-rothermund-india-2016",
+        "locator": "Ch. 2（The Great Ancient Empires）：月护王至阿育王时期华氏城作为孔雀帝国都城及库姆拉尔考古实证"
+      },
+      {
+        "sourceId": "source-osm-pataliputra-kumhrar",
+        "locator": "OSM way 387137623（Kumhrar Excavation Park, Patna）；25.5990906, 85.1847193；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-mughal-agra",
     "polityId": "polity-mughal-empire",
     "periods": [
-      { "start": { "year": 1526, "precision": "exact" }, "end": { "year": 1570, "precision": "exact" } },
-      { "start": { "year": 1598, "precision": "exact" }, "end": { "year": 1647, "precision": "exact" } }
+      { "start": { "year": 1526, "precision": "exact" }, "end": { "year": 1540, "precision": "exact" } },
+      { "start": { "year": 1555, "precision": "exact" }, "end": { "year": 1571, "precision": "exact" } },
+      { "start": { "year": 1598, "precision": "exact" }, "end": { "year": 1648, "precision": "exact" } }
     ],
     "placeName": "Agra",
     "role": "capital",
-    "coordinates": { "latitude": 27.1767, "longitude": 78.0081 },
+    "coordinates": { "latitude": 27.1798, "longitude": 78.0215 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mughal-history" }],
+    "positionNote": "坐标定位至阿格拉红堡（UNESCO Ref. 251），仅用于标示莫卧儿帝国都城大致位置，不表示政权疆域。适用期已排除1541—1554年苏尔王朝间歇期（胡马雍流亡），分作1526—1540、1555—1571（迁法泰赫普尔西格里）及1598—1648（自拉合尔还都至沙贾汗启用德里沙贾汗纳巴德）三段。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-richards-mughal-empire-1993",
+        "locator": "Ch. 1–2 & Ch. 6（Conquest and stability; The new empire; Shah Jahan 1628–1658）：巴布尔与胡马雍建都阿格拉（1526—1540、1555复辟）、阿克巴1571迁都法泰赫普尔西格里与1598还都，至1648年沙贾汗迁都德里"
+      },
+      {
+        "sourceId": "source-unesco-agra-fort",
+        "locator": "World Heritage List Ref. 251（Short description）：阿格拉红堡作为16—17世纪莫卧儿诸帝皇城之遗产定位"
+      },
+      {
+        "sourceId": "source-unesco-agra-fort-maps",
+        "locator": "UNESCO WHC Open Data Ref. 251（Agra Fort 官方坐标）；27.179806, 78.021528；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -329,13 +408,26 @@
   {
     "id": "geo-mughal-lahore",
     "polityId": "polity-mughal-empire",
-    "periods": [{ "start": { "year": 1585, "precision": "exact" }, "end": { "year": 1597, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1585, "precision": "exact" }, "end": { "year": 1598, "precision": "exact" } }],
     "placeName": "Lahore",
     "role": "political-center",
-    "coordinates": { "latitude": 31.5204, "longitude": 74.3587 },
+    "coordinates": { "latitude": 31.5884, "longitude": 74.3154 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mughal-history" }],
+    "positionNote": "坐标已由现代拉合尔南部市区纠正至拉合尔古堡（UNESCO Ref. 171），仅表示1585—1598年阿克巴为经略西北边疆驻跸拉合尔期间的帝国政治中心大致位置，不表示政权疆域；终年按1598年11月离城还都阿格拉校正为1598。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-richards-mughal-empire-1993",
+        "locator": "Ch. 2（The new empire）：1585年阿克巴移驻拉合尔经略西北边疆，至1598年南返阿格拉"
+      },
+      {
+        "sourceId": "source-unesco-lahore-fort",
+        "locator": "World Heritage List Ref. 171（Short description）：拉合尔古堡作为莫卧儿帝王宫堡之历史地位"
+      },
+      {
+        "sourceId": "source-unesco-lahore-fort-maps",
+        "locator": "UNESCO WHC Open Data Ref. 171（Lahore Fort 组件官方坐标）；31.588382, 74.315402；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -344,46 +436,106 @@
     "periods": [{ "start": { "year": 1648, "precision": "exact" }, "end": { "year": 1857, "precision": "exact" } }],
     "placeName": "Delhi",
     "role": "capital",
-    "coordinates": { "latitude": 28.6139, "longitude": 77.209 },
+    "coordinates": { "latitude": 28.6556, "longitude": 77.2408 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mughal-history" }],
+    "positionNote": "坐标已由现代新德里中心纠正至旧德里红堡（沙贾汗纳巴德皇城，UNESCO Ref. 231），仅用于标示1648年4月沙贾汗正式定都沙贾汗纳巴德至1857年帝国终结期间的莫卧儿帝都大致位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-richards-mughal-empire-1993",
+        "locator": "Ch. 6（Shah Jahan 1628–1658）& Ch. 12（Imperial decline and collapse, 1707–1720）：1648年沙贾汗启用沙贾汗纳巴德（德里红堡）为新都及18世纪初帝都地位"
+      },
+      {
+        "sourceId": "source-blake-shahjahanabad-1991",
+        "locator": "Ch. 1–2（City and Empire; Cityscape）& Ch. 6（Aftermath of imperium, 1739–1857）：1648年沙贾汗纳巴德定都与1739—1857年帝国晚期德里作为莫卧儿皇室驻地延续"
+      },
+      {
+        "sourceId": "source-unesco-red-fort",
+        "locator": "World Heritage List Ref. 231（Short description）：红堡建筑群作为沙贾汗新都沙贾汗纳巴德宫堡之定位"
+      },
+      {
+        "sourceId": "source-unesco-red-fort-maps",
+        "locator": "UNESCO WHC Open Data Ref. 231（Red Fort Complex 官方坐标）；28.655556, 77.240833；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-seljuk-nishapur",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1037, "precision": "exact" }, "end": { "year": 1050, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1038, "precision": "exact" }, "end": { "year": 1043, "precision": "exact" } }],
     "placeName": "Nishapur",
     "role": "political-center",
-    "coordinates": { "latitude": 36.2141, "longitude": 58.7961 },
+    "coordinates": { "latitude": 36.2106, "longitude": 58.7922 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-seljuk-history" }],
+    "positionNote": "坐标定位至伊朗呼罗珊内沙布尔（OSM relation 9518162），仅表示1038年图赫里勒进驻并称苏丹至1043年西移雷伊期间塞尔柱早期呼罗珊政治中心的大致位置，不表示固定首都或政权疆域；大塞尔柱宫廷具巡行特征，1037年建国初年起兵阶段留作未知。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-peacock-great-seljuk-2015",
+        "locator": "Ch. 1（c. 965–1092）& Ch. 4（The Dargah: Courts and Court Life）：1038年图赫里勒入主内沙布尔与塞尔柱巡回宫廷早期呼罗珊重镇定位"
+      },
+      {
+        "sourceId": "source-bosworth-iranian-world-1968",
+        "locator": "pp. 1–202（图赫里勒进驻内沙布尔至西移雷伊段）：1038年图赫里勒占领内沙布尔至1042/1043年西移雷伊"
+      },
+      {
+        "sourceId": "source-osm-nishapur",
+        "locator": "OSM relation 9518162（Neyshabur city, Razavi Khorasan, Iran）；36.2105604, 58.7922291；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-seljuk-ray",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1051, "precision": "exact" }, "end": { "year": 1073, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1043, "precision": "exact" }, "end": { "year": 1073, "precision": "exact" } }],
     "placeName": "Ray",
     "role": "political-center",
-    "coordinates": { "latitude": 35.596, "longitude": 51.4393 },
+    "coordinates": { "latitude": 35.5904, "longitude": 51.4367 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-seljuk-history" }],
+    "positionNote": "坐标定位至伊朗德黑兰省雷伊（Shahr-e Rey，OSM relation 8775293），仅表示1043年图赫里勒整修雷伊为西部重镇至1073年马立克沙确立伊斯法罕为核心期间的塞尔柱政治中心大致位置，不表示固定首都或政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-peacock-great-seljuk-2015",
+        "locator": "Ch. 1（c. 965–1092）& Ch. 4（The Dargah: Courts and Court Life）：图赫里勒自1043年起以雷伊为西部核心驻地，延续至阿尔普·阿尔斯兰统治末期"
+      },
+      {
+        "sourceId": "source-bosworth-iranian-world-1968",
+        "locator": "pp. 1–202（图赫里勒与阿尔普·阿尔斯兰时期雷伊重镇段）：1043—1073年雷伊作为大塞尔柱西部主要统治据点"
+      },
+      {
+        "sourceId": "source-osm-ray",
+        "locator": "OSM relation 8775293（Shahr-e Rey, Tehran Province, Iran）；35.5903506, 51.4366620；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-seljuk-isfahan",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1074, "precision": "exact" }, "end": { "year": 1117, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1073, "precision": "exact" }, "end": { "year": 1118, "precision": "exact" } }],
     "placeName": "Isfahan",
     "role": "capital",
-    "coordinates": { "latitude": 32.6546, "longitude": 51.668 },
+    "coordinates": { "latitude": 32.6697, "longitude": 51.6853 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-seljuk-history" }],
+    "positionNote": "坐标定位至伊斯法罕聚礼清真寺（UNESCO Ref. 1397，塞尔柱马立克沙与尼扎姆·穆尔克穹顶扩建核心），仅用于标示1073年马立克沙确立伊斯法罕为帝国都城至1118年穆罕默德一世逝世期间的大致位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-peacock-great-seljuk-2015",
+        "locator": "Ch. 1–2（c. 965–1194）& Ch. 4（The Dargah: Courts and Court Life）：马立克沙自1073年起以伊斯法罕为大塞尔柱主要帝都，延续至1118年穆罕默德一世卒"
+      },
+      {
+        "sourceId": "source-bosworth-iranian-world-1968",
+        "locator": "pp. 1–202（马立克沙、巴尔基亚鲁克与穆罕默德一世时期伊斯法罕帝都段）：1073—1118年伊斯法罕作为大塞尔柱帝都地位"
+      },
+      {
+        "sourceId": "source-unesco-isfahan-jame",
+        "locator": "World Heritage List Ref. 1397（Short description）：伊斯法罕聚礼清真寺与塞尔柱建筑核心"
+      },
+      {
+        "sourceId": "source-unesco-isfahan-jame-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1397（Masjed-e Jāmé of Isfahan 官方坐标）；32.669722, 51.685278；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -392,34 +544,77 @@
     "periods": [{ "start": { "year": 1118, "precision": "exact" }, "end": { "year": 1157, "precision": "exact" } }],
     "placeName": "Merv",
     "role": "political-center",
-    "coordinates": { "latitude": 37.6621, "longitude": 62.1911 },
+    "coordinates": { "latitude": 37.6648, "longitude": 62.1749 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-seljuk-history" }],
+    "positionNote": "坐标定位至土库曼斯坦古梅尔夫苏丹卡拉（UNESCO Ref. 886 核心城址），仅表示1118—1157年最高苏丹桑贾尔以梅尔夫为大塞尔柱东部帝国统治中心的大致位置，不表示政权疆域（桑贾尔早自1097年起即镇守呼罗珊，1118年起成为塞尔柱最高苏丹并与西部哈马丹并存）。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-peacock-great-seljuk-2015",
+        "locator": "Ch. 2（1092–1194）& Ch. 4（The Dargah: Courts and Court Life）：1118—1157年最高苏丹桑贾尔以呼罗珊梅尔夫为东部统治中心"
+      },
+      {
+        "sourceId": "source-bosworth-iranian-world-1968",
+        "locator": "pp. 1–202（最高苏丹桑贾尔在呼罗珊梅尔夫统治段）：1118—1157年桑贾尔以梅尔夫为东部帝国中心"
+      },
+      {
+        "sourceId": "source-unesco-merv",
+        "locator": "World Heritage List Ref. 886（Short description）：古梅尔夫苏丹卡拉与塞尔柱遗存"
+      },
+      {
+        "sourceId": "source-unesco-merv-maps",
+        "locator": "UNESCO WHC Open Data Ref. 886（Ancient Merv 核心坐标）；37.664830, 62.174892；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-seljuk-hamadan",
     "polityId": "polity-seljuk-empire",
-    "periods": [{ "start": { "year": 1158, "precision": "exact" }, "end": { "year": 1194, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1118, "precision": "exact" }, "end": { "year": 1194, "precision": "exact" } }],
     "placeName": "Hamadan",
     "role": "political-center",
-    "coordinates": { "latitude": 34.798, "longitude": 48.515 },
+    "coordinates": { "latitude": 34.7993, "longitude": 48.5152 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-seljuk-history" }],
+    "positionNote": "坐标定位至伊朗哈马丹（OSM relation 8188090），仅表示1118年伊拉克/西部塞尔柱苏丹系形成以来（前期与桑贾尔梅尔夫并存，1157年后为塞尔柱主体核心）直至1194年图赫里勒三世战死期间的西部政治中心大致位置，不表示政权疆域；起年已由原1158年校回1118年以如实反映东西双中心格局。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-peacock-great-seljuk-2015",
+        "locator": "Ch. 2（1092–1194）& Ch. 4（The Dargah: Courts and Court Life）：1118年起西部伊拉克塞尔柱以哈马丹为主要统治中心，延续至1194年王朝终结"
+      },
+      {
+        "sourceId": "source-bosworth-iranian-world-1968",
+        "locator": "pp. 1–202（伊拉克塞尔柱与后期苏丹驻跸哈马丹段）：1118—1194年哈马丹作为西部塞尔柱及后期苏丹核心驻地"
+      },
+      {
+        "sourceId": "source-osm-hamadan",
+        "locator": "OSM relation 8188090（Hamadan city, Iran）；34.7992888, 48.5152464；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-ottoman-sogut",
     "polityId": "polity-ottoman-empire",
-    "periods": [{ "start": { "year": 1299, "precision": "exact" }, "end": { "year": 1325, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1299, "precision": "circa" }, "end": { "year": 1326, "precision": "exact" } }],
     "placeName": "Söğüt",
     "role": "political-center",
-    "coordinates": { "latitude": 40.0153, "longitude": 30.1817 },
+    "coordinates": { "latitude": 40.0156, "longitude": 30.1814 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-ottoman-history" }],
+    "positionNote": "坐标定位至土耳其比莱吉克省瑟于特（OSM relation 1238966），仅表示约1299年奥斯曼贝伊国兴起至1326年4月攻克布尔萨迁都期间早期比提尼亚政治据点的大致位置，不表示固定首都或政权疆域；起年精度已与政权约1299年口径对齐，终年按1326年攻占布尔萨校正。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-imber-ottoman-empire-2009",
+        "locator": "Ch. 1（Chronology: The Ottoman Emirate: from triumph to disaster, 1300–1402）：奥斯曼一世在瑟于特及比提尼亚边疆起势直至1326年奥尔汗攻克布尔萨"
+      },
+      {
+        "sourceId": "source-lindner-anatolia-2009",
+        "locator": "Ch. 4（pp. 102–137）：瑟于特与比提尼亚边疆作为早期奥斯曼据点向1326年布尔萨都城演进"
+      },
+      {
+        "sourceId": "source-osm-sogut",
+        "locator": "OSM relation 1238966（Söğüt, Bilecik, Türkiye）；40.0155518, 30.1814273；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -495,10 +690,23 @@
     "periods": [{ "start": { "year": 794, "precision": "exact" }, "end": { "year": 843, "precision": "exact" } }],
     "placeName": "Aachen",
     "role": "representative-center",
-    "coordinates": { "latitude": 50.7753, "longitude": 6.0839 },
+    "coordinates": { "latitude": 50.7747, "longitude": 6.0839 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅作为该政权的浏览定位点，不表示固定首都、疆域中心或控制范围。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-frankish-history" }],
+    "positionNote": "坐标定位至亚琛主教座堂（UNESCO Ref. 3，原查理曼宫廷礼拜堂），仅表示794年查理曼以亚琛为主要冬宫驻地至843年《凡尔登条约》期间加洛林法兰克王国核心王宫的大致位置，不表示固定单一首都或政权疆域；此前墨洛温及早期加洛林巡回统治阶段留作未知。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-mckitterick-charlemagne-2008",
+        "locator": "Ch. 3（The Royal Court, pp. 137–213）：794年起查理曼常驻亚琛王宫并延续至虔诚者路易时期（至843年分治）"
+      },
+      {
+        "sourceId": "source-unesco-aachen",
+        "locator": "World Heritage List Ref. 3（Short description）：查理曼约790—800年营建亚琛宫廷礼拜堂"
+      },
+      {
+        "sourceId": "source-unesco-aachen-maps",
+        "locator": "UNESCO WHC Open Data Ref. 3（Aachen Cathedral 官方坐标）；50.774747, 6.083920；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -507,10 +715,23 @@
     "periods": [{ "start": { "year": 927, "precision": "exact" }, "end": { "year": 1065, "precision": "exact" } }],
     "placeName": "Winchester",
     "role": "political-center",
-    "coordinates": { "latitude": 51.0632, "longitude": -1.308 },
+    "coordinates": { "latitude": 51.0613, "longitude": -1.3132 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅表示该时期政治中心的大致位置，不表示固定首都或政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-england-history" }],
+    "positionNote": "坐标定位至英格兰汉普郡温彻斯特（OSM node 1610961669），仅表示927年埃塞尔斯坦统一英格兰至1065年忏悔者爱德华兴建威斯敏斯特前温彻斯特作为王室驻地与国库中心的大致位置，不表示固定首都或政权疆域（诺曼征服初期温彻斯特仍保留部分财政与礼仪职能）。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-biddle-winchester-2022",
+        "locator": "Part IV（Winchester in the Eleventh and Twelfth Centuries）：10—11世纪温彻斯特作为威塞克斯及英格兰王国王室中心与国库驻地"
+      },
+      {
+        "sourceId": "source-palliser-cambridge-urban-britain-2000",
+        "locator": "Ch. 8（pp. 153–186）& Ch. 10（pp. 217–244）：927—1065年盎格鲁-撒克逊英格兰时期温彻斯特的王室政治地位及向伦敦/威斯敏斯特过渡"
+      },
+      {
+        "sourceId": "source-osm-winchester",
+        "locator": "OSM node 1610961669（Winchester, Hampshire, UK）；51.0612766, -1.3131692；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -522,22 +743,48 @@
     ],
     "placeName": "London",
     "role": "capital",
-    "coordinates": { "latitude": 51.5074, "longitude": -0.1278 },
+    "coordinates": { "latitude": 51.4994, "longitude": -0.1245 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-england-history" }],
+    "positionNote": "坐标定位至伦敦威斯敏斯特宫（OSM relation 1567699 / UNESCO Ref. 426），仅用于标示1066年征服者威廉在威斯敏斯特加冕后至1707年《联合法案》期间（排除1649—1660年英格兰共和国中断期）伦敦—威斯敏斯特作为英格兰王室与议会都城的大致位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-palliser-cambridge-urban-britain-2000",
+        "locator": "Ch. 9（London from the post-Roman period to 1300, pp. 187–216）& Ch. 17（London）：1066—1540年伦敦与威斯敏斯特确立为英格兰王室行政、财政与议会都城"
+      },
+      {
+        "sourceId": "source-unesco-westminster",
+        "locator": "World Heritage List Ref. 426（Short description）：自11世纪以来英格兰历代君主于威斯敏斯特加冕及王宫与议会中心延续（涵盖至1707年）"
+      },
+      {
+        "sourceId": "source-osm-westminster",
+        "locator": "OSM relation 1567699（Palace of Westminster, London, UK）；51.4993870, -0.1244812；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
     "id": "geo-fatimid-mahdia",
     "polityId": "polity-fatimid-caliphate",
-    "periods": [{ "start": { "year": 909, "precision": "exact" }, "end": { "year": 947, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 921, "precision": "exact" }, "end": { "year": 948, "precision": "exact" } }],
     "placeName": "Mahdia",
     "role": "capital",
     "coordinates": { "latitude": 35.5047, "longitude": 11.0622 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-fatimid-history" }],
+    "positionNote": "坐标采用 GeoNames 2473572 突尼斯马赫迪耶城市级坐标，仅用于标示法蒂玛王朝海滨都城马赫迪耶（al-Mahdiyya）的大致位置，不表示政权疆域。适用期依 Halm (1996) 与 Brett (2017) 由原照抄政权起年的909—947年纠正为921年马赫迪正式迁入至948年迁往曼苏里亚；909—920年拉卡达（Raqqada）初期驻地留作待补。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-halm-empire-mahdi-1996",
+        "locator": "Ch. 3（The Caliph Al-Mahdi Billah, 909–934: Al-Mahdiyya, p. 214 ff.）& Ch. 5（New Beginning: Al-Mansur bi-Nasr Allah, 946–953）：916年兴建马赫迪耶、921年2月正式迁都入城，至948年曼苏尔迁往曼苏里亚"
+      },
+      {
+        "sourceId": "source-brett-fatimid-empire-2017",
+        "locator": "Ch. 2（The City of the Mahdī）& Ch. 3（The Conquest of Egypt）：921—948年马赫迪耶作为法蒂玛哈里发国易弗里基耶海滨都城"
+      },
+      {
+        "sourceId": "source-geonames-mahdia",
+        "locator": "GeoNames Feature 2473572（Mahdia, Tunisia）；35.50472, 11.06222；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -546,10 +793,23 @@
     "periods": [{ "start": { "year": 948, "precision": "exact" }, "end": { "year": 972, "precision": "exact" } }],
     "placeName": "Mansuriya",
     "role": "capital",
-    "coordinates": { "latitude": 35.6714, "longitude": 10.099 },
+    "coordinates": { "latitude": 35.6574, "longitude": 10.0901 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-fatimid-history" }],
+    "positionNote": "坐标已由凯鲁万老城中心微调至凯鲁万南郊萨布拉片区（OSM node 2105795919，Mosquée de Sabra），仅用于标示948年曼苏尔正式迁入萨布拉·曼苏里亚至972年末穆伊兹启程迁赴开罗期间的法蒂玛都城大致位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-cressier-rammah-mansuriya-2006",
+        "locator": "pp. 613–633：凯鲁万南郊萨布拉·曼苏里亚（Sabra al-Mansuriya）宫城考古位置与948—972年法蒂玛都城阶段"
+      },
+      {
+        "sourceId": "source-halm-empire-mahdi-1996",
+        "locator": "Ch. 5（pp. 305–307）& Ch. 6（The Imam Al-Mu'izz li-Din Allah, 953–975: Al-Mansuriyya, pp. 342–346）：948年曼苏尔迁都曼苏里亚至972年11月穆伊兹启程赴埃及"
+      },
+      {
+        "sourceId": "source-osm-sabra-mansuriya",
+        "locator": "OSM node 2105795919（Mosquée de Sabra, Kairouan El Mansoura, Tunisia）；35.6573589, 10.0901342；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {
@@ -580,13 +840,26 @@
   {
     "id": "geo-mali-niani",
     "polityId": "polity-mali-empire",
-    "periods": [{ "start": { "year": 1235, "precision": "exact" }, "end": { "year": 1610, "precision": "exact" } }],
+    "periods": [{ "start": { "year": 1235, "precision": "circa" }, "end": { "year": 1610, "precision": "exact" } }],
     "placeName": "Niani",
     "role": "representative-center",
-    "coordinates": { "latitude": 11.3667, "longitude": -8.4167 },
+    "coordinates": { "latitude": 11.3775, "longitude": -8.3849 },
     "positionPrecision": "regional",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅作为该政权的浏览定位点，不表示固定首都、疆域中心或控制范围。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-mali-history" }],
+    "positionNote": "坐标定位至几内亚曼迪亚纳省尼亚尼（OSM node 3095123995），仅作为马里帝国传统曼丁腹地的代表性浏览定位点，不表示单一固定首都或帝国疆域。Conrad (1994) 与 Gomez (2019) 等学者指出今几内亚尼亚尼是否全程对应中世纪阿拉伯史籍所记马里王都仍有学术争议；起年精度已与政权约1235年口径对齐。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-conrad-dakajalan-mali-1994",
+        "locator": "pp. 355–377：评述尼亚尼（Niani）作为马里帝国传统王都之定位及都城归属争议"
+      },
+      {
+        "sourceId": "source-gomez-african-dominion-2019",
+        "locator": "Part II, Ch. 5–6（Imperial Mali）：马里帝国曼丁核心区与尼亚尼传统代表性中心讨论"
+      },
+      {
+        "sourceId": "source-osm-mali-niani",
+        "locator": "OSM node 3095123995（Niani, Préfecture de Mandiana, Kankan, Guinea）；11.3775395, -8.3848961；2026-11-30检索"
+      }
+    ],
     "confidence": "medium"
   },
   {
@@ -1140,10 +1413,27 @@
     "periods": [{ "start": { "year": 1235, "precision": "exact" }, "end": { "year": 1260, "precision": "exact" } }],
     "placeName": "哈拉和林",
     "role": "capital",
-    "coordinates": { "latitude": 47.197, "longitude": 102.825 },
+    "coordinates": { "latitude": 47.2147, "longitude": 102.8488 },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标，仅用于标示历史都城的大致位置，不表示政权疆域。",
-    "sourceRefs": [{ "sourceId": "source-geonames" }, { "sourceId": "source-cn-chronology-table" }],
+    "positionNote": "坐标定位至蒙古国鄂尔浑河谷哈拉和林古城考古遗址（OSM way 245259484），仅用于标示1235年窝阔台筑城定都至1260年忽必烈与阿里不哥争位、帝国政治中心南移开平/大都期间大蒙古国都城遗址大致位置，不表示政权疆域。",
+    "sourceRefs": [
+      {
+        "sourceId": "source-bemmann-karakorum-2020",
+        "locator": "pp. 121–143：1235年窝阔台筑城确立哈拉和林为大蒙古国都城，至1260年大汗位之争后帝国政治中心南移"
+      },
+      {
+        "sourceId": "source-bemmann-mapping-karakorum-2021",
+        "locator": "pp. 159–178：鄂尔浑河谷哈拉和林古城遗址范围与现代测绘核定"
+      },
+      {
+        "sourceId": "source-unesco-orkhon",
+        "locator": "World Heritage List Ref. 1081（Short description）：鄂尔浑河谷包含13—14世纪大蒙古国首都哈拉和林遗址"
+      },
+      {
+        "sourceId": "source-osm-karakorum",
+        "locator": "OSM way 245259484（Kharkhorum / Karakorum archaeological site, Mongolia）；47.2146585, 102.8488468；2026-11-30检索"
+      }
+    ],
     "confidence": "high"
   },
   {

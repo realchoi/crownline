@@ -48,7 +48,7 @@
         }
       ],
       "confidence": "medium",
-      "chronologyNote": "本分片采用所罗门王朝1270—约1769年口径，止于“王子时代”全面展开前；不把1974年君主制废除后的现代埃塞俄比亚纳入。早期若干君主在位年只见约略写法，1434年前部分交接年存在一年左右的常见浮动。"
+      "chronologyNote": "本分片采用所罗门王朝1270—约1769年口径，止于“王子时代”全面展开前；不把1974年君主制废除后的现代埃塞俄比亚纳入。早期若干君主在位年只见约略写法，1434年前部分交接年存在一年左右的常见浮动；1414—1433年间（特沃德罗斯一世、叶沙克一世等）未逐一校订录入，按契约保留为“资料尚未校订”而不记为明确空位。"
     }
   ],
   "persons": [
@@ -594,33 +594,5 @@
       "confidence": "medium"
     }
   ],
-  "reignVacancies": [
-    {
-      "id": "vacancy-ethiopian-1413-1434-gap",
-      "polityId": "polity-ethiopian-empire",
-      "periods": [
-        {
-          "start": {
-            "year": 1414,
-            "precision": "exact"
-          },
-          "end": {
-            "year": 1433,
-            "precision": "exact"
-          }
-        }
-      ],
-      "note": "1414—1433年间的特沃德罗斯一世、叶沙克一世等君主在位年表分散且存在一年左右的常见浮动；此处保守记作资料未完整校订的过渡段，而非断言确定空位。",
-      "sourceRefs": [
-        {
-          "sourceId": "source-ethiopian-empire-history"
-        },
-        {
-          "sourceId": "source-ethiopian-empire-rulers"
-        }
-      ],
-      "confidence": "low",
-      "confidenceNote": "这是基于代表性年表未完整收录的保守处理，不是对1414—1433年存在确定政权空位的断言。"
-    }
-  ]
+  "reignVacancies": []
 }

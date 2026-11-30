@@ -87,7 +87,25 @@ const CAPITAL_TRANSITIONS: Array<[polityId: string, year: number, places: string
   ["polity-abbasid-caliphate", 835, ["Baghdad"]],
   ["polity-abbasid-caliphate", 836, ["Samarra"]],
   ["polity-abbasid-caliphate", 892, ["Samarra"]],
-  ["polity-abbasid-caliphate", 893, ["Baghdad"]]
+  ["polity-abbasid-caliphate", 893, ["Baghdad"]],
+  ["polity-fatimid-caliphate", 920, []],
+  ["polity-fatimid-caliphate", 921, ["Mahdia"]],
+  ["polity-fatimid-caliphate", 948, ["Mahdia", "Mansuriya"]],
+  ["polity-first-bulgarian-empire", 971, ["Preslav"]],
+  ["polity-first-bulgarian-empire", 972, []],
+  ["polity-kingdom-of-castile", 1085, ["Burgos", "Toledo"]],
+  ["polity-kingdom-of-castile", 1086, ["Toledo"]],
+  ["polity-mughal-empire", 1540, ["Agra"]],
+  ["polity-mughal-empire", 1545, []],
+  ["polity-mughal-empire", 1555, ["Agra"]],
+  ["polity-kanem-bornu-empire", 1471, []],
+  ["polity-kanem-bornu-empire", 1472, ["Ngazargamu"]],
+  ["polity-kanem-bornu-empire", 1808, ["Ngazargamu"]],
+  ["polity-kanem-bornu-empire", 1809, []],
+  ["polity-seljuk-empire", 1037, []],
+  ["polity-seljuk-empire", 1038, ["Nishapur"]],
+  ["polity-seljuk-empire", 1118, ["Hamadan", "Isfahan", "Merv"]],
+  ["polity-seljuk-empire", 1157, ["Hamadan", "Merv"]]
 ];
 
 /** 流动、流亡、巡回宫廷或缺少直接证据的阶段刻意保留为未知，不以相邻点位填补。 */
@@ -110,7 +128,12 @@ const RETAINED_GEOGRAPHY_GAPS: Array<
   ],
   ["polity-holy-roman-empire", [{ startYear: 1025, endYear: 1662 }]],
   ["polity-abbasid-caliphate", [{ startYear: 750, endYear: 761 }]],
-  ["polity-khwarazmian-empire", [{ startYear: 1221, endYear: 1224 }]]
+  ["polity-khwarazmian-empire", [{ startYear: 1221, endYear: 1224 }]],
+  ["polity-fatimid-caliphate", [{ startYear: 909, endYear: 920 }]],
+  ["polity-first-bulgarian-empire", [{ startYear: 972, endYear: 1018 }]],
+  ["polity-mughal-empire", [{ startYear: 1541, endYear: 1554 }]],
+  ["polity-mutapa-empire", [{ startYear: 1601, endYear: 1760 }]],
+  ["polity-seljuk-empire", [{ startYear: 1037, endYear: 1037 }]]
 ];
 
 /** 纠正过“点位区间直接照抄政权存续期”或误配城市的记录，保留采用的直接证据年份。 */
@@ -127,7 +150,26 @@ const CORRECTED_PERIODS: Array<[snapshotId: string, periods: GeographicSnapshot[
   ["geo-byzantine-nicaea", [exactPeriod(1204, 1261)]],
   ["geo-mughal-fatehpur-sikri", [exactPeriod(1571, 1585)]],
   ["geo-goryeo-ganghwa", [exactPeriod(1232, 1270)]],
-  ["geo-eastern-wu-wuchang", [exactPeriod(222, 229), exactPeriod(265, 266)]]
+  ["geo-eastern-wu-wuchang", [exactPeriod(222, 229), exactPeriod(265, 266)]],
+  ["geo-castile-burgos", [exactPeriod(1037, 1085)]],
+  ["geo-castile-toledo", [exactPeriod(1085, 1230)]],
+  ["geo-fatimid-mahdia", [exactPeriod(921, 948)]],
+  ["geo-first-bulgarian-preslav", [exactPeriod(893, 971)]],
+  [
+    "geo-kanem-bornu-ngazargamu",
+    [{ start: { year: 1472, precision: "circa" }, end: { year: 1808, precision: "exact" } }]
+  ],
+  ["geo-mughal-agra", [exactPeriod(1526, 1540), exactPeriod(1555, 1571), exactPeriod(1598, 1648)]],
+  ["geo-mughal-lahore", [exactPeriod(1585, 1598)]],
+  [
+    "geo-mutapa-zvongombe",
+    [{ start: { year: 1430, precision: "circa" }, end: { year: 1600, precision: "circa" } }]
+  ],
+  ["geo-seljuk-nishapur", [exactPeriod(1038, 1043)]],
+  ["geo-seljuk-ray", [exactPeriod(1043, 1073)]],
+  ["geo-seljuk-isfahan", [exactPeriod(1073, 1118)]],
+  ["geo-seljuk-merv", [exactPeriod(1118, 1157)]],
+  ["geo-seljuk-hamadan", [exactPeriod(1118, 1194)]]
 ];
 
 describe("关键都城与政治中心分期口径", () => {
@@ -165,5 +207,32 @@ describe("关键都城与政治中心分期口径", () => {
     const coordinates = snapshotById("geo-eastern-wu-wuchang")?.coordinates;
     expect(coordinates?.latitude).toBeCloseTo(30.4, 2);
     expect(coordinates?.longitude).toBeCloseTo(114.88, 2);
+  });
+
+  it("纠正后的世界点位坐标准确锚定实测历史遗址或区域锚点", () => {
+    // 恩加扎尔加穆锚定今约贝州约德河谷区域（东经约 12.28°），而非误落乍得湖畔的 14.20°
+    const ngazargamu = snapshotById("geo-kanem-bornu-ngazargamu");
+    expect(ngazargamu?.positionPrecision).toBe("regional");
+    expect(ngazargamu?.coordinates.latitude).toBeCloseTo(13.01, 2);
+    expect(ngazargamu?.coordinates.longitude).toBeCloseTo(12.28, 2);
+
+    // 占婆毗阇耶锚定图磐/皇帝城古都遗址（约 13.93°, 109.07°），而非现代海滨归仁市
+    const vijaya = snapshotById("geo-champa-vijaya");
+    expect(vijaya?.coordinates.latitude).toBeCloseTo(13.93, 2);
+    expect(vijaya?.coordinates.longitude).toBeCloseTo(109.07, 2);
+
+    // 莫卧儿德里与拉合尔分别锚定红堡与拉合尔古堡 UNESCO 官方坐标
+    const delhi = snapshotById("geo-mughal-delhi");
+    expect(delhi?.coordinates.latitude).toBeCloseTo(28.66, 2);
+    expect(delhi?.coordinates.longitude).toBeCloseTo(77.24, 2);
+    const lahore = snapshotById("geo-mughal-lahore");
+    expect(lahore?.coordinates.latitude).toBeCloseTo(31.59, 2);
+    expect(lahore?.coordinates.longitude).toBeCloseTo(74.32, 2);
+
+    // 穆塔帕兹翁贡贝锚定 Centenary 区域锚点并如实标注 regional
+    const zvongombe = snapshotById("geo-mutapa-zvongombe");
+    expect(zvongombe?.positionPrecision).toBe("regional");
+    expect(zvongombe?.coordinates.latitude).toBeCloseTo(-16.72, 2);
+    expect(zvongombe?.coordinates.longitude).toBeCloseTo(31.11, 2);
   });
 });

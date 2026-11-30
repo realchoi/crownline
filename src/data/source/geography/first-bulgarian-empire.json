@@ -6,7 +6,7 @@
       {
         "start": {
           "year": 681,
-          "precision": "exact"
+          "precision": "circa"
         },
         "end": {
           "year": 893,
@@ -17,17 +17,23 @@
     "placeName": "Pliska",
     "role": "capital",
     "coordinates": {
-      "latitude": 43.3833,
-      "longitude": 27.1333
+      "latitude": 43.3986,
+      "longitude": 27.139
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用考古遗址附近现代地点坐标，仅表示第一保加利亚早期都城普利斯卡的大致位置，不表示政权疆域。893年西美昂一世迁都普雷斯拉夫。",
+    "positionNote": "坐标定位至保加利亚舒门州普利斯卡（Pliska）考古遗址区大教堂（Great Basilica）附近，仅表示第一保加利亚帝国早期都城遗址大致位置，不表示政权疆域。起年约681年沿用帝国建立传统口径（普利斯卡石构宫殿主要建于8—9世纪），止于893年普雷斯拉夫会议迁都。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-curta-se-europe-2006",
+        "locator": "Ch. 2–3（c. 600–900）：普利斯卡作为保加利亚汗国早期核心宫城遗址及893年迁都普雷斯拉夫"
       },
       {
-        "sourceId": "source-first-bulgarian-history"
+        "sourceId": "source-fine-early-medieval-balkans-1991",
+        "locator": "Ch. 2–4：681年建国至893年西美昂一世迁都普雷斯拉夫期间的普利斯卡都城阶段"
+      },
+      {
+        "sourceId": "source-osm-pliska-basilica",
+        "locator": "OSM way 370028066（Golyamata Bazilika / Great Basilica, Pliska）；43.3986175, 27.1390441；2026-11-30检索"
       }
     ],
     "confidence": "medium"
@@ -42,7 +48,7 @@
           "precision": "exact"
         },
         "end": {
-          "year": 1018,
+          "year": 971,
           "precision": "exact"
         }
       }
@@ -50,19 +56,25 @@
     "placeName": "Preslav",
     "role": "capital",
     "coordinates": {
-      "latitude": 43.1472,
-      "longitude": 26.8142
+      "latitude": 43.1465,
+      "longitude": 26.8136
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用考古遗址附近现代地点坐标，仅表示893年后都城普雷斯拉夫的大致位置，不表示政权疆域。",
+    "positionNote": "坐标定位至保加利亚大普雷斯拉夫（Veliki Preslav）内城王宫大教堂考古遗址，仅表示893—971年都城遗址大致位置，不表示政权疆域。971年拜占庭皇帝约翰一世攻陷普雷斯拉夫后，撒母耳时期的西部抵抗中心转移至普雷斯帕与奥赫里德，972—1018年不再误归普雷斯拉夫而留作待补。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-curta-se-europe-2006",
+        "locator": "Ch. 3–4（800–1000）：893年迁都大普雷斯拉夫至971年拜占庭占领普雷斯拉夫"
       },
       {
-        "sourceId": "source-first-bulgarian-history"
+        "sourceId": "source-fine-early-medieval-balkans-1991",
+        "locator": "Ch. 5（Bulgaria under Symeon, 893–927）& Ch. 6（Bulgaria after Symeon, 927–1018）：893—971年普雷斯拉夫都城阶段及971年拜占庭占领后西部转移"
+      },
+      {
+        "sourceId": "source-osm-preslav-ruins",
+        "locator": "OSM way 194280459（Vladetelska Bazilika / Ruler's Basilica, Veliki Preslav）；43.146501, 26.813619；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

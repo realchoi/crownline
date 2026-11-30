@@ -3227,13 +3227,15 @@
       "note": "查理六世于1740年去世后，帝位在1741年全年没有在位皇帝，直至查理七世于1742年当选。",
       "sourceRefs": [
         {
-          "sourceId": "source-dhm-hre"
+          "sourceId": "source-whaley-hre-v2-2011",
+          "locator": "Part IV, Ch. 39 & Ch. 41（Managing the Reich without the Habsburgs: Charles VII, 1742–45）：1740年10月查理六世逝世至1742年1月查理七世当选间的1741年全年帝位空缺"
         },
         {
-          "sourceId": "source-wikipedia-holy-roman-emperors"
+          "sourceId": "source-wilson-heart-of-europe-2016",
+          "locator": "Ch. 7（Kingship）、Appendix 1（Emperors 800–1806）& Chronology：1740—1742年神圣罗马帝位空位期"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ]
 }

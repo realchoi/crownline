@@ -329,27 +329,27 @@ describe("RulerOverview 三段式年度覆盖条", () => {
   });
 
   it("同时包含正式统治者、明确空位与资料未知时按比例渲染全部三段", () => {
-    const ethiopia = requireEntity("polity-ethiopian-empire");
-    render(<RulerOverview entity={ethiopia} detail={requireDetail(ethiopia.id)} />);
+    const frankish = requireEntity("polity-frankish-kingdom");
+    render(<RulerOverview entity={frankish} detail={requireDetail(frankish.id)} />);
 
     const coverage = screen.getByRole("region", { name: "统治者资料年度覆盖" });
-    expect(within(coverage).getByText("正式统治者覆盖 278 / 500 个政权年")).toBeInTheDocument();
-    expect(within(coverage).getByText("年度覆盖 55.6%")).toBeInTheDocument();
-    expect(within(coverage).getByText("有来源的明确空位 20 年")).toBeInTheDocument();
-    expect(within(coverage).getByText("资料未知 202 年")).toBeInTheDocument();
+    expect(within(coverage).getByText("正式统治者覆盖 353 / 363 个政权年")).toBeInTheDocument();
+    expect(within(coverage).getByText("年度覆盖 97.25%")).toBeInTheDocument();
+    expect(within(coverage).getByText("有来源的明确空位 5 年")).toBeInTheDocument();
+    expect(within(coverage).getByText("资料未知 5 年")).toBeInTheDocument();
     expect(within(coverage).getByText("查看未知年份区间")).toBeInTheDocument();
 
     const bar = within(coverage).getByRole("img", {
-      name: "正式统治者年度覆盖 55.6%，明确空位 20 年，资料未知 202 年"
+      name: "正式统治者年度覆盖 97.25%，明确空位 5 年，资料未知 5 年"
     });
     expect(bar.querySelector<HTMLElement>(".ruler-coverage-segment.is-covered")?.style.width).toBe(
-      "55.6%"
+      "97.25%"
     );
     expect(bar.querySelector<HTMLElement>(".ruler-coverage-segment.is-vacant")?.style.width).toBe(
-      "4%"
+      "1.38%"
     );
     expect(bar.querySelector<HTMLElement>(".ruler-coverage-segment.is-unknown")?.style.width).toBe(
-      "40.4%"
+      "1.37%"
     );
   });
 
@@ -370,9 +370,40 @@ describe("RulerOverview 三段式年度覆盖条", () => {
     );
   });
 
-  it("零覆盖且全段明确空位时标记已覆盖段为空并完整渲染空位段", () => {
+  it("零覆盖且全段资料未知（大津巴布韦）时标记已覆盖段为空且不渲染伪空位段", () => {
     const zimbabwe = requireEntity("polity-great-zimbabwe");
     render(<RulerOverview entity={zimbabwe} detail={requireDetail(zimbabwe.id)} />);
+
+    const coverage = screen.getByRole("region", { name: "统治者资料年度覆盖" });
+    const bar = within(coverage).getByRole("img", {
+      name: "正式统治者年度覆盖 0%，明确空位 0 年，资料未知 231 年"
+    });
+    const covered = bar.querySelector<HTMLElement>(".ruler-coverage-segment.is-covered");
+    expect(covered).toHaveClass("is-empty");
+    expect(covered?.style.width).toBe("0%");
+    expect(bar.querySelector(".ruler-coverage-segment.is-vacant")).toBeNull();
+    expect(bar.querySelector<HTMLElement>(".ruler-coverage-segment.is-unknown")?.style.width).toBe(
+      "100%"
+    );
+  });
+
+  it("零覆盖且全段明确空位时标记已覆盖段为空并完整渲染空位段", () => {
+    const zimbabwe = requireEntity("polity-great-zimbabwe");
+    const baseDetail = requireDetail(zimbabwe.id);
+    const syntheticFullVacancyDetail = {
+      ...baseDetail,
+      reignVacancies: [
+        {
+          id: "vacancy-synthetic-full-period",
+          polityId: zimbabwe.id,
+          periods: zimbabwe.existencePeriods,
+          note: "合成回归用例：用于验证 0% 覆盖且 100% 明确空位时的三段条渲染分支。",
+          confidence: "high" as const,
+          sourceRefs: zimbabwe.sourceRefs
+        }
+      ]
+    };
+    render(<RulerOverview entity={zimbabwe} detail={syntheticFullVacancyDetail} />);
 
     const coverage = screen.getByRole("region", { name: "统治者资料年度覆盖" });
     const bar = within(coverage).getByRole("img", {

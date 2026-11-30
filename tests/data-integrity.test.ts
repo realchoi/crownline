@@ -447,7 +447,7 @@ describe("生产历史数据", () => {
     );
     expect(data.relationships).toHaveLength(190);
     expect(data.events).toHaveLength(58);
-    expect(data.sources).toHaveLength(577);
+    expect(data.sources).toHaveLength(676);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
@@ -1107,18 +1107,32 @@ describe("生产历史数据", () => {
     expect(activePlaces("polity-ethiopian-empire", 1700)).toEqual(["Gondar"]);
   });
 
-  it("补全桑海帝国详情与统治者", () => {
-    expectWorldPolityDetails("polity-songhai-empire", 5);
+  it("补全桑海帝国详情、史实勘误与来源定位", () => {
+    expectWorldPolityDetails("polity-songhai-empire", 8);
     expect(rulerSnapshot("polity-songhai-empire", 1500).status).toBe("known");
     expect(
       rulerSnapshot("polity-songhai-empire", 1500).entries.map(({ person }) => person.id)
     ).toContain("person-songhai-askia-muhammad");
+    expect(
+      rulerSnapshot("polity-songhai-empire", 1538).entries.map(({ person }) => person.id)
+    ).toEqual(["person-songhai-askia-ismail"]);
+    expect(
+      rulerSnapshot("polity-songhai-empire", 1545).entries.map(({ person }) => person.id)
+    ).toEqual(["person-songhai-askia-ishaq-i"]);
+    expect(
+      rulerSnapshot("polity-songhai-empire", 1591).entries.map(({ person }) => person.id)
+    ).toEqual(["person-songhai-askia-ishaq-ii"]);
+    expect(data.persons.some(({ id }) => id === "person-songhai-askia-ishaq-iii")).toBe(false);
+    expect(data.reigns.some(({ id }) => id === "reign-songhai-askia-ishaq-iii")).toBe(false);
     expect(activePlaces("polity-songhai-empire", 1500)).toEqual(["Gao"]);
   });
 
-  it("补全大津巴布韦王国详情与资料缺载说明", () => {
+  it("补全大津巴布韦王国详情与资料缺载说明（不以伪空位替代无文字王表缺口）", () => {
     expectWorldPolityDetails("polity-great-zimbabwe", 0);
-    expect(rulerSnapshot("polity-great-zimbabwe", 1300).status).toBe("vacant");
+    expect(rulerSnapshot("polity-great-zimbabwe", 1300).status).toBe("unrecorded");
+    expect(
+      data.reignVacancies.filter(({ polityId }) => polityId === "polity-great-zimbabwe")
+    ).toEqual([]);
     expect(activePlaces("polity-great-zimbabwe", 1300)).toEqual(["Great Zimbabwe"]);
   });
 
@@ -1139,9 +1153,12 @@ describe("生产历史数据", () => {
     expect(activePlaces("polity-maya-tikal", 680)).toEqual(["Tikal"]);
   });
 
-  it("补全托尔特克详情与统治者", () => {
+  it("补全托尔特克详情与统治者（中期文献分歧按资料未录处理）", () => {
     expectWorldPolityDetails("polity-toltec-state", 2);
-    expect(rulerSnapshot("polity-toltec-state", 1000).status).toBe("vacant");
+    expect(rulerSnapshot("polity-toltec-state", 1000).status).toBe("unrecorded");
+    expect(
+      data.reignVacancies.filter(({ polityId }) => polityId === "polity-toltec-state")
+    ).toEqual([]);
     expect(rulerSnapshot("polity-toltec-state", 940).status).toBe("disputed");
     expect(
       rulerSnapshot("polity-toltec-state", 940).entries.map(({ person }) => person.id)
@@ -1167,10 +1184,47 @@ describe("生产历史数据", () => {
     expect(activePlaces("polity-mutapa-empire", 1500)).toEqual(["Zvongombe"]);
   });
 
-  it("补全特奥蒂瓦坎详情与资料缺载说明", () => {
+  it("补全特奥蒂瓦坎详情与资料缺载说明（不以伪空位替代无王表缺口）", () => {
     expectWorldPolityDetails("polity-teotihuacan-state", 0);
-    expect(rulerSnapshot("polity-teotihuacan-state", 400).status).toBe("vacant");
+    expect(rulerSnapshot("polity-teotihuacan-state", 400).status).toBe("unrecorded");
+    expect(
+      data.reignVacancies.filter(({ polityId }) => polityId === "polity-teotihuacan-state")
+    ).toEqual([]);
     expect(activePlaces("polity-teotihuacan-state", 400)).toEqual(["Teotihuacan"]);
+  });
+
+  it("全部地区与保留的 6 条真实历史空位均具备可核查 locator 且不含资料缺口伪空位", () => {
+    expect(data.regions).toHaveLength(14);
+    expect(
+      data.regions.every(
+        ({ sourceRefs }) =>
+          sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()))
+      )
+    ).toBe(true);
+
+    expect(data.reignVacancies.map(({ id }) => id).sort()).toEqual([
+      "vacancy-cn-western-zhou-gonghe",
+      "vacancy-fatimid-interregnum-1131",
+      "vacancy-frankish-738-742",
+      "vacancy-hre-1741",
+      "vacancy-mughal-sur-interregnum",
+      "vacancy-ottoman-interregnum"
+    ]);
+    expect(
+      data.reignVacancies.every(
+        ({ sourceRefs }) =>
+          sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()))
+      )
+    ).toBe(true);
+
+    expect(rulerSnapshot("polity-frankish-kingdom", 740).status).toBe("vacant");
+    expect(rulerSnapshot("polity-fatimid-caliphate", 1131).status).toBe("vacant");
+    expect(rulerSnapshot("polity-ottoman-empire", 1408).status).toBe("vacant");
+    expect(rulerSnapshot("polity-mughal-empire", 1545).status).toBe("vacant");
+    expect(rulerSnapshot("polity-holy-roman-empire", 1741).status).toBe("vacant");
+    expect(rulerSnapshot("polity-ethiopian-empire", 1420).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-mali-empire", 1450).status).toBe("unrecorded");
+    expect(rulerSnapshot("polity-mali-empire", 1570).status).toBe("unrecorded");
   });
 
   it("补全卡涅姆-博尔努帝国详情与统治者", () => {

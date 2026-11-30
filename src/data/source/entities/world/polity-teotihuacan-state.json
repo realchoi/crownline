@@ -46,38 +46,10 @@
       ],
       "confidence": "low",
       "confidenceNote": "存续区间主要依据考古地层推断，精确起讫年仍属约年口径。",
-      "chronologyNote": "本分片采用约150—550年特奥蒂瓦坎城邦口径，不把更晚的图拉托尔特克或阿兹特克前身政权并入。由于缺乏可核查的统治者名录，本条目不虚构连续王名序列。"
+      "chronologyNote": "本分片采用约150—550年特奥蒂瓦坎城邦口径，不把更晚的图拉托尔特克或阿兹特克前身政权并入。由于缺乏可核查的统治者名录，本条目不虚构连续王名序列，也不将其误记为明确空位，保留“资料尚未校订”口径。"
     }
   ],
   "persons": [],
   "reigns": [],
-  "reignVacancies": [
-    {
-      "id": "vacancy-teotihuacan-named-succession-gap",
-      "polityId": "polity-teotihuacan-state",
-      "periods": [
-        {
-          "start": {
-            "year": 150,
-            "precision": "circa"
-          },
-          "end": {
-            "year": 550,
-            "precision": "circa"
-          }
-        }
-      ],
-      "note": "特奥蒂瓦坎在约150—550年存在高度集中的城市政治体，但缺乏可核查的本土文字统治者名录；考古上虽见精英墓葬与可能的统治者符号，此处仍保守记作资料缺载，而非断言确定空位。",
-      "sourceRefs": [
-        {
-          "sourceId": "source-teotihuacan-history"
-        },
-        {
-          "sourceId": "source-teotihuacan-rulers"
-        }
-      ],
-      "confidence": "low",
-      "confidenceNote": "这是基于考古推断政权存在、但无法恢复具名统治者序列的保守处理。"
-    }
-  ]
+  "reignVacancies": []
 }

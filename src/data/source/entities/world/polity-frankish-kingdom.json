@@ -1577,13 +1577,15 @@
       "note": "狄乌德里克四世于737年去世后，查理·马特与其子仍掌握政务，但直到743年才恢复墨洛温王号；此段不补造并不存在的国王，而明确记作王位空缺期。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "Ch. 16（Towards reunification: wars and politics, 721–751）：737年狄乌德里克四世去世后至743年希尔德里克三世立王期间法兰克王位空缺"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-fouracre-charles-martel-2016",
+          "locator": "Ch. 6（Mayor Without a King and King Without a Mayor）& Conclusion：737—743年宫相查理·马特及其子不立墨洛温国王之史实与738—742年完整无王年"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ]
 }

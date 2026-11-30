@@ -1884,13 +1884,15 @@
       "note": "巴耶济德一世在1402年安卡拉战败后，奥斯曼主权进入多位皇子并立的争位阶段；此处不将诸竞争者并入单一主线，而把1403—1412年记作帝国主序列的空位段，1413年起由穆罕默德一世恢复统一。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-kastritsis-sons-bayezid-2007",
+          "locator": "Introduction & Ch. 1–5（pp. 1–194）：1402年安卡拉战败后奥斯曼大空位期（Fetret Devri）诸皇子争位，至1413年穆罕默德一世统一（1403—1412年完整无统一苏丹年）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-imber-ottoman-empire-2009",
+          "locator": "Ch. 1（Chronology: The Ottoman Emirate: civil war and recovery, 1402–1451）：1402—1413年奥斯曼空位期与内战纪年"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ]
 }

@@ -327,7 +327,7 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     expect(mesoBce.strata.every((s) => s.startYear !== 0 && s.endYear !== 0)).toBe(true);
     expect(mesoBce.gaps.every((g) => g.startYear !== 0 && g.endYear !== 0)).toBe(true);
 
-    // 2. 西地中海（迦太基 400 km）：迦太基与努米底亚并存重叠（-202..-146），且跨公元前后未收录间隙 -45..908 严格为 45 + 908 = 953 年。
+    // 2. 西地中海（迦太基 400 km）：迦太基与努米底亚并存重叠（-202..-146），且跨公元前后未收录间隙 -45..920（法蒂玛 921 年迁都马赫迪耶）严格为 45 + 920 = 965 年。
     const westMed = buildGeoCoreSample(
       { latitude: 36.85, longitude: 10.32 },
       400,
@@ -346,7 +346,7 @@ describe("地理历史钻芯（atlasCoreSample）与反投影纯函数", () => {
     expect(carthageStratum.isOverlapping).toBe(true);
     expect(carthageStratum.concurrentPolityNames).toContain("努米底亚王国");
     expect(westMed.gaps).toEqual([
-      expect.objectContaining({ startYear: -45, endYear: 908, gapYears: 953 })
+      expect.objectContaining({ startYear: -45, endYear: 920, gapYears: 965 })
     ]);
 
     // 3. 东地中海尼罗河三角洲（亚历山大里亚 400 km）：古王国孟菲斯 → 中王国伊特塔维 → 新王国孟菲斯/培尔-拉美西斯 → 托勒密亚历山大里亚 → 跨公元前后间隙 -29..972（1001 年）→ 法蒂玛开罗。

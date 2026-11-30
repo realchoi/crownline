@@ -5,11 +5,11 @@
     "periods": [
       {
         "start": {
-          "year": 1380,
+          "year": 1472,
           "precision": "circa"
         },
         "end": {
-          "year": 1893,
+          "year": 1808,
           "precision": "exact"
         }
       }
@@ -17,17 +17,23 @@
     "placeName": "Ngazargamu",
     "role": "capital",
     "coordinates": {
-      "latitude": 12.6847,
-      "longitude": 14.2039
+      "latitude": 13.0111,
+      "longitude": 12.2839
     },
-    "positionPrecision": "approximate",
-    "positionNote": "坐标采用恩加扎尔加穆（Ngazargamu）现代近似位置；1380年代迁都博尔努后长期为首都，仅表示该时期政治中心，不表示帝国疆域。700—1380年卡涅姆阶段的首都未另列。",
+    "positionPrecision": "regional",
+    "positionNote": "坐标已由原误落于乍得湖东侧（12.6847, 14.2039，偏差逾200公里）的旧值纠正为今尼日利亚约贝州尤努萨里地方政府德加尔图拉选区（Degaltura，包含科马杜古约贝河畔比尔尼·恩加扎尔加穆砖城遗址）的实测区域锚点；仅表示都城所在片区，不表示帝国疆域。适用期依 Bivar & Shinnie (1962) 与 Dewière (2017) 由原误记的1380—1893年纠正为约1472年麦·阿里·加吉营建至1808年富拉尼圣战攻毁废弃；此前卡涅姆阶段及1814年后库卡瓦阶段暂留待补。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-bivar-shinnie-kanuri-1962",
+        "locator": "pp. 1–10：麦·阿里·加吉约1472年兴建比尔尼·恩加扎尔加穆砖城（Birni Ngazargamu）、约贝州河谷位置及1808年遭攻毁废弃"
       },
       {
-        "sourceId": "source-kanem-bornu-history"
+        "sourceId": "source-dewiere-borno-2017",
+        "locator": "Prélude（Pour une nouvelle histoire du Borno à l'époque moderne）& Ch. 7–8：16—17世纪博尔努苏丹国以比尔尼·恩加扎尔加穆为王都之政治与外交格局"
+      },
+      {
+        "sourceId": "source-osm-ngazargamu-degaltura",
+        "locator": "OSM relation 3698627（Degaltura Ward, Yunusari LGA, Yobe State, Nigeria）；13.0111054, 12.2838553；2026-11-30检索"
       }
     ],
     "confidence": "medium"

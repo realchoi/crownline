@@ -9,7 +9,7 @@
           "precision": "exact"
         },
         "end": {
-          "year": 1087,
+          "year": 1085,
           "precision": "exact"
         }
       }
@@ -17,20 +17,26 @@
     "placeName": "Burgos",
     "role": "capital",
     "coordinates": {
-      "latitude": 42.3439,
-      "longitude": -3.6969
+      "latitude": 42.3411,
+      "longitude": -3.7018
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代布尔戈斯坐标，仅表示卡斯蒂利亚早期都城的大致位置，不表示政权疆域。1087年后阿方索六世定都托莱多。",
+    "positionNote": "坐标采用 GeoNames 3127461 现代布尔戈斯城市级坐标，仅表示卡斯蒂利亚早期核心都城（Caput Castellae）的大致位置，不表示政权疆域。适用终年由原误记的1087年纠正为1085年5月阿方索六世收复托莱多之年（中世纪卡斯蒂利亚王廷具有巡行特征，1085年后布尔戈斯仍保持北部重镇地位）。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-ocallaghan-medieval-spain-2013",
+        "locator": "Ch. 8（Alfonso VI, the Taifas, and the Almoravids）：1037年费尔南多一世确立卡斯蒂利亚王权及布尔戈斯作为早期核心，至1085年收复托莱多"
       },
       {
-        "sourceId": "source-castile-history"
+        "sourceId": "source-barton-spain-11c-2004",
+        "locator": "pp. 154–190：11世纪卡斯蒂利亚王国格局、布尔戈斯地位及1085年托莱多攻克"
+      },
+      {
+        "sourceId": "source-geonames-burgos",
+        "locator": "GeoNames Feature 3127461（Burgos, Spain）；42.34106, -3.70184；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   },
   {
     "id": "geo-castile-toledo",
@@ -38,7 +44,7 @@
     "periods": [
       {
         "start": {
-          "year": 1087,
+          "year": 1085,
           "precision": "exact"
         },
         "end": {
@@ -50,19 +56,25 @@
     "placeName": "Toledo",
     "role": "capital",
     "coordinates": {
-      "latitude": 39.8628,
-      "longitude": -4.0273
+      "latitude": 39.8569,
+      "longitude": -4.0244
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代托莱多坐标，仅表示1087年后卡斯蒂利亚都城的大致位置，不表示政权疆域。",
+    "positionNote": "坐标定位至 UNESCO 世界遗产托莱多历史城（Ref. 379）官方登录坐标，仅表示1085年5月阿方索六世收复托莱多后至1230年卡斯蒂利亚—莱昂永久合并期间王城（Urbs Regia）的大致位置，不表示政权疆域；起年已由原误记的1087年纠正为1085年。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-ocallaghan-medieval-spain-2013",
+        "locator": "Ch. 8（Alfonso VI, the Taifas, and the Almoravids）& Ch. 14（The Great Reconquest）：1085年5月阿方索六世收复托莱多并将其确立为帝国王城（Urbs Regia），延续至1230年合并"
       },
       {
-        "sourceId": "source-castile-history"
+        "sourceId": "source-unesco-toledo",
+        "locator": "World Heritage List Ref. 379（Short description）：托莱多作为中世纪基督教王国前沿王都与权力中心之遗产定位"
+      },
+      {
+        "sourceId": "source-unesco-toledo-maps",
+        "locator": "UNESCO WHC Open Data Ref. 379（Historic City of Toledo 官方坐标）；39.856944, -4.024444；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

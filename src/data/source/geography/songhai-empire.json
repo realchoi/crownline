@@ -17,19 +17,29 @@
     "placeName": "Gao",
     "role": "capital",
     "coordinates": {
-      "latitude": 16.2719,
-      "longitude": -0.0447
+      "latitude": 16.2898,
+      "longitude": -0.0446
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代加奥；桑海帝国后期政治中心，仅表示该时期都城的大致位置，不表示帝国疆域。",
+    "positionNote": "坐标定位至马里加奥阿斯基亚陵（UNESCO Ref. 1139，1495年阿斯基亚·穆罕默德建于桑海都城加奥），仅表示1464—1591年桑海帝国都城大致位置，不表示帝国疆域。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-hunwick-timbuktu-songhay-1999",
+        "locator": "Introduction & Ch. 12–22：加奥（Gao / Kāghū）作为松尼与阿斯基亚两朝桑海帝国都城延续至1591年"
       },
       {
-        "sourceId": "source-songhai-history"
+        "sourceId": "source-kaba-tondibi-1981",
+        "locator": "pp. 457–475：1591年通迪比战役后萨阿德远征军攻占桑海都城加奥"
+      },
+      {
+        "sourceId": "source-unesco-tomb-of-askia",
+        "locator": "World Heritage List Ref. 1139（Short description）：1495年阿斯基亚·穆罕默德在都城加奥兴建阿斯基亚陵"
+      },
+      {
+        "sourceId": "source-unesco-tomb-of-askia-maps",
+        "locator": "UNESCO WHC Open Data Ref. 1139（Tomb of Askia 官方坐标）；16.289800, -0.044560；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

@@ -17,17 +17,23 @@
     "placeName": "Vijaya",
     "role": "capital",
     "coordinates": {
-      "latitude": 13.782,
-      "longitude": 109.219
+      "latitude": 13.9265,
+      "longitude": 109.071
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用现代归仁（Quy Nhon）附近考古遗址坐标，对应占婆后期都城毗阇耶（Vijaya）大致位置，不表示政权疆域。占婆早期政治中心在林邑/阿摩罗补罗等地，本条目以1000年后毗阇耶为浏览定位点。",
+    "positionNote": "坐标定位至越南平定省安仁市社图磐/皇帝城（Thành Hoàng Đế / Đồ Bàn，毗邻占婆仙翼塔）考古遗址中心，取代此前误落于现代归仁海滨市区的旧坐标；仅表示占婆中后期毗阇耶（Vijaya）都城遗址大致位置，不表示政权疆域。学界对982年后政治中心正式南迁毗阇耶的确切年代仍有讨论（约1000年至11世纪），1471年大越黎圣宗攻破毗阇耶。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-southworth-champa-2022",
+        "locator": "Ch. 32（pp. 732–747）：982年后毗阇耶（Vijaya，今平定省图磐城址）作为占婆核心都城延续至1471年"
       },
       {
-        "sourceId": "source-champa-history"
+        "sourceId": "source-vickery-champa-revised-2011",
+        "locator": "pp. 363–420：占婆重心南移毗阇耶之年代讨论及1471年黎圣宗破城终局"
+      },
+      {
+        "sourceId": "source-osm-vijaya-do-ban",
+        "locator": "OSM way 252581205（Thành Hoàng Đế / Đồ Bàn 考古遗址，紧邻仙翼塔 node 4524518293）；13.9264868, 109.0709640；2026-11-30检索"
       }
     ],
     "confidence": "medium"

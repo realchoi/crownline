@@ -91,7 +91,7 @@ describe("数据覆盖报告 v4", () => {
     expect(report.temporalCoverage.summary).toMatchObject({
       polities: 168,
       politiesWithYearsWithoutReignRecords: 71,
-      politiesWithUnknownGeographyYears: 31
+      politiesWithUnknownGeographyYears: 36
     });
     const hre = report.temporalCoverage.polities.find(
       ({ entityId }) => entityId === "polity-holy-roman-empire"
@@ -126,12 +126,12 @@ describe("数据覆盖报告 v4", () => {
         entities: 171,
         polities: 168,
         historicalPeriods: 3,
-        persons: 1607,
-        reigns: 1646,
+        persons: 1608,
+        reigns: 1647,
         relationships: 190,
         events: 58,
         geographicSnapshots: 248,
-        sources: 577
+        sources: 676
       },
       polityCoverage: {
         rulerDetails: {
@@ -201,38 +201,38 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 577,
-      byType: { primary: 22, secondary: 140, tertiary: 73, dataset: 74, institutional: 268 },
-      withUrl: 576,
+      total: 676,
+      byType: { primary: 22, secondary: 197, tertiary: 73, dataset: 105, institutional: 279 },
+      withUrl: 675,
       withoutUrl: 1,
-      withAccessedAt: 576,
+      withAccessedAt: 675,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
       entities: {
         records: 171,
-        recordsWithLocatedSourceRefs: 69,
-        recordsWithoutLocatedSourceRefs: 102
+        recordsWithLocatedSourceRefs: 70,
+        recordsWithoutLocatedSourceRefs: 101
       },
       persons: {
-        records: 1607,
-        recordsWithLocatedSourceRefs: 540,
-        recordsWithoutLocatedSourceRefs: 1067
+        records: 1608,
+        recordsWithLocatedSourceRefs: 548,
+        recordsWithoutLocatedSourceRefs: 1060
       },
       reigns: {
-        records: 1646,
-        recordsWithLocatedSourceRefs: 543,
-        recordsWithoutLocatedSourceRefs: 1103
+        records: 1647,
+        recordsWithLocatedSourceRefs: 551,
+        recordsWithoutLocatedSourceRefs: 1096
       },
       reignVacancies: {
-        records: 12,
-        recordsWithLocatedSourceRefs: 1,
-        recordsWithoutLocatedSourceRefs: 11
+        records: 6,
+        recordsWithLocatedSourceRefs: 6,
+        recordsWithoutLocatedSourceRefs: 0
       },
       regions: {
         records: 14,
-        recordsWithLocatedSourceRefs: 2,
-        recordsWithoutLocatedSourceRefs: 12
+        recordsWithLocatedSourceRefs: 14,
+        recordsWithoutLocatedSourceRefs: 0
       },
       relationships: {
         records: 190,
@@ -249,8 +249,9 @@ describe("数据覆盖报告 v4", () => {
       geographicSnapshots: {
         records: 248,
         recordsWithSourceRefs: 248,
-        recordsWithLocatedSourceRefs: 190,
-        recordsWithoutLocatedSourceRefs: 58
+        recordsWithLocatedSourceRefs: 223,
+        recordsWithoutLocatedSourceRefs: 25,
+        recordsWithAllSourceRefsLocated: 169
       }
     });
     expect(report.sourceReferenceQuality.entities.recordIdsWithoutLocatedSourceRefs).toContain(
@@ -549,7 +550,7 @@ describe("关系分布和来源质量", () => {
     expect(report.sourceReferenceQuality).toMatchObject({
       relationships: { records: 190, recordsWithLocatedSourceRefs: 190 },
       events: { records: 58, recordsWithLocatedSourceRefs: 58 },
-      geographicSnapshots: { records: 248, recordsWithLocatedSourceRefs: 190 }
+      geographicSnapshots: { records: 248, recordsWithLocatedSourceRefs: 223 }
     });
   });
 

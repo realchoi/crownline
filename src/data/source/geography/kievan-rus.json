@@ -17,19 +17,29 @@
     "placeName": "Kiev",
     "role": "capital",
     "coordinates": {
-      "latitude": 50.4501,
-      "longitude": 30.5234
+      "latitude": 50.4529,
+      "longitude": 30.5143
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代基辅坐标，仅表示基辅大公国政治中心的大致位置，不表示罗斯诸公国完整疆域。",
+    "positionNote": "坐标定位至基辅圣索菲亚大教堂（UNESCO Ref. 527 核心组件），仅表示基辅罗斯大公国在传统882年奥列格据基辅至1240年蒙古破城期间的宗主与宗教核心大致位置，不表示罗斯诸公国完整疆域；12世纪中叶以后诸公国政治渐趋分立。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-franklin-shepard-rus-2014",
+        "locator": "Part I Ch. 2–3 & Part II（Kiev and Rus, Ch. 5–8）：882年《往年纪事》基辅立都口径及基辅大公政治中心演进"
       },
       {
-        "sourceId": "source-kievan-rus-history"
+        "sourceId": "source-martin-medieval-russia-2007",
+        "locator": "Ch. 1–4（The era of Vladimir I to Kievan Rus': the final century）：基辅作为基辅罗斯大公与东正教大主教驻地延续至1240年蒙古攻陷"
+      },
+      {
+        "sourceId": "source-unesco-kyiv",
+        "locator": "World Heritage List Ref. 527（Short description）：基辅作为11世纪基辅罗斯基督教公国都城之遗产定位"
+      },
+      {
+        "sourceId": "source-unesco-kyiv-maps",
+        "locator": "UNESCO WHC Open Data Ref. 527（Saint-Sophia Cathedral 组件坐标）；50.452856, 30.514328；2026-11-30检索"
       }
     ],
-    "confidence": "medium"
+    "confidence": "high"
   }
 ]

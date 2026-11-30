@@ -17,17 +17,19 @@
     "placeName": "Pataliputra",
     "role": "representative-center",
     "coordinates": {
-      "latitude": 25.5941,
-      "longitude": 85.1376
+      "latitude": 25.5991,
+      "longitude": 85.1847
     },
     "positionPrecision": "approximate",
-    "positionNote": "坐标采用 GeoNames 对应现代地点坐标；笈多宫廷中心位置依通行说法对应现代巴特那一带，仅表示该时期代表性中心的大致位置，不表示政权疆域。",
+    "positionNote": "坐标定位至印度比哈尔邦巴特那库姆拉尔（Kumhrar）古华氏城（Pataliputra）考古发掘遗址；笈多王朝早期以摩揭陀华氏城为核心，后期亦常驻阿逾陀、邬阇衍那（乌贾因）等政治中心，此处仅作为代表性浏览定位点，不表示单一固定首都或政权疆域。",
     "sourceRefs": [
       {
-        "sourceId": "source-geonames"
+        "sourceId": "source-kulke-rothermund-india-2016",
+        "locator": "Ch. 2（The Classical Age of the Guptas）：摩揭陀华氏城作为笈多王朝传统核心政治中心及多中心治理格局"
       },
       {
-        "sourceId": "source-gupta-history"
+        "sourceId": "source-osm-pataliputra-kumhrar",
+        "locator": "OSM way 387137623（Kumhrar Excavation Park, Patna）；25.5990906, 85.1847193；2026-11-30检索"
       }
     ],
     "confidence": "medium"

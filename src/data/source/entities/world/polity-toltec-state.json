@@ -48,7 +48,7 @@
       ],
       "confidence": "low",
       "confidenceNote": "托尔特克年代与统治者序列主要依赖后出纳瓦特尔编年史与考古推断，精确年表仍属约年口径。",
-      "chronologyNote": "本分片采用900—约1150年托尔特克国家口径，不把更早的特奥蒂瓦坎或更晚的阿兹特克前身政权并入。统治者年表主要依常见纳瓦特尔编年史整理，早期人物的历史真实性仍存争议。"
+      "chronologyNote": "本分片采用900—约1150年托尔特克国家口径，不把更早的特奥蒂瓦坎或更晚的阿兹特克前身政权并入。统治者年表主要依常见纳瓦特尔编年史整理，早期人物的历史真实性仍存争议；984—1121年间后出编年史记载彼此分歧，按契约保留为“资料尚未校订”而不误记为明确空位。"
     }
   ],
   "persons": [
@@ -220,33 +220,5 @@
       "confidenceNote": "该段年表主要依赖后出编年史与考古推断。"
     }
   ],
-  "reignVacancies": [
-    {
-      "id": "vacancy-toltec-mid-11th-century-gap",
-      "polityId": "polity-toltec-state",
-      "periods": [
-        {
-          "start": {
-            "year": 984,
-            "precision": "circa"
-          },
-          "end": {
-            "year": 1121,
-            "precision": "circa"
-          }
-        }
-      ],
-      "note": "983—1122年间编年史虽列有多位托尔特克统治者，但年代高度依赖后出史料且彼此分歧；此处保守记作未完整校订的过渡段，而非断言确定空位。",
-      "sourceRefs": [
-        {
-          "sourceId": "source-toltec-history"
-        },
-        {
-          "sourceId": "source-toltec-rulers"
-        }
-      ],
-      "confidence": "low",
-      "confidenceNote": "这是基于编年史分歧与资料稀疏的保守处理，不是对984—1121年存在确定政权空位的断言。"
-    }
-  ]
+  "reignVacancies": []
 }

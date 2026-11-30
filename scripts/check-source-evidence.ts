@@ -6,14 +6,14 @@ import { loadCoverageReviewData } from "./coverage-review";
 import { loadSourceData } from "./data-source";
 
 export const SOURCE_EVIDENCE_BUDGET = {
-  entities: 102,
-  persons: 1067,
-  reigns: 1103,
-  reignVacancies: 11,
-  regions: 12,
+  entities: 101,
+  persons: 1060,
+  reigns: 1096,
+  reignVacancies: 0,
+  regions: 0,
   relationships: 0,
   events: 0,
-  geographicSnapshots: 58,
+  geographicSnapshots: 25,
   boundarySnapshots: 0
 } as const;
 

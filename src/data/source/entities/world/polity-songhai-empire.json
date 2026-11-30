@@ -4,18 +4,11 @@
     {
       "id": "polity-songhai-empire",
       "entityKind": "polity",
-      "polityForms": [
-        "dynasty",
-        "empire"
-      ],
+      "polityForms": ["dynasty", "empire"],
       "displayCategory": "regional",
       "names": {
         "primary": "桑海帝国",
-        "aliases": [
-          "Songhai Empire",
-          "Songhay Empire",
-          "Empire of Songhai"
-        ]
+        "aliases": ["Songhai Empire", "Songhay Empire", "Empire of Songhai"]
       },
       "existencePeriods": [
         {
@@ -30,22 +23,26 @@
         }
       ],
       "chronologyStatus": "disputed",
-      "historicalRegionIds": [
-        "region-west-africa"
-      ],
+      "historicalRegionIds": ["region-west-africa"],
       "culturalSphereIds": [],
       "modernAreaIds": [],
-      "description": "桑海帝国是15—16世纪控制尼日尔河中游与萨赫勒贸易通道的西非政权，核心城市为加奥。松尼·阿里通过军事征服自马里帝国手中夺取加奥并扩张版图；1493年阿斯基亚·穆罕默德通过政变建立阿斯基亚王朝，推行伊斯兰改革并强化中央官僚体系，使帝国成为跨撒哈拉贸易与学术中心。1591年摩洛哥军队在汤迪比战役中击败桑海，帝国作为统一政治体迅速瓦解。",
+      "description": "桑海帝国是15—16世纪控制尼日尔河中游与萨赫勒贸易通道的西非政权，核心城市为加奥。松尼·阿里通过军事征服自马里帝国手中夺取加奥并扩张版图；1493年阿斯基亚·穆罕默德通过政变建立阿斯基亚王朝，推行伊斯兰改革并强化中央官僚体系，使帝国成为跨撒哈拉贸易与学术中心。1591年摩洛哥军队在通迪比战役中击败阿斯基亚·伊沙克二世，帝国作为统一政治体迅速瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Introduction & Ch. 12–22（Taʾrīkh al-Sūdān）：松尼·阿里（约1464—1492）至阿斯基亚王朝诸君与1591年萨阿德远征"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-kaba-tondibi-1981",
+          "locator": "pp. 457–475：1591年通迪比战役、阿斯基亚·伊沙克二世败退与桑海帝国瓦解"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Parts III–IV（Imperial Songhay; Le Dernier de l'Empire）：1464—1591年桑海帝国松尼与阿斯基亚两朝历史框架"
         }
       ],
       "confidence": "medium",
-      "chronologyNote": "本分片采用1464—1591年桑海帝国全盛期口径：1464年通常对应松尼·阿里开始大规模扩张，1591年为摩洛哥入侵后的政治终结。松尼·阿里之前加奥已有松尼王朝地方政权，但不纳入本“帝国”条目；阿斯基亚王朝诸君在位年主要依塔奇丁·法蒂玛等阿拉伯编年史与后出整理交叉核对。"
+      "chronologyNote": "本分片采用1464—1591年桑海帝国全盛期口径：1464年通常对应松尼·阿里即位并开启大规模扩张，1591年为摩洛哥萨阿德远征军在通迪比击溃阿斯基亚·伊沙克二世并攻占加奥后的政治终结。松尼·阿里之前加奥已有早期加奥王国与地方松尼政权，不并入本“帝国”条目；阿斯基亚王朝诸君在位年依《苏丹编年史》（Taʾrīkh al-Sūdān，Hunwick 1999 译注）与 Kaba (1981)、Gomez (2019) 等现代研究核对。"
     }
   ],
   "persons": [
@@ -53,19 +50,17 @@
       "id": "person-songhai-sonni-ali",
       "names": {
         "primary": "松尼·阿里",
-        "aliases": [
-          "Sonni Ali",
-          "Sunni Ali",
-          "Sunni Ali Ber"
-        ]
+        "aliases": ["Sonni Ali", "Sunni Ali", "Sunni Ali Ber"]
       },
-      "description": "松尼·阿里，桑海帝国松尼王朝主要君主序列中的统治人物。通过征服加奥、廷巴克图与杰内等地建立帝国基础。",
+      "description": "松尼·阿里，桑海帝国松尼王朝主要君主序列中的统治人物。通过征服廷巴克图与杰内等地确立帝国基础。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 12（The Reign of Sunni ʿAlī）：松尼·阿里生平与扩张记事"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 8（Sunni ʿAlī and the Reinvention of Songhay）：松尼·阿里整合尼日尔河中游并奠定桑海帝国霸权"
         }
       ]
     },
@@ -73,18 +68,17 @@
       "id": "person-songhai-sonni-baru",
       "names": {
         "primary": "松尼·巴鲁",
-        "aliases": [
-          "Sonni Baru",
-          "Sunni Baru"
-        ]
+        "aliases": ["Sonni Baru", "Sunni Baru"]
       },
       "description": "松尼·巴鲁，桑海帝国松尼王朝末代君主，1493年被阿斯基亚·穆罕默德推翻。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 13（The Reign of Askiya al-ḥājj Muḥammad）：松尼·巴鲁继位及1493年安福战役败亡"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 10（Renaissance: The Age of Askia Al-Ḥājj Muḥammad）：1492—1493年松尼·巴鲁短暂统治与政权易主"
         }
       ]
     },
@@ -92,19 +86,17 @@
       "id": "person-songhai-askia-muhammad",
       "names": {
         "primary": "阿斯基亚·穆罕默德",
-        "aliases": [
-          "Askia Muhammad",
-          "Askia the Great",
-          "Muhammad Ture"
-        ]
+        "aliases": ["Askia Muhammad", "Askia the Great", "Muhammad Ture"]
       },
       "description": "阿斯基亚·穆罕默德，桑海帝国阿斯基亚王朝奠基者与主要君主。推行伊斯兰改革、官僚体系与学术赞助，使帝国达于鼎盛。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 13（The Reign of Askiya al-ḥājj Muḥammad）：1493年即位、麦加朝觐与1528年被废"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 10–11（Renaissance: The Age of Askia Al-Ḥājj Muḥammad; Of Clerics and Concubines）：阿斯基亚王朝建立与集权官僚改革"
         }
       ]
     },
@@ -112,18 +104,35 @@
       "id": "person-songhai-askia-musa",
       "names": {
         "primary": "阿斯基亚·穆萨",
-        "aliases": [
-          "Askia Musa",
-          "Musa I"
-        ]
+        "aliases": ["Askia Musa", "Musa I"]
       },
-      "description": "阿斯基亚·穆萨，桑海帝国阿斯基亚王朝主要君主序列中的统治人物。",
+      "description": "阿斯基亚·穆萨，桑海帝国阿斯基亚王朝第二任君主，1528年废黜其父阿斯基亚·穆罕默德即位，1531年被杀。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 14（The Reigns of Askiya Mūsā and Muḥammad Bonkana）：1528—1531年阿斯基亚·穆萨统治与遇刺身亡"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 12（Of Fitnas and Fratricide: The Nadir of Imperial Songhay）：阿斯基亚·穆萨政变继位与内争"
+        }
+      ]
+    },
+    {
+      "id": "person-songhai-askia-ismail",
+      "names": {
+        "primary": "阿斯基亚·伊斯梅尔",
+        "aliases": ["Askia Isma'il", "Askia Ismail", "Isma'il"]
+      },
+      "description": "阿斯基亚·伊斯梅尔，阿斯基亚·穆罕默德之子，1537年推翻阿斯基亚·穆罕默德·本坎即位并迎回被幽禁的父亲，1539年病逝。",
+      "sourceRefs": [
+        {
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 15（The Reign of Askiya Ismāʿīl）：1537年即位至1539年去世的阿斯基亚·伊斯梅尔记事"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 12（Of Fitnas and Fratricide: The Nadir of Imperial Songhay）：1537—1539年阿斯基亚·伊斯梅尔在位与继承序列"
         }
       ]
     },
@@ -131,18 +140,17 @@
       "id": "person-songhai-askia-ishaq-i",
       "names": {
         "primary": "阿斯基亚·伊沙克一世",
-        "aliases": [
-          "Askia Ishaq I",
-          "Ishaq I"
-        ]
+        "aliases": ["Askia Ishaq I", "Ishaq I"]
       },
-      "description": "阿斯基亚·伊沙克一世，桑海帝国阿斯基亚王朝主要君主序列中的统治人物。",
+      "description": "阿斯基亚·伊沙克一世，阿斯基亚·穆罕默德之子，1539年继阿斯基亚·伊斯梅尔即位，以强硬手腕稳固桑海统治并抗拒摩洛哥对塔加扎盐矿的觊觎，1549年卒。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 16（The Reign of Askiya Isḥāq I）：1539—1549年阿斯基亚·伊沙克一世统治记事"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 12（Of Fitnas and Fratricide: The Nadir of Imperial Songhay）：1539—1549年阿斯基亚·伊沙克一世在位与塔加扎盐矿交涉"
         }
       ]
     },
@@ -150,37 +158,35 @@
       "id": "person-songhai-askia-dawud",
       "names": {
         "primary": "阿斯基亚·达乌德",
-        "aliases": [
-          "Askia Dawud",
-          "Dawud"
-        ]
+        "aliases": ["Askia Dawud", "Dawud"]
       },
-      "description": "阿斯基亚·达乌德，桑海帝国阿斯基亚王朝主要君主序列中的统治人物。长期在位但帝国后期已出现地方离心。",
+      "description": "阿斯基亚·达乌德，桑海帝国阿斯基亚王朝在位最久的主要君主之一（1549—1582），任内帝国经济与学术繁盛，但晚年已现王室继位隐忧。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 17（The Reign of Askiya Dāwūd）：1549—1582年阿斯基亚·达乌德长期统治记事"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 13（Surfeit and Stability: The Era of Askia Dāwūd）：1549—1582年阿斯基亚·达乌德时期之帝国鼎盛与结构矛盾"
         }
       ]
     },
     {
-      "id": "person-songhai-askia-ishaq-iii",
+      "id": "person-songhai-askia-ishaq-ii",
       "names": {
-        "primary": "阿斯基亚·伊沙克三世",
-        "aliases": [
-          "Askia Ishaq III",
-          "Ishaq III"
-        ]
+        "primary": "阿斯基亚·伊沙克二世",
+        "aliases": ["Askia Ishaq II", "Ishaq II"]
       },
-      "description": "阿斯基亚·伊沙克三世，桑海帝国末代阿斯基亚君主，1591年摩洛哥入侵后帝国瓦解。",
+      "description": "阿斯基亚·伊沙克二世，统一桑海帝国末代主要阿斯基亚君主（1588—1591），1591年3月率军在通迪比战役败于萨阿德摩洛哥远征军，随后帝国核心瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 20（The Reign of Askiya Isḥāq II）& Ch. 21–22（The Saʿdian Conquest of Songhay）：1588年即位与1591年通迪比战败"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-kaba-tondibi-1981",
+          "locator": "pp. 457–475：阿斯基亚·伊沙克二世（Askia Ishaq II）应对1591年摩洛哥火枪远征与通迪比决战"
         }
       ]
     }
@@ -190,9 +196,7 @@
       "id": "reign-songhai-sonni-ali",
       "personId": "person-songhai-sonni-ali",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国松尼"
-      ],
+      "titles": ["桑海帝国松尼"],
       "role": "ruler",
       "periods": [
         {
@@ -207,13 +211,15 @@
         }
       ],
       "chronologyStatus": "disputed",
-      "note": "松尼·阿里的起年通常与1464—1465年扩张加奥联系，终年1492年；部分王表写作1493年。",
+      "note": "松尼·阿里的起年通常与1464—1465年即位并开启扩张联系，终年为1492年11月（回历898年穆哈兰月）。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 12（The Reign of Sunni ʿAlī）：松尼·阿里约1464/1465—1492年在位"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 8（Sunni ʿAlī and the Reinvention of Songhay）：松尼·阿里1464—1492年统治年代"
         }
       ],
       "confidence": "medium"
@@ -222,9 +228,7 @@
       "id": "reign-songhai-sonni-baru",
       "personId": "person-songhai-sonni-baru",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国松尼"
-      ],
+      "titles": ["桑海帝国松尼"],
       "role": "ruler",
       "periods": [
         {
@@ -241,21 +245,17 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
-        },
-        {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 13（The Reign of Askiya al-ḥājj Muḥammad）：1492年末继位至1493年4月安福之战被推翻"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "reign-songhai-askia-muhammad",
       "personId": "person-songhai-askia-muhammad",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国阿斯基亚"
-      ],
+      "titles": ["桑海帝国阿斯基亚"],
       "role": "ruler",
       "periods": [
         {
@@ -272,21 +272,21 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 13（The Reign of Askiya al-ḥājj Muḥammad）：1493—1528年阿斯基亚·穆罕默德在位纪年"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 10–11（Renaissance: The Age of Askia Al-Ḥājj Muḥammad; Of Clerics and Concubines）：1493—1528年阿斯基亚·穆罕默德统治年代"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "id": "reign-songhai-askia-musa",
       "personId": "person-songhai-askia-musa",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国阿斯基亚"
-      ],
+      "titles": ["桑海帝国阿斯基亚"],
       "role": "ruler",
       "periods": [
         {
@@ -303,21 +303,17 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
-        },
-        {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 14（The Reigns of Askiya Mūsā and Muḥammad Bonkana）：1528年8月至1531年4月阿斯基亚·穆萨在位"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
-      "id": "reign-songhai-askia-ishaq-i",
-      "personId": "person-songhai-askia-ishaq-i",
+      "id": "reign-songhai-askia-ismail",
+      "personId": "person-songhai-askia-ismail",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国阿斯基亚"
-      ],
+      "titles": ["桑海帝国阿斯基亚"],
       "role": "ruler",
       "periods": [
         {
@@ -332,24 +328,55 @@
         }
       ],
       "chronologyStatus": "accepted",
-      "note": "1531—1537年间的阿斯基亚·穆罕默德·本坎与阿斯基亚·伊沙克二世等君主未逐一列入。",
+      "note": "1531—1537年间的阿斯基亚·穆罕默德·本坎（Askia Muhammad Benkan）未单列，留作待校订缺口。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 15（The Reign of Askiya Ismāʿīl）：1537年4月至1539年11月阿斯基亚·伊斯梅尔在位"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 12（Of Fitnas and Fratricide: The Nadir of Imperial Songhay）：区分1537—1539年阿斯基亚·伊斯梅尔与随后即位的阿斯基亚·伊沙克一世"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
+    },
+    {
+      "id": "reign-songhai-askia-ishaq-i",
+      "personId": "person-songhai-askia-ishaq-i",
+      "polityId": "polity-songhai-empire",
+      "titles": ["桑海帝国阿斯基亚"],
+      "role": "ruler",
+      "periods": [
+        {
+          "start": {
+            "year": 1539,
+            "precision": "exact"
+          },
+          "end": {
+            "year": 1549,
+            "precision": "exact"
+          }
+        }
+      ],
+      "chronologyStatus": "accepted",
+      "sourceRefs": [
+        {
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 16（The Reign of Askiya Isḥāq I）：1539年12月至1549年3月阿斯基亚·伊沙克一世在位"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 12（Of Fitnas and Fratricide: The Nadir of Imperial Songhay）：1539—1549年阿斯基亚·伊沙克一世统治年代"
+        }
+      ],
+      "confidence": "high"
     },
     {
       "id": "reign-songhai-askia-dawud",
       "personId": "person-songhai-askia-dawud",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国阿斯基亚"
-      ],
+      "titles": ["桑海帝国阿斯基亚"],
       "role": "ruler",
       "periods": [
         {
@@ -364,24 +391,23 @@
         }
       ],
       "chronologyStatus": "accepted",
-      "note": "1539—1549年间的阿斯基亚·伊沙克二世未单列。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 17（The Reign of Askiya Dāwūd）：1549年3月至1582年8月阿斯基亚·达乌德在位"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 13（Surfeit and Stability: The Era of Askia Dāwūd）：1549—1582年阿斯基亚·达乌德统治年代"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
-      "id": "reign-songhai-askia-ishaq-iii",
-      "personId": "person-songhai-askia-ishaq-iii",
+      "id": "reign-songhai-askia-ishaq-ii",
+      "personId": "person-songhai-askia-ishaq-ii",
       "polityId": "polity-songhai-empire",
-      "titles": [
-        "桑海帝国阿斯基亚"
-      ],
+      "titles": ["桑海帝国阿斯基亚"],
       "role": "ruler",
       "periods": [
         {
@@ -396,16 +422,18 @@
         }
       ],
       "chronologyStatus": "accepted",
-      "note": "1582—1588年间的阿斯基亚·哈吉与阿斯基亚·穆罕默德·巴尼未逐一列入。",
+      "note": "1582—1588年间的阿斯基亚·哈吉（Askia al-Hajj）与阿斯基亚·穆罕默德·巴尼（Askia Muhammad Bani）未逐一列入；1591年通迪比战败后伊沙克二世退走并于次年被废杀，本分片止于帝国核心瓦解年1591。",
       "sourceRefs": [
         {
-          "sourceId": "source-songhai-history"
+          "sourceId": "source-hunwick-timbuktu-songhay-1999",
+          "locator": "Ch. 20（The Reign of Askiya Isḥāq II）& Ch. 21–22（The Saʿdian Conquest of Songhay）：1588年4月即位至1591年通迪比战败退离加奥"
         },
         {
-          "sourceId": "source-songhai-rulers"
+          "sourceId": "source-kaba-tondibi-1981",
+          "locator": "pp. 457–475：阿斯基亚·伊沙克二世在位与1591年萨阿德远征终结统一桑海帝国"
         }
       ],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ],
   "reignVacancies": []

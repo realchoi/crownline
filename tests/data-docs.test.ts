@@ -18,10 +18,10 @@ describe("当前数据文档摘要", () => {
       entities: 171,
       polities: 168,
       historicalPeriods: 3,
-      persons: 1607,
-      reigns: 1646,
+      persons: 1608,
+      reigns: 1647,
       geographicSnapshots: 248,
-      sources: 577,
+      sources: 676,
       boundarySnapshots: 0
     });
   });
@@ -41,9 +41,9 @@ describe("当前数据文档摘要", () => {
 
   it.each([
     ["entities", "171 个实体", "999 个实体"],
-    ["persons", "1607 位人物", "999 位人物"],
+    ["persons", "1608 位人物", "999 位人物"],
     ["geographicSnapshots", "248 条地理快照", "999 条地理快照"],
-    ["sources", "577 项来源", "999 项来源"]
+    ["sources", "676 项来源", "999 项来源"]
   ])("摘要中的%s错误时失败并指出文件和字段", (field, expected, actual) => {
     const contents = renderCurrentDataStatsBlock(data).replace(expected, actual);
     const issues = checkDataDocument("README.md", contents, data);

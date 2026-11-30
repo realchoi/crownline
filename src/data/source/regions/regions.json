@@ -15,7 +15,12 @@
     "description": "东亚宽粒度历史地区；当前以中国历史范围为主，并补充统一新罗、高丽、朝鲜王朝、足利幕府、德川幕府与琉球王国样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-holcombe-east-asia-2025",
+        "locator": "Introduction（What Is East Asia?）& Ch. 1–6：东亚历史文化圈与中国、朝鲜半岛、日本及琉球前现代政权框架"
+      },
+      {
+        "sourceId": "source-holcombe-cwh-east-asia-2015",
+        "locator": "Ch. 15（pp. 407–434）：前现代东亚区域文明与跨国国家体系界定"
       }
     ]
   },
@@ -37,7 +42,16 @@
     "description": "用于“中国”预设的策展范围，覆盖当前中国历代王朝、主要并立政权与历史分期。",
     "sourceRefs": [
       {
-        "sourceId": "source-national-museum"
+        "sourceId": "source-cambridge-ancient-china",
+        "locator": "Introduction (pp. 1–36)：先秦商周历史地理与早期国家脉络"
+      },
+      {
+        "sourceId": "source-mote-imperial-china",
+        "locator": "Preface & Parts I–V：900—1800年中国历代王朝与多政权并立通史框架"
+      },
+      {
+        "sourceId": "source-ebrey-cambridge-china-2022",
+        "locator": "Ch. 1–10：自上古至明清（第3版含早清与晚清两章）中国历史政权与区域策展通史综述"
       }
     ]
   },
@@ -57,7 +71,12 @@
     "description": "南亚宽粒度历史地区；当前收录朱罗帝国、孔雀帝国、笈多帝国、遮娄其王朝、毗奢耶那伽罗帝国、马拉塔帝国、莫卧儿帝国与德里苏丹国，并通过跨区域的贵霜帝国补入样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-kulke-rothermund-india-2016",
+        "locator": "Ch. 2–5：孔雀、贵霜、笈多、遮娄其与朱罗等古代至中古南亚政权框架"
+      },
+      {
+        "sourceId": "source-asher-talbot-india-2006",
+        "locator": "Ch. 2–8：德里苏丹国、毗奢耶那伽罗、莫卧儿与马拉塔等中世纪至近代早期南亚格局"
       }
     ]
   },
@@ -77,7 +96,12 @@
     "description": "东南亚宽粒度历史地区；当前收录扶南王国、占婆王国、室利佛逝（三佛齐）、高棉帝国、蒲甘王朝、素可泰王国、满者伯夷、阿瑜陀耶王国与马六甲苏丹国样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-cambridge-sea-vol1-1993",
+        "locator": "Ch. 3–4 & Ch. 7：东南亚大陆与群岛古典王国（扶南、占婆、室利佛逝、高棉、蒲甘、满者伯夷与马六甲）及16—18世纪政治演变框架"
+      },
+      {
+        "sourceId": "source-lieberman-strange-parallels-2003",
+        "locator": "Ch. 1–4（Introduction & Mainland Polities）：约800—1830年大陆东南亚国家整合比较框架"
       }
     ]
   },
@@ -97,7 +121,12 @@
     "description": "中亚宽粒度历史地区；当前收录希腊-巴克特里亚王国、贵霜帝国、萨曼帝国、喀喇汗王朝、花剌子模帝国、西辽（喀喇契丹）、帖木儿帝国与布哈拉汗国样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-soucek-inner-asia-2000",
+        "locator": "Introduction & Ch. 1–12：内亚河中绿洲与草原政权通史区域框架"
+      },
+      {
+        "sourceId": "source-subtelny-timurids-2007",
+        "locator": "Introduction & Ch. 1：河中与呼罗珊中世纪后期突厥—波斯王朝过渡框架"
       }
     ]
   },
@@ -118,7 +147,12 @@
     "description": "西亚宽粒度历史地区；当前收录古巴比伦第一王朝、赫梯帝国、新亚述帝国、新巴比伦帝国、阿契美尼德帝国、塞琉古帝国、安息帝国、萨珊帝国、拜占庭帝国、倭马亚与阿拔斯哈里发、帖木儿帝国、塞尔柱帝国、萨法维王朝与奥斯曼帝国，并接入罗马共和国、罗马帝国等跨区域样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-kuhrt-ancient-near-east-2020",
+        "locator": "Introduction & Ch. 2–13：公元前3000—前330年古代近东两河、安纳托利亚与伊朗政权框架"
+      },
+      {
+        "sourceId": "source-robinson-new-cambridge-islam-2010",
+        "locator": "Introduction (pp. 1–16) & Part II：伊斯兰兴起至中古西亚哈里发与苏丹国区域框架"
       }
     ]
   },
@@ -138,7 +172,12 @@
     "description": "欧洲宽粒度历史地区；当前收录罗马共和国、罗马帝国、拜占庭帝国、法兰克王国、英格兰王国、第一保加利亚帝国、基辅罗斯、卡斯蒂利亚王国、莱昂王国、神圣罗马帝国，并补入穆瓦希德哈里发国与奥斯曼帝国等跨区域样本。跨地区政权在全览分组中只显示一次。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-wickham-medieval-europe-2020",
+        "locator": "Ch. 1–12：500—1500年古典晚期至中世纪西欧、中欧、拜占庭与东欧政权框架"
+      },
+      {
+        "sourceId": "source-mckitterick-ncmh2-1995",
+        "locator": "Part I & Part II：中世纪早期加洛林、不列颠、伊比利亚与巴尔干—斯拉夫欧洲格局"
       }
     ]
   },
@@ -158,7 +197,12 @@
     "description": "北非宽粒度历史地区；当前收录古埃及古王国、古埃及中王国、古埃及新王国、迦太基、托勒密王国、努米底亚王国、法蒂玛王朝、穆瓦希德哈里发国与萨阿德王朝，并通过跨地区的库施王国、阿契美尼德帝国、罗马共和国、罗马帝国、倭马亚与阿拔斯哈里发补入样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-shaw-oxford-egypt",
+        "locator": "Ch. 1 & Ch. 5–14：古王国、中王国、新王国至托勒密时期尼罗河流域北非政权框架"
+      },
+      {
+        "sourceId": "source-abun-nasr-maghrib-1987",
+        "locator": "Ch. 1–5（Introduction; Fatimids, Almohads & Sa'diyans）：马格里布历史地理口径及法蒂玛、穆瓦希德与萨阿德王朝脉络"
       }
     ]
   },
@@ -178,7 +222,12 @@
     "description": "西非宽粒度历史地区；当前收录加纳帝国（瓦加杜）、加奥王国（高高）、卡涅姆-博尔努帝国、马里帝国与桑海帝国样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-gomez-african-dominion-2019",
+        "locator": "Prologue & Parts I–IV：西非萨赫勒—尼日尔河弯加奥、加纳、马里与桑海帝国兴替框架"
+      },
+      {
+        "sourceId": "source-oxfordre-ghana",
+        "locator": "全文条目（Oxford Research Encyclopedia of African History）：跨撒哈拉贸易网络与早期西非国家形成边界"
       }
     ]
   },
@@ -198,7 +247,12 @@
     "description": "美洲宽粒度历史地区；当前以萨波特克蒙特阿尔万政权、特奥蒂瓦坎、四个古典期玛雅城邦、蒂瓦纳库、瓦里帝国、托尔特克、奇穆、普雷佩查、阿兹特克与印加等为政权样本，并另列古典期玛雅诸城邦历史分期。覆盖有限不表示当时或其他区域不存在政权，也不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-adams-macleod-mesoamerica-2000",
+        "locator": "Ch. 5–6、Ch. 8 & Ch. 11：前哥伦布中美洲玛雅（Ch. 5）、特奥蒂瓦坎与图拉（Ch. 6）、瓦哈卡萨波特克（Ch. 8）与阿兹特克（Ch. 11）区域框架"
+      },
+      {
+        "sourceId": "source-salomon-schwartz-south-america-1999",
+        "locator": "Ch. 5–6 & Ch. 10：南美安第斯早期区域形成（Ch. 5）、中期视域与奇穆（Ch. 6）至印加帝国（Ch. 10）区域框架"
       }
     ]
   },
@@ -219,7 +273,16 @@
     "description": "东非宽粒度历史地区；当前收录达姆特王国、库施王国、阿克苏姆王国、马库里亚王国、基尔瓦苏丹国、扎格维王朝与埃塞俄比亚帝国（所罗门王朝）样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-oxfordre-meroe-aksum",
+        "locator": "全文条目（Oxford Research Encyclopedia of African History）：尼罗河中游库施与非洲之角阿克苏姆古代东非框架"
+      },
+      {
+        "sourceId": "source-oxfordre-medieval-ethiopia",
+        "locator": "全文条目（Oxford Research Encyclopedia of African History）：中世纪扎格维与所罗门王朝埃塞俄比亚高原格局"
+      },
+      {
+        "sourceId": "source-wynne-jones-swahili-2017",
+        "locator": "Ch. 1 (pp. 1–14)：东非斯瓦希里印度洋海岸城邦与基尔瓦苏丹国区域框架"
       }
     ]
   },
@@ -239,7 +302,12 @@
     "description": "南部非洲宽粒度历史地区；当前收录马蓬古布韦王国、大津巴布韦王国、穆塔帕帝国、祖鲁王国与北恩德贝莱王国样本，不代表精确疆域或现代主权范围。",
     "sourceRefs": [
       {
-        "sourceId": "source-crownline-coverage"
+        "sourceId": "source-huffman-mapungubwe-zimbabwe",
+        "locator": "pp. 14–29：林波波—赞比西河流域早期铁器时代聚落与马蓬古布韦、大津巴布韦国家形成框架"
+      },
+      {
+        "sourceId": "source-hamilton-cambridge-south-africa-2009",
+        "locator": "Ch. 1–6：南部非洲早期农牧聚落边界、津巴布韦—穆塔帕文化圈及19世纪祖鲁与恩德贝莱国家形成"
       }
     ]
   },
