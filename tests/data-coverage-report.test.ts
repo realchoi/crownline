@@ -131,7 +131,7 @@ describe("数据覆盖报告 v4", () => {
         relationships: 190,
         events: 58,
         geographicSnapshots: 254,
-        sources: 803
+        sources: 808
       },
       polityCoverage: {
         rulerDetails: {
@@ -201,11 +201,11 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 803,
-      byType: { primary: 39, secondary: 237, tertiary: 73, dataset: 165, institutional: 289 },
-      withUrl: 802,
+      total: 808,
+      byType: { primary: 43, secondary: 243, tertiary: 72, dataset: 164, institutional: 286 },
+      withUrl: 807,
       withoutUrl: 1,
-      withAccessedAt: 802,
+      withAccessedAt: 807,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
@@ -217,13 +217,15 @@ describe("数据覆盖报告 v4", () => {
       },
       persons: {
         records: 1608,
-        recordsWithLocatedSourceRefs: 553,
-        recordsWithoutLocatedSourceRefs: 1055
+        recordsWithLocatedSourceRefs: 1018,
+        recordsWithoutLocatedSourceRefs: 590,
+        recordsWithAllSourceRefsLocated: 1018
       },
       reigns: {
         records: 1647,
-        recordsWithLocatedSourceRefs: 556,
-        recordsWithoutLocatedSourceRefs: 1091
+        recordsWithLocatedSourceRefs: 1021,
+        recordsWithoutLocatedSourceRefs: 626,
+        recordsWithAllSourceRefsLocated: 1021
       },
       reignVacancies: {
         records: 6,

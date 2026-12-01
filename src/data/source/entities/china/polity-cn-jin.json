@@ -59,7 +59,8 @@
       "description": "金太祖（完颜阿骨打），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷二·太祖本纪：收国元年（1115）正月壬申即皇帝位建国号大金，天辅七年（1123）八月崩于部堵泺西行宫"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "金太宗（完颜晟），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷三·太宗本纪：天会元年（1123）九月即皇帝位，天会十三年（1135）正月崩于明德宫"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "金熙宗（完颜亶），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷四·熙宗本纪：天会十三年（1135）正月即皇帝位，皇统九年十二月丁巳（公历1150年1月9日）为完颜亮所弑"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "海陵王（完颜亮），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷五·海陵本纪：皇统九年十二月丁巳（公历1150年1月）弑熙宗即皇帝位、改元天德，正隆六年（1161）十一月进兵扬州、会舟师于瓜洲渡，乙未完颜元宜等军反遇弑崩"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "金世宗（完颜雍），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷六至卷八·世宗本纪上/中/下：大定元年（1161）十月即皇帝位于辽阳，大定二十九年（1189）正月崩于福安殿"
         }
       ]
     },
@@ -134,7 +139,8 @@
       "description": "金章宗（完颜璟），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷九至卷十二·章宗本纪一至四：大定二十九年（1189）正月即皇帝位，泰和八年（1208）十一月崩于福安殿"
         }
       ]
     },
@@ -149,7 +155,8 @@
       "description": "卫绍王（完颜永济），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十三·卫绍王本纪：泰和八年（1208）十一月即皇帝位，至宁元年（1213）八月胡沙虎作乱废帝旋弑之"
         }
       ]
     },
@@ -164,7 +171,8 @@
       "description": "金宣宗（完颜珣），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十四至卷十六·宣宗本纪上/中/下：贞祐元年（1213）九月即皇帝位，元光二年十二月庚寅（公历1224年1月14日）崩于宁德殿"
         }
       ]
     },
@@ -179,7 +187,8 @@
       "description": "金哀宗（完颜守绪），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十七至卷十八·哀宗本纪上/下：元光二年十二月（公历1224年1月）即皇帝位，天兴三年（1234）正月传位完颜承麟、蔡州破自缢幽兰轩"
         }
       ]
     },
@@ -194,7 +203,8 @@
       "description": "金末帝（完颜承麟），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十八·哀宗本纪下：天兴三年（1234）正月己酉哀宗传位于东面元帅承麟，即位礼毕宋蒙军破蔡州南城、承麟为乱兵所害"
         }
       ]
     }
@@ -223,7 +233,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷二·太祖本纪：收国元年（1115）正月壬申即皇帝位建国号大金，天辅七年（1123）八月崩于部堵泺西行宫"
         }
       ],
       "confidence": "medium"
@@ -251,7 +262,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷三·太宗本纪：天会元年（1123）九月即皇帝位，天会十三年（1135）正月崩于明德宫"
         }
       ],
       "confidence": "medium"
@@ -279,7 +291,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷四·熙宗本纪：天会十三年（1135）正月即皇帝位，皇统九年十二月丁巳（公历1150年1月9日）为完颜亮所弑"
         }
       ],
       "confidence": "medium"
@@ -307,7 +320,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷五·海陵本纪：皇统九年十二月丁巳（公历1150年1月）弑熙宗即皇帝位、改元天德，正隆六年（1161）十一月进兵扬州、会舟师于瓜洲渡，乙未完颜元宜等军反遇弑崩"
         }
       ],
       "confidence": "medium"
@@ -335,7 +349,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷六至卷八·世宗本纪上/中/下：大定元年（1161）十月即皇帝位于辽阳，大定二十九年（1189）正月崩于福安殿"
         }
       ],
       "confidence": "medium"
@@ -363,7 +378,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷九至卷十二·章宗本纪一至四：大定二十九年（1189）正月即皇帝位，泰和八年（1208）十一月崩于福安殿"
         }
       ],
       "confidence": "medium"
@@ -391,7 +407,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十三·卫绍王本纪：泰和八年（1208）十一月即皇帝位，至宁元年（1213）八月胡沙虎作乱废帝旋弑之"
         }
       ],
       "confidence": "medium"
@@ -419,7 +436,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十四至卷十六·宣宗本纪上/中/下：贞祐元年（1213）九月即皇帝位，元光二年十二月庚寅（公历1224年1月14日）崩于宁德殿"
         }
       ],
       "confidence": "medium"
@@ -447,7 +465,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十七至卷十八·哀宗本纪上/下：元光二年十二月（公历1224年1月）即皇帝位，天兴三年（1234）正月传位完颜承麟、蔡州破自缢幽兰轩"
         }
       ],
       "confidence": "medium"
@@ -475,7 +494,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷十八·哀宗本纪下：天兴三年（1234）正月己酉哀宗传位于东面元帅承麟，即位礼毕宋蒙军破蔡州南城、承麟为乱兵所害"
         }
       ],
       "confidence": "medium"

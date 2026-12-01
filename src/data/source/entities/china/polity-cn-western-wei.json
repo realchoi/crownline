@@ -58,7 +58,12 @@
       "description": "西魏文帝（元宝炬），西魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏文帝：大统元年（535）正月即皇帝位于长安，大统十七年（551）三月崩于乾安殿"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷一至卷二·文帝纪上/下：永熙三年闰十二月（535年初）宇文泰尊立南阳王宝炬，大统十七年（551）三月崩"
         }
       ]
     },
@@ -73,7 +78,12 @@
       "description": "西魏废帝（元钦），西魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏废帝钦：大统十七年（551）三月嗣皇帝位（不立年号），三年（554）正月为宇文泰所废"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷二·文帝纪下：西魏废帝元年（552）至三年（554）正月废黜元钦"
         }
       ]
     },
@@ -89,7 +99,12 @@
       "description": "西魏恭帝（元廓），西魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏恭帝：元年（554）正月即皇帝位、复姓拓跋，三年（556）十二月庚子禅位于周（次年557年正月北周立）"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷二·文帝纪下与卷三·孝闵帝纪：魏恭帝元年（554）立，三年十二月庚子（556年末）禅位于周"
         }
       ]
     }
@@ -118,7 +133,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏文帝：大统元年（535）正月即皇帝位于长安，大统十七年（551）三月崩于乾安殿"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷一至卷二·文帝纪上/下：永熙三年闰十二月（535年初）宇文泰尊立南阳王宝炬，大统十七年（551）三月崩"
         }
       ],
       "confidence": "medium"
@@ -146,7 +166,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏废帝钦：大统十七年（551）三月嗣皇帝位（不立年号），三年（554）正月为宇文泰所废"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷二·文帝纪下：西魏废帝元年（552）至三年（554）正月废黜元钦"
         }
       ],
       "confidence": "medium"
@@ -174,7 +199,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·西魏恭帝：元年（554）正月即皇帝位、复姓拓跋，三年（556）十二月庚子禅位于周（次年557年正月北周立）"
+        },
+        {
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷二·文帝纪下与卷三·孝闵帝纪：魏恭帝元年（554）立，三年十二月庚子（556年末）禅位于周"
         }
       ],
       "confidence": "medium"

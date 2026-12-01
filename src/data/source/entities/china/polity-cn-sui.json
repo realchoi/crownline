@@ -58,7 +58,8 @@
       "description": "隋文帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷一至卷二·帝纪第一至第二·高祖上/下：开皇元年（581）二月受周禅即皇帝位，仁寿四年（604）七月崩于大宝殿"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "隋炀帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷三至卷四·帝纪第三至第四·炀帝上/下：仁寿四年（604）七月即皇帝位，大业十三年（617）十一月唐公入京师遥尊为太上皇并立代王侑改元义宁，义宁二年（618）三月宇文化及作乱崩于江都温室"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "隋恭帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷五·帝纪第五·恭帝：义宁元年（617）十一月李渊奉代王杨侑即皇帝位于长安，义宁二年（618）五月禅位于唐"
         }
       ]
     }
@@ -117,7 +120,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷一至卷二·帝纪第一至第二·高祖上/下：开皇元年（581）二月受周禅即皇帝位，仁寿四年（604）七月崩于大宝殿"
         }
       ],
       "confidence": "high"
@@ -145,7 +149,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷三至卷四·帝纪第三至第四·炀帝上/下：仁寿四年（604）七月即皇帝位，大业十三年（617）十一月唐公入京师遥尊为太上皇并立代王侑改元义宁，义宁二年（618）三月宇文化及作乱崩于江都温室"
         }
       ],
       "confidence": "high"
@@ -173,7 +178,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-suishu",
+          "locator": "卷五·帝纪第五·恭帝：义宁元年（617）十一月李渊奉代王杨侑即皇帝位于长安，义宁二年（618）五月禅位于唐"
         }
       ],
       "confidence": "high"

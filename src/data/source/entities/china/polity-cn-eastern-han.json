@@ -57,7 +57,8 @@
       "description": "汉光武帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷一上/下·光武帝纪上/下：建武元年（25）六月己未即皇帝位于鄗南，建武中元二年（57）二月戊戌崩于南宫前殿"
         }
       ]
     },
@@ -70,7 +71,8 @@
       "description": "汉明帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷二·显宗孝明帝纪：建武中元二年（57）二月戊戌太子刘庄即皇帝位，永平十八年（75）八月壬子崩于东宫前殿"
         }
       ]
     },
@@ -83,7 +85,8 @@
       "description": "汉章帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷三·肃宗孝章帝纪：永平十八年（75）八月壬子太子刘炟即皇帝位，章和二年（88）正月壬辰崩于章德前殿"
         }
       ]
     },
@@ -96,7 +99,8 @@
       "description": "汉和帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷四·孝和孝殇帝纪：章和二年（88）二月壬辰太子刘肇即皇帝位，元兴元年（105）十二月辛未崩于章德前殿"
         }
       ]
     },
@@ -109,7 +113,8 @@
       "description": "汉殇帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷四·孝和孝殇帝纪：元兴元年（105）十二月辛未幼子刘隆即皇帝位，延平元年（106）八月辛亥崩"
         }
       ]
     },
@@ -122,7 +127,8 @@
       "description": "汉安帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷五·孝安帝纪：延平元年（106）八月庚寅清河王子刘祜即皇帝位，延光四年（125）三月丁卯崩于叶"
         }
       ]
     },
@@ -135,7 +141,8 @@
       "description": "北乡侯，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷五·孝安帝纪（延光四年/125年三月乙酉太后迎立济北惠王子北乡侯刘懿即皇帝位）与卷六·孝顺孝冲孝质帝纪（同年十月辛亥少帝/北乡侯薨）"
         }
       ]
     },
@@ -148,7 +155,8 @@
       "description": "汉顺帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：延光四年（125）十一月丁巳济阴王刘保即皇帝位，建康元年（144）八月庚午崩于玉堂前殿"
         }
       ]
     },
@@ -161,7 +169,8 @@
       "description": "汉冲帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：建康元年（144）八月庚午太子刘炳即皇帝位，永憙元年（本卷作永嘉元年，145）正月戊戌崩于玉堂前殿"
         }
       ]
     },
@@ -174,7 +183,8 @@
       "description": "汉质帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：永嘉元年（通行作永憙元年，145）正月丁巳勃海孝王子刘缵即皇帝位，本初元年（146）闰六月（本卷作闰月）甲申崩于玉堂前殿"
         }
       ]
     },
@@ -187,7 +197,8 @@
       "description": "汉桓帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷七·孝桓帝纪：本初元年（146）闰六月（本卷作闰月）庚寅蠡吾侯刘志即皇帝位，永康元年（167）十二月丁丑崩于德阳前殿"
         }
       ]
     },
@@ -200,7 +211,8 @@
       "description": "汉灵帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷八·孝灵帝纪：桓帝崩（永康元年/167年十二月，见卷七）迎立、建宁元年（168）正月庚子即皇帝位，中平六年（189）四月丙辰崩于南宫嘉德殿"
         }
       ]
     },
@@ -215,7 +227,8 @@
       "description": "汉少帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷八·孝灵帝纪（中平六年/189年四月戊午皇子刘辩即皇帝位、改元光熹）与卷九·孝献帝纪（同年九月甲戌董卓废帝为弘农王）"
         }
       ]
     },
@@ -228,7 +241,8 @@
       "description": "汉献帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷九·孝献帝纪：中平六年（189）九月甲戌陈留王刘协即皇帝位，延康元年（220）十月乙卯禅位于魏"
         }
       ]
     }
@@ -257,7 +271,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷一上/下·光武帝纪上/下：建武元年（25）六月己未即皇帝位于鄗南，建武中元二年（57）二月戊戌崩于南宫前殿"
         }
       ],
       "confidence": "high"
@@ -285,7 +300,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷二·显宗孝明帝纪：建武中元二年（57）二月戊戌太子刘庄即皇帝位，永平十八年（75）八月壬子崩于东宫前殿"
         }
       ],
       "confidence": "high"
@@ -313,7 +329,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷三·肃宗孝章帝纪：永平十八年（75）八月壬子太子刘炟即皇帝位，章和二年（88）正月壬辰崩于章德前殿"
         }
       ],
       "confidence": "high"
@@ -341,7 +358,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷四·孝和孝殇帝纪：章和二年（88）二月壬辰太子刘肇即皇帝位，元兴元年（105）十二月辛未崩于章德前殿"
         }
       ],
       "confidence": "high"
@@ -369,7 +387,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷四·孝和孝殇帝纪：元兴元年（105）十二月辛未幼子刘隆即皇帝位，延平元年（106）八月辛亥崩"
         }
       ],
       "confidence": "high"
@@ -397,7 +416,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷五·孝安帝纪：延平元年（106）八月庚寅清河王子刘祜即皇帝位，延光四年（125）三月丁卯崩于叶"
         }
       ],
       "confidence": "high"
@@ -425,7 +445,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷五·孝安帝纪（延光四年/125年三月乙酉太后迎立济北惠王子北乡侯刘懿即皇帝位）与卷六·孝顺孝冲孝质帝纪（同年十月辛亥少帝/北乡侯薨）"
         }
       ],
       "confidence": "high",
@@ -454,7 +475,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：延光四年（125）十一月丁巳济阴王刘保即皇帝位，建康元年（144）八月庚午崩于玉堂前殿"
         }
       ],
       "confidence": "high"
@@ -482,7 +504,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：建康元年（144）八月庚午太子刘炳即皇帝位，永憙元年（本卷作永嘉元年，145）正月戊戌崩于玉堂前殿"
         }
       ],
       "confidence": "high"
@@ -510,7 +533,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷六·孝顺孝冲孝质帝纪：永嘉元年（通行作永憙元年，145）正月丁巳勃海孝王子刘缵即皇帝位，本初元年（146）闰六月（本卷作闰月）甲申崩于玉堂前殿"
         }
       ],
       "confidence": "high"
@@ -538,7 +562,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷七·孝桓帝纪：本初元年（146）闰六月（本卷作闰月）庚寅蠡吾侯刘志即皇帝位，永康元年（167）十二月丁丑崩于德阳前殿"
         }
       ],
       "confidence": "high"
@@ -566,7 +591,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷八·孝灵帝纪：桓帝崩（永康元年/167年十二月，见卷七）迎立、建宁元年（168）正月庚子即皇帝位，中平六年（189）四月丙辰崩于南宫嘉德殿"
         }
       ],
       "confidence": "high"
@@ -594,7 +620,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷八·孝灵帝纪（中平六年/189年四月戊午皇子刘辩即皇帝位、改元光熹）与卷九·孝献帝纪（同年九月甲戌董卓废帝为弘农王）"
         }
       ],
       "confidence": "high"
@@ -622,7 +649,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hou-hanshu",
+          "locator": "卷九·孝献帝纪：中平六年（189）九月甲戌陈留王刘协即皇帝位，延康元年（220）十月乙卯禅位于魏"
         }
       ],
       "confidence": "high"

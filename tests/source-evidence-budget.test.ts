@@ -12,15 +12,22 @@ import { buildDataCoverageReport } from "../src/data/coverageReport";
 const data = await loadSourceData();
 const coverageReview = await loadCoverageReviewData();
 const personBudget = SOURCE_EVIDENCE_BUDGET.persons;
+const reignBudget = SOURCE_EVIDENCE_BUDGET.reigns;
 const entityPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.entities;
+const personPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.persons;
+const reignPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.reigns;
 const geoPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
 
 describe("来源证据非回归预算", () => {
-  it("当前来源定位缺口不超过已登记预算且全库实体与地理快照无定位及部分定位均已清零", () => {
+  it("当前来源定位缺口不超过已登记预算且全库实体、人物、任期与地理快照部分定位均为零", () => {
     const report = buildDataCoverageReport(data, coverageReview);
 
     expect(SOURCE_EVIDENCE_BUDGET.entities).toBe(0);
+    expect(SOURCE_EVIDENCE_BUDGET.persons).toBe(590);
+    expect(SOURCE_EVIDENCE_BUDGET.reigns).toBe(626);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.entities).toBe(0);
+    expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.persons).toBe(0);
+    expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.reigns).toBe(0);
     expect(SOURCE_EVIDENCE_BUDGET.geographicSnapshots).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots).toBe(0);
     expect(checkSourceEvidenceBudget(report)).toEqual([]);
@@ -93,6 +100,29 @@ describe("来源证据非回归预算", () => {
       expect.stringContaining(
         `geographicSnapshots 部分定位记录由 ${geoPartialBudget} 增至 ${geoPartialBudget + 1}`
       )
+    ]);
+  });
+
+  it("人物与任期出现部分定位或无定位退化时拒绝通过", () => {
+    const report = buildDataCoverageReport(data, coverageReview);
+    expect(checkSourceEvidenceBudget(report)).toEqual([]);
+
+    const partialRegressed = structuredClone(report);
+    partialRegressed.sourceReferenceQuality.persons.recordsWithAllSourceRefsLocated -= 1;
+    partialRegressed.sourceReferenceQuality.reigns.recordsWithAllSourceRefsLocated -= 1;
+    expect(checkSourceEvidenceBudget(partialRegressed)).toEqual([
+      expect.stringContaining(
+        `persons 部分定位记录由 ${personPartialBudget} 增至 ${personPartialBudget + 1}`
+      ),
+      expect.stringContaining(
+        `reigns 部分定位记录由 ${reignPartialBudget} 增至 ${reignPartialBudget + 1}`
+      )
+    ]);
+
+    const reignUnlocatedRegressed = structuredClone(report);
+    reignUnlocatedRegressed.sourceReferenceQuality.reigns.recordsWithoutLocatedSourceRefs += 1;
+    expect(checkSourceEvidenceBudget(reignUnlocatedRegressed)).toEqual([
+      expect.stringContaining(`reigns 无定位记录由 ${reignBudget} 增至 ${reignBudget + 1}`)
     ]);
   });
 });

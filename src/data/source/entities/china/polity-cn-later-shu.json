@@ -58,7 +58,8 @@
       "description": "后蜀高祖（孟知祥），后蜀在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十四·后蜀世家第四·孟知祥：唐明宗崩后明年（934）闰正月即皇帝位、四月改元明德，六月后病卒"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "后蜀后主（孟昶），后蜀在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十四·后蜀世家第四·孟知祥（附子昶）：明德元年（934）嗣立，乾德三年（965）正月宋师入蜀、孟昶降"
         }
       ]
     }
@@ -102,7 +104,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十四·后蜀世家第四·孟知祥：唐明宗崩后明年（934）闰正月即皇帝位、四月改元明德，六月后病卒"
         }
       ],
       "confidence": "medium"
@@ -130,7 +133,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十四·后蜀世家第四·孟知祥（附子昶）：明德元年（934）嗣立，乾德三年（965）正月宋师入蜀、孟昶降"
         }
       ],
       "confidence": "medium"

@@ -58,7 +58,8 @@
       "description": "东魏孝静帝（元善见），东魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十二·孝静纪：天平元年（534）十月即皇帝位迁邺，武定八年（550）五月禅位于北齐"
         }
       ]
     }
@@ -87,7 +88,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十二·孝静纪：天平元年（534）十月即皇帝位迁邺，武定八年（550）五月禅位于北齐"
         }
       ],
       "confidence": "medium"

@@ -63,7 +63,16 @@
       "description": "松赞干布（弃宗弄赞），吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：赞普弃宗弄赞（松赞干布）整合吐蕃、贞观十五年迎娶文成公主，永徽元年（650）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 1 (pp. 11–36)；Table of Rulers (pp. 226–230)：Srong btsan sgam po（松赞干布，约618—650）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：松赞干布在位与649/650年终结纪年"
         }
       ]
     },
@@ -76,7 +85,16 @@
       "description": "芒松芒赞，吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：永徽元年（650）弄赞卒、立其孙为赞普（禄东赞辅政），仪凤四年（本卷记679年报丧）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 1–2 (pp. 11–54)；Table of Rulers (pp. 226–230)：Mang slon mang rtsan（芒松芒赞，650—676）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：650—676年芒松芒赞编年"
         }
       ]
     },
@@ -89,7 +107,16 @@
       "description": "赤都松赞，吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：子器弩悉弄（赤都松赞）八岁嗣立，长安年间讨南境属国泥婆罗门等叛卒于军中（神龙元年/705年告丧，合约703/704年卒）"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 2–3 (pp. 37–83)；Table of Rulers (pp. 226–230)：'Dus srong mang po rje（赤都松赞，676—704）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：676—704年赤都松赞编年"
         }
       ]
     },
@@ -104,7 +131,16 @@
       "description": "赤德祖赞（尺带珠丹），吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：子弃隶蹜赞（尺带珠丹/赤德祖赞）年七岁立、景龙四年迎娶金城公主，天宝十四载（755）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 3–4 (pp. 55–107)；Table of Rulers (pp. 226–230)：Khri lde gtsug brtsan（赤德祖赞，704/705—755）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：704/705—755年赤德祖赞编年"
         }
       ]
     },
@@ -117,7 +153,20 @@
       "description": "赤松德赞，吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：天宝十四载（755）赞普乞黎苏笼猎赞死，大臣立其子婆悉笼猎赞（赤松德赞）为主"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六上/下·吐蕃传上/下：天宝十四载（755，本卷作是岁）赞普乞黎苏笼腊赞死、其子（赤松德赞）嗣，至贞元十三年（797，本卷承十二年书明年）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 5 (pp. 108–142)；Table of Rulers (pp. 226–230)：Khri srong lde brtsan（赤松德赞，755—797）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 2 (The Holy Buddhist Empire, 700–797, pp. 21–40)：赤松德赞与吐蕃佛教帝国极盛"
         }
       ]
     },
@@ -130,7 +179,16 @@
       "description": "牟尼赞普，吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：贞元十三年（797）赞普死，其子足之煎（牟尼赞普）立"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Mu ne btsan po（牟尼赞普，797—799）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：797—799年牟尼赞普短暂在位"
         }
       ]
     },
@@ -145,7 +203,12 @@
       "description": "赤德松赞（塞那累），吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Khri lde srong brtsan / Sad na legs（赤德松赞，约800—815；唐史与次代赤祖德赞合叙）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：约800—815年赤德松赞（塞那累）统治"
         }
       ]
     },
@@ -160,7 +223,16 @@
       "description": "赤祖德赞（热巴巾），吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：可黎可足（赤祖德赞）在位、长庆元年/二年（821—822）唐蕃会盟立碑，卒后弟达磨嗣"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Khri gtsug lde brtsan / Ral pa can（赤祖德赞，815—841）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：815—841年赤祖德赞（热巴巾）时期"
         }
       ]
     },
@@ -175,7 +247,16 @@
       "description": "朗达玛（达磨），吐蕃在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：可黎可足死、弟达磨（朗达玛）嗣，会昌二年（842）赞普死、吐蕃内乱瓦解"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Glang dar ma（朗达玛，841—842）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：841—842年朗达玛遇刺与帝国瓦解"
         }
       ]
     }
@@ -208,7 +289,16 @@
       "note": "早年纪年存在不同推算；按本数据政权起点采用约618年。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：赞普弃宗弄赞（松赞干布）整合吐蕃、贞观十五年迎娶文成公主，永徽元年（650）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 1 (pp. 11–36)；Table of Rulers (pp. 226–230)：Srong btsan sgam po（松赞干布，约618—650）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：松赞干布在位与649/650年终结纪年"
         }
       ],
       "confidence": "medium"
@@ -239,7 +329,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：永徽元年（650）弄赞卒、立其孙为赞普（禄东赞辅政），仪凤四年（本卷记679年报丧）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 1–2 (pp. 11–54)；Table of Rulers (pp. 226–230)：Mang slon mang rtsan（芒松芒赞，650—676）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：650—676年芒松芒赞编年"
         }
       ],
       "confidence": "medium"
@@ -270,7 +369,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：子器弩悉弄（赤都松赞）八岁嗣立，长安年间讨南境属国泥婆罗门等叛卒于军中（神龙元年/705年告丧，合约703/704年卒）"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 2–3 (pp. 37–83)；Table of Rulers (pp. 226–230)：'Dus srong mang po rje（赤都松赞，676—704）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：676—704年赤都松赞编年"
         }
       ],
       "confidence": "medium"
@@ -301,7 +409,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：子弃隶蹜赞（尺带珠丹/赤德祖赞）年七岁立、景龙四年迎娶金城公主，天宝十四载（755）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 3–4 (pp. 55–107)；Table of Rulers (pp. 226–230)：Khri lde gtsug brtsan（赤德祖赞，704/705—755）"
+        },
+        {
+          "sourceId": "source-dotson-old-tibetan-annals-2009",
+          "locator": "The Old Tibetan Annals：704/705—755年赤德祖赞编年"
         }
       ],
       "confidence": "medium"
@@ -332,7 +449,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十六上·吐蕃传上：天宝十四载（755）赞普乞黎苏笼猎赞死，大臣立其子婆悉笼猎赞（赤松德赞）为主"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六上/下·吐蕃传上/下：天宝十四载（755，本卷作是岁）赞普乞黎苏笼腊赞死、其子（赤松德赞）嗣，至贞元十三年（797，本卷承十二年书明年）卒"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 5 (pp. 108–142)；Table of Rulers (pp. 226–230)：Khri srong lde brtsan（赤松德赞，755—797）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 2 (The Holy Buddhist Empire, 700–797, pp. 21–40)：赤松德赞与吐蕃佛教帝国极盛"
         }
       ],
       "confidence": "medium"
@@ -363,7 +493,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：贞元十三年（797）赞普死，其子足之煎（牟尼赞普）立"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Mu ne btsan po（牟尼赞普，797—799）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：797—799年牟尼赞普短暂在位"
         }
       ],
       "confidence": "medium"
@@ -394,7 +533,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Khri lde srong brtsan / Sad na legs（赤德松赞，约800—815；唐史与次代赤祖德赞合叙）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：约800—815年赤德松赞（塞那累）统治"
         }
       ],
       "confidence": "medium"
@@ -425,7 +569,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：可黎可足（赤祖德赞）在位、长庆元年/二年（821—822）唐蕃会盟立碑，卒后弟达磨嗣"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Khri gtsug lde brtsan / Ral pa can（赤祖德赞，815—841）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：815—841年赤祖德赞（热巴巾）时期"
         }
       ],
       "confidence": "medium"
@@ -456,7 +609,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-tibetan-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十六下·吐蕃传下：可黎可足死、弟达磨（朗达玛）嗣，会昌二年（842）赞普死、吐蕃内乱瓦解"
+        },
+        {
+          "sourceId": "source-beckwith-tibetan-empire-1987",
+          "locator": "Ch. 6 (The Late Empire, pp. 143–172)；Table of Rulers (pp. 226–230)：Glang dar ma（朗达玛，841—842）"
+        },
+        {
+          "sourceId": "source-van-schaik-tibet-2011",
+          "locator": "Ch. 3 (Keepers of the Flame, 797–1054, pp. 41–60)：841—842年朗达玛遇刺与帝国瓦解"
         }
       ],
       "confidence": "medium"

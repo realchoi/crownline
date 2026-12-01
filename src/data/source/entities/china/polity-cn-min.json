@@ -62,7 +62,8 @@
       "description": "闽太祖（王审知），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知：梁太祖封审知闽王（909），同光三年（925）卒"
         }
       ]
     },
@@ -77,7 +78,8 @@
       "description": "王延翰（闽嗣王），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延翰）：同光三年（925）嗣位自称大闽国王，同光四年（926）十二月为王延钧、王延禀攻杀"
         }
       ]
     },
@@ -92,7 +94,8 @@
       "description": "闽惠宗（王延钧），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延钧，嗣立更名）：同光四年（926）十二月杀延翰嗣立、后（933）称皇帝改元龙启，永和元年（935）十月遇弑"
         }
       ]
     },
@@ -107,7 +110,8 @@
       "description": "闽康宗（王继鹏），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附延钧子昶，初名继鹏）：935年嗣立更名昶、改元通文，939年连重遇作乱遇弑"
         }
       ]
     },
@@ -122,7 +126,8 @@
       "description": "闽景宗（王延羲），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延羲，既立更名）：939年嗣立改元永隆，永隆六年（开运元年/944）三月为连重遇、朱文进所弑"
         }
       ]
     },
@@ -138,7 +143,12 @@
       "description": "王延政（殷帝），闽在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延政）：据建州建国称殷改元天德、后复称闽王，南唐攻克建州出降（本卷系南唐保大四年）"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百八十三（天福八年/943年二月建州称帝号大殷）至卷二百八十五（开运二年/945年八月南唐克建州、王延政降）"
         }
       ]
     }
@@ -168,7 +178,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知：梁太祖封审知闽王（909），同光三年（925）卒"
         }
       ],
       "confidence": "medium"
@@ -197,7 +208,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延翰）：同光三年（925）嗣位自称大闽国王，同光四年（926）十二月为王延钧、王延禀攻杀"
         }
       ],
       "confidence": "medium"
@@ -226,7 +238,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延钧，嗣立更名）：同光四年（926）十二月杀延翰嗣立、后（933）称皇帝改元龙启，永和元年（935）十月遇弑"
         }
       ],
       "confidence": "medium"
@@ -255,7 +268,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附延钧子昶，初名继鹏）：935年嗣立更名昶、改元通文，939年连重遇作乱遇弑"
         }
       ],
       "confidence": "medium"
@@ -284,7 +298,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延羲，既立更名）：939年嗣立改元永隆，永隆六年（开运元年/944）三月为连重遇、朱文进所弑"
         }
       ],
       "confidence": "medium"
@@ -314,7 +329,12 @@
       "note": "943年在建州称帝分立，后继承闽国残余；以主要争位者记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十八·闽世家第八·王审知（附子延政）：据建州建国称殷改元天德、后复称闽王，南唐攻克建州出降（本卷系南唐保大四年）"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百八十三（天福八年/943年二月建州称帝号大殷）至卷二百八十五（开运二年/945年八月南唐克建州、王延政降）"
         }
       ],
       "confidence": "medium"

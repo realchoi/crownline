@@ -63,7 +63,8 @@
       "description": "后梁太祖（朱温），后梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷三至卷七·梁书三至七·太祖本纪三至七：开平元年（907）四月受唐禅即皇帝位，乾化二年（912）六月为朱友珪所弑"
         }
       ]
     },
@@ -78,7 +79,12 @@
       "description": "郢王（朱友珪），后梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷七·太祖本纪七与卷八·末帝本纪上：乾化二年（912）六月弑太祖自立，明年（913）改元、二月政变兵败被诛"
+        },
+        {
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷三·梁本纪第三·末帝：乾化二年（912）六月友珪自立，明年（913）改元凤历、二月败死"
         }
       ]
     },
@@ -93,7 +99,8 @@
       "description": "后梁末帝（朱友贞），后梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷八至卷十·梁书八至十·末帝本纪上/中/下：乾化三年（913）二月讨平朱友珪即皇帝位于大梁，龙德三年（923）十月后唐入汴自杀"
         }
       ]
     }
@@ -122,7 +129,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷三至卷七·梁书三至七·太祖本纪三至七：开平元年（907）四月受唐禅即皇帝位，乾化二年（912）六月为朱友珪所弑"
         }
       ],
       "confidence": "medium"
@@ -150,7 +158,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷七·太祖本纪七与卷八·末帝本纪上：乾化二年（912）六月弑太祖自立，明年（913）改元、二月政变兵败被诛"
+        },
+        {
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷三·梁本纪第三·末帝：乾化二年（912）六月友珪自立，明年（913）改元凤历、二月败死"
         }
       ],
       "confidence": "medium"
@@ -178,7 +191,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷八至卷十·梁书八至十·末帝本纪上/中/下：乾化三年（913）二月讨平朱友珪即皇帝位于大梁，龙德三年（923）十月后唐入汴自杀"
         }
       ],
       "confidence": "medium"

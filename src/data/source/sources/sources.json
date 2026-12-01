@@ -727,13 +727,22 @@
     "accessedAt": "2026-08-12"
   },
   {
-    "id": "source-history-korea-goryeo-mongol",
-    "title": "A History of Korea: Goryeo and the Mongol Empire",
+    "id": "source-history-korea-nikh",
+    "title": "A History of Korea (The Understanding Korea Series)",
     "sourceType": "institutional",
-    "citation": "National Institute of Korean History: A History of Korea, Chapter 5 ‘Goryeo and the Mongol Empire’, 2020；用于校订高丽在蒙古—元影响下的王统、婚姻与政治关系。",
+    "citation": "National Institute of Korean History / Academy of Korean Studies: A History of Korea (The Understanding Korea Series), 2020；Chapter 3 校订渤海在自身传统基础上吸收唐代制度与文化要素，Chapter 5 校订高丽在蒙古—元影响下的王统、婚姻与政治关系。",
     "publisher": "National Institute of Korean History",
     "url": "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-thai-monarchs",
+    "title": "List of Thai monarchs",
+    "sourceType": "tertiary",
+    "citation": "Wikipedia contributors: List of Thai monarchs（§ Sukhothai Kingdom 与 § Ayutthaya Kingdom）；用于交叉核对素可泰王国与阿瑜陀耶王国主要君主序列及在位年份。",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/List_of_Thai_monarchs",
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-aga-khan-lost-dhow",
@@ -742,24 +751,6 @@
     "citation": "Aga Khan Museum: ‘The Lost Dhow: A Discovery from the Maritime Silk Route’；以约九世纪黑石号沉船及其唐代货物说明唐与阿拔斯时期海上贸易网络。",
     "publisher": "Aga Khan Museum",
     "url": "https://agakhanmuseum.org/whats-on/the-lost-dhow-a-discovery-from-the-maritime-silk-route/",
-    "accessedAt": "2026-08-12"
-  },
-  {
-    "id": "source-history-korea-balhae-culture",
-    "title": "A History of Korea: Balhae culture and exchange",
-    "sourceType": "institutional",
-    "citation": "National Institute of Korean History: A History of Korea, 2020；相关章节用于校订渤海在自身传统基础上吸收唐代制度与文化要素的过程。",
-    "publisher": "National Institute of Korean History",
-    "url": "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf",
-    "accessedAt": "2026-08-12"
-  },
-  {
-    "id": "source-geonames",
-    "title": "GeoNames Geographical Database",
-    "sourceType": "dataset",
-    "citation": "GeoNames geographical database；用于将历史地点对应到现代 WGS 84 示意坐标，数据采用 CC BY 4.0。",
-    "publisher": "GeoNames",
-    "url": "https://www.geonames.org/",
     "accessedAt": "2026-08-12"
   },
   {

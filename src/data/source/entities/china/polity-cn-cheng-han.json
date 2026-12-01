@@ -60,7 +60,8 @@
       "description": "成武帝（李雄），成汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李雄：永兴元年（304）称成都王改元建兴、旋（306）僭即帝位改年太武，本卷作咸和八年（333，通鉴系咸和九年/334年）死"
         }
       ]
     },
@@ -75,7 +76,8 @@
       "description": "成哀帝（李班），成汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李班：李雄死嗣伪位，咸和九年（334）为李越、李期所弑（在位一年）"
         }
       ]
     },
@@ -90,7 +92,8 @@
       "description": "李期（邛都幽公），成汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李期：咸和九年（334）弑李班自立、改元玉恒，为李寿所废幽之别宫自缢死（本卷本节作咸康三年/337年，下节李寿条与通鉴系咸康四年/338年）"
         }
       ]
     },
@@ -105,7 +108,8 @@
       "description": "汉昭文帝（李寿），成汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李寿：咸康四年（338）废李期自立、改国号汉、改元汉兴，在位五年死（本卷承咸康作八年/342年，通鉴系建元元年/343年）"
         }
       ]
     },
@@ -120,7 +124,8 @@
       "description": "李势（归义侯），成汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李势：李寿死（343，本卷未书建元元年）嗣伪位、改元太和/嘉宁，永和三年（347）桓温克成都出降"
         }
       ]
     }
@@ -149,7 +154,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李雄：永兴元年（304）称成都王改元建兴、旋（306）僭即帝位改年太武，本卷作咸和八年（333，通鉴系咸和九年/334年）死"
         }
       ],
       "confidence": "medium"
@@ -177,7 +183,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李班：李雄死嗣伪位，咸和九年（334）为李越、李期所弑（在位一年）"
         }
       ],
       "confidence": "medium"
@@ -205,7 +212,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李期：咸和九年（334）弑李班自立、改元玉恒，为李寿所废幽之别宫自缢死（本卷本节作咸康三年/337年，下节李寿条与通鉴系咸康四年/338年）"
         }
       ],
       "confidence": "medium"
@@ -233,7 +241,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李寿：咸康四年（338）废李期自立、改国号汉、改元汉兴，在位五年死（本卷承咸康作八年/342年，通鉴系建元元年/343年）"
         }
       ],
       "confidence": "medium"
@@ -261,7 +270,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十一·载记第二十一·李势：李寿死（343，本卷未书建元元年）嗣伪位、改元太和/嘉宁，永和三年（347）桓温克成都出降"
         }
       ],
       "confidence": "medium"

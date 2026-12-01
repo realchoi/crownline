@@ -67,7 +67,12 @@
       "description": "胡夏武烈帝（赫连勃勃），胡夏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三十·载记第三十·赫连勃勃：义熙三年（407）称大夏天王改元龙升、后（418，本卷未书义熙十四年）僭即皇帝位于灞上改元昌武，卷末书以宋元嘉二年（425）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃）：筑统万城称帝，始光二年（425）八月死"
         }
       ]
     },
@@ -82,7 +87,12 @@
       "description": "赫连昌（胡夏废主），胡夏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃子昌）：始光二年（425）嗣位改年永光（《北史》《资治通鉴》作承光），神䴥元年（428）为北魏军所擒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十（元嘉二年/425年八月嗣位改元承光）至卷一百二十一（元嘉五年/428年二月被魏擒于上邽）"
         }
       ]
     },
@@ -97,7 +107,12 @@
       "description": "赫连定（胡夏末主），胡夏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃子定）：赫连昌被擒后即位于平凉改元胜光，神䴥四年（431）吐谷浑慕璝袭擒之"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉五年/428年二月即位平凉）至卷一百二十二（元嘉八年/431年六月为吐谷浑所执）"
         }
       ]
     }
@@ -127,7 +142,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三十·载记第三十·赫连勃勃：义熙三年（407）称大夏天王改元龙升、后（418，本卷未书义熙十四年）僭即皇帝位于灞上改元昌武，卷末书以宋元嘉二年（425）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃）：筑统万城称帝，始光二年（425）八月死"
         }
       ],
       "confidence": "medium"
@@ -156,7 +176,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃子昌）：始光二年（425）嗣位改年永光（《北史》《资治通鉴》作承光），神䴥元年（428）为北魏军所擒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十（元嘉二年/425年八月嗣位改元承光）至卷一百二十一（元嘉五年/428年二月被魏擒于上邽）"
         }
       ],
       "confidence": "medium"
@@ -185,7 +210,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十五·铁弗刘虎传（附赫连勃勃子定）：赫连昌被擒后即位于平凉改元胜光，神䴥四年（431）吐谷浑慕璝袭擒之"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉五年/428年二月即位平凉）至卷一百二十二（元嘉八年/431年六月为吐谷浑所执）"
         }
       ],
       "confidence": "medium"

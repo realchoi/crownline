@@ -52,39 +52,39 @@
       "id": "person-cn-cao-wei-cao-pi",
       "names": { "primary": "魏文帝", "aliases": ["曹丕"] },
       "description": "曹魏开国皇帝，曹操之子。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷二·魏书二·文帝纪：黄初元年（220）十月乙卯受汉禅即皇帝位，黄初七年（226）五月丁巳崩于嘉福殿" }]
     },
     {
       "id": "person-cn-cao-wei-cao-rui",
       "names": { "primary": "魏明帝", "aliases": ["曹叡"] },
       "description": "曹魏第二位皇帝，魏文帝曹丕之子。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三·魏书三·明帝纪：黄初七年（226）五月丁巳即皇帝位，景初三年（239）正月丁亥崩于嘉福殿" }]
     },
     {
       "id": "person-cn-cao-wei-cao-fang",
       "names": { "primary": "齐王", "aliases": ["曹芳", "邵陵厉公"] },
       "description": "曹魏第三位皇帝，后被权臣司马师废黜。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·齐王：景初三年（239）正月丁亥即皇帝位，嘉平六年（254）九月甲戌司马师废帝归藩齐王" }]
     },
     {
       "id": "person-cn-cao-wei-cao-mao",
       "names": { "primary": "高贵乡公", "aliases": ["曹髦"] },
       "description": "曹魏第四位皇帝，反抗司马昭时遇害。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·高贵乡公：正元元年（254）十月庚寅即皇帝位，甘露五年（260）五月己丑遇害卒" }]
     },
     {
       "id": "person-cn-cao-wei-cao-huan",
       "names": { "primary": "魏元帝", "aliases": ["曹奂", "陈留王"] },
       "description": "曹魏末代皇帝，265年禅位于司马炎。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·陈留王：景元元年（260）六月甲寅即皇帝位，咸熙二年（265）十二月壬戌禅位于晋" }]
     }
   ],
   "reigns": [
-    { "id": "reign-cn-cao-wei-cao-pi", "personId": "person-cn-cao-wei-cao-pi", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 220, "precision": "exact" }, "end": { "year": 226, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-cao-wei-cao-rui", "personId": "person-cn-cao-wei-cao-rui", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 226, "precision": "exact" }, "end": { "year": 239, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-cao-wei-cao-fang", "personId": "person-cn-cao-wei-cao-fang", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 239, "precision": "exact" }, "end": { "year": 254, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-cao-wei-cao-mao", "personId": "person-cn-cao-wei-cao-mao", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 254, "precision": "exact" }, "end": { "year": 260, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-cao-wei-cao-huan", "personId": "person-cn-cao-wei-cao-huan", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 260, "precision": "exact" }, "end": { "year": 265, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" }
+    { "id": "reign-cn-cao-wei-cao-pi", "personId": "person-cn-cao-wei-cao-pi", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 220, "precision": "exact" }, "end": { "year": 226, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷二·魏书二·文帝纪：黄初元年（220）十月乙卯受汉禅即皇帝位，黄初七年（226）五月丁巳崩于嘉福殿" }], "confidence": "high" },
+    { "id": "reign-cn-cao-wei-cao-rui", "personId": "person-cn-cao-wei-cao-rui", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 226, "precision": "exact" }, "end": { "year": 239, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三·魏书三·明帝纪：黄初七年（226）五月丁巳即皇帝位，景初三年（239）正月丁亥崩于嘉福殿" }], "confidence": "high" },
+    { "id": "reign-cn-cao-wei-cao-fang", "personId": "person-cn-cao-wei-cao-fang", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 239, "precision": "exact" }, "end": { "year": 254, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·齐王：景初三年（239）正月丁亥即皇帝位，嘉平六年（254）九月甲戌司马师废帝归藩齐王" }], "confidence": "high" },
+    { "id": "reign-cn-cao-wei-cao-mao", "personId": "person-cn-cao-wei-cao-mao", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 254, "precision": "exact" }, "end": { "year": 260, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·高贵乡公：正元元年（254）十月庚寅即皇帝位，甘露五年（260）五月己丑遇害卒" }], "confidence": "high" },
+    { "id": "reign-cn-cao-wei-cao-huan", "personId": "person-cn-cao-wei-cao-huan", "polityId": "polity-cn-cao-wei", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 260, "precision": "exact" }, "end": { "year": 265, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四·魏书四·三少帝纪·陈留王：景元元年（260）六月甲寅即皇帝位，咸熙二年（265）十二月壬戌禅位于晋" }], "confidence": "high" }
   ],
   "reignVacancies": []
 }

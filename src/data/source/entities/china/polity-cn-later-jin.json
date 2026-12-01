@@ -62,7 +62,8 @@
       "description": "后晋高祖（石敬瑭），后晋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷七十五至卷八十·晋书一至六·高祖本纪一至六：天福元年（936）十一月契丹册立为大晋皇帝、御北京崇元殿改元，天福七年（942）六月崩"
         }
       ]
     },
@@ -77,7 +78,8 @@
       "description": "后晋出帝（石重贵），后晋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷八十一至卷八十五·晋书七至十一·少帝本纪一至五：天福七年（942）六月即皇帝位，开运三年十二月至次年（947）正月契丹入汴被废北迁"
         }
       ]
     }
@@ -106,7 +108,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷七十五至卷八十·晋书一至六·高祖本纪一至六：天福元年（936）十一月契丹册立为大晋皇帝、御北京崇元殿改元，天福七年（942）六月崩"
         }
       ],
       "confidence": "medium"
@@ -134,7 +137,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷八十一至卷八十五·晋书七至十一·少帝本纪一至五：天福七年（942）六月即皇帝位，开运三年十二月至次年（947）正月契丹入汴被废北迁"
         }
       ],
       "confidence": "medium"

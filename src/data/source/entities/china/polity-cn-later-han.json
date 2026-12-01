@@ -63,7 +63,8 @@
       "description": "后汉高祖（刘知远），后汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷九十九至卷一百·汉书一至二·高祖本纪上/下：天福十二年（947）二月太原称皇帝，乾祐元年（948）正月崩于万岁殿"
         }
       ]
     },
@@ -78,7 +79,8 @@
       "description": "后汉隐帝（刘承祐），后汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百一至卷一百三·汉书三至五·隐帝本纪上/中/下：乾祐元年（948）二月即皇帝位，乾祐三年十一月（950年末）出逃赵村遇害（次年951年正月郭威代汉）"
         }
       ]
     }
@@ -107,7 +109,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷九十九至卷一百·汉书一至二·高祖本纪上/下：天福十二年（947）二月太原称皇帝，乾祐元年（948）正月崩于万岁殿"
         }
       ],
       "confidence": "medium"
@@ -135,7 +138,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百一至卷一百三·汉书三至五·隐帝本纪上/中/下：乾祐元年（948）二月即皇帝位，乾祐三年十一月（950年末）出逃赵村遇害（次年951年正月郭威代汉）"
         }
       ],
       "confidence": "medium"

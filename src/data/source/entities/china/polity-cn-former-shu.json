@@ -58,7 +58,8 @@
       "description": "前蜀高祖（王建），前蜀在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十三·前蜀世家第三·王建：907年九月即皇帝位于成都、次年改元武成，光天元年（918）六月卒"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "前蜀后主（王衍），前蜀在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十三·前蜀世家第三·王建（附子衍）：光天元年（918）六月即皇帝位，同光三年（925）十一月后唐魏王继岌入蜀、王衍降"
         }
       ]
     }
@@ -102,7 +104,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十三·前蜀世家第三·王建：907年九月即皇帝位于成都、次年改元武成，光天元年（918）六月卒"
         }
       ],
       "confidence": "medium"
@@ -130,7 +133,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十三·前蜀世家第三·王建（附子衍）：光天元年（918）六月即皇帝位，同光三年（925）十一月后唐魏王继岌入蜀、王衍降"
         }
       ],
       "confidence": "medium"

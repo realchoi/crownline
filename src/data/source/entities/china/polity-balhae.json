@@ -67,7 +67,16 @@
       "description": "渤海高王（大祚荣），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：圣历中（698）自立为振国王，先天二年（713）受册渤海郡王，开元七年（719）卒"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：大祚荣建国自号震国王，开元七年（719）死，私谥高王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Ko / Tae Choyŏng（大祚荣，698—719）"
         }
       ]
     },
@@ -82,7 +91,16 @@
       "description": "渤海武王（大武艺），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：开元七年（719）子武艺立、改元仁安，死后私谥武王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：开元七年袭封、开元二十五年（737）武艺病死"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Mu / Tae Muye（大武艺，719—737）"
         }
       ]
     },
@@ -97,7 +115,12 @@
       "description": "渤海文王（大钦茂），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：子钦茂立改元大兴，宝应元年（762）诏进渤海国王，贞元中（793）死，私谥文王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Mun / Tae Hŭmmu（大钦茂，737—793）"
         }
       ]
     },
@@ -110,7 +133,12 @@
       "description": "大元义，渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：钦茂死，子宏临早死，族弟元义立一岁（793），猜虐为国人所杀"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Wŏnŭi（大元义，793）"
         }
       ]
     },
@@ -125,7 +153,12 @@
       "description": "渤海成王（大华玙），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：国人推宏临子华玙为王，复还上京、改元中兴，死谥成王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Sŏng / Tae Hwayŏ（大华玙，793—794）"
         }
       ]
     },
@@ -140,7 +173,16 @@
       "description": "渤海康王（大嵩璘），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：钦茂少子嵩邻（旧唐书作嵩璘）立，改元正历，死谥康王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：贞元十一年（795）册封大嵩璘，元和四年（809）卒"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Kang / Tae Sungnin（大嵩璘，794—809）"
         }
       ]
     },
@@ -155,7 +197,16 @@
       "description": "渤海定王（大元瑜），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：子元瑜立，改元永德，死谥定王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：元和四年（809）以大元瑜嗣王，元和七年（812）卒"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Chŏng / Tae Wŏnyu（大元瑜，809—812）"
         }
       ]
     },
@@ -170,7 +221,16 @@
       "description": "渤海僖王（大言义），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：弟言义立，改元朱雀，死谥僖王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：元和八年（813）正月授大言义渤海国王，十三年（818）告哀、五月册大明忠（实卒于817年末）"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Hŭi / Tae Ŏnŭi（大言义，812—817）"
         }
       ]
     },
@@ -185,7 +245,12 @@
       "description": "渤海简王（大明忠），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：弟明忠立，改元太始，立一岁死，谥简王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Kan / Tae Myŏngch'ung（大明忠，817—818）"
         }
       ]
     },
@@ -200,7 +265,12 @@
       "description": "渤海宣王（大仁秀），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：从父仁秀立，改元建兴、讨伐海北诸部开大境宇，大和四年（830）死，谥宣王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Sŏn / Tae Insu（大仁秀，818—830）"
         }
       ]
     },
@@ -213,7 +283,12 @@
       "description": "大彝震，渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：大和四年（830）仁秀死、孙彝震立，改元咸和，终文宗、武宗世朝贡不绝"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Ijin（大彝震，830—857）"
         }
       ]
     },
@@ -226,7 +301,12 @@
       "description": "大虔晃，渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：彝震死，弟虔晃立"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Kŏnhwang（大虔晃，857—871）"
         }
       ]
     },
@@ -239,7 +319,12 @@
       "description": "大玄锡，渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：虔晃死、玄锡立，咸通时三朝献（唐末以后史失其传）"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Hyŏnsŏk（大玄锡，871—895）"
         }
       ]
     },
@@ -252,7 +337,8 @@
       "description": "大玮瑎，渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Wihae（大玮瑎，895—906；新旧唐书阙载，据唐会要及日韩史料考订）"
         }
       ]
     },
@@ -267,7 +353,12 @@
       "description": "大諲譔（渤海末王），渤海国在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-liao-shi",
+          "locator": "卷二·太祖本纪下·天显元年（926）正月：契丹围忽汗城，渤海王大諲譔请降，渤海亡"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "The Fall of Parhae (pp. 53–61)；Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Insŏn（大諲譔，906—926）"
         }
       ]
     }
@@ -296,7 +387,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：圣历中（698）自立为振国王，先天二年（713）受册渤海郡王，开元七年（719）卒"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：大祚荣建国自号震国王，开元七年（719）死，私谥高王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Ko / Tae Choyŏng（大祚荣，698—719）"
         }
       ],
       "confidence": "medium"
@@ -324,7 +424,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：开元七年（719）子武艺立、改元仁安，死后私谥武王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：开元七年袭封、开元二十五年（737）武艺病死"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Mu / Tae Muye（大武艺，719—737）"
         }
       ],
       "confidence": "medium"
@@ -352,7 +461,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：子钦茂立改元大兴，宝应元年（762）诏进渤海国王，贞元中（793）死，私谥文王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Mun / Tae Hŭmmu（大钦茂，737—793）"
         }
       ],
       "confidence": "medium"
@@ -380,7 +494,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：钦茂死，子宏临早死，族弟元义立一岁（793），猜虐为国人所杀"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Wŏnŭi（大元义，793）"
         }
       ],
       "confidence": "medium"
@@ -408,7 +527,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：国人推宏临子华玙为王，复还上京、改元中兴，死谥成王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Sŏng / Tae Hwayŏ（大华玙，793—794）"
         }
       ],
       "confidence": "medium"
@@ -436,7 +560,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：钦茂少子嵩邻（旧唐书作嵩璘）立，改元正历，死谥康王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：贞元十一年（795）册封大嵩璘，元和四年（809）卒"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Kang / Tae Sungnin（大嵩璘，794—809）"
         }
       ],
       "confidence": "medium"
@@ -464,7 +597,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：子元瑜立，改元永德，死谥定王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：元和四年（809）以大元瑜嗣王，元和七年（812）卒"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Chŏng / Tae Wŏnyu（大元瑜，809—812）"
         }
       ],
       "confidence": "medium"
@@ -492,7 +634,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：弟言义立，改元朱雀，死谥僖王"
+        },
+        {
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一百九十九下·渤海靺鞨传：元和八年（813）正月授大言义渤海国王，十三年（818）告哀、五月册大明忠（实卒于817年末）"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Hŭi / Tae Ŏnŭi（大言义，812—817）"
         }
       ],
       "confidence": "medium"
@@ -520,7 +671,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：弟明忠立，改元太始，立一岁死，谥简王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Kan / Tae Myŏngch'ung（大明忠，817—818）"
         }
       ],
       "confidence": "medium"
@@ -548,7 +704,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：从父仁秀立，改元建兴、讨伐海北诸部开大境宇，大和四年（830）死，谥宣王"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：King Sŏn / Tae Insu（大仁秀，818—830）"
         }
       ],
       "confidence": "medium"
@@ -576,7 +737,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：大和四年（830）仁秀死、孙彝震立，改元咸和，终文宗、武宗世朝贡不绝"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Ijin（大彝震，830—857）"
         }
       ],
       "confidence": "medium"
@@ -604,7 +770,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：彝震死，弟虔晃立"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Kŏnhwang（大虔晃，857—871）"
         }
       ],
       "confidence": "medium"
@@ -632,7 +803,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百一十九·渤海传：虔晃死、玄锡立，咸通时三朝献（唐末以后史失其传）"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Hyŏnsŏk（大玄锡，871—895）"
         }
       ],
       "confidence": "medium"
@@ -660,7 +836,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Wihae（大玮瑎，895—906；新旧唐书阙载，据唐会要及日韩史料考订）"
         }
       ],
       "confidence": "medium"
@@ -688,7 +865,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-balhae-rulers"
+          "sourceId": "source-wikisource-liao-shi",
+          "locator": "卷二·太祖本纪下·天显元年（926）正月：契丹围忽汗城，渤海王大諲譔请降，渤海亡"
+        },
+        {
+          "sourceId": "source-new-history-parhae-2012",
+          "locator": "The Fall of Parhae (pp. 53–61)；Timeline of Parhae History (pp. 189–194)；Lineage Chart of Parhae Kings (p. 195)：Tae Insŏn（大諲譔，906—926）"
         }
       ],
       "confidence": "medium"

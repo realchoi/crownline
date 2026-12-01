@@ -58,7 +58,8 @@
       "description": "前凉武王（张轨），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨：永宁初（301）出为护羌校尉、凉州刺史，在州十三年（314，本卷未书建兴二年五月）寝疾卒、年六十"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "前凉昭王（张寔），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张寔）：张轨卒（314，本卷未书建兴二年）州人推摄父位授凉州刺史、西平公，在位六年，下节张茂条记太兴三年（320）寔既遇害"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "前凉成王（张茂），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张茂）：太兴三年（320）寔遇害后州人推为凉州牧，本卷作太宁三年（325，通鉴系太宁二年/324年）卒"
         }
       ]
     },
@@ -103,7 +106,8 @@
       "description": "前凉文王（张骏），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张骏）：张茂卒（324，前节作太宁三年）嗣位、后自称假凉王，下节重华条记父卒以永和二年（346）自称"
         }
       ]
     },
@@ -118,7 +122,8 @@
       "description": "前凉桓王（张重华），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张重华）：永和二年（346）自称凉州牧、西平公、假凉王，后卒、年二十七（本卷作在位十一年、未书永和九年）"
         }
       ]
     },
@@ -133,7 +138,8 @@
       "description": "张曜灵（西平哀公），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张耀灵）：重华卒（353，本卷未书永和九年）年十岁嗣事称西平公，旋为伯父张祚所废杀"
         }
       ]
     },
@@ -148,7 +154,8 @@
       "description": "张祚（前凉威王），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张祚）：废张耀灵自立称凉公、永和十年（354）僭称帝位改建兴四十二年为和平元年，篡立三年（355，本卷未书永和十一年九月）政变被杀"
         }
       ]
     },
@@ -163,7 +170,8 @@
       "description": "张玄靓（前凉冲王），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张玄靓）：张祚死（355）推立为凉州牧、西平公并复称建兴四十三年，兴宁元年（363）为叔父张天锡所害"
         }
       ]
     },
@@ -178,7 +186,8 @@
       "description": "张天锡（西平悼公），前凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张天锡）：兴宁元年（363）嗣立凉州牧、西平公，太元元年（376）前秦军至降秦"
         }
       ]
     }
@@ -208,7 +217,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨：永宁初（301）出为护羌校尉、凉州刺史，在州十三年（314，本卷未书建兴二年五月）寝疾卒、年六十"
         }
       ],
       "confidence": "medium"
@@ -237,7 +247,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张寔）：张轨卒（314，本卷未书建兴二年）州人推摄父位授凉州刺史、西平公，在位六年，下节张茂条记太兴三年（320）寔既遇害"
         }
       ],
       "confidence": "medium"
@@ -266,7 +277,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张茂）：太兴三年（320）寔遇害后州人推为凉州牧，本卷作太宁三年（325，通鉴系太宁二年/324年）卒"
         }
       ],
       "confidence": "medium"
@@ -295,7 +307,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张骏）：张茂卒（324，前节作太宁三年）嗣位、后自称假凉王，下节重华条记父卒以永和二年（346）自称"
         }
       ],
       "confidence": "medium"
@@ -324,7 +337,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张重华）：永和二年（346）自称凉州牧、西平公、假凉王，后卒、年二十七（本卷作在位十一年、未书永和九年）"
         }
       ],
       "confidence": "medium"
@@ -353,7 +367,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张耀灵）：重华卒（353，本卷未书永和九年）年十岁嗣事称西平公，旋为伯父张祚所废杀"
         }
       ],
       "confidence": "medium"
@@ -382,7 +397,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张祚）：废张耀灵自立称凉公、永和十年（354）僭称帝位改建兴四十二年为和平元年，篡立三年（355，本卷未书永和十一年九月）政变被杀"
         }
       ],
       "confidence": "medium"
@@ -411,7 +427,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张玄靓）：张祚死（355）推立为凉州牧、西平公并复称建兴四十三年，兴宁元年（363）为叔父张天锡所害"
         }
       ],
       "confidence": "medium"
@@ -440,7 +457,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十六·列传第五十六·张轨（附张天锡）：兴宁元年（363）嗣立凉州牧、西平公，太元元年（376）前秦军至降秦"
         }
       ],
       "confidence": "medium"

@@ -58,7 +58,8 @@
       "description": "前秦景明帝（苻健），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十二·载记第十二·苻健：永和七年（351）称天王改元皇始、次年称皇帝，在位四年（355，本卷未书永和十一年）死"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "苻生（越厉王），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十二·载记第十二·苻生：苻健卒僭即皇帝位改年寿光（本卷作永和十二年，通鉴系永和十一年/355年），在位二年（357）为苻坚废为越王旋杀之"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "前秦宣昭帝（苻坚），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十三至卷一百十四·载记第十三至第十四·苻坚上/下：升平元年（357）称大秦天王改元永兴，太元十年（385）为姚苌所缢杀"
         }
       ]
     },
@@ -103,7 +106,8 @@
       "description": "前秦哀平帝（苻丕），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻丕：太元十年（385）闻苻坚死即皇帝位于晋阳改元太安，在位二年（386，本卷未书太元十一年）南奔为冯该斩杀"
         }
       ]
     },
@@ -118,7 +122,8 @@
       "description": "前秦高帝（苻登），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻登：太元十一年（386）即皇帝位于南安改元太初，太元十九年（394）败死于姚兴"
         }
       ]
     },
@@ -133,7 +138,8 @@
       "description": "苻崇（前秦末主），前秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻登（附太子崇）：太元十九年（394）苻登败死后崇奔湟中僭称尊号改元延初，旋为乞伏乾归所逐而死"
         }
       ]
     }
@@ -163,7 +169,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十二·载记第十二·苻健：永和七年（351）称天王改元皇始、次年称皇帝，在位四年（355，本卷未书永和十一年）死"
         }
       ],
       "confidence": "medium"
@@ -192,7 +199,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十二·载记第十二·苻生：苻健卒僭即皇帝位改年寿光（本卷作永和十二年，通鉴系永和十一年/355年），在位二年（357）为苻坚废为越王旋杀之"
         }
       ],
       "confidence": "medium"
@@ -221,7 +229,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十三至卷一百十四·载记第十三至第十四·苻坚上/下：升平元年（357）称大秦天王改元永兴，太元十年（385）为姚苌所缢杀"
         }
       ],
       "confidence": "medium"
@@ -250,7 +259,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻丕：太元十年（385）闻苻坚死即皇帝位于晋阳改元太安，在位二年（386，本卷未书太元十一年）南奔为冯该斩杀"
         }
       ],
       "confidence": "medium"
@@ -279,7 +289,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻登：太元十一年（386）即皇帝位于南安改元太初，太元十九年（394）败死于姚兴"
         }
       ],
       "confidence": "medium"
@@ -308,7 +319,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十五·载记第十五·苻登（附太子崇）：太元十九年（394）苻登败死后崇奔湟中僭称尊号改元延初，旋为乞伏乾归所逐而死"
         }
       ],
       "confidence": "medium"

@@ -73,7 +73,8 @@
       "description": "西秦宣烈王（乞伏国仁），西秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏国仁：太元十年（385）自称大都督、大将军、大单于、领秦河二州牧改元建义，太元十三年（388）卒"
         }
       ]
     },
@@ -88,7 +89,12 @@
       "description": "西秦武元王（乞伏乾归），西秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏乾归：太元十三年（388）嗣立称河南王改元太初，降后秦后复称秦王改元更始（本卷作义熙三年），后为乞伏公府所弑"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十一（隆安四年/400年八月乾归降后秦）、卷一百十五（义熙五年/409年复称秦王）与卷一百一十六（义熙八年/412年六月遇弑）"
         }
       ]
     },
@@ -103,7 +109,16 @@
       "description": "西秦文昭王（乞伏炽磐），西秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏炽磐：讨平乞伏公府即河南王位改元永康、元熙元年（419）改元建弘，卷末书以宋元嘉四年（427，魏书与通鉴系428年）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·鲜卑乞伏国仁传（附乞伏炽磐）：嗣立改元永康、建弘，神䴥元年（428）卒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十六（义熙八年/412年八月嗣立）至卷一百二十一（元嘉五年/428年五月卒）"
         }
       ]
     },
@@ -118,7 +133,12 @@
       "description": "乞伏暮末（西秦末主），西秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·鲜卑乞伏国仁传（附乞伏暮末）：嗣立改年永洪（避魏讳，通鉴作永弘），神䴥四年（431）出降胡夏、西秦亡"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉五年/428年五月嗣位）至卷一百二十二（元嘉八年/431年六月夏主杀乞伏暮末）"
         }
       ]
     }
@@ -147,7 +167,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏国仁：太元十年（385）自称大都督、大将军、大单于、领秦河二州牧改元建义，太元十三年（388）卒"
         }
       ],
       "confidence": "medium"
@@ -185,7 +206,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏乾归：太元十三年（388）嗣立称河南王改元太初，降后秦后复称秦王改元更始（本卷作义熙三年），后为乞伏公府所弑"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十一（隆安四年/400年八月乾归降后秦）、卷一百十五（义熙五年/409年复称秦王）与卷一百一十六（义熙八年/412年六月遇弑）"
         }
       ],
       "confidence": "medium"
@@ -213,7 +239,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·乞伏炽磐：讨平乞伏公府即河南王位改元永康、元熙元年（419）改元建弘，卷末书以宋元嘉四年（427，魏书与通鉴系428年）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·鲜卑乞伏国仁传（附乞伏炽磐）：嗣立改元永康、建弘，神䴥元年（428）卒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十六（义熙八年/412年八月嗣立）至卷一百二十一（元嘉五年/428年五月卒）"
         }
       ],
       "confidence": "medium"
@@ -241,7 +276,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·鲜卑乞伏国仁传（附乞伏暮末）：嗣立改年永洪（避魏讳，通鉴作永弘），神䴥四年（431）出降胡夏、西秦亡"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉五年/428年五月嗣位）至卷一百二十二（元嘉八年/431年六月夏主杀乞伏暮末）"
         }
       ],
       "confidence": "medium"

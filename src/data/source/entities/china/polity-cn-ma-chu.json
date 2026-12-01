@@ -59,7 +59,8 @@
       "description": "楚武穆王（马殷），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷：梁太祖即位（907）封楚王，长兴元年（930）卒"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "衡阳王（马希声），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希声）：长兴元年（930）嗣立，长兴三年（932）卒"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "楚文昭王（马希范），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希范）：长兴三年（932）嗣楚王位，开运四年（947）卒"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "楚废王（马希广），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希广）：开运四年（947）嗣立，乾祐三年（950）马希萼克长沙缢杀之"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "楚恭孝王（马希萼），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希萼）：乾祐三年（950）入长沙自立称楚王，广顺元年（951）为马希崇等所囚"
         }
       ]
     },
@@ -134,7 +139,12 @@
       "description": "马希崇（楚末主），马楚在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希崇）：广顺元年（951）囚马希萼自立，同年南唐边镐入楚、尽迁马氏于金陵"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百九十·广顺元年（951）九月至十一月：马希崇囚希萼称留后，旋降于南唐"
         }
       ]
     }
@@ -163,7 +173,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷：梁太祖即位（907）封楚王，长兴元年（930）卒"
         }
       ],
       "confidence": "medium"
@@ -191,7 +202,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希声）：长兴元年（930）嗣立，长兴三年（932）卒"
         }
       ],
       "confidence": "medium"
@@ -219,7 +231,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希范）：长兴三年（932）嗣楚王位，开运四年（947）卒"
         }
       ],
       "confidence": "medium"
@@ -247,7 +260,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希广）：开运四年（947）嗣立，乾祐三年（950）马希萼克长沙缢杀之"
         }
       ],
       "confidence": "medium"
@@ -275,7 +289,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希萼）：乾祐三年（950）入长沙自立称楚王，广顺元年（951）为马希崇等所囚"
         }
       ],
       "confidence": "medium"
@@ -303,7 +318,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十六·楚世家第六·马殷（附子希崇）：广顺元年（951）囚马希萼自立，同年南唐边镐入楚、尽迁马氏于金陵"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百九十·广顺元年（951）九月至十一月：马希崇囚希萼称留后，旋降于南唐"
         }
       ],
       "confidence": "medium"

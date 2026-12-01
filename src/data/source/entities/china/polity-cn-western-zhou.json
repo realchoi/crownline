@@ -60,7 +60,16 @@
       "description": "周武王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：武王牧野克商建周，克殷后二年有疾旋崩（原典无共和前公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1049/1045—前1043（以约前1045年为克商年，与本库所采前1046年克商口径差1年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周武王年表作前1046—前1043（与本库采用口径一致）"
         }
       ]
     },
@@ -73,7 +82,16 @@
       "description": "周成王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：成王诵少立，周公摄行政当国、平三监之乱并营洛邑"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1042/1035—前1006（本库采用约前1042—前1006）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周成王年表作前1042—前1021（与本库所采Shaughnessy口径前1042—前1006存在分歧）"
         }
       ]
     },
@@ -86,7 +104,16 @@
       "description": "周康王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：成王崩，召公、毕公率诸侯立太子钊为康王，成康之际刑错四十余年不用"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1005/1003—前978（本库采用约前1005—前978）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周康王年表作前1020—前996（与本库所采Shaughnessy口径前1005—前978存在分歧）"
         }
       ]
     },
@@ -99,7 +126,16 @@
       "description": "周昭王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：康王卒，子昭王瑕立，南巡狩不返卒于江上"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前977/975—前957（本库采用约前977—前957）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周昭王年表作前995—前977（与本库所采Shaughnessy口径前977—前957存在分歧）"
         }
       ]
     },
@@ -112,7 +148,16 @@
       "description": "周穆王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：立昭王子满为穆王，作《臩命》、征犬戎，立五十五年崩"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前956—前918（本库采用约前956—前918）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周穆王年表作前976—前922（与本库所采Shaughnessy口径前956—前918存在分歧）"
         }
       ]
     },
@@ -125,7 +170,16 @@
       "description": "周共王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：穆王崩，子共王繄扈立"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前917/915—前900（本库采用约前917—前900）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周共王年表作前922—前900（与本库所采Shaughnessy口径前917—前900存在分歧）"
         }
       ]
     },
@@ -138,7 +192,16 @@
       "description": "周懿王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：共王崩，子懿王囏（作艰）立，懿王之时王室遂衰"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前899/897—前873（本库采用约前899—前873）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周懿王年表作前899—前892（与本库所采Shaughnessy口径前899—前873存在分歧）"
         }
       ]
     },
@@ -151,7 +214,16 @@
       "description": "周孝王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：懿王崩，共王弟辟方立，是为孝王"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前872?—前866（本库采用约前872—前866）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周孝王年表作前891—前886（与本库所采Shaughnessy口径前872—前866存在分歧）"
         }
       ]
     },
@@ -164,7 +236,16 @@
       "description": "周夷王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：孝王崩，诸侯复立懿王太子燮，是为夷王"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前865—前858（本库采用约前865—前858）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周夷王年表作前885—前878（与本库所采Shaughnessy口径前865—前858存在分歧）"
         }
       ]
     },
@@ -177,7 +258,16 @@
       "description": "周厉王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：夷王崩，子厉王胡立；三十七年国人叛，王出奔于彘（次年前841年为共和元年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前857/853—前842/828（本库取奔彘前约前857—前842，前841年入共和）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周厉王年表作前877—前841（与本库所采Shaughnessy口径前857—前842存在分歧）"
         }
       ]
     },
@@ -190,7 +280,12 @@
       "description": "周宣王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（共和十四年厉王死于彘，二相立太子静为宣王，四十六年崩）与卷十四·十二诸侯年表（宣王元年/前827年至四十六年/前782年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：西周宣王（前827—前782）确年"
         }
       ]
     },
@@ -203,7 +298,12 @@
       "description": "周幽王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（宣王崩，子幽王宫湦立，申侯与犬戎攻杀幽王骊山下）与卷十四·十二诸侯年表（幽王元年/前781年至十一年/前771年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：西周幽王（前781—前771）与镐京覆亡"
         }
       ]
     }
@@ -232,11 +332,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：武王牧野克商建周，克殷后二年有疾旋崩（原典无共和前公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1049/1045—前1043（以约前1045年为克商年，与本库所采前1046年克商口径差1年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周武王年表作前1046—前1043（与本库采用口径一致）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用夏商周断代工程前1046—前1043口径（Shaughnessy 1999 作前1049/1045—前1043，详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-cheng",
@@ -261,11 +370,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：成王诵少立，周公摄行政当国、平三监之乱并营洛邑"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1042/1035—前1006（本库采用约前1042—前1006）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周成王年表作前1042—前1021（与本库所采Shaughnessy口径前1042—前1006存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-kang",
@@ -290,11 +408,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：成王崩，召公、毕公率诸侯立太子钊为康王，成康之际刑错四十余年不用"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前1005/1003—前978（本库采用约前1005—前978）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周康王年表作前1020—前996（与本库所采Shaughnessy口径前1005—前978存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-zhao",
@@ -319,11 +446,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：康王卒，子昭王瑕立，南巡狩不返卒于江上"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前977/975—前957（本库采用约前977—前957）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周昭王年表作前995—前977（与本库所采Shaughnessy口径前977—前957存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-mu",
@@ -348,11 +484,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：立昭王子满为穆王，作《臩命》、征犬戎，立五十五年崩"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前956—前918（本库采用约前956—前918）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周穆王年表作前976—前922（与本库所采Shaughnessy口径前956—前918存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-gong",
@@ -377,11 +522,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：穆王崩，子共王繄扈立"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前917/915—前900（本库采用约前917—前900）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周共王年表作前922—前900（与本库所采Shaughnessy口径前917—前900存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-yi-1",
@@ -406,11 +560,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：共王崩，子懿王囏（作艰）立，懿王之时王室遂衰"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前899/897—前873（本库采用约前899—前873）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周懿王年表作前899—前892（与本库所采Shaughnessy口径前899—前873存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-xiao",
@@ -435,11 +598,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：懿王崩，共王弟辟方立，是为孝王"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前872?—前866（本库采用约前872—前866）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周孝王年表作前891—前886（与本库所采Shaughnessy口径前872—前866存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-yi-2",
@@ -464,11 +636,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：孝王崩，诸侯复立懿王太子燮，是为夷王"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前865—前858（本库采用约前865—前858）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周夷王年表作前885—前878（与本库所采Shaughnessy口径前865—前858存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-li",
@@ -493,11 +674,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪：夷王崩，子厉王胡立；三十七年国人叛，王出奔于彘（次年前841年为共和元年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Introduction (Loewe & Shaughnessy, pp. 1–36): Calendar and Chronology (Shaughnessy), pp. 19–29 与 Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：Shaughnessy西周王年方案作前857/853—前842/828（本库取奔彘前约前857—前842，前841年入共和）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程西周厉王年表作前877—前841（与本库所采Shaughnessy口径前857—前842存在分歧）"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "西周共和前王年存在多种重建方案；本记录采用 Shaughnessy (1999)《剑桥中国先秦史》口径，夏商周断代工程 / Lee (2002) 方案存在分歧（详见来源定位）。"
     },
     {
       "id": "reign-cn-western-zhou-xuan",
@@ -522,7 +712,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（共和十四年厉王死于彘，二相立太子静为宣王，四十六年崩）与卷十四·十二诸侯年表（宣王元年/前827年至四十六年/前782年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：西周宣王（前827—前782）确年"
         }
       ],
       "confidence": "high"
@@ -550,7 +745,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-cambridge-ancient-china"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（宣王崩，子幽王宫湦立，申侯与犬戎攻杀幽王骊山下）与卷十四·十二诸侯年表（幽王元年/前781年至十一年/前771年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 5 (Shaughnessy): Western Zhou History, pp. 292–351：西周幽王（前781—前771）与镐京覆亡"
         }
       ],
       "confidence": "high"

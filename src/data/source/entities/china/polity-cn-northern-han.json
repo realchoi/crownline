@@ -59,7 +59,8 @@
       "description": "北汉世祖（刘崇），北汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（初名崇）：广顺元年（951）正月即皇帝位于太原、仍称乾祐年号，显德元年（954）十一月卒"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "北汉睿宗（刘钧），北汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附子承钧，宋史作钧）：显德元年（954）十一月嗣位、改乾祐十年（957）为天会元年，立十三年（968）病卒"
         }
       ]
     },
@@ -89,7 +91,12 @@
       "description": "北汉少主（刘继恩），北汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附承钧养子继恩）：968年承钧卒嗣立，九月为侯霸荣所杀"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十二·北汉刘氏世家：开宝元年（968）刘钧卒、继恩立，九月遇弑"
         }
       ]
     },
@@ -104,7 +111,12 @@
       "description": "北汉英武帝（刘继元），北汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附承钧养子继元）：968年继恩遇杀后立、改元广运，太平兴国四年（979）宋师北征、继元出降"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十二·北汉刘氏世家：开宝元年（968）九月继元立，太平兴国四年（979）五月出降"
         }
       ]
     }
@@ -133,7 +145,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（初名崇）：广顺元年（951）正月即皇帝位于太原、仍称乾祐年号，显德元年（954）十一月卒"
         }
       ],
       "confidence": "medium"
@@ -161,7 +174,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附子承钧，宋史作钧）：显德元年（954）十一月嗣位、改乾祐十年（957）为天会元年，立十三年（968）病卒"
         }
       ],
       "confidence": "medium"
@@ -189,7 +203,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附承钧养子继恩）：968年承钧卒嗣立，九月为侯霸荣所杀"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十二·北汉刘氏世家：开宝元年（968）刘钧卒、继恩立，九月遇弑"
         }
       ],
       "confidence": "medium"
@@ -217,7 +236,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷七十·东汉世家第十·刘旻（附承钧养子继元）：968年继恩遇杀后立、改元广运，太平兴国四年（979）宋师北征、继元出降"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十二·北汉刘氏世家：开宝元年（968）九月继元立，太平兴国四年（979）五月出降"
         }
       ],
       "confidence": "medium"

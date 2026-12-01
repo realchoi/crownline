@@ -1,0 +1,102 @@
+[
+  {
+    "id": "source-wikisource-beishi",
+    "title": "北史",
+    "sourceType": "primary",
+    "citation": "李延寿撰：《北史》，维基文库点校本；用于校订西魏文帝元宝炬、废帝元钦、恭帝元廓在位纪年（卷五·魏本纪第五）及北魏末期帝系。",
+    "authors": ["李延寿"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%8C%97%E5%8F%B2",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-wikisource-nanshi",
+    "title": "南史",
+    "sourceType": "primary",
+    "citation": "李延寿撰：《南史》，维基文库点校本；用于校订南梁侯景之乱后豫章王萧栋、贞阳侯萧渊明即位与废黜纪年（卷八·梁本纪下第八）。",
+    "authors": ["李延寿"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E5%8F%B2",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-wikisource-nanzhao-yeshi",
+    "title": "南诏野史（胡蔚本）",
+    "sourceType": "primary",
+    "citation": "杨慎辑、胡蔚订正：《南诏野史（胡蔚本）》，维基文库点校本；用于校订大理国段氏二十二主及高昇泰大中国阶段世系、年号与起讫纪年。",
+    "authors": ["杨慎", "胡蔚"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E8%A9%94%E9%87%8E%E5%8F%B2_(%E8%83%A1%E8%94%9A%E6%9C%AC)",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-wikisource-dianzaiji",
+    "title": "滇载记",
+    "sourceType": "primary",
+    "citation": "杨慎撰：《滇载记》，维基文库点校本；用于交叉核对南诏与大理历代君主世系、年号及明代滇籍传统纪年口径。",
+    "authors": ["杨慎"],
+    "publisher": "维基文库（Wikisource）",
+    "url": "https://zh.wikisource.org/wiki/%E6%BB%87%E8%BC%89%E8%A8%98",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-lee-early-china-chronology-2002",
+    "title": "Building the Chronology of Early Chinese History",
+    "sourceType": "secondary",
+    "citation": "Yun Kuen Lee, 'Building the Chronology of Early Chinese History', Asian Perspectives 41(1) (2002), pp. 15–42；综述并评析夏商周断代工程的晚商九王（武丁至帝辛）与西周诸王估年表及替代年代讨论。",
+    "authors": ["Yun Kuen Lee"],
+    "publisher": "University of Hawai'i Press (Project MUSE)",
+    "url": "https://doi.org/10.1353/asi.2002.0006",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-new-history-parhae-2012",
+    "title": "A New History of Parhae",
+    "sourceType": "secondary",
+    "citation": "The Northeast Asian History Foundation (ed.), John B. Duncan (trans.), A New History of Parhae (Leiden: Brill / Global Oriental, 2012)；用于校订渤海国全部十五王世系与起讫年代（Timeline of Parhae History, pp. 189–194；Lineage Chart of Parhae Kings, p. 195；The Fall of Parhae, pp. 53–61）。",
+    "authors": ["John B. Duncan"],
+    "publisher": "Brill",
+    "url": "https://doi.org/10.1163/9789004242999",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-van-schaik-tibet-2011",
+    "title": "Tibet: A History",
+    "sourceType": "secondary",
+    "citation": "Sam van Schaik, Tibet: A History (New Haven: Yale University Press, 2011)；用于校订吐蕃帝国历代赞普世系与在位分期（Ch. 1: Tibet Appears, 600–700, pp. 1–20；Ch. 2: The Holy Buddhist Empire, 700–797, pp. 21–40；Ch. 3: Keepers of the Flame, 797–1054, pp. 41–60）。",
+    "authors": ["Sam van Schaik"],
+    "publisher": "Yale University Press",
+    "url": "https://doi.org/10.12987/9780300172171",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-daniels-nanzhao-2021",
+    "title": "Nanzhao as a Southeast Asian kingdom, c.738–902",
+    "sourceType": "secondary",
+    "citation": "Christian Daniels, 'Nanzhao as a Southeast Asian kingdom, c.738–902', Journal of Southeast Asian Studies 52(2) (2021), pp. 188–213；用于校订738—902年南诏历代君主统治脉络与政权终结。",
+    "authors": ["Christian Daniels"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0022463421000424",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-daniels-dali-2023",
+    "title": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200",
+    "sourceType": "secondary",
+    "citation": "Christian Daniels, 'Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200', Journal of Southeast Asian Studies 54(4) (2023), pp. 590–620；用于校订1140年代至1200年后理时期（段正严晚年动荡与1147年禅位背景、段正兴、段智兴）佛教王权及高氏相国共治体制。",
+    "authors": ["Christian Daniels"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/S0022463423000747",
+    "accessedAt": "2026-12-01"
+  },
+  {
+    "id": "source-cambridge-china-v10p1-1978",
+    "title": "The Cambridge History of China, Volume 10: Late Ch'ing, 1800–1911, Part 1",
+    "sourceType": "secondary",
+    "citation": "John K. Fairbank (ed.), The Cambridge History of China, Volume 10: Late Ch'ing, 1800–1911, Part 1 (Cambridge: Cambridge University Press, 1978)；用于校订晚清诸帝世系与慈安、慈禧两宫垂帘听政（Ch. 9 Liu: The Ch'ing Restoration, pp. 409–490；Genealogical chart, pp. 666–668）。",
+    "authors": ["John K. Fairbank"],
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/CHOL9780521214476",
+    "accessedAt": "2026-12-01"
+  }
+]

@@ -58,7 +58,8 @@
       "description": "吴越武肃王（钱镠），吴越在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠：开平元年（907）梁太祖封吴越王，长兴三年（932）卒"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "吴越文穆王（钱元瓘），吴越在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附子元瓘）：长兴三年（932）嗣吴越王位，天福六年（941）卒"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "吴越忠献王（钱弘佐），吴越在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子佐，避宋讳省弘字）：天福六年（941）嗣立，开运四年（947）卒"
         }
       ]
     },
@@ -103,7 +106,8 @@
       "description": "钱弘倧（吴越忠逊王），吴越在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子倧，避宋讳省弘字）：开运四年（947）嗣立，岁除为胡进思废黜"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "吴越忠懿王（钱俶），吴越在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子俶，避宋讳省弘字）：开运四年（947）岁除胡进思废倧迎立为吴越王，太平兴国三年（978）纳土归宋"
         }
       ]
     }
@@ -148,7 +153,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠：开平元年（907）梁太祖封吴越王，长兴三年（932）卒"
         }
       ],
       "confidence": "medium"
@@ -176,7 +182,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附子元瓘）：长兴三年（932）嗣吴越王位，天福六年（941）卒"
         }
       ],
       "confidence": "medium"
@@ -204,7 +211,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子佐，避宋讳省弘字）：天福六年（941）嗣立，开运四年（947）卒"
         }
       ],
       "confidence": "medium"
@@ -232,7 +240,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子倧，避宋讳省弘字）：开运四年（947）嗣立，岁除为胡进思废黜"
         }
       ],
       "confidence": "medium"
@@ -260,7 +269,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十七·吴越世家第七·钱镠（附元瓘子俶，避宋讳省弘字）：开运四年（947）岁除胡进思废倧迎立为吴越王，太平兴国三年（978）纳土归宋"
         }
       ],
       "confidence": "medium"

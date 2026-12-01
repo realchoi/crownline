@@ -56,7 +56,8 @@
       "description": "晋武帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷三·帝纪第三·世祖武帝：泰始元年（265）十二月受魏禅即皇帝位，太熙元年（290）四月崩"
         }
       ]
     },
@@ -69,7 +70,8 @@
       "description": "晋惠帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷四·帝纪第四·孝惠帝：太熙元年（290）四月即皇帝位，光熙元年（306）十一月崩"
         }
       ]
     },
@@ -82,7 +84,8 @@
       "description": "晋怀帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷五·帝纪第五·孝怀帝：光熙元年（306）十一月即皇帝位，永嘉五年（311）六月洛阳陷被执北迁（永嘉七年/313年遇害）"
         }
       ]
     },
@@ -95,7 +98,8 @@
       "description": "晋愍帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷五·帝纪第五·孝愍帝：建兴元年（313）四月即皇帝位于长安，建兴四年（316）十一月长安出降（次年遇害）"
         }
       ]
     }
@@ -124,7 +128,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷三·帝纪第三·世祖武帝：泰始元年（265）十二月受魏禅即皇帝位，太熙元年（290）四月崩"
         }
       ],
       "confidence": "high"
@@ -152,7 +157,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷四·帝纪第四·孝惠帝：太熙元年（290）四月即皇帝位，光熙元年（306）十一月崩"
         }
       ],
       "confidence": "high"
@@ -180,7 +186,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷五·帝纪第五·孝怀帝：光熙元年（306）十一月即皇帝位，永嘉五年（311）六月洛阳陷被执北迁（永嘉七年/313年遇害）"
         }
       ],
       "confidence": "high"
@@ -208,7 +215,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷五·帝纪第五·孝愍帝：建兴元年（313）四月即皇帝位于长安，建兴四年（316）十一月长安出降（次年遇害）"
         }
       ],
       "confidence": "high"

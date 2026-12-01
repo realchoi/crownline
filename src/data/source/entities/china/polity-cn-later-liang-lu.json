@@ -62,7 +62,12 @@
       "description": "后凉懿武帝（吕光），后凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕光：据河西建元太安、称酒泉公/三河王/大凉天王，立子绍为天王自称太上皇帝，安帝隆安三年（399）死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百六·太元十一年（386）十二月（吕光自称凉州牧、酒泉公）至卷一百十一·隆安三年（399）十二月（吕光卒）"
         }
       ]
     },
@@ -77,7 +82,8 @@
       "description": "吕绍（后凉隐王），后凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕光/吕纂（附吕绍）：隆安三年（399）吕光疾笃传位于太子绍，立数日吕纂作乱，绍登紫阁自杀"
         }
       ]
     },
@@ -92,7 +98,8 @@
       "description": "后凉灵帝（吕纂），后凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕纂：逼杀吕绍僭即天王位改元咸宁（本卷作隆安四年/400年，通鉴系隆安三年/399年末），在位三年为吕超所杀（本卷作元兴元年/402年，通鉴系隆安五年/401年）"
         }
       ]
     },
@@ -107,7 +114,12 @@
       "description": "吕隆（后凉末主），后凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕隆：吕纂死后吕超迎立隆为天王改元神鼎（本卷作安帝元兴元年/402年，通鉴系隆安五年/401年），后归降后秦（卷末总记作元兴三年/404年，通鉴系元兴二年/403年）"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十二（隆安五年/401年二月吕隆即位）至卷一百十三（元兴二年/403年八月降后秦）"
         }
       ]
     }
@@ -137,7 +149,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕光：据河西建元太安、称酒泉公/三河王/大凉天王，立子绍为天王自称太上皇帝，安帝隆安三年（399）死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百六·太元十一年（386）十二月（吕光自称凉州牧、酒泉公）至卷一百十一·隆安三年（399）十二月（吕光卒）"
         }
       ],
       "confidence": "medium"
@@ -166,7 +183,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕光/吕纂（附吕绍）：隆安三年（399）吕光疾笃传位于太子绍，立数日吕纂作乱，绍登紫阁自杀"
         }
       ],
       "confidence": "medium"
@@ -195,7 +213,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕纂：逼杀吕绍僭即天王位改元咸宁（本卷作隆安四年/400年，通鉴系隆安三年/399年末），在位三年为吕超所杀（本卷作元兴元年/402年，通鉴系隆安五年/401年）"
         }
       ],
       "confidence": "medium"
@@ -224,7 +243,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十二·载记第二十二·吕隆：吕纂死后吕超迎立隆为天王改元神鼎（本卷作安帝元兴元年/402年，通鉴系隆安五年/401年），后归降后秦（卷末总记作元兴三年/404年，通鉴系元兴二年/403年）"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十二（隆安五年/401年二月吕隆即位）至卷一百十三（元兴二年/403年八月降后秦）"
         }
       ],
       "confidence": "medium"

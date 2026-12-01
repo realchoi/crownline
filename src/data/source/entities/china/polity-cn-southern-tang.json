@@ -60,7 +60,8 @@
       "description": "南唐烈祖（李昪），南唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪：天祚三年（937）受吴禅即皇帝位、改元昇元，昇元七年（943，本卷承昇元六年叙次）卒"
         }
       ]
     },
@@ -75,7 +76,8 @@
       "description": "南唐元宗（李璟），南唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪（附子景，即李璟）：943年嗣位改元保大、显德五年（958）去帝号称国主，建隆二年（961）六月迁南昌卒"
         }
       ]
     },
@@ -90,7 +92,8 @@
       "description": "南唐后主（李煜），南唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪（附景子煜）：建隆二年（961）六月嗣立于金陵，开宝八年（975）宋克金陵被俘至京师（975年末—976年初）"
         }
       ]
     }
@@ -120,7 +123,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪：天祚三年（937）受吴禅即皇帝位、改元昇元，昇元七年（943，本卷承昇元六年叙次）卒"
         }
       ],
       "confidence": "medium"
@@ -149,7 +153,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪（附子景，即李璟）：943年嗣位改元保大、显德五年（958）去帝号称国主，建隆二年（961）六月迁南昌卒"
         }
       ],
       "confidence": "medium"
@@ -179,7 +184,8 @@
       "note": "975年向北宋投降；按现有政权终点记录至976年。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十二·南唐世家第二·李昪（附景子煜）：建隆二年（961）六月嗣立于金陵，开宝八年（975）宋克金陵被俘至京师（975年末—976年初）"
         }
       ],
       "confidence": "medium"

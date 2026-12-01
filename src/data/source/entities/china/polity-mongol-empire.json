@@ -62,7 +62,12 @@
       "description": "成吉思汗（铁木真），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷一·太祖本纪：元年丙寅（1206）即皇帝位于斡难河之源称成吉思皇帝，二十二年丁亥（1227）七月崩于萨里川哈老徒之行宫"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1206—1227年成吉思汗统治"
         }
       ]
     },
@@ -75,7 +80,12 @@
       "description": "拖雷，摄政者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷一·太祖本纪（二十二年/1227年七月崩，睿宗监国）、卷二·太宗本纪（元年己丑/1229年八月奉太宗即位）与卷一百一十五·睿宗传（方太祖崩时拖雷实身任国事）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1227—1229年拖雷监国"
         }
       ]
     },
@@ -90,7 +100,12 @@
       "description": "窝阔台汗（窝阔台），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·太宗本纪：元年己丑（1229）八月即皇帝位于怯绿连河曲雕阿兰之地，十三年辛丑（1241）十一月崩于行殿"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1229—1241年窝阔台汗统治"
         }
       ]
     },
@@ -105,7 +120,12 @@
       "description": "乃马真后（脱列哥那），摄政者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·太宗本纪（壬寅/1242年皇后乃马真氏始称制）与卷一百一十四·后妃传一·昭慈皇后（岁辛丑/1241年十一月太宗崩，脱列哥那称制摄国者五年，丙午/1246年议立定宗）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1241—1246年乃马真后称制"
         }
       ]
     },
@@ -120,7 +140,12 @@
       "description": "贵由汗（贵由），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·定宗本纪：元年丙午（1246）秋七月即皇帝位于汪吉宿灭秃里之地，三年戊申（1248）春三月崩于横相乙儿之地"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1246—1248年贵由汗统治"
         }
       ]
     },
@@ -135,7 +160,12 @@
       "description": "海迷失后（斡兀立海迷失），摄政者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·定宗本纪（1248—1251年定宗崩后议所立未决）、卷三·宪宗本纪（定宗皇后海迷失遣使）与卷一百一十四·后妃传一·钦淑皇后（斡兀立海迷失垂帘听政）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1248—1251年海迷失后摄政称制"
         }
       ]
     },
@@ -150,7 +180,12 @@
       "description": "蒙哥汗（蒙哥），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三·宪宗本纪：元年辛亥（1251）夏六月即皇帝位于斡难河，九年己未（1259）秋七月崩于钓鱼山"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1251—1259年蒙哥汗统治"
         }
       ]
     },
@@ -165,7 +200,12 @@
       "description": "忽必烈汗（忽必烈），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一（中统元年/1260年三月即皇帝位于开平）至卷七·世祖本纪四（至元八年/1271年十一月乙亥建国号曰大元）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 5 (Rossabi): The reign of Khubilai khan, pp. 414–489：1260—1271年忽必烈大汗阶段"
         }
       ]
     },
@@ -178,7 +218,12 @@
       "description": "阿里不哥，重要争位者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一（中统元年/1260年四月阿里不哥僭号于和林城西）与卷五·世祖本纪二（至元元年/1264年七月庚子阿里不哥来归）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 5 (Rossabi): The reign of Khubilai khan, pp. 414–489：1260—1264年阿里不哥争位内战"
         }
       ]
     }
@@ -207,7 +252,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷一·太祖本纪：元年丙寅（1206）即皇帝位于斡难河之源称成吉思皇帝，二十二年丁亥（1227）七月崩于萨里川哈老徒之行宫"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1206—1227年成吉思汗统治"
         }
       ],
       "confidence": "medium"
@@ -235,7 +285,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷一·太祖本纪（二十二年/1227年七月崩，睿宗监国）、卷二·太宗本纪（元年己丑/1229年八月奉太宗即位）与卷一百一十五·睿宗传（方太祖崩时拖雷实身任国事）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1227—1229年拖雷监国"
         }
       ],
       "confidence": "medium"
@@ -263,7 +318,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·太宗本纪：元年己丑（1229）八月即皇帝位于怯绿连河曲雕阿兰之地，十三年辛丑（1241）十一月崩于行殿"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1229—1241年窝阔台汗统治"
         }
       ],
       "confidence": "medium"
@@ -291,7 +351,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·太宗本纪（壬寅/1242年皇后乃马真氏始称制）与卷一百一十四·后妃传一·昭慈皇后（岁辛丑/1241年十一月太宗崩，脱列哥那称制摄国者五年，丙午/1246年议立定宗）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1241—1246年乃马真后称制"
         }
       ],
       "confidence": "medium"
@@ -319,7 +384,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·定宗本纪：元年丙午（1246）秋七月即皇帝位于汪吉宿灭秃里之地，三年戊申（1248）春三月崩于横相乙儿之地"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1246—1248年贵由汗统治"
         }
       ],
       "confidence": "medium"
@@ -347,7 +417,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二·定宗本纪（1248—1251年定宗崩后议所立未决）、卷三·宪宗本纪（定宗皇后海迷失遣使）与卷一百一十四·后妃传一·钦淑皇后（斡兀立海迷失垂帘听政）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1248—1251年海迷失后摄政称制"
         }
       ],
       "confidence": "medium"
@@ -375,7 +450,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三·宪宗本纪：元年辛亥（1251）夏六月即皇帝位于斡难河，九年己未（1259）秋七月崩于钓鱼山"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 4 (Allsen): The rise of the Mongolian empire, pp. 321–413：1251—1259年蒙哥汗统治"
         }
       ],
       "confidence": "medium"
@@ -403,7 +483,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一（中统元年/1260年三月即皇帝位于开平）至卷七·世祖本纪四（至元八年/1271年十一月乙亥建国号曰大元）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 5 (Rossabi): The reign of Khubilai khan, pp. 414–489：1260—1271年忽必烈大汗阶段"
         }
       ],
       "confidence": "medium"
@@ -431,7 +516,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-mongol-rulers"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一（中统元年/1260年四月阿里不哥僭号于和林城西）与卷五·世祖本纪二（至元元年/1264年七月庚子阿里不哥来归）"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 5 (Rossabi): The reign of Khubilai khan, pp. 414–489：1260—1264年阿里不哥争位内战"
         }
       ],
       "confidence": "medium"

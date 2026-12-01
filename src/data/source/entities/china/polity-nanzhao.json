@@ -66,7 +66,16 @@
       "description": "皮逻阁（蒙归义），南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上·南诏传上：皮逻阁合六诏受唐册封云南王、赐名归义，天宝七载（748）死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百一十四·开元二十六年（738）：唐廷许皮逻阁合六诏为一、赐名归义、徙居太和城"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：738—748年皮逻阁统一六诏"
         }
       ]
     },
@@ -79,7 +88,12 @@
       "description": "阁罗凤，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上·南诏传上：天宝七载（748）子阁罗凤袭云南王，大历十四年（779）死"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：748—779年阁罗凤统治与天宝战争"
         }
       ]
     },
@@ -92,7 +106,12 @@
       "description": "异牟寻，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上/中·南蛮传上/中（南诏）：大历十四年（779）孙异牟寻立、贞元十年复归唐册封南诏王，元和三年（808）死（卒年载于卷二百二十二中）"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：779—808年异牟寻统治"
         }
       ]
     },
@@ -105,7 +124,8 @@
       "description": "寻阁劝，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和三年（808）子寻阁劝立、受唐册封南诏王，明年（809）死"
         }
       ]
     },
@@ -118,7 +138,8 @@
       "description": "劝龙晟，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和四年（809）子劝龙晟立，元和十一年（816）为弄栋节度王嵯巅所杀"
         }
       ]
     },
@@ -131,7 +152,8 @@
       "description": "劝利晟，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和十一年（816）王嵯巅立其弟劝利（本卷作劝利），长庆三年（823）死"
         }
       ]
     },
@@ -144,7 +166,8 @@
       "description": "劝丰祐，南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：长庆三年（823）弟丰祐立，大中十三年（859）死"
         }
       ]
     },
@@ -159,7 +182,8 @@
       "description": "世隆（酋龙），南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：大中十三年（859）子酋龙（即世隆，唐讳改称酋龙）立、改国号大礼称皇帝，乾符四年（877）发疽死"
         }
       ]
     },
@@ -174,7 +198,12 @@
       "description": "隆舜（法），南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南蛮传中（南诏）：乾符四年（877）子法（即隆舜）立、改国号大封民，死后子舜化立（未书卒年与弑君者）"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·隆舜段：乾符四年（877）立，后为竖臣杨登所弑、子舜化真于乾宁四年（897）嗣"
         }
       ]
     },
@@ -189,7 +218,16 @@
       "description": "舜化贞（南诏末王），南诏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：子舜化（即舜化贞）立，建元中兴（本卷止于此）"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·舜化真段：乾宁四年（897）立、改元中兴，至光化五年/902年郑买嗣夺位而南诏灭"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：897—902年舜化贞与南诏终结"
         }
       ]
     }
@@ -219,7 +257,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上·南诏传上：皮逻阁合六诏受唐册封云南王、赐名归义，天宝七载（748）死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百一十四·开元二十六年（738）：唐廷许皮逻阁合六诏为一、赐名归义、徙居太和城"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：738—748年皮逻阁统一六诏"
         }
       ],
       "confidence": "medium"
@@ -248,7 +295,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上·南诏传上：天宝七载（748）子阁罗凤袭云南王，大历十四年（779）死"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：748—779年阁罗凤统治与天宝战争"
         }
       ],
       "confidence": "medium"
@@ -277,7 +329,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二上/中·南蛮传上/中（南诏）：大历十四年（779）孙异牟寻立、贞元十年复归唐册封南诏王，元和三年（808）死（卒年载于卷二百二十二中）"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：779—808年异牟寻统治"
         }
       ],
       "confidence": "medium"
@@ -306,7 +363,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和三年（808）子寻阁劝立、受唐册封南诏王，明年（809）死"
         }
       ],
       "confidence": "medium"
@@ -335,7 +393,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和四年（809）子劝龙晟立，元和十一年（816）为弄栋节度王嵯巅所杀"
         }
       ],
       "confidence": "medium"
@@ -364,7 +423,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：元和十一年（816）王嵯巅立其弟劝利（本卷作劝利），长庆三年（823）死"
         }
       ],
       "confidence": "medium"
@@ -393,7 +453,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：长庆三年（823）弟丰祐立，大中十三年（859）死"
         }
       ],
       "confidence": "medium"
@@ -422,7 +483,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：大中十三年（859）子酋龙（即世隆，唐讳改称酋龙）立、改国号大礼称皇帝，乾符四年（877）发疽死"
         }
       ],
       "confidence": "medium"
@@ -451,7 +513,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南蛮传中（南诏）：乾符四年（877）子法（即隆舜）立、改国号大封民，死后子舜化立（未书卒年与弑君者）"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·隆舜段：乾符四年（877）立，后为竖臣杨登所弑、子舜化真于乾宁四年（897）嗣"
         }
       ],
       "confidence": "medium"
@@ -480,7 +547,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-nanzhao-rulers"
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷二百二十二中·南诏传中：子舜化（即舜化贞）立，建元中兴（本卷止于此）"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·舜化真段：乾宁四年（897）立、改元中兴，至光化五年/902年郑买嗣夺位而南诏灭"
+        },
+        {
+          "sourceId": "source-daniels-nanzhao-2021",
+          "locator": "Nanzhao as a Southeast Asian kingdom, c.738–902, pp. 188–213：897—902年舜化贞与南诏终结"
         }
       ],
       "confidence": "medium"

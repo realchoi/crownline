@@ -58,7 +58,8 @@
       "description": "燕文明王（慕容皝），前燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百九·载记第九·慕容皝：咸康三年（337）称燕王，永和四年（348）卒"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "前燕景昭帝（慕容儁），前燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一十·载记第十·慕容儁：慕容皝死僭即燕王位（本卷作永和五年/349年，通鉴系永和四年/348年）、永和八年（352）称皇帝改元元玺，升平四年（本卷作昇平四年，360）死"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "前燕幽帝（慕容暐），前燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十一·载记第十一·慕容暐：升平四年（360）嗣位改元建熙，太和五年（370）前秦克邺被俘、前燕亡"
         }
       ]
     }
@@ -118,7 +121,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百九·载记第九·慕容皝：咸康三年（337）称燕王，永和四年（348）卒"
         }
       ],
       "confidence": "medium"
@@ -147,7 +151,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一十·载记第十·慕容儁：慕容皝死僭即燕王位（本卷作永和五年/349年，通鉴系永和四年/348年）、永和八年（352）称皇帝改元元玺，升平四年（本卷作昇平四年，360）死"
         }
       ],
       "confidence": "medium"
@@ -176,7 +181,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十一·载记第十一·慕容暐：升平四年（360）嗣位改元建熙，太和五年（370）前秦克邺被俘、前燕亡"
         }
       ],
       "confidence": "medium"

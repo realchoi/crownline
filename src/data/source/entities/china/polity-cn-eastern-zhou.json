@@ -56,7 +56,8 @@
       "description": "周平王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（平王立东迁雒邑，五十一年崩）与卷十四·十二诸侯年表（平王元年/前770年至五十一年/前720年）"
         }
       ]
     },
@@ -69,7 +70,8 @@
       "description": "周桓王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（平王崩，立其孙林为桓王，二十三年崩）与卷十四·十二诸侯年表（桓王元年/前719年至二十三年/前697年）"
         }
       ]
     },
@@ -82,7 +84,8 @@
       "description": "周庄王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（桓王崩，子庄王佗立，十五年崩）与卷十四·十二诸侯年表（庄王元年/前696年至十五年/前682年）"
         }
       ]
     },
@@ -95,7 +98,8 @@
       "description": "周僖王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（庄王崩，子釐王胡齐立，五年崩；史记作釐王）与卷十四·十二诸侯年表（釐王元年/前681年至五年/前677年）"
         }
       ]
     },
@@ -108,7 +112,8 @@
       "description": "周惠王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（釐王崩，子惠王阆立，二十五年崩）与卷十四·十二诸侯年表（惠王元年/前676年至二十五年/前652年）"
         }
       ]
     },
@@ -121,7 +126,8 @@
       "description": "周襄王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（惠王崩，子襄王郑立，三十二年崩）与卷十四·十二诸侯年表（襄王元年/前651年至三十三年/前619年襄王崩；本纪与年表分作三十二/三十三年）"
         }
       ]
     },
@@ -134,7 +140,8 @@
       "description": "周顷王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（襄王崩，子顷王壬臣立，六年崩）与卷十四·十二诸侯年表（顷王元年/前618年至六年/前613年）"
         }
       ]
     },
@@ -147,7 +154,8 @@
       "description": "周匡王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（顷王六年崩，子匡王班立，六年崩）与卷十四·十二诸侯年表（匡王元年/前612年至六年/前607年）"
         }
       ]
     },
@@ -160,7 +168,8 @@
       "description": "周定王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（匡王六年崩，弟瑜立为定王，二十一年崩）与卷十四·十二诸侯年表（定王元年/前606年至二十一年/前586年）"
         }
       ]
     },
@@ -173,7 +182,8 @@
       "description": "周简王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（定王二十一年崩，子简王夷立，十四年崩）与卷十四·十二诸侯年表（简王元年/前585年至十四年/前572年）"
         }
       ]
     },
@@ -186,7 +196,8 @@
       "description": "周灵王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（简王十四年崩，子灵王泄心立，二十七年崩）与卷十四·十二诸侯年表（灵王元年/前571年至二十七年/前545年）"
         }
       ]
     },
@@ -199,7 +210,8 @@
       "description": "周景王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（灵王二十七年崩，子景王贵立）与卷十四·十二诸侯年表（景王元年/前544年至二十五年/前520年；本库取前544—前521年口径）"
         }
       ]
     },
@@ -212,7 +224,8 @@
       "description": "周悼王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（景王崩，国人立长子猛为悼王，子朝攻杀猛）与卷十四·十二诸侯年表（景王二十五年/前520年记周室乱，次年敬王元年）"
         }
       ]
     },
@@ -225,7 +238,8 @@
       "description": "周敬王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（晋人攻子朝而立丐为敬王，卷四作四十二年崩）与卷十四·十二诸侯年表（敬王元年/前519年至四十三年/前477年敬王崩；通行传世口径亦作前519—前476年）"
         }
       ]
     },
@@ -238,7 +252,8 @@
       "description": "周元王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（敬王崩，子元王仁立，八年崩）与卷十五·六国年表（元王元年/前476年至八年/前469年；本库承敬王前476年口径取前475—前469年）"
         }
       ]
     },
@@ -251,7 +266,8 @@
       "description": "周贞定王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（元王崩，子定王介立，二十八年崩；史记作定王介，后世称贞定王）与卷十五·六国年表（定王元年/前468年至二十八年/前441年；本库取前468—前442年）"
         }
       ]
     },
@@ -264,7 +280,8 @@
       "description": "周哀王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（定王二十八年崩，长子去疾立为哀王，立三月为弟叔袭杀）与卷十五·六国年表（前441年）"
         }
       ]
     },
@@ -277,7 +294,8 @@
       "description": "周思王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（弟叔袭杀哀王自立为思王，立五月为少弟嵬攻杀）与卷十五·六国年表（前441年）"
         }
       ]
     },
@@ -290,7 +308,8 @@
       "description": "周考王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（少弟嵬攻杀思王自立为考王，十五年崩）与卷十五·六国年表（考王元年/前440年至十五年/前426年）"
         }
       ]
     },
@@ -303,7 +322,8 @@
       "description": "周威烈王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（考王十五年崩，子威烈王午立，二十三年命韩魏赵为诸侯，二十四年崩）与卷十五·六国年表（前425—前402年）"
         }
       ]
     },
@@ -316,7 +336,8 @@
       "description": "周安王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（威烈王二十四年崩，子安王骄立，立二十六年崩）与卷十五·六国年表（安王元年/前401年至二十六年/前376年）"
         }
       ]
     },
@@ -329,7 +350,8 @@
       "description": "周烈王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（安王二十六年崩，子烈王喜立；卷四作十年崩）与卷十五·六国年表（烈王元年/前375年至七年/前369年）"
         }
       ]
     },
@@ -342,7 +364,8 @@
       "description": "周显王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（烈王崩，弟扁立为显王，四十八年崩）与卷十五·六国年表（显王元年/前368年至四十八年/前321年）"
         }
       ]
     },
@@ -355,7 +378,8 @@
       "description": "周慎靓王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（显王四十八年崩，子慎靓王定立，立六年崩）与卷十五·六国年表（慎靓王元年/前320年至六年/前315年）"
         }
       ]
     },
@@ -368,7 +392,8 @@
       "description": "周赧王，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（慎靓王六年崩，子赧王延立，五十九年西周君献邑于秦、王赧卒）与卷十五·六国年表（赧王元年/前314年至五十九年/前256年）"
         }
       ]
     }
@@ -397,7 +422,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（平王立东迁雒邑，五十一年崩）与卷十四·十二诸侯年表（平王元年/前770年至五十一年/前720年）"
         }
       ],
       "confidence": "high"
@@ -425,7 +451,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（平王崩，立其孙林为桓王，二十三年崩）与卷十四·十二诸侯年表（桓王元年/前719年至二十三年/前697年）"
         }
       ],
       "confidence": "high"
@@ -453,7 +480,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（桓王崩，子庄王佗立，十五年崩）与卷十四·十二诸侯年表（庄王元年/前696年至十五年/前682年）"
         }
       ],
       "confidence": "high"
@@ -481,7 +509,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（庄王崩，子釐王胡齐立，五年崩；史记作釐王）与卷十四·十二诸侯年表（釐王元年/前681年至五年/前677年）"
         }
       ],
       "confidence": "high"
@@ -509,7 +538,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（釐王崩，子惠王阆立，二十五年崩）与卷十四·十二诸侯年表（惠王元年/前676年至二十五年/前652年）"
         }
       ],
       "confidence": "high"
@@ -537,7 +567,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（惠王崩，子襄王郑立，三十二年崩）与卷十四·十二诸侯年表（襄王元年/前651年至三十三年/前619年襄王崩；本纪与年表分作三十二/三十三年）"
         }
       ],
       "confidence": "high"
@@ -565,7 +596,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（襄王崩，子顷王壬臣立，六年崩）与卷十四·十二诸侯年表（顷王元年/前618年至六年/前613年）"
         }
       ],
       "confidence": "high"
@@ -593,7 +625,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（顷王六年崩，子匡王班立，六年崩）与卷十四·十二诸侯年表（匡王元年/前612年至六年/前607年）"
         }
       ],
       "confidence": "high"
@@ -621,7 +654,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（匡王六年崩，弟瑜立为定王，二十一年崩）与卷十四·十二诸侯年表（定王元年/前606年至二十一年/前586年）"
         }
       ],
       "confidence": "high"
@@ -649,7 +683,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（定王二十一年崩，子简王夷立，十四年崩）与卷十四·十二诸侯年表（简王元年/前585年至十四年/前572年）"
         }
       ],
       "confidence": "high"
@@ -677,7 +712,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（简王十四年崩，子灵王泄心立，二十七年崩）与卷十四·十二诸侯年表（灵王元年/前571年至二十七年/前545年）"
         }
       ],
       "confidence": "high"
@@ -705,7 +741,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（灵王二十七年崩，子景王贵立）与卷十四·十二诸侯年表（景王元年/前544年至二十五年/前520年；本库取前544—前521年口径）"
         }
       ],
       "confidence": "high"
@@ -733,7 +770,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（景王崩，国人立长子猛为悼王，子朝攻杀猛）与卷十四·十二诸侯年表（景王二十五年/前520年记周室乱，次年敬王元年）"
         }
       ],
       "confidence": "high"
@@ -761,7 +799,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（晋人攻子朝而立丐为敬王，卷四作四十二年崩）与卷十四·十二诸侯年表（敬王元年/前519年至四十三年/前477年敬王崩；通行传世口径亦作前519—前476年）"
         }
       ],
       "confidence": "high"
@@ -789,7 +828,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（敬王崩，子元王仁立，八年崩）与卷十五·六国年表（元王元年/前476年至八年/前469年；本库承敬王前476年口径取前475—前469年）"
         }
       ],
       "confidence": "high"
@@ -817,7 +857,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（元王崩，子定王介立，二十八年崩；史记作定王介，后世称贞定王）与卷十五·六国年表（定王元年/前468年至二十八年/前441年；本库取前468—前442年）"
         }
       ],
       "confidence": "high"
@@ -845,7 +886,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（定王二十八年崩，长子去疾立为哀王，立三月为弟叔袭杀）与卷十五·六国年表（前441年）"
         }
       ],
       "confidence": "high"
@@ -873,7 +915,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（弟叔袭杀哀王自立为思王，立五月为少弟嵬攻杀）与卷十五·六国年表（前441年）"
         }
       ],
       "confidence": "high"
@@ -901,7 +944,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（少弟嵬攻杀思王自立为考王，十五年崩）与卷十五·六国年表（考王元年/前440年至十五年/前426年）"
         }
       ],
       "confidence": "high"
@@ -929,7 +973,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（考王十五年崩，子威烈王午立，二十三年命韩魏赵为诸侯，二十四年崩）与卷十五·六国年表（前425—前402年）"
         }
       ],
       "confidence": "high"
@@ -957,7 +1002,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（威烈王二十四年崩，子安王骄立，立二十六年崩）与卷十五·六国年表（安王元年/前401年至二十六年/前376年）"
         }
       ],
       "confidence": "high"
@@ -985,7 +1031,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（安王二十六年崩，子烈王喜立；卷四作十年崩）与卷十五·六国年表（烈王元年/前375年至七年/前369年）"
         }
       ],
       "confidence": "high"
@@ -1013,7 +1060,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（烈王崩，弟扁立为显王，四十八年崩）与卷十五·六国年表（显王元年/前368年至四十八年/前321年）"
         }
       ],
       "confidence": "high"
@@ -1041,7 +1089,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（显王四十八年崩，子慎靓王定立，立六年崩）与卷十五·六国年表（慎靓王元年/前320年至六年/前315年）"
         }
       ],
       "confidence": "high"
@@ -1069,7 +1118,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷四·周本纪（慎靓王六年崩，子赧王延立，五十九年西周君献邑于秦、王赧卒）与卷十五·六国年表（赧王元年/前314年至五十九年/前256年）"
         }
       ],
       "confidence": "high"

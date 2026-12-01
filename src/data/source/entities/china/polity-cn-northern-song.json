@@ -59,7 +59,8 @@
       "description": "宋太祖，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷一至卷三·太祖本纪一至三：建隆元年（960）正月陈桥兵变受周禅即皇帝位，开宝九年（976）十月崩于万岁殿"
         }
       ]
     },
@@ -72,7 +73,8 @@
       "description": "宋太宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四至卷五·太宗本纪一至二：太平兴国元年（976）十月即皇帝位，至道三年（997）三月崩于万岁殿"
         }
       ]
     },
@@ -85,7 +87,8 @@
       "description": "宋真宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷六至卷八·真宗本纪一至三：至道三年（997）三月即皇帝位，乾兴元年（1022）二月崩于延庆殿"
         }
       ]
     },
@@ -98,7 +101,8 @@
       "description": "宋仁宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷九至卷十二·仁宗本纪一至四：乾兴元年（1022）二月即皇帝位，嘉祐八年（1063）三月崩于福宁殿"
         }
       ]
     },
@@ -111,7 +115,8 @@
       "description": "宋英宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十三·英宗本纪：嘉祐八年（1063）四月即皇帝位，治平四年（1067）正月崩于福宁殿"
         }
       ]
     },
@@ -124,7 +129,8 @@
       "description": "宋神宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十四至卷十六·神宗本纪一至三：治平四年（1067）正月即皇帝位，元丰八年（1085）三月崩于福宁殿"
         }
       ]
     },
@@ -137,7 +143,8 @@
       "description": "宋哲宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十七至卷十八·哲宗本纪一至二：元丰八年（1085）三月即皇帝位，元符三年（1100）正月崩于福宁殿"
         }
       ]
     },
@@ -150,7 +157,8 @@
       "description": "宋徽宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十九至卷二十二·徽宗本纪一至四：元符三年（1100）正月即皇帝位，宣和七年（1125）十二月内禅皇太子桓自称道君皇帝"
         }
       ]
     },
@@ -163,7 +171,8 @@
       "description": "宋钦宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷二十三·钦宗本纪：宣和七年（1125）十二月受禅即皇帝位，靖康二年（1127）二月金人废帝北迁、北宋亡"
         }
       ]
     }
@@ -192,7 +201,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷一至卷三·太祖本纪一至三：建隆元年（960）正月陈桥兵变受周禅即皇帝位，开宝九年（976）十月崩于万岁殿"
         }
       ],
       "confidence": "high"
@@ -220,7 +230,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四至卷五·太宗本纪一至二：太平兴国元年（976）十月即皇帝位，至道三年（997）三月崩于万岁殿"
         }
       ],
       "confidence": "high"
@@ -248,7 +259,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷六至卷八·真宗本纪一至三：至道三年（997）三月即皇帝位，乾兴元年（1022）二月崩于延庆殿"
         }
       ],
       "confidence": "high"
@@ -276,7 +288,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷九至卷十二·仁宗本纪一至四：乾兴元年（1022）二月即皇帝位，嘉祐八年（1063）三月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -304,7 +317,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十三·英宗本纪：嘉祐八年（1063）四月即皇帝位，治平四年（1067）正月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -332,7 +346,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十四至卷十六·神宗本纪一至三：治平四年（1067）正月即皇帝位，元丰八年（1085）三月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -360,7 +375,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十七至卷十八·哲宗本纪一至二：元丰八年（1085）三月即皇帝位，元符三年（1100）正月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -388,7 +404,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷十九至卷二十二·徽宗本纪一至四：元符三年（1100）正月即皇帝位，宣和七年（1125）十二月内禅皇太子桓自称道君皇帝"
         }
       ],
       "confidence": "high"
@@ -416,7 +433,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷二十三·钦宗本纪：宣和七年（1125）十二月受禅即皇帝位，靖康二年（1127）二月金人废帝北迁、北宋亡"
         }
       ],
       "confidence": "high"

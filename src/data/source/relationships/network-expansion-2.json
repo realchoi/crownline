@@ -444,7 +444,7 @@
     "summary": "姆济利卡齐拒绝向沙卡交出战利品后率部脱离祖鲁权威并北迁；祖鲁随后追击，1832年丁冈又命军队进攻北恩德贝莱，促使其继续西迁。",
     "eventIds": ["event-ndebele-break-zulu-1821"],
     "sourceRefs": [
-      { "sourceId": "source-sahistory-zulu-ndebele", "locator": "The Ndebele under Mzilikazi: revolt in 1821–1822 and Zulu attack in 1832" }
+      { "sourceId": "source-ndebele-history", "locator": "The Ndebele under Mzilikazi: revolt in 1821–1822 and Zulu attack in 1832" }
     ],
     "confidence": "medium",
     "confidenceNote": "姆费卡内时期的年代、动机和因果链受到口述传统与后世叙事影响；本条只记录来源可支持的脱离和两次军事压力。"
@@ -465,7 +465,7 @@
     "summary": "约1470年，扩张中的印加帝国征服奇穆控制的秘鲁北海岸，并把部分金银工匠迁往库斯科；奇穆作为独立帝国由此终结。",
     "eventIds": ["event-inca-conquest-chimu-1470"],
     "sourceRefs": [
-      { "sourceId": "source-met-chimu-inca-conquest", "locator": "Chan Chan and Chimu Empire: Inca conquest of the North Coast around 1470" }
+      { "sourceId": "source-chimu-history", "locator": "Chan Chan and Chimu Empire: Inca conquest of the North Coast around 1470" }
     ],
     "confidence": "high"
   },

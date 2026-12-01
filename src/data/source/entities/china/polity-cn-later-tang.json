@@ -63,7 +63,8 @@
       "description": "后唐庄宗（李存勖），后唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷二十九至卷三十四·唐书五至十·庄宗本纪三至八：同光元年（923）四月即皇帝位于魏州，同光四年（926）四月兴教门之变中流矢崩"
         }
       ]
     },
@@ -78,7 +79,8 @@
       "description": "后唐明宗（李嗣源），后唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷三十五至卷四十四·唐书十一至二十·明宗本纪一至十：天成元年（926）四月即皇帝位，长兴四年（933）十一月崩"
         }
       ]
     },
@@ -93,7 +95,8 @@
       "description": "后唐闵帝（李从厚），后唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷四十五·唐书二十一·闵帝本纪：长兴四年（933）十二月即皇帝位、次年改元应顺，应顺元年（934）四月出奔卫州遇弑"
         }
       ]
     },
@@ -108,7 +111,8 @@
       "description": "后唐末帝（李从珂），后唐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷四十六至卷四十八·唐书二十二至二十四·末帝本纪上/中/下：清泰元年（934）四月即皇帝位，清泰三年闰十一月（公历937年1月，传统纪年系936年末）自焚于元武楼"
         }
       ]
     }
@@ -137,7 +141,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷二十九至卷三十四·唐书五至十·庄宗本纪三至八：同光元年（923）四月即皇帝位于魏州，同光四年（926）四月兴教门之变中流矢崩"
         }
       ],
       "confidence": "medium"
@@ -165,7 +170,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷三十五至卷四十四·唐书十一至二十·明宗本纪一至十：天成元年（926）四月即皇帝位，长兴四年（933）十一月崩"
         }
       ],
       "confidence": "medium"
@@ -193,7 +199,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷四十五·唐书二十一·闵帝本纪：长兴四年（933）十二月即皇帝位、次年改元应顺，应顺元年（934）四月出奔卫州遇弑"
         }
       ],
       "confidence": "medium"
@@ -221,7 +228,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷四十六至卷四十八·唐书二十二至二十四·末帝本纪上/中/下：清泰元年（934）四月即皇帝位，清泰三年闰十一月（公历937年1月，传统纪年系936年末）自焚于元武楼"
         }
       ],
       "confidence": "medium"

@@ -66,7 +66,8 @@
       "description": "西凉武昭王（李暠），西凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十七·列传第五十七·凉武昭王李暠（字玄盛）：隆安四年（400）敦煌称凉公改元庚子、义熙元年（405）改元建初，建初十三年（义熙十三年/417）薨"
         }
       ]
     },
@@ -81,7 +82,12 @@
       "description": "李歆（西凉后主），西凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十七·列传第五十七·凉武昭王李暠（附子歆）：玄盛薨（建初十三年/417）府僚奉为凉公改年嘉兴，后出击沮渠蒙逊败死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十九·永初元年（420）七月：李歆与沮渠蒙逊战于蓼泉败死"
         }
       ]
     },
@@ -96,7 +102,12 @@
       "description": "李恂（西凉末主），西凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·私署凉王李暠传（附子恂）：李歆败死后恂入敦煌称凉州刺史，北凉水灌敦煌城陷自杀"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十九·永初元年（420）至永初二年（421）三月：李恂据敦煌称冠军将军、凉州刺史，次年三月城破自杀"
         }
       ]
     }
@@ -125,7 +136,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十七·列传第五十七·凉武昭王李暠（字玄盛）：隆安四年（400）敦煌称凉公改元庚子、义熙元年（405）改元建初，建初十三年（义熙十三年/417）薨"
         }
       ],
       "confidence": "medium"
@@ -153,7 +165,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八十七·列传第五十七·凉武昭王李暠（附子歆）：玄盛薨（建初十三年/417）府僚奉为凉公改年嘉兴，后出击沮渠蒙逊败死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十九·永初元年（420）七月：李歆与沮渠蒙逊战于蓼泉败死"
         }
       ],
       "confidence": "medium"
@@ -181,7 +198,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·私署凉王李暠传（附子恂）：李歆败死后恂入敦煌称凉州刺史，北凉水灌敦煌城陷自杀"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百一十九·永初元年（420）至永初二年（421）三月：李恂据敦煌称冠军将军、凉州刺史，次年三月城破自杀"
         }
       ],
       "confidence": "medium"

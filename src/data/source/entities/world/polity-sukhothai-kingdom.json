@@ -65,7 +65,7 @@
       "description": "室因陀罗提，素可泰王国主要君主序列中的统治人物，1238年独立建国的开国君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -81,7 +81,7 @@
       "description": "班孟，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -98,7 +98,7 @@
       "description": "兰甘亨，素可泰王国主要君主序列中的统治人物，以扩张版图、创制泰文字及与元朝往来著称。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "description": "勒泰，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -130,7 +130,7 @@
       "description": "利泰，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -146,7 +146,7 @@
       "description": "摩诃达摩罗阇一世，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -161,7 +161,7 @@
       "description": "摩诃达摩罗阇二世，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -176,7 +176,7 @@
       "description": "摩诃达摩罗阇三世，素可泰王国末代君主，1438年素可泰并入阿瑜陀耶。",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     }
@@ -208,7 +208,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -239,7 +239,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -270,7 +270,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -301,7 +301,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -332,7 +332,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -360,7 +360,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -388,7 +388,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -416,7 +416,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sukhothai-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"

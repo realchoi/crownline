@@ -56,7 +56,8 @@
       "description": "晋元帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷六·帝纪第六·中宗元帝：建武元年（317）三月即晋王位、大兴元年（318）即皇帝位，永昌元年（322）闰十一月崩"
         }
       ]
     },
@@ -69,7 +70,8 @@
       "description": "晋明帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷六·帝纪第六·肃祖明帝：永昌元年（322）闰十一月即皇帝位，太宁三年（325）闰八月崩"
         }
       ]
     },
@@ -82,7 +84,8 @@
       "description": "晋成帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷七·帝纪第七·显宗成帝：太宁三年（325）闰八月即皇帝位，咸康八年（342）六月崩"
         }
       ]
     },
@@ -95,7 +98,8 @@
       "description": "晋康帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷七·帝纪第七·康帝：咸康八年（342）六月即皇帝位，建元二年（344）九月崩"
         }
       ]
     },
@@ -108,7 +112,8 @@
       "description": "晋穆帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·孝宗穆帝：建元二年（344）九月即皇帝位，升平五年（361）五月崩"
         }
       ]
     },
@@ -121,7 +126,8 @@
       "description": "晋哀帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·哀帝：升平五年（361）五月即皇帝位，兴宁三年（365）二月崩"
         }
       ]
     },
@@ -136,7 +142,8 @@
       "description": "晋废帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·废帝海西公：兴宁三年（365）二月即皇帝位，太和六年（371）十一月桓温废帝为海西公"
         }
       ]
     },
@@ -149,7 +156,8 @@
       "description": "晋简文帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷九·帝纪第九·太宗简文帝：咸安元年（371）十一月即皇帝位，咸安二年（372）七月崩"
         }
       ]
     },
@@ -162,7 +170,8 @@
       "description": "晋孝武帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷九·帝纪第九·孝武帝：咸安二年（372）七月即皇帝位，太元二十一年（396）九月崩"
         }
       ]
     },
@@ -175,7 +184,8 @@
       "description": "晋安帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷十·帝纪第十·安帝：太元二十一年（396）九月即皇帝位，义熙十四年（418）十二月崩"
         }
       ]
     },
@@ -188,7 +198,8 @@
       "description": "晋恭帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷十·帝纪第十·恭帝：义熙十四年（418）十二月即皇帝位，元熙二年（420）六月禅位于宋"
         }
       ]
     }
@@ -217,7 +228,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷六·帝纪第六·中宗元帝：建武元年（317）三月即晋王位、大兴元年（318）即皇帝位，永昌元年（322）闰十一月崩"
         }
       ],
       "confidence": "high"
@@ -245,7 +257,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷六·帝纪第六·肃祖明帝：永昌元年（322）闰十一月即皇帝位，太宁三年（325）闰八月崩"
         }
       ],
       "confidence": "high"
@@ -273,7 +286,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷七·帝纪第七·显宗成帝：太宁三年（325）闰八月即皇帝位，咸康八年（342）六月崩"
         }
       ],
       "confidence": "high"
@@ -301,7 +315,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷七·帝纪第七·康帝：咸康八年（342）六月即皇帝位，建元二年（344）九月崩"
         }
       ],
       "confidence": "high"
@@ -329,7 +344,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·孝宗穆帝：建元二年（344）九月即皇帝位，升平五年（361）五月崩"
         }
       ],
       "confidence": "high"
@@ -357,7 +373,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·哀帝：升平五年（361）五月即皇帝位，兴宁三年（365）二月崩"
         }
       ],
       "confidence": "high"
@@ -385,7 +402,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷八·帝纪第八·废帝海西公：兴宁三年（365）二月即皇帝位，太和六年（371）十一月桓温废帝为海西公"
         }
       ],
       "confidence": "high"
@@ -413,7 +431,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷九·帝纪第九·太宗简文帝：咸安元年（371）十一月即皇帝位，咸安二年（372）七月崩"
         }
       ],
       "confidence": "high"
@@ -441,7 +460,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷九·帝纪第九·孝武帝：咸安二年（372）七月即皇帝位，太元二十一年（396）九月崩"
         }
       ],
       "confidence": "high"
@@ -469,7 +489,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷十·帝纪第十·安帝：太元二十一年（396）九月即皇帝位，义熙十四年（418）十二月崩"
         }
       ],
       "confidence": "high"
@@ -497,7 +518,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷十·帝纪第十·恭帝：义熙十四年（418）十二月即皇帝位，元熙二年（420）六月禅位于宋"
         }
       ],
       "confidence": "high"

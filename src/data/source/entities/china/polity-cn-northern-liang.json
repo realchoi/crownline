@@ -62,7 +62,8 @@
       "description": "段业（北凉建康公），北凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十九·载记第二十九·沮渠蒙逊（附段业）：吕光龙飞二年（397）沮渠男成等推建康太守段业为凉州牧、建康公改元神玺，隆安五年（401）为沮渠蒙逊所杀"
         }
       ]
     },
@@ -77,7 +78,12 @@
       "description": "北凉武宣王（沮渠蒙逊），北凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十九·载记第二十九·沮渠蒙逊：隆安五年（401）杀段业称张掖公改元永安、义熙八年（412）僭立称河西王，卷末书以宋元嘉十年（433）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·卢水胡沮渠蒙逊传：据河西称河西王，延和二年（433）四月死"
         }
       ]
     },
@@ -92,7 +98,12 @@
       "description": "北凉哀王（沮渠牧犍），北凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·卢水胡沮渠蒙逊传（附子牧犍）：延和二年（433）嗣立称河西王、改称承和元年，太延五年（439）北魏克姑臧出降"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十二（元嘉十年/433年四月牧犍嗣位改元永和）至卷一百二十三（元嘉十六年/439年九月北魏灭北凉）"
         }
       ]
     }
@@ -121,7 +132,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十九·载记第二十九·沮渠蒙逊（附段业）：吕光龙飞二年（397）沮渠男成等推建康太守段业为凉州牧、建康公改元神玺，隆安五年（401）为沮渠蒙逊所杀"
         }
       ],
       "confidence": "medium"
@@ -149,7 +161,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十九·载记第二十九·沮渠蒙逊：隆安五年（401）杀段业称张掖公改元永安、义熙八年（412）僭立称河西王，卷末书以宋元嘉十年（433）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·卢水胡沮渠蒙逊传：据河西称河西王，延和二年（433）四月死"
         }
       ],
       "confidence": "medium"
@@ -177,7 +194,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十九·卢水胡沮渠蒙逊传（附子牧犍）：延和二年（433）嗣立称河西王、改称承和元年，太延五年（439）北魏克姑臧出降"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十二（元嘉十年/433年四月牧犍嗣位改元永和）至卷一百二十三（元嘉十六年/439年九月北魏灭北凉）"
         }
       ],
       "confidence": "medium"

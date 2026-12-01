@@ -57,7 +57,8 @@
       "description": "宋高宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷二十四至卷三十二·高宗本纪一至九：建炎元年（1127）五月即皇帝位于南京应天府，绍兴三十二年（1162）六月内禅皇太子昚自称太上皇帝"
         }
       ]
     },
@@ -70,7 +71,8 @@
       "description": "宋孝宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十三至卷三十五·孝宗本纪一至三：绍兴三十二年（1162）六月受禅即皇帝位，淳熙十六年（1189）二月内禅皇太子惇自称寿皇圣帝"
         }
       ]
     },
@@ -83,7 +85,8 @@
       "description": "宋光宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十六·光宗本纪：淳熙十六年（1189）二月受禅即皇帝位，绍熙五年（1194）七月内禅嘉王扩"
         }
       ]
     },
@@ -96,7 +99,8 @@
       "description": "宋宁宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十七至卷四十·宁宗本纪一至四：绍熙五年（1194）七月即皇帝位，嘉定十七年（1224）闰八月崩于福宁殿"
         }
       ]
     },
@@ -109,7 +113,8 @@
       "description": "宋理宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十一至卷四十五·理宗本纪一至五：嘉定十七年（1224）闰八月即皇帝位，景定五年（1264）十月崩于端明殿"
         }
       ]
     },
@@ -122,7 +127,8 @@
       "description": "宋度宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十六·度宗本纪：景定五年（1264）十月即皇帝位，咸淳十年（1274）七月崩于福宁殿"
         }
       ]
     },
@@ -135,7 +141,8 @@
       "description": "宋恭帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪：咸淳十年（1274）七月四岁即皇帝位，德祐二年（1276）二月元军入临安奉表出降"
         }
       ]
     },
@@ -148,7 +155,8 @@
       "description": "宋端宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪（附益王昰）：景炎元年（1276）五月立于福州，景炎三年（1278，本卷系祥兴元年）四月戊辰殂于碙洲"
         }
       ]
     },
@@ -164,7 +172,8 @@
       "description": "赵昺，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪（附卫王昺）：景炎三年/祥兴元年（1278）四月立于碙洲、五月改元祥兴，祥兴二年（1279）二月崖山兵败陆秀夫负帝赴海死"
         }
       ]
     }
@@ -193,7 +202,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷二十四至卷三十二·高宗本纪一至九：建炎元年（1127）五月即皇帝位于南京应天府，绍兴三十二年（1162）六月内禅皇太子昚自称太上皇帝"
         }
       ],
       "confidence": "high"
@@ -221,7 +231,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十三至卷三十五·孝宗本纪一至三：绍兴三十二年（1162）六月受禅即皇帝位，淳熙十六年（1189）二月内禅皇太子惇自称寿皇圣帝"
         }
       ],
       "confidence": "high"
@@ -249,7 +260,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十六·光宗本纪：淳熙十六年（1189）二月受禅即皇帝位，绍熙五年（1194）七月内禅嘉王扩"
         }
       ],
       "confidence": "high"
@@ -277,7 +289,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷三十七至卷四十·宁宗本纪一至四：绍熙五年（1194）七月即皇帝位，嘉定十七年（1224）闰八月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -305,7 +318,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十一至卷四十五·理宗本纪一至五：嘉定十七年（1224）闰八月即皇帝位，景定五年（1264）十月崩于端明殿"
         }
       ],
       "confidence": "high"
@@ -333,7 +347,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十六·度宗本纪：景定五年（1264）十月即皇帝位，咸淳十年（1274）七月崩于福宁殿"
         }
       ],
       "confidence": "high"
@@ -361,7 +376,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪：咸淳十年（1274）七月四岁即皇帝位，德祐二年（1276）二月元军入临安奉表出降"
         }
       ],
       "confidence": "high"
@@ -389,7 +405,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪（附益王昰）：景炎元年（1276）五月立于福州，景炎三年（1278，本卷系祥兴元年）四月戊辰殂于碙洲"
         }
       ],
       "confidence": "high"
@@ -417,7 +434,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四十七·瀛国公本纪（附卫王昺）：景炎三年/祥兴元年（1278）四月立于碙洲、五月改元祥兴，祥兴二年（1279）二月崖山兵败陆秀夫负帝赴海死"
         }
       ],
       "confidence": "high"

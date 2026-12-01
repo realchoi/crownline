@@ -59,7 +59,8 @@
       "description": "南汉高祖（刘䶮），南汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附弟龑，初名岩）：贞明三年（917）即皇帝位、改元乾亨，大有十五年（942）卒"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "南汉殇帝（刘玢），南汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附龑子玢）：942年嗣立改元光天，次年（943）为弟晟（初名洪熙）所弑"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "南汉中宗（刘晟），南汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附龑子晟）：943年弑玢自立改元应乾、乾和，乾和十六年（958）秋卒"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "南汉后主（刘鋹），南汉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附晟子鋹）：958年嗣立改元大宝，开宝四年（971）二月宋师进克广州、鋹降"
         }
       ]
     }
@@ -133,7 +137,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附弟龑，初名岩）：贞明三年（917）即皇帝位、改元乾亨，大有十五年（942）卒"
         }
       ],
       "confidence": "medium"
@@ -161,7 +166,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附龑子玢）：942年嗣立改元光天，次年（943）为弟晟（初名洪熙）所弑"
         }
       ],
       "confidence": "medium"
@@ -189,7 +195,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附龑子晟）：943年弑玢自立改元应乾、乾和，乾和十六年（958）秋卒"
         }
       ],
       "confidence": "medium"
@@ -217,7 +224,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十五·南汉世家第五·刘隐（附晟子鋹）：958年嗣立改元大宝，开宝四年（971）二月宋师进克广州、鋹降"
         }
       ],
       "confidence": "medium"

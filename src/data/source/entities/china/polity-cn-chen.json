@@ -58,7 +58,8 @@
       "description": "陈武帝（陈霸先），陈在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷二·本纪第二·高祖下：永定元年（557）十月受梁禅即皇帝位，永定三年（559）六月崩于璇玑殿"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "陈文帝（陈蒨），陈在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷三·本纪第三·世祖：永定三年（559）六月即皇帝位，天康元年（566）四月崩于有觉殿"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "临海王（陈伯宗），陈在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷四·本纪第四·废帝：天康元年（566）四月即皇帝位，光大二年（568）十一月皇太后废帝为临海王"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "陈宣帝（陈顼），陈在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷五·本纪第五·宣帝：太建元年（569，实光大二年/568年末太后令迎立）正月即皇帝位，太建十四年（582）正月崩于宣福殿"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "陈后主（陈叔宝），陈在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷六·本纪第六·后主：太建十四年（582）正月即皇帝位，祯明三年（589）正月隋军克建康被俘、陈亡"
         }
       ]
     }
@@ -148,7 +153,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷二·本纪第二·高祖下：永定元年（557）十月受梁禅即皇帝位，永定三年（559）六月崩于璇玑殿"
         }
       ],
       "confidence": "medium"
@@ -176,7 +182,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷三·本纪第三·世祖：永定三年（559）六月即皇帝位，天康元年（566）四月崩于有觉殿"
         }
       ],
       "confidence": "medium"
@@ -204,7 +211,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷四·本纪第四·废帝：天康元年（566）四月即皇帝位，光大二年（568）十一月皇太后废帝为临海王"
         }
       ],
       "confidence": "medium"
@@ -232,7 +240,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷五·本纪第五·宣帝：太建元年（569，实光大二年/568年末太后令迎立）正月即皇帝位，太建十四年（582）正月崩于宣福殿"
         }
       ],
       "confidence": "medium"
@@ -260,7 +269,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-chenshu",
+          "locator": "卷六·本纪第六·后主：太建十四年（582）正月即皇帝位，祯明三年（589）正月隋军克建康被俘、陈亡"
         }
       ],
       "confidence": "medium"

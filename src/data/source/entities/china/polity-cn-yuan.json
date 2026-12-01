@@ -59,7 +59,8 @@
       "description": "元世祖，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷七至卷十七·世祖本纪四至十四：至元八年（1271）十一月定国号大元，至元三十一年（1294）正月崩于紫檀殿"
         }
       ]
     },
@@ -72,7 +73,8 @@
       "description": "元成宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷十八至卷二十一·成宗本纪一至四：至元三十一年（1294）四月即皇帝位于上都大安阁，大德十一年（1307）正月崩于玉德殿"
         }
       ]
     },
@@ -85,7 +87,8 @@
       "description": "元武宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十二至卷二十三·武宗本纪一至二：大德十一年（1307）五月即皇帝位于上都，至大四年（1311）正月崩于玉德殿"
         }
       ]
     },
@@ -98,7 +101,8 @@
       "description": "元仁宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十四至卷二十六·仁宗本纪一至三：至大四年（1311）三月即皇帝位于大明殿，延祐七年（1320）正月崩于光天宫"
         }
       ]
     },
@@ -111,7 +115,8 @@
       "description": "元英宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十七至卷二十八·英宗本纪一至二：延祐七年（1320）三月即皇帝位于大明殿，至治三年（1323）八月南坡之变遇弑"
         }
       ]
     },
@@ -124,7 +129,8 @@
       "description": "泰定帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十九至卷三十·泰定帝本纪一至二：至治三年（1323）九月即皇帝位于龙居河，致和元年（1328）七月崩于上都"
         }
       ]
     },
@@ -137,7 +143,8 @@
       "description": "天顺帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十九·泰定帝本纪一（立皇子阿速吉八为皇太子）、卷三十·泰定帝本纪二（致和元年/1328年九月倒剌沙立皇太子为皇帝改元天顺）与卷三十二·文宗本纪一（同年十月上都兵败出降）"
         }
       ]
     },
@@ -150,7 +157,8 @@
       "description": "元文宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十二至卷三十六·文宗本纪一至五：天历元年（1328）九月即皇帝位于大都（1329年一度让位于兄明宗旋复位），至顺三年（1332）八月崩于上都"
         }
       ]
     },
@@ -163,7 +171,8 @@
       "description": "元明宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十一·明宗本纪：天历二年（1329）正月即皇帝位于和宁之北，同年八月次王忽察都之地、暴崩"
         }
       ]
     },
@@ -176,7 +185,8 @@
       "description": "元宁宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十七·宁宗本纪：至顺三年（1332）十月七岁即皇帝位于大明殿，同年十一月崩"
         }
       ]
     },
@@ -191,7 +201,8 @@
       "description": "元顺帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十八至卷四十七·顺帝本纪一至十：元统元年（1333）六月即皇帝位于上都，至正二十八年（1368）闰七月北行、八月明克大都"
         }
       ]
     }
@@ -220,7 +231,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷七至卷十七·世祖本纪四至十四：至元八年（1271）十一月定国号大元，至元三十一年（1294）正月崩于紫檀殿"
         }
       ],
       "confidence": "high"
@@ -248,7 +260,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷十八至卷二十一·成宗本纪一至四：至元三十一年（1294）四月即皇帝位于上都大安阁，大德十一年（1307）正月崩于玉德殿"
         }
       ],
       "confidence": "high"
@@ -276,7 +289,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十二至卷二十三·武宗本纪一至二：大德十一年（1307）五月即皇帝位于上都，至大四年（1311）正月崩于玉德殿"
         }
       ],
       "confidence": "high"
@@ -304,7 +318,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十四至卷二十六·仁宗本纪一至三：至大四年（1311）三月即皇帝位于大明殿，延祐七年（1320）正月崩于光天宫"
         }
       ],
       "confidence": "high"
@@ -332,7 +347,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十七至卷二十八·英宗本纪一至二：延祐七年（1320）三月即皇帝位于大明殿，至治三年（1323）八月南坡之变遇弑"
         }
       ],
       "confidence": "high"
@@ -360,7 +376,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十九至卷三十·泰定帝本纪一至二：至治三年（1323）九月即皇帝位于龙居河，致和元年（1328）七月崩于上都"
         }
       ],
       "confidence": "high"
@@ -388,7 +405,8 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷二十九·泰定帝本纪一（立皇子阿速吉八为皇太子）、卷三十·泰定帝本纪二（致和元年/1328年九月倒剌沙立皇太子为皇帝改元天顺）与卷三十二·文宗本纪一（同年十月上都兵败出降）"
         }
       ],
       "confidence": "disputed",
@@ -418,7 +436,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十二至卷三十六·文宗本纪一至五：天历元年（1328）九月即皇帝位于大都（1329年一度让位于兄明宗旋复位），至顺三年（1332）八月崩于上都"
         }
       ],
       "confidence": "high"
@@ -446,7 +465,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十一·明宗本纪：天历二年（1329）正月即皇帝位于和宁之北，同年八月次王忽察都之地、暴崩"
         }
       ],
       "confidence": "high"
@@ -474,7 +494,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十七·宁宗本纪：至顺三年（1332）十月七岁即皇帝位于大明殿，同年十一月崩"
         }
       ],
       "confidence": "high"
@@ -502,7 +523,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷三十八至卷四十七·顺帝本纪一至十：元统元年（1333）六月即皇帝位于上都，至正二十八年（1368）闰七月北行、八月明克大都"
         }
       ],
       "confidence": "high"

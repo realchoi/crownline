@@ -69,7 +69,7 @@
       "description": "拉玛铁菩提一世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -84,7 +84,7 @@
       "description": "博罗玛拉查一世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -99,7 +99,7 @@
       "description": "因陀罗阇，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "description": "博罗玛拉查二世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -130,7 +130,7 @@
       "description": "特莱洛卡纳，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -145,7 +145,7 @@
       "description": "纳瑞宣，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -160,7 +160,7 @@
       "description": "艾卡托沙罗，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -175,7 +175,7 @@
       "description": "帕赛通，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -190,7 +190,7 @@
       "description": "那莱，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -205,7 +205,7 @@
       "description": "佩差，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -220,7 +220,7 @@
       "description": "博隆玛固，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -235,7 +235,7 @@
       "description": "艾卡塔，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ]
     },
@@ -390,7 +390,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -433,7 +433,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -484,7 +484,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -512,7 +512,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -540,7 +540,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -621,7 +621,7 @@
       "periods": [{ "start": { "year": 1548, "precision": "exact" }, "end": { "year": 1568, "precision": "exact" } }],
       "chronologyStatus": "disputed",
       "note": "大城府王表将其任期概括为1548—1568；其他年表会将1564年的退位、1568年的复位与玛欣塔提拉的名义统治分段。当前采用机构王表的年度概括，不据此否认期间的权力变化。",
-      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第15项：佛历2091—2111（公历1548—1568）" }, { "sourceId": "source-ayutthaya-rulers", "locator": "Ayutthaya Kingdom：Maha Chakkraphat 与 Mahinthrathirat" }],
+      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第15项：佛历2091—2111（公历1548—1568）" }, { "sourceId": "source-thai-monarchs", "locator": "Ayutthaya Kingdom：Maha Chakkraphat 与 Mahinthrathirat" }],
       "confidence": "medium"
     },
     {
@@ -633,7 +633,7 @@
       "periods": [{ "start": { "year": 1568, "precision": "exact" }, "end": { "year": 1569, "precision": "exact" } }],
       "chronologyStatus": "disputed",
       "note": "大城府王表概括为1568—1569；其他年表会另计1564—1568年的名义统治。此处与摩诃·查克腊帕条共同披露差异。",
-      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第16项：佛历2111—2112（公历1568—1569）" }, { "sourceId": "source-ayutthaya-rulers", "locator": "Ayutthaya Kingdom：Mahinthrathirat" }],
+      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第16项：佛历2111—2112（公历1568—1569）" }, { "sourceId": "source-thai-monarchs", "locator": "Ayutthaya Kingdom：Mahinthrathirat" }],
       "confidence": "medium"
     },
     {
@@ -670,7 +670,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -698,7 +698,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -773,7 +773,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -825,7 +825,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -853,7 +853,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -867,7 +867,7 @@
       "periods": [{ "start": { "year": 1703, "precision": "exact" }, "end": { "year": 1709, "precision": "exact" } }],
       "chronologyStatus": "accepted",
       "note": "大城府王表本行佛历终年排印与其‘6年’时长不一致；公历端点按现有泰王表交叉核对为1703—1709。",
-      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第29项：สมเด็จพระสรรเพชญ์ที่ 8（พระเจ้าเสือ），时长6年" }, { "sourceId": "source-ayutthaya-rulers", "locator": "§ Ayutthaya Kingdom：Sanphet VIII" }],
+      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第29项：สมเด็จพระสรรเพชญ์ที่ 8（พระเจ้าเสือ），时长6年" }, { "sourceId": "source-thai-monarchs", "locator": "§ Ayutthaya Kingdom：Sanphet VIII" }],
       "confidence": "medium"
     },
     {
@@ -879,7 +879,7 @@
       "periods": [{ "start": { "year": 1709, "precision": "exact" }, "end": { "year": 1733, "precision": "exact" } }],
       "chronologyStatus": "accepted",
       "note": "大城府王表本行佛历端点与继承次序存在排印错位；公历端点按现有泰王表交叉核对。",
-      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第30项：สมเด็จพระเจ้าท้ายสระ，时长24年" }, { "sourceId": "source-ayutthaya-rulers", "locator": "§ Ayutthaya Kingdom：Thai Sa" }],
+      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第30项：สมเด็จพระเจ้าท้ายสระ，时长24年" }, { "sourceId": "source-thai-monarchs", "locator": "§ Ayutthaya Kingdom：Thai Sa" }],
       "confidence": "medium"
     },
     {
@@ -905,7 +905,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"
@@ -945,7 +945,7 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ayutthaya-rulers"
+          "sourceId": "source-thai-monarchs"
         }
       ],
       "confidence": "medium"

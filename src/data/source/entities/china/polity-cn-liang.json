@@ -59,7 +59,8 @@
       "description": "梁武帝（萧衍），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷二至卷三·本纪第二至第三·武帝中/下：天监元年（502）四月受齐禅即皇帝位，太清三年（549）五月侯景围台城后崩于净居殿"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "梁简文帝（萧纲），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷四·本纪第四·简文帝：太清三年（549）五月即皇帝位，大宝二年（551）八月为侯景所废、十月遇弑"
         }
       ]
     },
@@ -89,7 +91,12 @@
       "description": "豫章王（萧栋），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanshi",
+          "locator": "卷八·梁本纪下第八·简文帝/元帝：大宝二年（551）八月侯景废简文帝立豫章王萧栋改元天正、十一月侯景废栋自立（本库取551—552年口径）"
+        },
+        {
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷四·简文帝纪与卷五·元帝纪：大宝二年（551）侯景立萧栋及旋被废黜始末"
         }
       ]
     },
@@ -104,7 +111,8 @@
       "description": "梁元帝（萧绎），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷五·本纪第五·元帝：承圣元年（552）十一月平侯景后即皇帝位于江陵，承圣三年（554）十一月西魏克江陵遇害"
         }
       ]
     },
@@ -119,7 +127,12 @@
       "description": "贞阳侯（萧渊明），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷六·本纪第六·敬帝：555年七月王僧辩纳北齐所送贞阳侯萧渊明入建康即位，同年九月陈霸先袭杀王僧辩黜萧渊明"
+        },
+        {
+          "sourceId": "source-wikisource-nanshi",
+          "locator": "卷八·梁本纪下第八·敬帝：承圣四年（555）五月北齐立贞阳侯渊明、七月入建康即位改元天成，九月被黜"
         }
       ]
     },
@@ -134,7 +147,8 @@
       "description": "梁敬帝（萧方智），梁在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷六·本纪第六·敬帝：绍泰元年（555）九月陈霸先黜萧渊明、丙午即皇帝位，太平二年（557）十月禅位于陈"
         }
       ]
     }
@@ -163,7 +177,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷二至卷三·本纪第二至第三·武帝中/下：天监元年（502）四月受齐禅即皇帝位，太清三年（549）五月侯景围台城后崩于净居殿"
         }
       ],
       "confidence": "medium"
@@ -191,7 +206,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷四·本纪第四·简文帝：太清三年（549）五月即皇帝位，大宝二年（551）八月为侯景所废、十月遇弑"
         }
       ],
       "confidence": "medium"
@@ -219,7 +235,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanshi",
+          "locator": "卷八·梁本纪下第八·简文帝/元帝：大宝二年（551）八月侯景废简文帝立豫章王萧栋改元天正、十一月侯景废栋自立（本库取551—552年口径）"
+        },
+        {
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷四·简文帝纪与卷五·元帝纪：大宝二年（551）侯景立萧栋及旋被废黜始末"
         }
       ],
       "confidence": "medium"
@@ -247,7 +268,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷五·本纪第五·元帝：承圣元年（552）十一月平侯景后即皇帝位于江陵，承圣三年（554）十一月西魏克江陵遇害"
         }
       ],
       "confidence": "medium"
@@ -275,7 +297,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷六·本纪第六·敬帝：555年七月王僧辩纳北齐所送贞阳侯萧渊明入建康即位，同年九月陈霸先袭杀王僧辩黜萧渊明"
+        },
+        {
+          "sourceId": "source-wikisource-nanshi",
+          "locator": "卷八·梁本纪下第八·敬帝：承圣四年（555）五月北齐立贞阳侯渊明、七月入建康即位改元天成，九月被黜"
         }
       ],
       "confidence": "medium"
@@ -303,7 +330,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-liangshu",
+          "locator": "卷六·本纪第六·敬帝：绍泰元年（555）九月陈霸先黜萧渊明、丙午即皇帝位，太平二年（557）十月禅位于陈"
         }
       ],
       "confidence": "medium"

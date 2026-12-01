@@ -64,7 +64,12 @@
       "description": "武则天（武周圣神皇帝），武周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷六·本纪第六·则天皇后：天授元年（690）九月改唐为周称圣神皇帝，神龙元年（705）正月政变传位中宗"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷四·本纪第四·则天皇后：载初元年九月（690）改国号周，神龙元年（705）正月传位皇太子"
         }
       ]
     }
@@ -93,7 +98,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷六·本纪第六·则天皇后：天授元年（690）九月改唐为周称圣神皇帝，神龙元年（705）正月政变传位中宗"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷四·本纪第四·则天皇后：载初元年九月（690）改国号周，神龙元年（705）正月传位皇太子"
         }
       ],
       "confidence": "medium"

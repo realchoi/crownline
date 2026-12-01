@@ -59,7 +59,12 @@
       "description": "夏景宗（李元昊），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五·外国传一·夏国上：宝元元年（1038）十月称帝建国号大夏，庆历八年（1048）正月遇弑殂"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 2 (Dunnell): The Hsi Hsia, pp. 154–214：1038—1048年李元昊建国"
         }
       ]
     },
@@ -74,7 +79,8 @@
       "description": "夏毅宗（李谅祚），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五·外国传一·夏国上：庆历八年（1048）嗣位、母没藏氏摄政，治平四年（1067）十二月殂"
         }
       ]
     },
@@ -89,7 +95,8 @@
       "description": "夏惠宗（李秉常），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五至卷四百八十六·外国传一至二·夏国上/下：治平四年（1067）十二月嗣立，元祐元年（1086）七月殂"
         }
       ]
     },
@@ -104,7 +111,8 @@
       "description": "夏崇宗（李乾顺），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：元祐元年（1086）七月三岁即位，绍兴九年（1139）六月殂"
         }
       ]
     },
@@ -119,7 +127,8 @@
       "description": "夏仁宗（李仁孝），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：绍兴九年（1139）六月即位，绍熙四年（1193）九月殂，在位五十五年"
         }
       ]
     },
@@ -134,7 +143,12 @@
       "description": "夏桓宗（李纯祐），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下（作纯佑）：绍熙四年（1193）嗣位、明年改元天庆，开禧二年（1206）正月为李安全废旋殂"
+        },
+        {
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷一百三十四·外国传上·西夏（本卷正文亦作纯佑）：明昌四年（1193）仁孝薨、子纯佑嗣立（在位至1206年）"
         }
       ]
     },
@@ -149,7 +163,8 @@
       "description": "夏襄宗（李安全），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：开禧二年（1206）正月废纯佑自立、明年改元应天，嘉定四年（1211）八月殂"
         }
       ]
     },
@@ -164,7 +179,8 @@
       "description": "夏神宗（李遵顼），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：嘉定四年（1211）七月立、改元光定，嘉定十六年（1223）传位于子德旺"
         }
       ]
     },
@@ -179,7 +195,12 @@
       "description": "夏献宗（李德旺），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：嘉定十六年（1223）遵顼传位于子德旺、改元乾定，丙戌（宝庆二年/1226）七月德旺殂"
+        },
+        {
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷一百三十四·外国传上·西夏：正大三年（1226）七月夏王德旺殂"
         }
       ]
     },
@@ -194,7 +215,12 @@
       "description": "西夏末帝（李睍），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：宝庆二年（1226）清平郡王之子睍立，立二年丁亥（1227）秋为大元所取、西夏亡"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 2 (Dunnell): The Hsi Hsia, pp. 154–214：1226—1227年末帝李睍与西夏覆亡"
         }
       ]
     }
@@ -223,7 +249,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五·外国传一·夏国上：宝元元年（1038）十月称帝建国号大夏，庆历八年（1048）正月遇弑殂"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 2 (Dunnell): The Hsi Hsia, pp. 154–214：1038—1048年李元昊建国"
         }
       ],
       "confidence": "medium"
@@ -251,7 +282,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五·外国传一·夏国上：庆历八年（1048）嗣位、母没藏氏摄政，治平四年（1067）十二月殂"
         }
       ],
       "confidence": "medium"
@@ -279,7 +311,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十五至卷四百八十六·外国传一至二·夏国上/下：治平四年（1067）十二月嗣立，元祐元年（1086）七月殂"
         }
       ],
       "confidence": "medium"
@@ -307,7 +340,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：元祐元年（1086）七月三岁即位，绍兴九年（1139）六月殂"
         }
       ],
       "confidence": "medium"
@@ -335,7 +369,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：绍兴九年（1139）六月即位，绍熙四年（1193）九月殂，在位五十五年"
         }
       ],
       "confidence": "medium"
@@ -363,7 +398,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下（作纯佑）：绍熙四年（1193）嗣位、明年改元天庆，开禧二年（1206）正月为李安全废旋殂"
+        },
+        {
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷一百三十四·外国传上·西夏（本卷正文亦作纯佑）：明昌四年（1193）仁孝薨、子纯佑嗣立（在位至1206年）"
         }
       ],
       "confidence": "medium"
@@ -391,7 +431,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：开禧二年（1206）正月废纯佑自立、明年改元应天，嘉定四年（1211）八月殂"
         }
       ],
       "confidence": "medium"
@@ -419,7 +460,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：嘉定四年（1211）七月立、改元光定，嘉定十六年（1223）传位于子德旺"
         }
       ],
       "confidence": "medium"
@@ -447,7 +489,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：嘉定十六年（1223）遵顼传位于子德旺、改元乾定，丙戌（宝庆二年/1226）七月德旺殂"
+        },
+        {
+          "sourceId": "source-wikisource-jin-shi",
+          "locator": "卷一百三十四·外国传上·西夏：正大三年（1226）七月夏王德旺殂"
         }
       ],
       "confidence": "medium"
@@ -475,7 +522,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-late-imperial-reigns"
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十六·外国传二·夏国下：宝庆二年（1226）清平郡王之子睍立，立二年丁亥（1227）秋为大元所取、西夏亡"
+        },
+        {
+          "sourceId": "source-cambridge-alien-regimes",
+          "locator": "Ch. 2 (Dunnell): The Hsi Hsia, pp. 154–214：1226—1227年末帝李睍与西夏覆亡"
         }
       ],
       "confidence": "medium"

@@ -69,10 +69,8 @@ describe("Crownline 详情", () => {
     ).toBeInTheDocument();
     expect(within(dialog).getByRole("heading", { name: "建文帝" })).toBeInTheDocument();
     expect(within(dialog).getByText("1398—1402")).toBeInTheDocument();
-    expect(within(dialog).getByRole("link", { name: /中国历代帝王年表/ })).toHaveAttribute(
-      "target",
-      "_blank"
-    );
+    expect(within(dialog).getByText(/卷四·恭闵帝本纪/)).toBeInTheDocument();
+    expect(within(dialog).getByRole("link", { name: /明史/ })).toHaveAttribute("target", "_blank");
   });
 
   it("同年展示皇帝与两位摄政者且不误标争议", async () => {
@@ -143,9 +141,10 @@ describe("Crownline 详情", () => {
     expect(hongwuEntry).not.toBeNull();
     await user.click(within(sequence).getByText("洪武帝"));
     expect(within(hongwuEntry!).getByText(/洪武帝，该政权通行年表中的统治者/)).toBeVisible();
+    expect(within(hongwuEntry!).getByText(/卷二至卷三·太祖本纪二至三/)).toBeVisible();
     expect(
       within(hongwuEntry!).getByRole("link", {
-        name: "Chronology of Chinese Emperors’ Reigns"
+        name: "明史"
       })
     ).toHaveAttribute("target", "_blank");
     await user.click(within(mingDialog).getByRole("button", { name: "关闭详情" }));

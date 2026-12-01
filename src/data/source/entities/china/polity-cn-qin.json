@@ -58,7 +58,12 @@
       "description": "秦始皇，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：二十六年（前221）初并天下称始皇帝，三十七年（前210）七月崩于沙丘平台"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前221—前210年秦始皇统治"
         }
       ]
     },
@@ -73,7 +78,12 @@
       "description": "秦二世，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：二世元年（前209）胡亥即位，三年（前207）八月赵高作乱迫二世自杀于望夷宫"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前209—前207年秦二世统治"
         }
       ]
     },
@@ -86,7 +96,12 @@
       "description": "子婴，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：前207年赵高立子婴为秦王，立四十六日诛赵高，旋于沛公入关（汉元年十月/前207年末—前206年初）素车白马出降"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前207—前206年秦王子婴降汉"
         }
       ]
     }
@@ -115,7 +130,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：二十六年（前221）初并天下称始皇帝，三十七年（前210）七月崩于沙丘平台"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前221—前210年秦始皇统治"
         }
       ],
       "confidence": "high"
@@ -143,7 +163,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：二世元年（前209）胡亥即位，三年（前207）八月赵高作乱迫二世自杀于望夷宫"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前209—前207年秦二世统治"
         }
       ],
       "confidence": "high"
@@ -171,7 +196,12 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷六·秦始皇本纪：前207年赵高立子婴为秦王，立四十六日诛赵高，旋于沛公入关（汉元年十月/前207年末—前206年初）素车白马出降"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 1 (Bodde): The state and empire of Ch'in, pp. 20–102：前207—前206年秦王子婴降汉"
         }
       ],
       "confidence": "disputed",

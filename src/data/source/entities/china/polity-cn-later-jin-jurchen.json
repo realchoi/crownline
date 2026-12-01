@@ -59,7 +59,12 @@
       "description": "后金汗努尔哈赤（努尔哈赤），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-later-jin"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷一·太祖本纪：天命元年（1616）正月即位建国号金，天命十一年（1626）八月至爱鸡堡崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li): State Building before 1644, pp. 9–72：1616—1626年努尔哈赤后金统治"
         }
       ]
     },
@@ -74,7 +79,12 @@
       "description": "后金汗皇太极（皇太极），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-later-jin"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二·太宗本纪一（天命十一年/1626年九月即汗位、明年改元天聪）至卷三·太宗本纪二（崇德元年/1636年四月改国号大清）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li): State Building before 1644, pp. 9–72：1626—1636年皇太极后金汗阶段"
         }
       ]
     }
@@ -103,7 +113,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-later-jin"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷一·太祖本纪：天命元年（1616）正月即位建国号金，天命十一年（1626）八月至爱鸡堡崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li): State Building before 1644, pp. 9–72：1616—1626年努尔哈赤后金统治"
         }
       ],
       "confidence": "medium"
@@ -131,7 +146,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-dpm-later-jin"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二·太宗本纪一（天命十一年/1626年九月即汗位、明年改元天聪）至卷三·太宗本纪二（崇德元年/1636年四月改国号大清）"
+        },
+        {
+          "sourceId": "source-cambridge-china-v9p1-2002",
+          "locator": "Ch. 1 (Roth Li): State Building before 1644, pp. 9–72：1626—1636年皇太极后金汗阶段"
         }
       ],
       "confidence": "medium"

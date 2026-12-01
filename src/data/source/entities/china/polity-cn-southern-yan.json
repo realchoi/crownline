@@ -59,7 +59,8 @@
       "description": "南燕献武帝（慕容德），南燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十七·载记第二十七·慕容德：隆安二年（398）滑台称燕王、隆安四年（400）据广固称皇帝改元建平，义熙元年（405）卒"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "慕容超（南燕末主），南燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十八·载记第二十八·慕容超：义熙元年（405）嗣位改元太上，义熙六年（410）刘裕克广固被俘送建康斩之"
         }
       ]
     }
@@ -104,7 +106,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十七·载记第二十七·慕容德：隆安二年（398）滑台称燕王、隆安四年（400）据广固称皇帝改元建平，义熙元年（405）卒"
         }
       ],
       "confidence": "medium"
@@ -133,7 +136,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十八·载记第二十八·慕容超：义熙元年（405）嗣位改元太上，义熙六年（410）刘裕克广固被俘送建康斩之"
         }
       ],
       "confidence": "medium"

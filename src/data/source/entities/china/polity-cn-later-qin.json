@@ -58,7 +58,8 @@
       "description": "后秦武昭帝（姚苌），后秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十六·载记第十六·姚苌：太元九年（384）称万年秦王改元白雀、十一年称帝改元建初，以太元十八年（393，通鉴系太元十八年十二月/公历394年初）死"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "后秦文桓帝（姚兴），后秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十七至卷一百十八·载记第十七至第十八·姚兴上/下：太元十九年（394）即皇帝位于槐里改元皇初，义熙十二年（416）卒"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "姚泓（后秦末主），后秦在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十九·载记第十九·姚泓：义熙十二年（416）嗣位改元永和，义熙十三年（417）刘裕克长安出降"
         }
       ]
     }
@@ -118,7 +121,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十六·载记第十六·姚苌：太元九年（384）称万年秦王改元白雀、十一年称帝改元建初，以太元十八年（393，通鉴系太元十八年十二月/公历394年初）死"
         }
       ],
       "confidence": "medium"
@@ -147,7 +151,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十七至卷一百十八·载记第十七至第十八·姚兴上/下：太元十九年（394）即皇帝位于槐里改元皇初，义熙十二年（416）卒"
         }
       ],
       "confidence": "medium"
@@ -176,7 +181,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百十九·载记第十九·姚泓：义熙十二年（416）嗣位改元永和，义熙十三年（417）刘裕克长安出降"
         }
       ],
       "confidence": "medium"

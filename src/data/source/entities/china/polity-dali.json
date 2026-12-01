@@ -63,7 +63,16 @@
       "description": "大理太祖（段思平），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·太祖圣神文武皇帝（段思平）：后晋天福丁酉二年（937，前节杨干贞条误刻天复）即位建大理国、建元文德，后晋甲辰开运元年（944）崩"
+        },
+        {
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷六十一·地理志四·大理路：石晋时段思平更号大理国"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：937—944年段思平建国"
         }
       ]
     },
@@ -76,7 +85,8 @@
       "description": "段思英，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思英：后晋甲辰开运元年（944）即位，开运二年（945）改元文经、同年为叔思良废为僧"
         }
       ]
     },
@@ -89,7 +99,8 @@
       "description": "段思良，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思良：后晋乙巳开运二年（945）即位、明年改元至治，后周壬子广顺二年（952）崩"
         }
       ]
     },
@@ -102,7 +113,8 @@
       "description": "段思聪，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思聪：后周壬子广顺二年（952）即位、改元明德/广德，在位十七年至宋初卒（本卷记开宝二年/969年，本库取952—968年）"
         }
       ]
     },
@@ -115,7 +127,8 @@
       "description": "段素顺，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素顺：宋太祖开宝二年（969，本库取968—985年）即位、明年改元明政，宋太宗乙酉雍熙二年（985）卒"
         }
       ]
     },
@@ -128,7 +141,8 @@
       "description": "段素英，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素英：宋乙酉雍熙二年（985）即位、改元广明等，真宗己酉大中祥符二年（1009）卒"
         }
       ]
     },
@@ -141,7 +155,8 @@
       "description": "段素廉，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素廉：宋真宗己酉祥符二年（1009）即位、明年改元启明，壬戌乾兴元年（1022）卒"
         }
       ]
     },
@@ -154,7 +169,8 @@
       "description": "段素隆，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素隆：宋真宗壬戌乾兴元年（1022）即位、改元明通，仁宗丙寅天圣四年（1026）禅位为僧"
         }
       ]
     },
@@ -167,7 +183,8 @@
       "description": "段素真，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素真（作素眞）：宋仁宗丙寅天圣四年（1026）即位、明年改元正治，辛巳庆历元年（1041）禅位为僧"
         }
       ]
     },
@@ -180,7 +197,8 @@
       "description": "段素兴，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素兴：宋仁宗辛巳庆历元年（1041）即位、改元圣明/天明，甲申庆历四年（1044）国人废之"
         }
       ]
     },
@@ -195,7 +213,12 @@
       "description": "大理世宗（段思廉），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思廉：宋仁宗甲申庆历四年（1044）即位、改元保安等，神宗乙卯熙宁八年（1075）禅位"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·思廉段：宋庆历四年（1044）立，立三十一年，谥世宗"
         }
       ]
     },
@@ -208,7 +231,8 @@
       "description": "段廉义，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·廉义：宋神宗乙卯熙宁八年（1075）即位、改元上德/广安，庚申元丰三年（1080）为杨义贞所弑"
         }
       ]
     },
@@ -221,7 +245,8 @@
       "description": "段寿辉，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·寿辉：宋神宗庚申元丰三年（1080）高智昇讨杨义贞立之、明年改元上明，元丰四年（1081）禅位段正明"
         }
       ]
     },
@@ -234,7 +259,8 @@
       "description": "段正明，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·正明：宋神宗辛酉元丰四年（1081）即位、改元保定/建安/天佑，哲宗甲戌绍圣元年（1094）禅位于高昇泰"
         }
       ]
     },
@@ -247,7 +273,12 @@
       "description": "高昇泰，重要争位者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大中国·高昇泰：宋哲宗甲戌绍圣元年（1094）受段正明禅即位、改国号大中国、改元上治，丙子绍圣三年（1096）遗命还国段氏"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：1094—1096年高昇泰大中国阶段"
         }
       ]
     },
@@ -262,7 +293,8 @@
       "description": "大理中宗（段正淳），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·段正淳（作段正湻）：宋哲宗丙子绍圣三年（1096）复国号后理、改元天授/开明/天政/文安，徽宗戊子大观二年（1108）禅位"
         }
       ]
     },
@@ -277,7 +309,16 @@
       "description": "大理宪宗（段正严），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·和誉（即段正严）：宋徽宗戊子大观二年（1108）即位、改元日新至广运，南宋高宗丁卯绍兴十七年（1147）禅位"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十八·外国传四·大理：政和七年（1117）宋册封段和誉为大理国王"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620（Temple building and governance in the uplands & fn. 82）：正文简述段正严朝（该文误作r. 1117–41）至1140年代（约1147年）三十七部叛乱动荡，注82引《南诏野史》1147年禅位背景（正严1108—1147全期纪年由《南诏野史》与《宋史》支撑）"
         }
       ]
     },
@@ -292,7 +333,12 @@
       "description": "大理景宗（段正兴），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·正兴：南宋高宗丁卯绍兴十七年（1147）即位、改元永贞至建德，孝宗壬辰乾道八年（1172，本库取1147—1171年）禅位为僧"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620：1147—1171/1172年段正兴统治"
         }
       ]
     },
@@ -307,7 +353,12 @@
       "description": "大理宣宗（段智兴），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智兴：南宋孝宗壬辰乾道八年（1172，本库取1171—1200年）即位、改元利贞至安定，宁宗庚申庆元六年（1200）卒"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620：段智兴（该文作1172/1173—1200年，本库取1171—1200年）佛教王权与高氏相国共治"
         }
       ]
     },
@@ -320,7 +371,8 @@
       "description": "段智廉，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智廉：南宋宁宗庚申庆元六年（1200）即位、改元凤历/元寿，乙丑开禧元年（1205，本库取1200—1204年）卒"
         }
       ]
     },
@@ -335,7 +387,8 @@
       "description": "大理神宗（段智祥），在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智祥：南宋宁宗乙丑开禧元年（1205，本库取1204—1238年）即位、改元天开/天辅/仁寿，理宗戊戌嘉熙二年（1238）禅位为僧"
         }
       ]
     },
@@ -348,7 +401,8 @@
       "description": "段祥兴，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·祥兴：南宋理宗戊戌嘉熙二年（1238）即位、明年改元道隆，辛亥淳祐十一年（1251）卒"
         }
       ]
     },
@@ -361,7 +415,12 @@
       "description": "段兴智，在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·兴智：南宋理宗辛亥淳祐十一年（1251）即位、改元利正/兴正/天定，蒙古忽必烈伐大理灭其国"
+        },
+        {
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一与卷六十一·地理志四·大理路：元宪宗三年（1253）十二月忽必烈入大理城、大理亡"
         }
       ]
     }
@@ -390,7 +449,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·太祖圣神文武皇帝（段思平）：后晋天福丁酉二年（937，前节杨干贞条误刻天复）即位建大理国、建元文德，后晋甲辰开运元年（944）崩"
+        },
+        {
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷六十一·地理志四·大理路：石晋时段思平更号大理国"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：937—944年段思平建国"
         }
       ],
       "confidence": "medium"
@@ -418,7 +486,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思英：后晋甲辰开运元年（944）即位，开运二年（945）改元文经、同年为叔思良废为僧"
         }
       ],
       "confidence": "medium"
@@ -446,7 +515,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思良：后晋乙巳开运二年（945）即位、明年改元至治，后周壬子广顺二年（952）崩"
         }
       ],
       "confidence": "medium"
@@ -474,7 +544,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思聪：后周壬子广顺二年（952）即位、改元明德/广德，在位十七年至宋初卒（本卷记开宝二年/969年，本库取952—968年）"
         }
       ],
       "confidence": "medium"
@@ -502,7 +573,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素顺：宋太祖开宝二年（969，本库取968—985年）即位、明年改元明政，宋太宗乙酉雍熙二年（985）卒"
         }
       ],
       "confidence": "medium"
@@ -530,7 +602,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素英：宋乙酉雍熙二年（985）即位、改元广明等，真宗己酉大中祥符二年（1009）卒"
         }
       ],
       "confidence": "medium"
@@ -558,7 +631,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素廉：宋真宗己酉祥符二年（1009）即位、明年改元启明，壬戌乾兴元年（1022）卒"
         }
       ],
       "confidence": "medium"
@@ -586,7 +660,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素隆：宋真宗壬戌乾兴元年（1022）即位、改元明通，仁宗丙寅天圣四年（1026）禅位为僧"
         }
       ],
       "confidence": "medium"
@@ -614,7 +689,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素真（作素眞）：宋仁宗丙寅天圣四年（1026）即位、明年改元正治，辛巳庆历元年（1041）禅位为僧"
         }
       ],
       "confidence": "medium"
@@ -642,7 +718,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·素兴：宋仁宗辛巳庆历元年（1041）即位、改元圣明/天明，甲申庆历四年（1044）国人废之"
         }
       ],
       "confidence": "medium"
@@ -670,7 +747,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·思廉：宋仁宗甲申庆历四年（1044）即位、改元保安等，神宗乙卯熙宁八年（1075）禅位"
+        },
+        {
+          "sourceId": "source-wikisource-dianzaiji",
+          "locator": "滇载记·思廉段：宋庆历四年（1044）立，立三十一年，谥世宗"
         }
       ],
       "confidence": "medium"
@@ -698,7 +780,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·廉义：宋神宗乙卯熙宁八年（1075）即位、改元上德/广安，庚申元丰三年（1080）为杨义贞所弑"
         }
       ],
       "confidence": "medium"
@@ -726,7 +809,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·寿辉：宋神宗庚申元丰三年（1080）高智昇讨杨义贞立之、明年改元上明，元丰四年（1081）禅位段正明"
         }
       ],
       "confidence": "medium"
@@ -754,7 +838,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大理国·正明：宋神宗辛酉元丰四年（1081）即位、改元保定/建安/天佑，哲宗甲戌绍圣元年（1094）禅位于高昇泰"
         }
       ],
       "confidence": "medium"
@@ -782,7 +867,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "大中国·高昇泰：宋哲宗甲戌绍圣元年（1094）受段正明禅即位、改国号大中国、改元上治，丙子绍圣三年（1096）遗命还国段氏"
+        },
+        {
+          "sourceId": "source-hayashi-nanzhao-dali-1999",
+          "locator": "The Administrative Systems of the Nanzhao and Dali Kingdoms, pp. 28–54：1094—1096年高昇泰大中国阶段"
         }
       ],
       "confidence": "medium"
@@ -810,7 +900,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·段正淳（作段正湻）：宋哲宗丙子绍圣三年（1096）复国号后理、改元天授/开明/天政/文安，徽宗戊子大观二年（1108）禅位"
         }
       ],
       "confidence": "medium"
@@ -838,7 +929,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·和誉（即段正严）：宋徽宗戊子大观二年（1108）即位、改元日新至广运，南宋高宗丁卯绍兴十七年（1147）禅位"
+        },
+        {
+          "sourceId": "source-wikisource-song-shi",
+          "locator": "卷四百八十八·外国传四·大理：政和七年（1117）宋册封段和誉为大理国王"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620（Temple building and governance in the uplands & fn. 82）：正文简述段正严朝（该文误作r. 1117–41）至1140年代（约1147年）三十七部叛乱动荡，注82引《南诏野史》1147年禅位背景（正严1108—1147全期纪年由《南诏野史》与《宋史》支撑）"
         }
       ],
       "confidence": "medium"
@@ -866,7 +966,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·正兴：南宋高宗丁卯绍兴十七年（1147）即位、改元永贞至建德，孝宗壬辰乾道八年（1172，本库取1147—1171年）禅位为僧"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620：1147—1171/1172年段正兴统治"
         }
       ],
       "confidence": "medium"
@@ -894,7 +999,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智兴：南宋孝宗壬辰乾道八年（1172，本库取1171—1200年）即位、改元利贞至安定，宁宗庚申庆元六年（1200）卒"
+        },
+        {
+          "sourceId": "source-daniels-dali-2023",
+          "locator": "Buddhist kingship and governance in the Dali Kingdom, 1140s to 1200, pp. 590–620：段智兴（该文作1172/1173—1200年，本库取1171—1200年）佛教王权与高氏相国共治"
         }
       ],
       "confidence": "medium"
@@ -922,7 +1032,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智廉：南宋宁宗庚申庆元六年（1200）即位、改元凤历/元寿，乙丑开禧元年（1205，本库取1200—1204年）卒"
         }
       ],
       "confidence": "medium"
@@ -950,7 +1061,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·智祥：南宋宁宗乙丑开禧元年（1205，本库取1204—1238年）即位、改元天开/天辅/仁寿，理宗戊戌嘉熙二年（1238）禅位为僧"
         }
       ],
       "confidence": "medium"
@@ -978,7 +1090,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·祥兴：南宋理宗戊戌嘉熙二年（1238）即位、明年改元道隆，辛亥淳祐十一年（1251）卒"
         }
       ],
       "confidence": "medium"
@@ -1006,7 +1119,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-dali-rulers"
+          "sourceId": "source-wikisource-nanzhao-yeshi",
+          "locator": "后理国·兴智：南宋理宗辛亥淳祐十一年（1251）即位、改元利正/兴正/天定，蒙古忽必烈伐大理灭其国"
+        },
+        {
+          "sourceId": "source-wikisource-yuan-shi",
+          "locator": "卷四·世祖本纪一与卷六十一·地理志四·大理路：元宪宗三年（1253）十二月忽必烈入大理城、大理亡"
         }
       ],
       "confidence": "medium"

@@ -60,10 +60,12 @@
       "description": "新朝建立者和唯一一位正式在位君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九十九上/中/下·王莽传上/中/下：初始元年（公元8年末）即真建新、始建国元年（公元9）正月朔去汉号，地皇四年（公元23）十月长安破被杀于渐台"
         },
         {
-          "sourceId": "source-ccdi-xin-fall"
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 3 (Bielenstein): Wang Mang, the restoration of the Han dynasty, and Later Han, pp. 223–290：公元9—23年王莽统治"
         }
       ]
     }
@@ -92,7 +94,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九十九上/中/下·王莽传上/中/下：初始元年（公元8年末）即真建新、始建国元年（公元9）正月朔去汉号，地皇四年（公元23）十月长安破被杀于渐台"
+        },
+        {
+          "sourceId": "source-cambridge-china-v1-1986",
+          "locator": "Ch. 3 (Bielenstein): Wang Mang, the restoration of the Han dynasty, and Later Han, pp. 223–290：公元9—23年王莽统治"
         }
       ],
       "confidence": "high"

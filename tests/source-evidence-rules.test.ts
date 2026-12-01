@@ -528,4 +528,595 @@ describe("来源定位规则", () => {
         ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-shiji")?.locator
     ).toContain("卷十四·十二诸侯年表");
   });
+
+  it("全库 71 个中国政权全部 470 位人物与 470 条任期 100% 全引用已定位，且全库零重复 URL、零悬空新来源", async () => {
+    const chinaPolities = data.entities.filter(
+      (entity) =>
+        entity.entityKind === "polity" && entity.historicalRegionIds.includes("region-china")
+    );
+    expect(chinaPolities).toHaveLength(71);
+
+    const chinaPolityIds = new Set(chinaPolities.map(({ id }) => id));
+    const chinaReigns = data.reigns.filter(({ polityId }) => chinaPolityIds.has(polityId));
+    const chinaPersonIds = new Set(chinaReigns.map(({ personId }) => personId));
+    const chinaPersons = data.persons.filter(({ id }) => chinaPersonIds.has(id));
+
+    expect(chinaPersons).toHaveLength(470);
+    expect(chinaReigns).toHaveLength(470);
+
+    const unlocatedChinaPersons = chinaPersons.flatMap((person) =>
+      person.sourceRefs
+        .filter((ref) => !ref.locator?.trim())
+        .map((ref) => `${person.id} → ${ref.sourceId}`)
+    );
+    const unlocatedChinaReigns = chinaReigns.flatMap((reign) =>
+      reign.sourceRefs
+        .filter((ref) => !ref.locator?.trim())
+        .map((ref) => `${reign.id} → ${ref.sourceId}`)
+    );
+    expect(unlocatedChinaPersons).toEqual([]);
+    expect(unlocatedChinaReigns).toEqual([]);
+
+    const retiredLowTierChinaRulerSources = new Set([
+      "source-moe-emperor-chronology",
+      "source-wikipedia-sixteen-rulers",
+      "source-ucsd-imperial-reigns",
+      "source-ucsd-five-dynasties",
+      "source-chinese-monarchs-reference",
+      "source-ucsd-late-imperial-reigns",
+      "source-wikipedia-dali-rulers",
+      "source-wikipedia-balhae-rulers",
+      "source-wikipedia-nanzhao-rulers",
+      "source-wikipedia-tibetan-rulers",
+      "source-wikipedia-mongol-rulers",
+      "source-ctext-shiji-xia",
+      "source-dpm-later-jin",
+      "source-ibiblio-cixi",
+      "source-ccdi-xin-fall"
+    ]);
+    const lowTierChinaLeftovers = [...chinaPersons, ...chinaReigns].flatMap((record) =>
+      record.sourceRefs
+        .filter((ref) => retiredLowTierChinaRulerSources.has(ref.sourceId))
+        .map((ref) => `${record.id} → ${ref.sourceId}`)
+    );
+    expect(lowTierChinaLeftovers).toEqual([]);
+
+    // 全库 808 项来源实现真正意义上的零重复 URL（同时归一化协议、www. 前缀、路径尾斜杠与百分号编码，保留页面内锚点区分）
+    const urlOwners = new Map<string, string[]>();
+    for (const source of data.sources) {
+      if (!source.url?.trim()) continue;
+      const parsed = new URL(source.url.trim());
+      const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+      const pathname = decodeURIComponent(parsed.pathname).replace(/\/+$/, "").toLowerCase();
+      const key = `${host}${pathname}${parsed.search.toLowerCase()}${parsed.hash.toLowerCase()}`;
+      const owners = urlOwners.get(key) ?? [];
+      owners.push(source.id);
+      urlOwners.set(key, owners);
+    }
+    const duplicateUrlGroups = [...urlOwners.entries()].filter(([, ids]) => ids.length > 1);
+    expect(duplicateUrlGroups).toEqual([]);
+
+    // 5 对历史重复 URL 清理：7 个被合并/移除旧 ID 不再存在于来源表与任何生产引用中
+    const retiredDuplicateIds = [
+      "source-ayutthaya-rulers",
+      "source-sukhothai-rulers",
+      "source-met-chimu-inca-conquest",
+      "source-sahistory-zulu-ndebele",
+      "source-history-korea-goryeo-mongol",
+      "source-history-korea-balhae-culture",
+      "source-geonames"
+    ] as const;
+    for (const retiredId of retiredDuplicateIds) {
+      expect(sourceById.has(retiredId), `${retiredId} 应已从来源表移除`).toBe(false);
+    }
+    const allCitedSourceIds = new Set<string>([
+      ...citedRecords.flatMap(({ sourceRefs }) => sourceRefs.map(({ sourceId }) => sourceId)),
+      ...allEntityAlternativeRefs.map(({ sourceRef }) => sourceRef.sourceId)
+    ]);
+    for (const canonicalId of [
+      "source-thai-monarchs",
+      "source-chimu-history",
+      "source-ndebele-history",
+      "source-history-korea-nikh",
+      "source-p1-geonames"
+    ]) {
+      expect(sourceById.has(canonicalId), `${canonicalId} 应保留在来源表`).toBe(true);
+      expect(allCitedSourceIds.has(canonicalId), `${canonicalId} 应被生产记录引用`).toBe(true);
+    }
+
+    // 阶段 6（五）新增来源文件零悬空未使用条目
+    const rawNewSources = await readFile(
+      path.join(
+        process.cwd(),
+        "src/data/source/sources/evidence-governance-china-rulers-closure.json"
+      ),
+      "utf8"
+    );
+    const newSources = JSON.parse(rawNewSources) as Source[];
+    expect(newSources).toHaveLength(10);
+    const unusedNewSources = newSources
+      .map(({ id }) => id)
+      .filter((id) => !allCitedSourceIds.has(id));
+    expect(unusedNewSources).toEqual([]);
+
+    // 锁定阶段 6（五）在线正史原典核验的关键纠偏与口径边界
+    const personById = new Map(data.persons.map((person) => [person.id, person]));
+    expect(
+      personById
+        .get("person-cn-shang-kang-ding")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-shiji")?.locator
+    ).toContain("史记作帝庚丁");
+    expect(
+      personById
+        .get("person-cn-shang-wen-ding")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-shiji")?.locator
+    ).toContain("史记作帝太丁");
+    expect(
+      personById
+        .get("person-cn-later-zhao-shi-zhi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-zizhi-tongjian")
+        ?.locator
+    ).toContain("卷九十八（永和六年/350年三月");
+    expect(
+      personById
+        .get("person-cn-northern-liang-juqu-mujian")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-weishu")?.locator
+    ).toContain("改称承和元年");
+    expect(
+      personById
+        .get("person-cn-hu-xia-helian-chang")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-weishu")?.locator
+    ).toContain("改年永光");
+    expect(
+      personById
+        .get("person-cn-tang-xuanzong-2")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-jiu-tangshu")?.locator
+    ).toContain("崩于大明宫");
+    expect(
+      personById
+        .get("person-cn-later-zhou-chai-rong")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-jiu-wudaishi")?.locator
+    ).toContain("崩于万岁殿");
+    expect(
+      personById.get("person-cn-balhae-da-weijie")?.sourceRefs.map(({ sourceId }) => sourceId)
+    ).toEqual(["source-new-history-parhae-2012"]);
+    expect(
+      personById.get("person-cn-tibet-empire-sadnalegs")?.sourceRefs.map(({ sourceId }) => sourceId)
+    ).toEqual(["source-beckwith-tibetan-empire-1987", "source-van-schaik-tibet-2011"]);
+    expect(
+      personById
+        .get("person-mongol-empire-oghul-qaimish")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-yuan-shi")?.locator
+    ).toContain("卷一百一十四·后妃传一");
+    expect(
+      personById
+        .get("person-cn-ming-taichang")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-mingshi")?.locator
+    ).toContain("卷二十一·光宗本纪（附于卷二十一）");
+    expect(
+      personById
+        .get("person-cn-qing-cixi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikisource-qing-shi-gao")?.locator
+    ).toContain("卷二百一十四·列传一·后妃");
+    expect(
+      personById
+        .get("person-cn-qing-cixi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-cambridge-china-v11-1980")?.locator
+    ).toContain("Ch. 5 (Chang)");
+
+    // 锁定深度正文核验中纠正的易错正史口径（防止父子混称、月份/地点/年号/世系回退）
+    const getPersonLocator = (personId: string, sourceId: string): string => {
+      const locator = personById
+        .get(personId)
+        ?.sourceRefs.find((ref) => ref.sourceId === sourceId)?.locator;
+      expect(locator, `${personId} 缺少来源 ${sourceId} 的定位`).toBeTruthy();
+      return locator ?? "";
+    };
+
+    const xiaJieShiji = getPersonLocator("person-cn-xia-jie", "source-wikisource-shiji");
+    expect(xiaJieShiji).toContain("桀走遂放而死");
+    expect(xiaJieShiji).not.toContain("南巢");
+    expect(getPersonLocator("person-cn-eastern-zhou-xiang", "source-wikisource-shiji")).toContain(
+      "三十三年/前619年襄王崩"
+    );
+    expect(getPersonLocator("person-cn-eastern-zhou-jing-2", "source-wikisource-shiji")).toContain(
+      "四十三年/前477年敬王崩"
+    );
+    expect(getPersonLocator("person-cn-eastern-zhou-yuan", "source-wikisource-shiji")).toContain(
+      "元王元年/前476年至八年/前469年"
+    );
+    expect(
+      getPersonLocator("person-cn-western-han-gaozu", "source-wikisource-hanshu")
+    ).not.toContain("汜水");
+    expect(
+      getPersonLocator("person-cn-western-qin-qifu-mumo", "source-wikisource-weishu")
+    ).toContain("改年永洪");
+    expect(getPersonLocator("person-cn-tang-muzong", "source-wikisource-jiu-tangshu")).toContain(
+      "元和十五年（820）正月丙午即皇帝位"
+    );
+    const wangYanxi = getPersonLocator(
+      "person-cn-min-wang-yanxi",
+      "source-wikisource-xin-wudaishi"
+    );
+    expect(wangYanxi).toContain("附子延羲");
+    expect(wangYanxi).not.toContain("附子羲");
+    expect(
+      getPersonLocator("person-cn-min-wang-jipeng", "source-wikisource-xin-wudaishi")
+    ).toContain("附延钧子昶");
+    expect(
+      getPersonLocator("person-cn-tibet-empire-tridu-songtsen", "source-wikisource-jiu-tangshu")
+    ).toContain("泥婆罗门");
+    expect(
+      getPersonLocator("person-cn-tibet-empire-trisong-detsen", "source-wikisource-jiu-tangshu")
+    ).toContain("婆悉笼猎赞（赤松德赞）");
+    expect(
+      getPersonLocator("person-cn-tibet-empire-trisong-detsen", "source-wikisource-xin-tangshu")
+    ).toContain("赞普乞黎苏笼腊赞死、其子（赤松德赞）嗣");
+    expect(
+      getPersonLocator("person-cn-balhae-da-yanyi", "source-wikisource-jiu-tangshu")
+    ).toContain("十三年（818）告哀");
+    expect(
+      getPersonLocator("person-cn-nanzhao-yimouxun", "source-wikisource-xin-tangshu")
+    ).toContain("卷二百二十二上/中");
+    const longshunXts = getPersonLocator(
+      "person-cn-nanzhao-longshun",
+      "source-wikisource-xin-tangshu"
+    );
+    expect(longshunXts).not.toContain("杨登");
+    expect(longshunXts).not.toContain("乾宁四年");
+    expect(
+      getPersonLocator("person-dali-duan-sushun", "source-wikisource-nanzhao-yeshi")
+    ).toContain("改元明政");
+    const liaoMuzong = getPersonLocator("person-cn-liao-yelv-jing", "source-wikisource-liao-shi");
+    expect(liaoMuzong).toContain("还行宫，是夜遇弑");
+    expect(liaoMuzong).not.toContain("黑山");
+    expect(getPersonLocator("person-cn-liao-yelv-yanxi", "source-wikisource-liao-shi")).toContain(
+      "正月甲戌即皇帝位于柩前"
+    );
+    expect(
+      getPersonLocator("person-cn-western-xia-li-chunyou", "source-wikisource-jin-shi")
+    ).toContain("本卷正文亦作纯佑");
+    const hailingJin = getPersonLocator("person-cn-jin-wanyan-liang", "source-wikisource-jin-shi");
+    expect(hailingJin).toContain("瓜洲渡");
+    expect(hailingJin).not.toContain("龟山寺");
+    const zhaoBingSong = getPersonLocator(
+      "person-cn-southern-song-zhao-bing",
+      "source-wikisource-song-shi"
+    );
+    expect(zhaoBingSong).toContain("碙洲");
+    expect(zhaoBingSong).not.toContain("碙州");
+    expect(getPersonLocator("person-cn-qing-cixi", "source-cambridge-china-v11-1980")).toContain(
+      "Ch. 5 (Chang)"
+    );
+  });
+
+  it("锁定商周断代方案归属纠偏、大理段正严引用时段边界，以及收口文档在用记录 ID 真实性", async () => {
+    const personById = new Map(data.persons.map((person) => [person.id, person]));
+    const reignById = new Map(data.reigns.map((reign) => [reign.id, reign]));
+
+    const getSyncedLocator = (personId: string, reignId: string, sourceId: string): string => {
+      const person = personById.get(personId);
+      const reign = reignById.get(reignId);
+      expect(person, `缺少人物 ${personId}`).toBeDefined();
+      expect(reign, `缺少任期 ${reignId}`).toBeDefined();
+      expect(reign?.sourceRefs, `${personId} 与 ${reignId} 来源引用须保持同步`).toEqual(
+        person?.sourceRefs
+      );
+      const locator = person?.sourceRefs.find((ref) => ref.sourceId === sourceId)?.locator;
+      expect(locator, `${personId} 缺少来源 ${sourceId} 的定位`).toBeTruthy();
+      return locator ?? "";
+    };
+
+    // 1. 晚商九王：Yun Kuen Lee 2002 如实反映夏商周断代工程年表并披露与本库既有估年的差异
+    const shangLeeExpectations: ReadonlyArray<readonly [string, string, string]> = [
+      ["person-cn-shang-wu-ding", "reign-cn-shang-wu-ding", "前1250—前1192"],
+      ["person-cn-shang-zu-geng", "reign-cn-shang-zu-geng", "四王合年作前1191—前1148"],
+      ["person-cn-shang-zu-jia", "reign-cn-shang-zu-jia", "四王合年作前1191—前1148"],
+      ["person-cn-shang-lin-xin", "reign-cn-shang-lin-xin", "四王合年作前1191—前1148"],
+      ["person-cn-shang-kang-ding", "reign-cn-shang-kang-ding", "四王合年作前1191—前1148"],
+      ["person-cn-shang-wu-yi", "reign-cn-shang-wu-yi", "前1147—前1113"],
+      ["person-cn-shang-wen-ding", "reign-cn-shang-wen-ding", "前1112—前1102"],
+      ["person-cn-shang-di-yi", "reign-cn-shang-di-yi", "前1101—前1076"],
+      ["person-cn-shang-di-xin", "reign-cn-shang-di-xin", "前1075—前1046"]
+    ];
+    for (const [personId, reignId, expectedXszcpSpan] of shangLeeExpectations) {
+      const leeLocator = getSyncedLocator(
+        personId,
+        reignId,
+        "source-lee-early-china-chronology-2002"
+      );
+      expect(leeLocator, personId).toContain(expectedXszcpSpan);
+      expect(leeLocator, personId).toContain("口径差异");
+      const confidenceNote = reignById.get(reignId)?.confidenceNote ?? "";
+      expect(confidenceNote, reignId).not.toContain("本记录采用所引来源的通行口径");
+      expect(confidenceNote, reignId).toContain("沿用既有单王估年区间");
+    }
+    expect(
+      getSyncedLocator(
+        "person-cn-shang-wu-ding",
+        "reign-cn-shang-wu-ding",
+        "source-lee-early-china-chronology-2002"
+      )
+    ).not.toContain("夏商周断代工程晚商武丁估年口径（约前1250—前1189）");
+    for (const fourKingSuffix of ["zu-geng", "zu-jia", "lin-xin", "kang-ding"] as const) {
+      expect(
+        getSyncedLocator(
+          `person-cn-shang-${fourKingSuffix}`,
+          `reign-cn-shang-${fourKingSuffix}`,
+          "source-lee-early-china-chronology-2002"
+        )
+      ).toContain("未单列各王精确年段");
+    }
+
+    // 2. 西周共和前十王：明确区隔 Shaughnessy 1999 (Calendar and Chronology, pp. 19–29) 与断代工程 / Lee 2002
+    const westernZhouExpectations: ReadonlyArray<
+      readonly [string, string, string, string, boolean]
+    > = [
+      [
+        "person-cn-western-zhou-wu",
+        "reign-cn-western-zhou-wu",
+        "前1049/1045—前1043",
+        "前1046—前1043",
+        false
+      ],
+      [
+        "person-cn-western-zhou-cheng",
+        "reign-cn-western-zhou-cheng",
+        "前1042/1035—前1006",
+        "前1042—前1021",
+        true
+      ],
+      [
+        "person-cn-western-zhou-kang",
+        "reign-cn-western-zhou-kang",
+        "前1005/1003—前978",
+        "前1020—前996",
+        true
+      ],
+      [
+        "person-cn-western-zhou-zhao",
+        "reign-cn-western-zhou-zhao",
+        "前977/975—前957",
+        "前995—前977",
+        true
+      ],
+      ["person-cn-western-zhou-mu", "reign-cn-western-zhou-mu", "前956—前918", "前976—前922", true],
+      [
+        "person-cn-western-zhou-gong",
+        "reign-cn-western-zhou-gong",
+        "前917/915—前900",
+        "前922—前900",
+        true
+      ],
+      [
+        "person-cn-western-zhou-yi-1",
+        "reign-cn-western-zhou-yi-1",
+        "前899/897—前873",
+        "前899—前892",
+        true
+      ],
+      [
+        "person-cn-western-zhou-xiao",
+        "reign-cn-western-zhou-xiao",
+        "前872?—前866",
+        "前891—前886",
+        true
+      ],
+      [
+        "person-cn-western-zhou-yi-2",
+        "reign-cn-western-zhou-yi-2",
+        "前865—前858",
+        "前885—前878",
+        true
+      ],
+      [
+        "person-cn-western-zhou-li",
+        "reign-cn-western-zhou-li",
+        "前857/853—前842/828",
+        "前877—前841",
+        true
+      ]
+    ];
+    for (const [
+      personId,
+      reignId,
+      expectedShaughnessy,
+      expectedXszcp,
+      expectDivergenceInLee
+    ] of westernZhouExpectations) {
+      const chacLocator = getSyncedLocator(personId, reignId, "source-cambridge-ancient-china");
+      expect(chacLocator, personId).toContain("Calendar and Chronology (Shaughnessy), pp. 19–29");
+      expect(chacLocator, personId).toContain(expectedShaughnessy);
+
+      const leeLocator = getSyncedLocator(
+        personId,
+        reignId,
+        "source-lee-early-china-chronology-2002"
+      );
+      expect(leeLocator, personId).toContain(expectedXszcp);
+      if (expectDivergenceInLee) {
+        expect(leeLocator, personId).toContain("存在分歧");
+      }
+    }
+
+    // 3. 大理段正严与段智兴：Daniels 2023 严格收窄至论文实际时段（1140s—1200）
+    const duanZhengyanDaniels = getSyncedLocator(
+      "person-dali-duan-zhengyan",
+      "reign-dali-duan-zhengyan",
+      "source-daniels-dali-2023"
+    );
+    expect(duanZhengyanDaniels).toContain("1140年代");
+    expect(duanZhengyanDaniels).toContain("1147年禅位背景");
+    expect(duanZhengyanDaniels).toContain("r. 1117–41");
+    expect(duanZhengyanDaniels).not.toContain("1108—1147年段正严（和誉）统治");
+
+    const duanZhixingDaniels = getSyncedLocator(
+      "person-dali-duan-zhixing",
+      "reign-dali-duan-zhixing",
+      "source-daniels-dali-2023"
+    );
+    expect(duanZhixingDaniels).toContain("1172/1173—1200");
+
+    // 4. 收口文档中所有在用记录 ID 均须真实存在于当前源数据（排除已明确标注移除的 7 个旧重复来源 ID）
+    const closureDoc = await readFile(
+      path.join(process.cwd(), "docs/evidence-governance-china-rulers-closure.md"),
+      "utf8"
+    );
+    const liveIds = new Set<string>([
+      ...data.entities.map(({ id }) => id),
+      ...data.persons.map(({ id }) => id),
+      ...data.reigns.map(({ id }) => id),
+      ...data.reignVacancies.map(({ id }) => id),
+      ...data.regions.map(({ id }) => id),
+      ...data.relationships.map(({ id }) => id),
+      ...data.events.map(({ id }) => id),
+      ...data.geographicSnapshots.map(({ id }) => id),
+      ...data.sources.map(({ id }) => id)
+    ]);
+    const documentedRetiredSourceIds = new Set<string>([
+      "source-ayutthaya-rulers",
+      "source-sukhothai-rulers",
+      "source-met-chimu-inca-conquest",
+      "source-sahistory-zulu-ndebele",
+      "source-history-korea-goryeo-mongol",
+      "source-history-korea-balhae-culture",
+      "source-geonames"
+    ]);
+    const docIdMatches = [
+      ...closureDoc.matchAll(
+        /`((?:polity|period|person|reign|vacancy|region|relationship|event|geo|source)-[a-z0-9-]+)`/g
+      )
+    ].map((match) => match[1]!);
+    const uniqueDocIds = [...new Set(docIdMatches)];
+    expect(uniqueDocIds.length).toBeGreaterThan(100);
+
+    const nonexistentActiveIds = uniqueDocIds.filter(
+      (id) => !documentedRetiredSourceIds.has(id) && !liveIds.has(id)
+    );
+    expect(nonexistentActiveIds).toEqual([]);
+
+    for (const expectedMigratedId of [
+      "relationship-inca-chimu-war",
+      "event-inca-conquest-chimu-1470",
+      "relationship-zulu-ndebele-war",
+      "event-ndebele-break-zulu-1821"
+    ]) {
+      expect(closureDoc).toContain(`\`${expectedMigratedId}\``);
+      expect(liveIds.has(expectedMigratedId)).toBe(true);
+    }
+
+    // 5. 锁定全量 459 卷维基文库正史逐卷复核纠偏（晋书十六国、隋书、明史与 Bloomsbury ISBN）
+    const jinshuYuanjiaExpectations: ReadonlyArray<readonly [string, string, string]> = [
+      ["person-cn-hu-xia-helian-bobo", "reign-cn-hu-xia-helian-bobo", "宋元嘉二年（425）死"],
+      [
+        "person-cn-northern-liang-juqu-mengxun",
+        "reign-cn-northern-liang-juqu-mengxun",
+        "宋元嘉十年（433）死"
+      ],
+      ["person-cn-western-qin-qifu-chipan", "reign-cn-western-qin-qifu-chipan", "宋元嘉四年（427"],
+      ["person-cn-northern-yan-feng-ba", "reign-cn-northern-yan-feng-ba", "宋元嘉七年（430）死"]
+    ];
+    for (const [personId, reignId, expectedYuanjia] of jinshuYuanjiaExpectations) {
+      const loc = getSyncedLocator(personId, reignId, "source-wikisource-jinshu");
+      expect(loc, personId).toContain(expectedYuanjia);
+      expect(loc, personId).not.toContain("晋书止于");
+    }
+
+    expect(
+      getSyncedLocator(
+        "person-cn-later-zhao-shi-le",
+        "reign-cn-later-zhao-shi-le",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("咸和七年（332");
+    expect(
+      getSyncedLocator(
+        "person-cn-later-zhao-shi-hu",
+        "reign-cn-later-zhao-shi-hu",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("咸康元年/335年");
+    expect(
+      getSyncedLocator(
+        "person-cn-later-yan-murong-bao",
+        "reign-cn-later-yan-murong-bao",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("隆安三年/399年");
+    const murongShengLoc = getSyncedLocator(
+      "person-cn-later-yan-murong-sheng",
+      "reign-cn-later-yan-murong-sheng",
+      "source-wikisource-jinshu"
+    );
+    expect(murongShengLoc).toContain("以长乐王称制");
+    expect(murongShengLoc).toContain("隆安三年/399年");
+    const luZuanLoc = getSyncedLocator(
+      "person-cn-later-liang-lu-lu-zuan",
+      "reign-cn-later-liang-lu-lu-zuan",
+      "source-wikisource-jinshu"
+    );
+    expect(luZuanLoc).toContain("隆安四年/400年");
+    expect(luZuanLoc).toContain("元兴元年/402年");
+    expect(
+      getSyncedLocator(
+        "person-cn-former-yan-murong-jun",
+        "reign-cn-former-yan-murong-jun",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("永和五年/349年");
+    expect(
+      getSyncedLocator(
+        "person-cn-cheng-han-li-xiong",
+        "reign-cn-cheng-han-li-xiong",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("咸和八年（333");
+    expect(
+      getSyncedLocator(
+        "person-cn-cheng-han-li-shou",
+        "reign-cn-cheng-han-li-shou",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("承咸康作八年/342年");
+    expect(
+      getSyncedLocator(
+        "person-cn-former-liang-zhang-mao",
+        "reign-cn-former-liang-zhang-mao",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("太宁三年（325");
+    expect(
+      getSyncedLocator(
+        "person-cn-former-liang-zhang-zuo",
+        "reign-cn-former-liang-zhang-zuo",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("僭称帝位");
+    expect(
+      getSyncedLocator(
+        "person-cn-western-liang-li-gao",
+        "reign-cn-western-liang-li-gao",
+        "source-wikisource-jinshu"
+      )
+    ).toContain("建初十三年（义熙十三年/417）薨");
+
+    const suiYangLoc = getSyncedLocator(
+      "person-cn-sui-yang",
+      "reign-cn-sui-yang",
+      "source-wikisource-suishu"
+    );
+    expect(suiYangLoc).toContain("义宁二年（618）三月");
+    expect(suiYangLoc).not.toContain("大业十四年");
+
+    expect(
+      getSyncedLocator(
+        "person-cn-southern-ming-zhu-youlang",
+        "reign-cn-southern-ming-zhu-youlang",
+        "source-wikisource-mingshi"
+      )
+    ).toContain("十月监国肇庆、十一月自立称永历");
+
+    expect(closureDoc).toContain("精装 `9781352004960`");
+    expect(closureDoc).toContain("电子书 `9781352004144`");
+  });
 });

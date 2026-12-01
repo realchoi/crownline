@@ -59,7 +59,8 @@
       "description": "汉高祖，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷一·高帝纪：汉五年（前202）二月甲午即皇帝位，十二年（前195）四月甲辰崩于长乐宫"
         }
       ]
     },
@@ -72,7 +73,8 @@
       "description": "汉惠帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷二·惠帝纪：高祖十二年（前195）五月丙寅即皇帝位，七年（前188）八月戊寅崩于未央宫"
         }
       ]
     },
@@ -87,7 +89,8 @@
       "description": "汉前少帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷三·高后纪：惠帝七年（前188）惠帝崩、太子立为皇帝、太后临朝称制，高后四年（前184）夏幽废少帝于永巷（原典未书其名，后世称少帝恭）"
         }
       ]
     },
@@ -102,7 +105,12 @@
       "description": "汉后少帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷三·高后纪：高后四年（前184）五月丙辰立恒山王弘为皇帝，八年（前180）诸吕败后大臣迎立代王并废杀之"
+        },
+        {
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷九·吕太后本纪：高后四年立常山王义为帝、更名曰弘，八年诛诸吕后废杀之"
         }
       ]
     },
@@ -115,7 +123,8 @@
       "description": "汉文帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷四·文帝纪：高后八年（前180）闰月己酉（后九月）代王刘恒即皇帝位，后七年（前157）六月己亥崩于未央宫"
         }
       ]
     },
@@ -128,7 +137,8 @@
       "description": "汉景帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷五·景帝纪：文帝后七年（前157）六月丁未太子刘启即皇帝位，后三年（前141）正月甲子崩于未央宫"
         }
       ]
     },
@@ -141,7 +151,8 @@
       "description": "汉武帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷六·武帝纪：景帝后三年（前141）正月甲子太子刘彻即皇帝位，后元二年（前87）二月丁卯崩于五柞宫"
         }
       ]
     },
@@ -154,7 +165,8 @@
       "description": "汉昭帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷七·昭帝纪：后元二年（前87）二月戊辰太子刘弗陵即皇帝位，元平元年（前74）四月癸未崩于未央宫"
         }
       ]
     },
@@ -167,7 +179,8 @@
       "description": "汉宣帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷八·宣帝纪：元平元年（前74）七月庚申刘病已即皇帝位，黄龙元年（前49）十二月甲戌崩于未央宫"
         }
       ]
     },
@@ -180,7 +193,8 @@
       "description": "汉元帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九·元帝纪：黄龙元年（前49）十二月癸巳太子刘奭即皇帝位，竟宁元年（前33）五月壬辰崩于未央宫"
         }
       ]
     },
@@ -193,7 +207,8 @@
       "description": "汉成帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十·成帝纪：竟宁元年（前33）六月己未太子刘骜即皇帝位，绥和二年（前7）三月丙戌崩于未央宫"
         }
       ]
     },
@@ -206,7 +221,8 @@
       "description": "汉哀帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十一·哀帝纪：绥和二年（前7）四月丙午定陶王刘欣即皇帝位，元寿二年（前1）六月戊午崩于未央宫"
         }
       ]
     },
@@ -219,7 +235,8 @@
       "description": "汉平帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十二·平帝纪：元寿二年（前1）九月辛酉中山王刘衎即皇帝位，元始五年（公元5）十二月丙午崩于未央宫"
         }
       ]
     },
@@ -232,7 +249,8 @@
       "description": "孺子婴，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九十九上·王莽传上（居摄元年/公元6年立广戚侯子婴为皇太子号孺子，初始元年/公元8年十一月王莽受禅即真）与卷九十九中·王莽传中（始建国元年/公元9年正月朔王莽去汉号、封婴为定安公）"
         }
       ]
     }
@@ -261,7 +279,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷一·高帝纪：汉五年（前202）二月甲午即皇帝位，十二年（前195）四月甲辰崩于长乐宫"
         }
       ],
       "confidence": "high"
@@ -289,7 +308,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷二·惠帝纪：高祖十二年（前195）五月丙寅即皇帝位，七年（前188）八月戊寅崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -317,7 +337,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷三·高后纪：惠帝七年（前188）惠帝崩、太子立为皇帝、太后临朝称制，高后四年（前184）夏幽废少帝于永巷（原典未书其名，后世称少帝恭）"
         }
       ],
       "confidence": "high"
@@ -345,7 +366,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷三·高后纪：高后四年（前184）五月丙辰立恒山王弘为皇帝，八年（前180）诸吕败后大臣迎立代王并废杀之"
+        },
+        {
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷九·吕太后本纪：高后四年立常山王义为帝、更名曰弘，八年诛诸吕后废杀之"
         }
       ],
       "confidence": "high"
@@ -373,7 +399,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷四·文帝纪：高后八年（前180）闰月己酉（后九月）代王刘恒即皇帝位，后七年（前157）六月己亥崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -401,7 +428,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷五·景帝纪：文帝后七年（前157）六月丁未太子刘启即皇帝位，后三年（前141）正月甲子崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -429,7 +457,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷六·武帝纪：景帝后三年（前141）正月甲子太子刘彻即皇帝位，后元二年（前87）二月丁卯崩于五柞宫"
         }
       ],
       "confidence": "high"
@@ -457,7 +486,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷七·昭帝纪：后元二年（前87）二月戊辰太子刘弗陵即皇帝位，元平元年（前74）四月癸未崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -485,7 +515,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷八·宣帝纪：元平元年（前74）七月庚申刘病已即皇帝位，黄龙元年（前49）十二月甲戌崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -513,7 +544,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九·元帝纪：黄龙元年（前49）十二月癸巳太子刘奭即皇帝位，竟宁元年（前33）五月壬辰崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -541,7 +573,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十·成帝纪：竟宁元年（前33）六月己未太子刘骜即皇帝位，绥和二年（前7）三月丙戌崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -569,7 +602,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十一·哀帝纪：绥和二年（前7）四月丙午定陶王刘欣即皇帝位，元寿二年（前1）六月戊午崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -597,7 +631,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷十二·平帝纪：元寿二年（前1）九月辛酉中山王刘衎即皇帝位，元始五年（公元5）十二月丙午崩于未央宫"
         }
       ],
       "confidence": "high"
@@ -625,7 +660,8 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-hanshu",
+          "locator": "卷九十九上·王莽传上（居摄元年/公元6年立广戚侯子婴为皇太子号孺子，初始元年/公元8年十一月王莽受禅即真）与卷九十九中·王莽传中（始建国元年/公元9年正月朔王莽去汉号、封婴为定安公）"
         }
       ],
       "confidence": "disputed",

@@ -59,7 +59,8 @@
       "description": "北魏道武帝（拓跋珪），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷二·太祖纪：登国元年（386）正月即代王位、旋改称魏王，天兴元年（398）称皇帝，天赐六年（409）十月遇弑崩"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "北魏明元帝（拓跋嗣），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷三·太宗纪：永兴元年（409）十月即皇帝位，泰常八年（423）十一月崩于西宫"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "北魏太武帝（拓跋焘），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷四上/下·世祖纪上/下：泰常八年（423）十一月即皇帝位，正平二年（452）三月甲寅遇弑崩于永安宫"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "南安王（拓跋余），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷四下·世祖纪下（正平二年/452年三月宗爱迎南安王余立、改元永平）与卷十八·景穆十二王传·南安王余（同年十月为宗爱所弑）"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "北魏文成帝（拓跋濬），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷五·高宗纪：兴安元年（452）十月即皇帝位，和平六年（465）五月崩于太华殿"
         }
       ]
     },
@@ -134,7 +139,8 @@
       "description": "北魏献文帝（拓跋弘），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷六·显祖纪：和平六年（465）五月即皇帝位，皇兴五年（471）八月禅位于皇太子宏为太上皇帝"
         }
       ]
     },
@@ -150,7 +156,8 @@
       "description": "北魏孝文帝（元宏），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷七上/下·高祖纪上/下：延兴元年（471）八月受禅即皇帝位，太和二十三年（499）四月崩于谷塘原之行宫"
         }
       ]
     },
@@ -165,7 +172,8 @@
       "description": "北魏宣武帝（元恪），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷八·世宗纪：太和二十三年（499）四月即皇帝位于鲁阳，延昌四年（515）正月崩于式乾殿"
         }
       ]
     },
@@ -180,7 +188,8 @@
       "description": "北魏孝明帝（元诩），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九·肃宗纪：延昌四年（515）正月即皇帝位，武泰元年（528）二月崩于显阳殿"
         }
       ]
     },
@@ -195,7 +204,12 @@
       "description": "元钊（北魏幼主），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九·肃宗纪（武泰元年/528年二月灵太后立临洮王宝晖世子钊即位）与卷十·孝庄纪（同年四月尔朱荣立长乐王子攸、沉幼主钊于河）"
+        },
+        {
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷四·魏本纪第四·肃宗孝明帝（附幼主钊）：武泰元年（528）二月立、四月遇害"
         }
       ]
     },
@@ -210,7 +224,8 @@
       "description": "北魏孝庄帝（元子攸），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十·孝庄纪：建义元年（528）四月即皇帝位，永安三年（530）冬尔朱兆迁帝于晋阳、甲子崩于城内三级佛寺"
         }
       ]
     },
@@ -225,7 +240,12 @@
       "description": "东海王（元晔），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十·孝庄纪（永安三年/530年十月尔朱兆、尔朱世隆立长广王晔改元建明）与卷十一·废出三帝纪（普泰元年/531年二月禅位于广陵王恭）"
+        },
+        {
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·敬宗孝庄帝/节闵帝：530—531年东海王（长广王）元晔称帝与退位"
         }
       ]
     },
@@ -240,7 +260,8 @@
       "description": "北魏节闵帝（元恭），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十一·废出三帝纪·前废帝广陵王：普泰元年（531）二月即皇帝位，次年（532）四月高欢入洛废黜之"
         }
       ]
     },
@@ -255,7 +276,8 @@
       "description": "北魏孝武帝（元修），北魏在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十一·废出三帝纪·出帝平阳王：太昌元年（532）四月即皇帝位，永熙三年（534）七月西奔长安（闰十二月遇弑崩）"
         }
       ]
     }
@@ -284,7 +306,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷二·太祖纪：登国元年（386）正月即代王位、旋改称魏王，天兴元年（398）称皇帝，天赐六年（409）十月遇弑崩"
         }
       ],
       "confidence": "medium"
@@ -312,7 +335,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷三·太宗纪：永兴元年（409）十月即皇帝位，泰常八年（423）十一月崩于西宫"
         }
       ],
       "confidence": "medium"
@@ -340,7 +364,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷四上/下·世祖纪上/下：泰常八年（423）十一月即皇帝位，正平二年（452）三月甲寅遇弑崩于永安宫"
         }
       ],
       "confidence": "medium"
@@ -368,7 +393,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷四下·世祖纪下（正平二年/452年三月宗爱迎南安王余立、改元永平）与卷十八·景穆十二王传·南安王余（同年十月为宗爱所弑）"
         }
       ],
       "confidence": "medium"
@@ -396,7 +422,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷五·高宗纪：兴安元年（452）十月即皇帝位，和平六年（465）五月崩于太华殿"
         }
       ],
       "confidence": "medium"
@@ -424,7 +451,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷六·显祖纪：和平六年（465）五月即皇帝位，皇兴五年（471）八月禅位于皇太子宏为太上皇帝"
         }
       ],
       "confidence": "medium"
@@ -452,7 +480,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷七上/下·高祖纪上/下：延兴元年（471）八月受禅即皇帝位，太和二十三年（499）四月崩于谷塘原之行宫"
         }
       ],
       "confidence": "medium"
@@ -480,7 +509,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷八·世宗纪：太和二十三年（499）四月即皇帝位于鲁阳，延昌四年（515）正月崩于式乾殿"
         }
       ],
       "confidence": "medium"
@@ -508,7 +538,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九·肃宗纪：延昌四年（515）正月即皇帝位，武泰元年（528）二月崩于显阳殿"
         }
       ],
       "confidence": "medium"
@@ -536,7 +567,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九·肃宗纪（武泰元年/528年二月灵太后立临洮王宝晖世子钊即位）与卷十·孝庄纪（同年四月尔朱荣立长乐王子攸、沉幼主钊于河）"
+        },
+        {
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷四·魏本纪第四·肃宗孝明帝（附幼主钊）：武泰元年（528）二月立、四月遇害"
         }
       ],
       "confidence": "medium"
@@ -564,7 +600,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十·孝庄纪：建义元年（528）四月即皇帝位，永安三年（530）冬尔朱兆迁帝于晋阳、甲子崩于城内三级佛寺"
         }
       ],
       "confidence": "medium"
@@ -592,7 +629,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十·孝庄纪（永安三年/530年十月尔朱兆、尔朱世隆立长广王晔改元建明）与卷十一·废出三帝纪（普泰元年/531年二月禅位于广陵王恭）"
+        },
+        {
+          "sourceId": "source-wikisource-beishi",
+          "locator": "卷五·魏本纪第五·敬宗孝庄帝/节闵帝：530—531年东海王（长广王）元晔称帝与退位"
         }
       ],
       "confidence": "medium"
@@ -620,7 +662,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十一·废出三帝纪·前废帝广陵王：普泰元年（531）二月即皇帝位，次年（532）四月高欢入洛废黜之"
         }
       ],
       "confidence": "medium"
@@ -648,7 +691,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷十一·废出三帝纪·出帝平阳王：太昌元年（532）四月即皇帝位，永熙三年（534）七月西奔长安（闰十二月遇弑崩）"
         }
       ],
       "confidence": "medium"

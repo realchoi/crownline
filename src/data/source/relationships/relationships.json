@@ -92,7 +92,7 @@
     ],
     "summary": "蒙古征服战争后，高丽王室与元皇室建立婚姻关系，元廷通过驻军、征东行省和人事干预施加强烈影响；1356年恭愍王改革标志这种控制结构开始被系统解除。",
     "eventIds": [],
-    "sourceRefs": [{ "sourceId": "source-history-korea-goryeo-mongol", "locator": "Chapter 5" }],
+    "sourceRefs": [{ "sourceId": "source-history-korea-nikh", "locator": "Chapter 5: Goryeo and the Mongol Empire" }],
     "confidence": "medium",
     "confidenceNote": "高丽保留王室和相当程度的内部治理；本记录描述附属关系，不把高丽误写为已被元直接撤销的政权。1271年起点对应本项目元政权的建号口径，蒙古压力与臣服过程则早于此年。"
   },
@@ -131,7 +131,7 @@
     "summary": "渤海通过使节、留学生、典章制度和物质文化交流吸收唐代要素，并在自身高句丽、靺鞨传统及东北亚环境中进行重构。",
     "eventIds": [],
     "sourceRefs": [
-      { "sourceId": "source-history-korea-balhae-culture", "locator": "Balhae 相关章节" }
+      { "sourceId": "source-history-korea-nikh", "locator": "Chapter 3: The Wars of Korean Unification and the Era of Northern and Southern States（渤海制度与文化交流）" }
     ],
     "confidence": "medium",
     "confidenceNote": "文化交流描述选择性吸收与再创造，不表示双方文化同一，也不据此推导政治从属。"

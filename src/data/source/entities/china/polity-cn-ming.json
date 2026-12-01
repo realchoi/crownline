@@ -60,7 +60,8 @@
       "description": "洪武帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二至卷三·太祖本纪二至三：洪武元年（1368）正月乙亥祀天地于南郊即皇帝位、定国号曰明，洪武三十一年（1398）闰五月（本卷作闰月）崩于西宫"
         }
       ]
     },
@@ -76,7 +77,8 @@
       "description": "建文帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷四·恭闵帝本纪：洪武三十一年（1398）闰五月即皇帝位，建文四年（1402）六月燕王入京师宫中火起帝不知所终"
         }
       ]
     },
@@ -92,7 +94,8 @@
       "description": "永乐帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷五至卷七·成祖本纪一至三：建文四年（1402）六月即皇帝位、明年改元永乐，永乐二十二年（1424）七月北征崩于榆木川"
         }
       ]
     },
@@ -107,7 +110,8 @@
       "description": "洪熙帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷八·仁宗本纪：永乐二十二年（1424）八月即皇帝位、明年改元洪熙，洪熙元年（1425）五月崩于钦安殿"
         }
       ]
     },
@@ -122,7 +126,8 @@
       "description": "宣德帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷九·宣宗本纪：洪熙元年（1425）六月即皇帝位，宣德十年（1435）正月崩于乾清宫"
         }
       ]
     },
@@ -139,7 +144,8 @@
       "description": "正统帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十·英宗前纪（宣德十年/1435年正月即位至正统十四年/1449年八月土木之变北狩）与卷十二·英宗后纪（天顺元年/1457年正月复辟至天顺八年/1464年正月崩）"
         }
       ]
     },
@@ -155,7 +161,8 @@
       "description": "景泰帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十一·景帝本纪：正统十四年（1449）九月即皇帝位、明年改元景泰，景泰八年（1457）正月英宗复辟废为郕王旋薨"
         }
       ]
     },
@@ -170,7 +177,8 @@
       "description": "成化帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十三至卷十四·宪宗本纪一至二：天顺八年（1464）正月即皇帝位，成化二十三年（1487）八月崩"
         }
       ]
     },
@@ -185,7 +193,8 @@
       "description": "弘治帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十五·孝宗本纪：成化二十三年（1487）九月即皇帝位，弘治十八年（1505）五月崩于乾清宫"
         }
       ]
     },
@@ -200,7 +209,8 @@
       "description": "正德帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十六·武宗本纪：弘治十八年（1505）五月即皇帝位，正德十六年（1521）三月崩于豹房"
         }
       ]
     },
@@ -215,7 +225,8 @@
       "description": "嘉靖帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十七至卷十八·世宗本纪一至二：正德十六年（1521）四月入继大统即皇帝位，嘉靖四十五年（1566）十二月崩于乾清宫"
         }
       ]
     },
@@ -230,7 +241,8 @@
       "description": "隆庆帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十九·穆宗本纪：嘉靖四十五年（1566）十二月即皇帝位，隆庆六年（1572）五月崩于乾清宫"
         }
       ]
     },
@@ -245,7 +257,8 @@
       "description": "万历帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十至卷二十一·神宗本纪一至二：隆庆六年（1572）六月即皇帝位，万历四十八年（1620）七月崩"
         }
       ]
     },
@@ -260,7 +273,8 @@
       "description": "泰昌帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十一·光宗本纪（附于卷二十一）：万历四十八年（1620）八月即皇帝位、改元泰昌，九月乙亥朔崩"
         }
       ]
     },
@@ -275,7 +289,8 @@
       "description": "天启帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十二·熹宗本纪：泰昌元年（1620）九月即皇帝位，天启七年（1627）八月崩于乾清宫"
         }
       ]
     },
@@ -291,7 +306,8 @@
       "description": "崇祯帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十三至卷二十四·庄烈帝本纪一至二：天启七年（1627）八月即皇帝位，崇祯十七年（1644）三月京师陷自缢万岁山"
         }
       ]
     }
@@ -320,7 +336,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二至卷三·太祖本纪二至三：洪武元年（1368）正月乙亥祀天地于南郊即皇帝位、定国号曰明，洪武三十一年（1398）闰五月（本卷作闰月）崩于西宫"
         }
       ],
       "confidence": "high"
@@ -348,7 +365,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷四·恭闵帝本纪：洪武三十一年（1398）闰五月即皇帝位，建文四年（1402）六月燕王入京师宫中火起帝不知所终"
         }
       ],
       "confidence": "high"
@@ -376,7 +394,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷五至卷七·成祖本纪一至三：建文四年（1402）六月即皇帝位、明年改元永乐，永乐二十二年（1424）七月北征崩于榆木川"
         }
       ],
       "confidence": "high"
@@ -404,7 +423,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷八·仁宗本纪：永乐二十二年（1424）八月即皇帝位、明年改元洪熙，洪熙元年（1425）五月崩于钦安殿"
         }
       ],
       "confidence": "high"
@@ -432,7 +452,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷九·宣宗本纪：洪熙元年（1425）六月即皇帝位，宣德十年（1435）正月崩于乾清宫"
         }
       ],
       "confidence": "high"
@@ -470,7 +491,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十·英宗前纪（宣德十年/1435年正月即位至正统十四年/1449年八月土木之变北狩）与卷十二·英宗后纪（天顺元年/1457年正月复辟至天顺八年/1464年正月崩）"
         }
       ],
       "confidence": "high"
@@ -498,7 +520,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十一·景帝本纪：正统十四年（1449）九月即皇帝位、明年改元景泰，景泰八年（1457）正月英宗复辟废为郕王旋薨"
         }
       ],
       "confidence": "high"
@@ -526,7 +549,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十三至卷十四·宪宗本纪一至二：天顺八年（1464）正月即皇帝位，成化二十三年（1487）八月崩"
         }
       ],
       "confidence": "high"
@@ -554,7 +578,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十五·孝宗本纪：成化二十三年（1487）九月即皇帝位，弘治十八年（1505）五月崩于乾清宫"
         }
       ],
       "confidence": "high"
@@ -582,7 +607,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十六·武宗本纪：弘治十八年（1505）五月即皇帝位，正德十六年（1521）三月崩于豹房"
         }
       ],
       "confidence": "high"
@@ -610,7 +636,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十七至卷十八·世宗本纪一至二：正德十六年（1521）四月入继大统即皇帝位，嘉靖四十五年（1566）十二月崩于乾清宫"
         }
       ],
       "confidence": "high"
@@ -638,7 +665,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷十九·穆宗本纪：嘉靖四十五年（1566）十二月即皇帝位，隆庆六年（1572）五月崩于乾清宫"
         }
       ],
       "confidence": "high"
@@ -666,7 +694,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十至卷二十一·神宗本纪一至二：隆庆六年（1572）六月即皇帝位，万历四十八年（1620）七月崩"
         }
       ],
       "confidence": "high"
@@ -694,7 +723,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十一·光宗本纪（附于卷二十一）：万历四十八年（1620）八月即皇帝位、改元泰昌，九月乙亥朔崩"
         }
       ],
       "confidence": "high"
@@ -722,7 +752,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十二·熹宗本纪：泰昌元年（1620）九月即皇帝位，天启七年（1627）八月崩于乾清宫"
         }
       ],
       "confidence": "high"
@@ -750,7 +781,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-mingshi",
+          "locator": "卷二十三至卷二十四·庄烈帝本纪一至二：天启七年（1627）八月即皇帝位，崇祯十七年（1644）三月京师陷自缢万岁山"
         }
       ],
       "confidence": "high"

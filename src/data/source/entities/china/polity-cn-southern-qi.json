@@ -59,7 +59,8 @@
       "description": "齐高帝（萧道成），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷二·本纪第二·高帝下：建元元年（479）四月受宋禅即皇帝位，建元四年（482）三月崩于临光殿"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "齐武帝（萧赜），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷三·本纪第三·武帝：建元四年（482）三月即皇帝位，永明十一年（493）七月崩于延昌殿"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "郁林王（萧昭业），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷四·本纪第四·郁林王：永明十一年（493）七月即皇帝位、次年改元隆昌，隆昌元年（494）七月萧鸾弑之追废为郁林王"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "海陵王（萧昭文），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷五·本纪第五·海陵王：延兴元年（494）七月萧鸾迎立即皇帝位，同年十月废为海陵王"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "齐明帝（萧鸾），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷六·本纪第六·明帝：建武元年（494）十月即皇帝位，永泰元年（498）七月崩于正福殿"
         }
       ]
     },
@@ -134,7 +139,8 @@
       "description": "东昏侯（萧宝卷），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷七·本纪第七·东昏侯：永泰元年（498）七月即皇帝位，永元三年（501）十二月萧衍军围建康遇弑、追废为东昏侯"
         }
       ]
     },
@@ -149,7 +155,8 @@
       "description": "齐和帝（萧宝融），南齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷八·本纪第八·和帝：中兴元年（501）三月即皇帝位于江陵，中兴二年（502）三月禅位于梁"
         }
       ]
     }
@@ -178,7 +185,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷二·本纪第二·高帝下：建元元年（479）四月受宋禅即皇帝位，建元四年（482）三月崩于临光殿"
         }
       ],
       "confidence": "medium"
@@ -206,7 +214,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷三·本纪第三·武帝：建元四年（482）三月即皇帝位，永明十一年（493）七月崩于延昌殿"
         }
       ],
       "confidence": "medium"
@@ -234,7 +243,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷四·本纪第四·郁林王：永明十一年（493）七月即皇帝位、次年改元隆昌，隆昌元年（494）七月萧鸾弑之追废为郁林王"
         }
       ],
       "confidence": "medium"
@@ -262,7 +272,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷五·本纪第五·海陵王：延兴元年（494）七月萧鸾迎立即皇帝位，同年十月废为海陵王"
         }
       ],
       "confidence": "medium"
@@ -290,7 +301,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷六·本纪第六·明帝：建武元年（494）十月即皇帝位，永泰元年（498）七月崩于正福殿"
         }
       ],
       "confidence": "medium"
@@ -318,7 +330,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷七·本纪第七·东昏侯：永泰元年（498）七月即皇帝位，永元三年（501）十二月萧衍军围建康遇弑、追废为东昏侯"
         }
       ],
       "confidence": "medium"
@@ -346,7 +359,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-nanqishu",
+          "locator": "卷八·本纪第八·和帝：中兴元年（501）三月即皇帝位于江陵，中兴二年（502）三月禅位于梁"
         }
       ],
       "confidence": "medium"

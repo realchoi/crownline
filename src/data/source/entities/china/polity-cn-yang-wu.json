@@ -59,7 +59,8 @@
       "description": "吴武忠王（杨行密），杨吴在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密：天复二年（902）唐拜行密东面行营都统、中书令、吴王，天祐二年（905）十一月卒"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "吴景王（杨渥），杨吴在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子渥）：天祐二年（905）十一月嗣吴王位，天祐五年（908）五月为张颢、徐温所弑"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "吴宣王（杨隆演），杨吴在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子隆演）：天祐五年（908）五月嗣立、改天祐十六年（919）为武义元年即吴王位，武义二年（920）五月卒"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "吴睿帝（杨溥），杨吴在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子溥）：武义二年（920）六月嗣位、乾贞元年（927）称皇帝，天祚三年（937）禅位于徐知诰"
         }
       ]
     }
@@ -134,7 +138,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密：天复二年（902）唐拜行密东面行营都统、中书令、吴王，天祐二年（905）十一月卒"
         }
       ],
       "confidence": "medium"
@@ -163,7 +168,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子渥）：天祐二年（905）十一月嗣吴王位，天祐五年（908）五月为张颢、徐温所弑"
         }
       ],
       "confidence": "medium"
@@ -192,7 +198,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子隆演）：天祐五年（908）五月嗣立、改天祐十六年（919）为武义元年即吴王位，武义二年（920）五月卒"
         }
       ],
       "confidence": "medium"
@@ -221,7 +228,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十一·吴世家第一·杨行密（附子溥）：武义二年（920）六月嗣位、乾贞元年（927）称皇帝，天祚三年（937）禅位于徐知诰"
         }
       ],
       "confidence": "medium"

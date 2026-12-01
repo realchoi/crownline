@@ -58,7 +58,8 @@
       "description": "北齐文宣帝（高洋），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷四·帝纪第四·文宣帝：天保元年（550）五月受东魏禅即皇帝位，天保十年（559）十月崩于晋阳宫"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "北齐废帝（高殷），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷五·帝纪第五·废帝：天保十年（559）十月即皇帝位、次年改元乾明，乾明元年（560）八月皇太后废帝为济南王"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "北齐孝昭帝（高演），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷六·帝纪第六·孝昭帝：皇建元年（560）八月即皇帝位于晋阳，皇建二年（561）十一月崩于晋阳宫"
         }
       ]
     },
@@ -103,7 +106,8 @@
       "description": "北齐武成帝（高湛），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷七·帝纪第七·武成帝：大宁元年（561）十一月即皇帝位，河清四年（565）四月传位于皇太子纬为太上皇帝"
         }
       ]
     },
@@ -118,7 +122,8 @@
       "description": "北齐后主（高纬），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷八·帝纪第八·后主：天统元年（565）四月受禅即皇帝位，武平七年（576）十二月晋州败绩旋于隆化二年/577年正月传位幼主（本库取565—576年）"
         }
       ]
     },
@@ -133,7 +138,8 @@
       "description": "北齐幼主（高恒），北齐在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷八·帝纪第八·幼主：隆化二年（577）正月受内禅即位改元承光，同年北周军入邺、青州被俘而齐亡（本库取576—577年口径）"
         }
       ]
     }
@@ -162,7 +168,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷四·帝纪第四·文宣帝：天保元年（550）五月受东魏禅即皇帝位，天保十年（559）十月崩于晋阳宫"
         }
       ],
       "confidence": "medium"
@@ -190,7 +197,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷五·帝纪第五·废帝：天保十年（559）十月即皇帝位、次年改元乾明，乾明元年（560）八月皇太后废帝为济南王"
         }
       ],
       "confidence": "medium"
@@ -218,7 +226,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷六·帝纪第六·孝昭帝：皇建元年（560）八月即皇帝位于晋阳，皇建二年（561）十一月崩于晋阳宫"
         }
       ],
       "confidence": "medium"
@@ -246,7 +255,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷七·帝纪第七·武成帝：大宁元年（561）十一月即皇帝位，河清四年（565）四月传位于皇太子纬为太上皇帝"
         }
       ],
       "confidence": "medium"
@@ -274,7 +284,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷八·帝纪第八·后主：天统元年（565）四月受禅即皇帝位，武平七年（576）十二月晋州败绩旋于隆化二年/577年正月传位幼主（本库取565—576年）"
         }
       ],
       "confidence": "medium"
@@ -302,7 +313,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-beiqishu",
+          "locator": "卷八·帝纪第八·幼主：隆化二年（577）正月受内禅即位改元承光，同年北周军入邺、青州被俘而齐亡（本库取576—577年口径）"
         }
       ],
       "confidence": "medium"

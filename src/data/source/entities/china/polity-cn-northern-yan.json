@@ -66,7 +66,16 @@
       "description": "北燕文成帝（冯跋），北燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·冯跋：高云遇弑后即天王位于昌黎、国号燕、建元太平，详叙至元熙元年（419）并附记至宋元嘉七年（430）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十七·海夷冯跋传：即天王位于和龙，神䴥三年（430）九月死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十五（义熙五年/409年十月即位）至卷一百二十一（元嘉七年/430年九月卒）"
         }
       ]
     },
@@ -81,7 +90,12 @@
       "description": "北燕昭成帝（冯弘），北燕在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十七·海夷冯跋传（附弟文通，即冯弘）：跋死后袭位自立，太延二年（436）北魏逼和龙、东奔高丽，后为高丽所杀"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉七年/430年九月嗣位）、卷一百二十二（元嘉八年/431年正月改元大兴）至卷一百二十三（元嘉十三年/436年五月奔高丽）"
         }
       ]
     }
@@ -110,7 +124,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十五·载记第二十五·冯跋：高云遇弑后即天王位于昌黎、国号燕、建元太平，详叙至元熙元年（419）并附记至宋元嘉七年（430）死"
+        },
+        {
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十七·海夷冯跋传：即天王位于和龙，神䴥三年（430）九月死"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百十五（义熙五年/409年十月即位）至卷一百二十一（元嘉七年/430年九月卒）"
         }
       ],
       "confidence": "medium"
@@ -138,7 +161,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-weishu",
+          "locator": "卷九十七·海夷冯跋传（附弟文通，即冯弘）：跋死后袭位自立，太延二年（436）北魏逼和龙、东奔高丽，后为高丽所杀"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷一百二十一（元嘉七年/430年九月嗣位）、卷一百二十二（元嘉八年/431年正月改元大兴）至卷一百二十三（元嘉十三年/436年五月奔高丽）"
         }
       ],
       "confidence": "medium"

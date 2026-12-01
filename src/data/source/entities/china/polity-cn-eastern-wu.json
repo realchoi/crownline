@@ -52,32 +52,32 @@
       "id": "person-cn-eastern-wu-sun-quan",
       "names": { "primary": "吴大帝", "aliases": ["孙权", "吴王"] },
       "description": "孙吴建立者，222年称吴王，229年称帝。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十七·吴书二·吴主传：建元黄武（222）、黄龙元年（229）四月丙申即皇帝位，神凤元年（252）四月薨" }]
     },
     {
       "id": "person-cn-eastern-wu-sun-liang",
       "names": { "primary": "会稽王", "aliases": ["孙亮"] },
       "description": "孙吴第二位皇帝，后被权臣孙綝废黜。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙亮：建兴元年（252）四月即尊号，太平三年（258）九月戊午孙綝废帝为会稽王" }]
     },
     {
       "id": "person-cn-eastern-wu-sun-xiu",
       "names": { "primary": "吴景帝", "aliases": ["孙休"] },
       "description": "孙吴第三位皇帝。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙休：永安元年（258）十月己卯即皇帝位，永安七年（264）七月癸未薨" }]
     },
     {
       "id": "person-cn-eastern-wu-sun-hao",
       "names": { "primary": "吴末帝", "aliases": ["孙皓", "乌程侯"] },
       "description": "孙吴末代皇帝，280年向西晋投降。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙皓：元兴元年（264）七月迎立即位，天纪四年（280）三月壬申降于王濬、吴亡" }]
     }
   ],
   "reigns": [
-    { "id": "reign-cn-eastern-wu-sun-quan", "personId": "person-cn-eastern-wu-sun-quan", "polityId": "polity-cn-eastern-wu", "titles": ["吴王", "皇帝"], "role": "ruler", "periods": [{ "start": { "year": 222, "precision": "exact" }, "end": { "year": 252, "precision": "exact" } }], "chronologyStatus": "accepted", "note": "222年称吴王，229年称帝；按现有政权起点记录统治期。", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-eastern-wu-sun-liang", "personId": "person-cn-eastern-wu-sun-liang", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 252, "precision": "exact" }, "end": { "year": 258, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-eastern-wu-sun-xiu", "personId": "person-cn-eastern-wu-sun-xiu", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 258, "precision": "exact" }, "end": { "year": 264, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-eastern-wu-sun-hao", "personId": "person-cn-eastern-wu-sun-hao", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 264, "precision": "exact" }, "end": { "year": 280, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" }
+    { "id": "reign-cn-eastern-wu-sun-quan", "personId": "person-cn-eastern-wu-sun-quan", "polityId": "polity-cn-eastern-wu", "titles": ["吴王", "皇帝"], "role": "ruler", "periods": [{ "start": { "year": 222, "precision": "exact" }, "end": { "year": 252, "precision": "exact" } }], "chronologyStatus": "accepted", "note": "222年称吴王，229年称帝；按现有政权起点记录统治期。", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十七·吴书二·吴主传：建元黄武（222）、黄龙元年（229）四月丙申即皇帝位，神凤元年（252）四月薨" }], "confidence": "high" },
+    { "id": "reign-cn-eastern-wu-sun-liang", "personId": "person-cn-eastern-wu-sun-liang", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 252, "precision": "exact" }, "end": { "year": 258, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙亮：建兴元年（252）四月即尊号，太平三年（258）九月戊午孙綝废帝为会稽王" }], "confidence": "high" },
+    { "id": "reign-cn-eastern-wu-sun-xiu", "personId": "person-cn-eastern-wu-sun-xiu", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 258, "precision": "exact" }, "end": { "year": 264, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙休：永安元年（258）十月己卯即皇帝位，永安七年（264）七月癸未薨" }], "confidence": "high" },
+    { "id": "reign-cn-eastern-wu-sun-hao", "personId": "person-cn-eastern-wu-sun-hao", "polityId": "polity-cn-eastern-wu", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 264, "precision": "exact" }, "end": { "year": 280, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷四十八·吴书三·三嗣主传·孙皓：元兴元年（264）七月迎立即位，天纪四年（280）三月壬申降于王濬、吴亡" }], "confidence": "high" }
   ],
   "reignVacancies": []
 }

@@ -52,18 +52,18 @@
       "id": "person-cn-shu-han-liu-bei",
       "names": { "primary": "汉昭烈帝", "aliases": ["刘备", "先主"] },
       "description": "蜀汉开国皇帝，以继承汉室自居。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三十二·蜀书二·先主传：章武元年（221）四月丙午即皇帝位于成都武担之南，章武三年（223）四月癸巳殂于永安宫" }]
     },
     {
       "id": "person-cn-shu-han-liu-shan",
       "names": { "primary": "蜀汉后主", "aliases": ["刘禅", "安乐公"] },
       "description": "蜀汉末代皇帝，263年向曹魏投降。",
-      "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }]
+      "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三十三·蜀书三·后主传：建兴元年（223）五月即皇帝位于成都，炎兴元年（263）十一月面缚舆榇降于邓艾" }]
     }
   ],
   "reigns": [
-    { "id": "reign-cn-shu-han-liu-bei", "personId": "person-cn-shu-han-liu-bei", "polityId": "polity-cn-shu-han", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 221, "precision": "exact" }, "end": { "year": 223, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" },
-    { "id": "reign-cn-shu-han-liu-shan", "personId": "person-cn-shu-han-liu-shan", "polityId": "polity-cn-shu-han", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 223, "precision": "exact" }, "end": { "year": 263, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-moe-emperor-chronology" }], "confidence": "high" }
+    { "id": "reign-cn-shu-han-liu-bei", "personId": "person-cn-shu-han-liu-bei", "polityId": "polity-cn-shu-han", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 221, "precision": "exact" }, "end": { "year": 223, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三十二·蜀书二·先主传：章武元年（221）四月丙午即皇帝位于成都武担之南，章武三年（223）四月癸巳殂于永安宫" }], "confidence": "high" },
+    { "id": "reign-cn-shu-han-liu-shan", "personId": "person-cn-shu-han-liu-shan", "polityId": "polity-cn-shu-han", "titles": ["皇帝"], "role": "ruler", "periods": [{ "start": { "year": 223, "precision": "exact" }, "end": { "year": 263, "precision": "exact" } }], "chronologyStatus": "accepted", "sourceRefs": [{ "sourceId": "source-wikisource-sanguozhi", "locator": "卷三十三·蜀书三·后主传：建兴元年（223）五月即皇帝位于成都，炎兴元年（263）十一月面缚舆榇降于邓艾" }], "confidence": "high" }
   ],
   "reignVacancies": []
 }

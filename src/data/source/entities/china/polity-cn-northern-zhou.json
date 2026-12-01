@@ -58,7 +58,8 @@
       "description": "北周孝闵帝（宇文觉），北周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷三·帝纪第三·孝闵帝：元年（557）正月即大周天王位，同年九月为宇文护所废黜"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "北周明帝（宇文毓），北周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷四·帝纪第四·明帝：元年（557）九月即天王位、武成元年（559）称皇帝，武成二年（560）四月崩"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "北周武帝（宇文邕），北周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷五至卷六·帝纪第五至第六·武帝上/下：武成二年（560）四月即皇帝位，宣政元年（578）六月崩"
         }
       ]
     },
@@ -103,7 +106,8 @@
       "description": "北周宣帝（宇文赟），北周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷七·帝纪第七·宣帝：宣政元年（578）六月即皇帝位，大象元年（579）二月传位于皇太子阐自称天元皇帝"
         }
       ]
     },
@@ -118,7 +122,8 @@
       "description": "北周静帝（宇文阐），北周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷八·帝纪第八·静帝：大象元年（579）二月即皇帝位，大定元年（581）二月禅位于隋"
         }
       ]
     }
@@ -147,7 +152,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷三·帝纪第三·孝闵帝：元年（557）正月即大周天王位，同年九月为宇文护所废黜"
         }
       ],
       "confidence": "medium"
@@ -175,7 +181,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷四·帝纪第四·明帝：元年（557）九月即天王位、武成元年（559）称皇帝，武成二年（560）四月崩"
         }
       ],
       "confidence": "medium"
@@ -203,7 +210,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷五至卷六·帝纪第五至第六·武帝上/下：武成二年（560）四月即皇帝位，宣政元年（578）六月崩"
         }
       ],
       "confidence": "medium"
@@ -231,7 +239,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷七·帝纪第七·宣帝：宣政元年（578）六月即皇帝位，大象元年（579）二月传位于皇太子阐自称天元皇帝"
         }
       ],
       "confidence": "medium"
@@ -259,7 +268,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-zhoushu",
+          "locator": "卷八·帝纪第八·静帝：大象元年（579）二月即皇帝位，大定元年（581）二月禅位于隋"
         }
       ],
       "confidence": "medium"

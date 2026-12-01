@@ -58,7 +58,12 @@
       "description": "商汤，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：成汤伐夏桀践天子位、居亳建商（原典无公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 4 (Keightley): The Shang: China's First Historical Dynasty, pp. 232–291：商朝建国传统与约前1600年估年框架"
         }
       ]
     },
@@ -71,7 +76,16 @@
       "description": "商王武丁，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武丁立，得傅说复兴殷商，庙号高宗（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 4 (Keightley): The Shang, pp. 232–291：甲骨文确证之晚商首王武丁世系与断代讨论"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商武丁年表作前1250—前1192（在位59年）；本库沿用既有估年约前1250—前1189，终年存在3年口径差异"
         }
       ]
     },
@@ -84,7 +98,12 @@
       "description": "商王祖庚，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武丁崩，子帝祖庚立（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1188—前1178，存在口径差异"
         }
       ]
     },
@@ -97,7 +116,12 @@
       "description": "商王祖甲，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝祖庚崩，弟祖甲立，是为帝甲（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1177—前1158，存在口径差异"
         }
       ]
     },
@@ -110,7 +134,12 @@
       "description": "商王廪辛，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝甲崩，子帝廪辛立（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1157—前1149，存在口径差异"
         }
       ]
     },
@@ -123,7 +152,12 @@
       "description": "商王康丁，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝廪辛崩，弟庚丁立（史记作帝庚丁，甲骨文作康丁；原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1148—前1132，存在口径差异"
         }
       ]
     },
@@ -136,7 +170,12 @@
       "description": "商王武乙，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝庚丁崩，子帝武乙立，徙河北，猎河渭间暴雷震死（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商武乙年表作前1147—前1113；本库沿用既有估年约前1131—前1117，存在口径差异"
         }
       ]
     },
@@ -149,7 +188,12 @@
       "description": "商王文丁，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武乙崩，子帝太丁立（史记作帝太丁，通行称文丁；原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商文丁年表作前1112—前1102；本库沿用既有估年约前1116—前1106，存在口径差异"
         }
       ]
     },
@@ -162,7 +206,12 @@
       "description": "商王帝乙，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝太丁崩，子帝乙立，少子辛为嗣（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商帝乙年表作前1101—前1076；本库沿用既有估年约前1105—前1087，存在口径差异"
         }
       ]
     },
@@ -177,7 +226,12 @@
       "description": "商王帝辛，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝乙崩，子辛立（帝辛，天下谓之纣），牧野败绩自燔鹿台而商亡"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商帝辛年表作前1075—前1046（克商年前1046）；本库沿用既有估年约前1086—前1046，起年存在口径差异"
         }
       ]
     }
@@ -206,7 +260,12 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：成汤伐夏桀践天子位、居亳建商（原典无公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 4 (Keightley): The Shang: China's First Historical Dynasty, pp. 232–291：商朝建国传统与约前1600年估年框架"
         }
       ],
       "confidence": "disputed",
@@ -236,11 +295,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武丁立，得傅说复兴殷商，庙号高宗（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-cambridge-ancient-china",
+          "locator": "Ch. 4 (Keightley): The Shang, pp. 232–291：甲骨文确证之晚商首王武丁世系与断代讨论"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商武丁年表作前1250—前1192（在位59年）；本库沿用既有估年约前1250—前1189，终年存在3年口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-zu-geng",
@@ -265,11 +333,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武丁崩，子帝祖庚立（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1188—前1178，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-zu-jia",
@@ -294,11 +367,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝祖庚崩，弟祖甲立，是为帝甲（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1177—前1158，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-lin-xin",
@@ -323,11 +401,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝甲崩，子帝廪辛立（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1157—前1149，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-kang-ding",
@@ -352,11 +435,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝廪辛崩，弟庚丁立（史记作帝庚丁，甲骨文作康丁；原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程将祖庚、祖甲、廪辛、康丁四王合年作前1191—前1148（未单列各王精确年段）；本库沿用既有单王估年约前1148—前1132，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-wu-yi",
@@ -381,11 +469,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝庚丁崩，子帝武乙立，徙河北，猎河渭间暴雷震死（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商武乙年表作前1147—前1113；本库沿用既有估年约前1131—前1117，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-wen-ding",
@@ -410,11 +503,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝武乙崩，子帝太丁立（史记作帝太丁，通行称文丁；原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商文丁年表作前1112—前1102；本库沿用既有估年约前1116—前1106，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-di-yi",
@@ -439,11 +537,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝太丁崩，子帝乙立，少子辛为嗣（原典无精确公历纪年）"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商帝乙年表作前1101—前1076；本库沿用既有估年约前1105—前1087，存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     },
     {
       "id": "reign-cn-shang-di-xin",
@@ -468,11 +571,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-shiji",
+          "locator": "卷三·殷本纪：帝乙崩，子辛立（帝辛，天下谓之纣），牧野败绩自燔鹿台而商亡"
+        },
+        {
+          "sourceId": "source-lee-early-china-chronology-2002",
+          "locator": "Building the Chronology of Early Chinese History, pp. 15–42：评述夏商周断代工程晚商帝辛年表作前1075—前1046（克商年前1046）；本库沿用既有估年约前1086—前1046，起年存在口径差异"
         }
       ],
       "confidence": "disputed",
-      "confidenceNote": "早期王年存在多种重建方案，本记录采用所引来源的通行口径。"
+      "confidenceNote": "晚商王年存在多种重建方案；本记录沿用既有单王估年区间，所引《史记》无公历纪年，Yun Kuen Lee (2002) 评述的夏商周断代工程口径存在差异（详见来源定位）。"
     }
   ],
   "reignVacancies": []

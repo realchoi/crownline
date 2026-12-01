@@ -60,7 +60,8 @@
       "description": "汉赵光文帝（刘渊），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一·载记第一·刘元海：永兴元年（304）称汉王改元元熙、永嘉二年（308）称皇帝，永嘉四年（310）卒"
         }
       ]
     },
@@ -75,7 +76,8 @@
       "description": "刘和（汉赵废帝），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一·载记第一·刘元海（附子和）：永嘉四年（310）嗣位，旋猜忌诸弟为刘聪攻杀"
         }
       ]
     },
@@ -90,7 +92,8 @@
       "description": "汉赵昭武帝（刘聪），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二·载记第二·刘聪：永嘉四年（310）杀刘和即位改元光兴，太兴元年（318）卒"
         }
       ]
     },
@@ -105,7 +108,8 @@
       "description": "汉赵隐帝（刘粲），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二·载记第二·刘聪（附子粲）：太兴元年（318）嗣位改元汉昌，旋为靳准所弑"
         }
       ]
     },
@@ -120,7 +124,8 @@
       "description": "刘曜（赵帝），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三·载记第三·刘曜：太兴元年（318）僭即皇帝位、明年改国号赵，咸和三年末（328）洛阳败擒于石勒旋被杀"
         }
       ]
     },
@@ -135,7 +140,8 @@
       "description": "刘熙（前赵末主），汉赵在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三·载记第三·刘曜与卷一百五·载记第五·石勒下：咸和三年（328）刘曜败擒后太子熙奔上邽续统，咸和四年（329）石季龙克上邽灭之"
         }
       ]
     }
@@ -164,7 +170,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一·载记第一·刘元海：永兴元年（304）称汉王改元元熙、永嘉二年（308）称皇帝，永嘉四年（310）卒"
         }
       ],
       "confidence": "medium"
@@ -192,7 +199,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百一·载记第一·刘元海（附子和）：永嘉四年（310）嗣位，旋猜忌诸弟为刘聪攻杀"
         }
       ],
       "confidence": "medium"
@@ -220,7 +228,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二·载记第二·刘聪：永嘉四年（310）杀刘和即位改元光兴，太兴元年（318）卒"
         }
       ],
       "confidence": "medium"
@@ -248,7 +257,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二·载记第二·刘聪（附子粲）：太兴元年（318）嗣位改元汉昌，旋为靳准所弑"
         }
       ],
       "confidence": "medium"
@@ -276,7 +286,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三·载记第三·刘曜：太兴元年（318）僭即皇帝位、明年改国号赵，咸和三年末（328）洛阳败擒于石勒旋被杀"
         }
       ],
       "confidence": "medium"
@@ -304,7 +315,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百三·载记第三·刘曜与卷一百五·载记第五·石勒下：咸和三年（328）刘曜败擒后太子熙奔上邽续统，咸和四年（329）石季龙克上邽灭之"
         }
       ],
       "confidence": "medium"

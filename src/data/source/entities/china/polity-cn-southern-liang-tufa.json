@@ -58,7 +58,8 @@
       "description": "南凉武王（秃发乌孤），南凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发乌孤：隆安元年（397）称大都督、大将军、大单于、西平王改元太初，隆安三年（399）坠马伤胁卒"
         }
       ]
     },
@@ -73,7 +74,8 @@
       "description": "南凉康王（秃发利鹿孤），南凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发利鹿孤：隆安三年（399）嗣位、次年改元建和称河西王，元兴元年（402）卒"
         }
       ]
     },
@@ -88,7 +90,8 @@
       "description": "南凉景王（秃发傉檀），南凉在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发傉檀：元兴元年（402）嗣位改元弘昌、后（404）去尊号称臣后秦，旋（408，本卷未书义熙四年）复僭即凉王位改年嘉平，义熙十年（414）降于西秦"
         }
       ]
     }
@@ -118,7 +121,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发乌孤：隆安元年（397）称大都督、大将军、大单于、西平王改元太初，隆安三年（399）坠马伤胁卒"
         }
       ],
       "confidence": "medium"
@@ -147,7 +151,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发利鹿孤：隆安三年（399）嗣位、次年改元建和称河西王，元兴元年（402）卒"
         }
       ],
       "confidence": "medium"
@@ -186,7 +191,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-sixteen-rulers"
+          "sourceId": "source-wikisource-jinshu",
+          "locator": "卷一百二十六·载记第二十六·秃发傉檀：元兴元年（402）嗣位改元弘昌、后（404）去尊号称臣后秦，旋（408，本卷未书义熙四年）复僭即凉王位改年嘉平，义熙十年（414）降于西秦"
         }
       ],
       "confidence": "medium"

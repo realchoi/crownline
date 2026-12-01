@@ -65,7 +65,8 @@
       "description": "皇太极，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷三·太宗本纪二：崇德元年（1636）四月称皇帝定国号大清，崇德八年（1643）八月无疾崩"
         }
       ]
     },
@@ -81,7 +82,8 @@
       "description": "顺治帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷四至卷五·世祖本纪一至二：崇德八年（本卷承前纪作八年，1643）八月即皇帝位于笃恭殿、明年入关建元顺治，顺治十八年（1661）正月崩于养心殿"
         }
       ]
     },
@@ -97,7 +99,8 @@
       "description": "康熙帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷六至卷八·圣祖本纪一至三：顺治十八年（1661）正月即皇帝位，康熙六十一年（1722）十一月还驻畅春园、甲午崩"
         }
       ]
     },
@@ -113,7 +116,8 @@
       "description": "雍正帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷九·世宗本纪：康熙六十一年（1722）十一月即皇帝位，雍正十三年（1735）八月己丑崩"
         }
       ]
     },
@@ -129,7 +133,8 @@
       "description": "乾隆帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十至卷十五·高宗本纪一至六：雍正十三年（1735）九月即皇帝位，乾隆六十年九月立皇太子、嘉庆元年（1796）正月授玺归政称太上皇帝"
         }
       ]
     },
@@ -145,7 +150,8 @@
       "description": "嘉庆帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十六·仁宗本纪：嘉庆元年（1796）正月受禅即皇帝位，嘉庆二十五年（1820）七月崩于避暑山庄"
         }
       ]
     },
@@ -161,7 +167,8 @@
       "description": "道光帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十七至卷十九·宣宗本纪一至三：嘉庆二十五年（1820）八月即皇帝位，道光三十年（1850）正月崩于圆明园慎德堂"
         }
       ]
     },
@@ -177,7 +184,8 @@
       "description": "咸丰帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十·文宗本纪：道光三十年（1850）正月即皇帝位，咸丰十一年（1861）七月癸卯崩于行宫"
         }
       ]
     },
@@ -193,7 +201,8 @@
       "description": "同治帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十一至卷二十二·穆宗本纪一至二：咸丰十一年（1861）十月即皇帝位，同治十三年十二月甲戌（公历1875年1月12日）崩于养心殿"
         }
       ]
     },
@@ -209,7 +218,8 @@
       "description": "光绪帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十三至卷二十四·德宗本纪一至二：光绪元年（1875）正月即皇帝位，光绪三十四年（1908）十月崩于瀛台涵元殿"
         }
       ]
     },
@@ -224,7 +234,8 @@
       "description": "宣统帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十五·宣统皇帝本纪：光绪三十四年（1908）十一月即皇帝位，宣统三年十二月戊午（1912年2月12日）颁诏逊位"
         }
       ]
     },
@@ -237,7 +248,12 @@
       "description": "慈安太后，晚清皇太后与摄政者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ibiblio-cixi"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二百一十四·列传一·后妃（孝贞显皇后）：咸丰十一年（1861）十一月与孝钦太后垂帘听政、同治十二年（1873）归政，十三年（1875）光绪即位复听政，光绪七年（1881）三月崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v10p1-1978",
+          "locator": "Ch. 9 (Liu): The Ch'ing Restoration, pp. 409–490：同治、光绪初年两宫太后垂帘听政体制"
         }
       ]
     },
@@ -250,7 +266,16 @@
       "description": "慈禧太后，晚清皇太后与摄政者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ibiblio-cixi"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二百一十四·列传一·后妃（孝钦显皇后）：同治（1861—1873）、光绪初年（1875—1889）垂帘听政及光绪二十四年（1898）戊戌变法后复训政至光绪三十四年（1908）十月崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v10p1-1978",
+          "locator": "Ch. 9 (Liu): The Ch'ing Restoration, pp. 409–490：同治中兴与慈禧太后前期垂帘听政"
+        },
+        {
+          "sourceId": "source-cambridge-china-v11-1980",
+          "locator": "Ch. 5 (Chang): Intellectual change and the reform movement, 1890–8, pp. 274–338；Ch. 7 (Ichiko): Political and institutional reform, 1901–11, pp. 375–415：1898年戊戌政变复训政与1901—1908年清末新政"
         }
       ]
     }
@@ -279,7 +304,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷三·太宗本纪二：崇德元年（1636）四月称皇帝定国号大清，崇德八年（1643）八月无疾崩"
         }
       ],
       "confidence": "high"
@@ -307,7 +333,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷四至卷五·世祖本纪一至二：崇德八年（本卷承前纪作八年，1643）八月即皇帝位于笃恭殿、明年入关建元顺治，顺治十八年（1661）正月崩于养心殿"
         }
       ],
       "confidence": "high"
@@ -335,7 +362,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷六至卷八·圣祖本纪一至三：顺治十八年（1661）正月即皇帝位，康熙六十一年（1722）十一月还驻畅春园、甲午崩"
         }
       ],
       "confidence": "high"
@@ -363,7 +391,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷九·世宗本纪：康熙六十一年（1722）十一月即皇帝位，雍正十三年（1735）八月己丑崩"
         }
       ],
       "confidence": "high"
@@ -391,7 +420,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十至卷十五·高宗本纪一至六：雍正十三年（1735）九月即皇帝位，乾隆六十年九月立皇太子、嘉庆元年（1796）正月授玺归政称太上皇帝"
         }
       ],
       "confidence": "high"
@@ -419,7 +449,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十六·仁宗本纪：嘉庆元年（1796）正月受禅即皇帝位，嘉庆二十五年（1820）七月崩于避暑山庄"
         }
       ],
       "confidence": "high"
@@ -447,7 +478,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷十七至卷十九·宣宗本纪一至三：嘉庆二十五年（1820）八月即皇帝位，道光三十年（1850）正月崩于圆明园慎德堂"
         }
       ],
       "confidence": "high"
@@ -475,7 +507,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十·文宗本纪：道光三十年（1850）正月即皇帝位，咸丰十一年（1861）七月癸卯崩于行宫"
         }
       ],
       "confidence": "high"
@@ -503,7 +536,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十一至卷二十二·穆宗本纪一至二：咸丰十一年（1861）十月即皇帝位，同治十三年十二月甲戌（公历1875年1月12日）崩于养心殿"
         }
       ],
       "confidence": "high"
@@ -531,7 +565,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十三至卷二十四·德宗本纪一至二：光绪元年（1875）正月即皇帝位，光绪三十四年（1908）十月崩于瀛台涵元殿"
         }
       ],
       "confidence": "high"
@@ -559,7 +594,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-moe-emperor-chronology"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二十五·宣统皇帝本纪：光绪三十四年（1908）十一月即皇帝位，宣统三年十二月戊午（1912年2月12日）颁诏逊位"
         }
       ],
       "confidence": "high"
@@ -598,7 +634,12 @@
       "note": "与慈禧太后共同垂帘听政，先后摄政于同治帝与光绪帝初年。",
       "sourceRefs": [
         {
-          "sourceId": "source-ibiblio-cixi"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二百一十四·列传一·后妃（孝贞显皇后）：咸丰十一年（1861）十一月与孝钦太后垂帘听政、同治十二年（1873）归政，十三年（1875）光绪即位复听政，光绪七年（1881）三月崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v10p1-1978",
+          "locator": "Ch. 9 (Liu): The Ch'ing Restoration, pp. 409–490：同治、光绪初年两宫太后垂帘听政体制"
         }
       ],
       "confidence": "high"
@@ -647,7 +688,16 @@
       "note": "同治、光绪年间分段摄政；1889至1898年不列作正式摄政期。",
       "sourceRefs": [
         {
-          "sourceId": "source-ibiblio-cixi"
+          "sourceId": "source-wikisource-qing-shi-gao",
+          "locator": "卷二百一十四·列传一·后妃（孝钦显皇后）：同治（1861—1873）、光绪初年（1875—1889）垂帘听政及光绪二十四年（1898）戊戌变法后复训政至光绪三十四年（1908）十月崩"
+        },
+        {
+          "sourceId": "source-cambridge-china-v10p1-1978",
+          "locator": "Ch. 9 (Liu): The Ch'ing Restoration, pp. 409–490：同治中兴与慈禧太后前期垂帘听政"
+        },
+        {
+          "sourceId": "source-cambridge-china-v11-1980",
+          "locator": "Ch. 5 (Chang): Intellectual change and the reform movement, 1890–8, pp. 274–338；Ch. 7 (Ichiko): Political and institutional reform, 1901–11, pp. 375–415：1898年戊戌政变复训政与1901—1908年清末新政"
         }
       ],
       "confidence": "high"

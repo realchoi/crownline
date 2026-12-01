@@ -63,7 +63,8 @@
       "description": "后周太祖（郭威），后周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百十至卷一百十三·周书一至四·太祖本纪一至四：广顺元年（951）正月即皇帝位，显德元年（954）正月崩于滋德殿"
         }
       ]
     },
@@ -78,7 +79,8 @@
       "description": "后周世宗（柴荣），后周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百十四至卷一百十九·周书五至十·世宗本纪一至六：显德元年（954）正月即皇帝位，显德六年（959）六月崩于万岁殿"
         }
       ]
     },
@@ -93,7 +95,8 @@
       "description": "后周恭帝（柴宗训），后周在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百二十·周书十一·恭帝本纪：显德六年（959）六月即皇帝位，显德七年（960）正月陈桥兵变禅位于宋"
         }
       ]
     }
@@ -122,7 +125,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百十至卷一百十三·周书一至四·太祖本纪一至四：广顺元年（951）正月即皇帝位，显德元年（954）正月崩于滋德殿"
         }
       ],
       "confidence": "medium"
@@ -150,7 +154,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百十四至卷一百十九·周书五至十·世宗本纪一至六：显德元年（954）正月即皇帝位，显德六年（959）六月崩于万岁殿"
         }
       ],
       "confidence": "medium"
@@ -178,7 +183,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-jiu-wudaishi",
+          "locator": "卷一百二十·周书十一·恭帝本纪：显德六年（959）六月即皇帝位，显德七年（960）正月陈桥兵变禅位于宋"
         }
       ],
       "confidence": "medium"

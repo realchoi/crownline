@@ -59,7 +59,8 @@
       "description": "宋武帝（刘裕），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷三·本纪第三·武帝下：永初元年（420）六月受晋禅即皇帝位，永初三年（422）五月崩于西殿"
         }
       ]
     },
@@ -74,7 +75,8 @@
       "description": "宋少帝（刘义符），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷四·本纪第四·少帝：永初三年（422）五月即皇帝位，景平二年（424）五月徐羡之等废帝为营阳王旋弑之"
         }
       ]
     },
@@ -89,7 +91,8 @@
       "description": "宋文帝（刘义隆），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷五·本纪第五·文帝：元嘉元年（424）八月即皇帝位，元嘉三十年（453）二月为太子劭所弑"
         }
       ]
     },
@@ -104,7 +107,8 @@
       "description": "宋孝武帝（刘骏），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷六·本纪第六·孝武帝：元嘉三十年（453）四月讨平刘劭即皇帝位，大明八年（464）闰五月崩于玉烛殿"
         }
       ]
     },
@@ -119,7 +123,8 @@
       "description": "宋前废帝（刘子业），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷七·本纪第七·前废帝：大明八年（464）闰五月即皇帝位，景和元年（465）十一月遇弑于华林园"
         }
       ]
     },
@@ -134,7 +139,8 @@
       "description": "宋明帝（刘彧），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷八·本纪第八·明帝：泰始元年（465）十二月即皇帝位，泰豫元年（472）四月崩"
         }
       ]
     },
@@ -150,7 +156,8 @@
       "description": "苍梧王（刘昱），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷九·本纪第九·后废帝：泰豫元年（472）四月即皇帝位，元徽五年（477）七月遇弑、追废为苍梧王"
         }
       ]
     },
@@ -165,7 +172,8 @@
       "description": "宋顺帝（刘准），刘宋在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷十·本纪第十·顺帝：昇明元年（477）七月即皇帝位，昇明三年（479）四月禅位于齐"
         }
       ]
     }
@@ -194,7 +202,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷三·本纪第三·武帝下：永初元年（420）六月受晋禅即皇帝位，永初三年（422）五月崩于西殿"
         }
       ],
       "confidence": "medium"
@@ -222,7 +231,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷四·本纪第四·少帝：永初三年（422）五月即皇帝位，景平二年（424）五月徐羡之等废帝为营阳王旋弑之"
         }
       ],
       "confidence": "medium"
@@ -250,7 +260,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷五·本纪第五·文帝：元嘉元年（424）八月即皇帝位，元嘉三十年（453）二月为太子劭所弑"
         }
       ],
       "confidence": "medium"
@@ -278,7 +289,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷六·本纪第六·孝武帝：元嘉三十年（453）四月讨平刘劭即皇帝位，大明八年（464）闰五月崩于玉烛殿"
         }
       ],
       "confidence": "medium"
@@ -306,7 +318,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷七·本纪第七·前废帝：大明八年（464）闰五月即皇帝位，景和元年（465）十一月遇弑于华林园"
         }
       ],
       "confidence": "medium"
@@ -334,7 +347,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷八·本纪第八·明帝：泰始元年（465）十二月即皇帝位，泰豫元年（472）四月崩"
         }
       ],
       "confidence": "medium"
@@ -362,7 +376,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷九·本纪第九·后废帝：泰豫元年（472）四月即皇帝位，元徽五年（477）七月遇弑、追废为苍梧王"
         }
       ],
       "confidence": "medium"
@@ -390,7 +405,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-imperial-reigns"
+          "sourceId": "source-wikisource-songshu",
+          "locator": "卷十·本纪第十·顺帝：昇明元年（477）七月即皇帝位，昇明三年（479）四月禅位于齐"
         }
       ],
       "confidence": "medium"

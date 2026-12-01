@@ -223,7 +223,7 @@
     "regionIds": ["region-southern-africa"],
     "summary": "1821至1822年前后，姆济利卡齐拒绝向沙卡交出劫掠所得并率追随者北走，成为北恩德贝莱独立政治共同体形成的关键节点。",
     "sourceRefs": [
-      { "sourceId": "source-sahistory-zulu-ndebele", "locator": "The Ndebele under Mzilikazi" }
+      { "sourceId": "source-ndebele-history", "locator": "The Ndebele under Mzilikazi" }
     ],
     "confidence": "medium",
     "confidenceNote": "事件年代与动机来自口述传统和后世整理，采用约年并避免把姆费卡内归结为单一人物冲突。"
@@ -242,7 +242,7 @@
     "regionIds": ["region-americas"],
     "summary": "约1470年，印加征服奇穆及其北海岸核心地区，迁移部分工匠并终结奇穆的独立帝国阶段。",
     "sourceRefs": [
-      { "sourceId": "source-met-chimu-inca-conquest", "locator": "Inca conquest of the North Coast around 1470" }
+      { "sourceId": "source-chimu-history", "locator": "Inca conquest of the North Coast around 1470" }
     ],
     "confidence": "high"
   },

@@ -74,7 +74,8 @@
       "description": "唐高祖，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一·本纪第一·高祖：武德元年（618）五月受隋禅即皇帝位，武德九年（626）八月传位于皇太子世民自称太上皇"
         }
       ]
     },
@@ -89,7 +90,8 @@
       "description": "唐太宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二至卷三·本纪第二至第三·太宗上/下：武德九年（626）八月即皇帝位，贞观二十三年（649）四月幸翠微宫、五月崩于含风殿"
         }
       ]
     },
@@ -102,7 +104,8 @@
       "description": "唐高宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷四至卷五·本纪第四至第五·高宗上/下：贞观二十三年（649）六月即皇帝位，弘道元年（683）十二月于东都崩于真观殿（即贞观殿）"
         }
       ]
     },
@@ -115,7 +118,8 @@
       "description": "唐中宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·中宗：弘道元年（683）十二月即位、嗣圣元年（684）二月为武太后废为庐陵王；神龙元年（705）正月复位、二月复国号唐，景龙四年（710）六月崩"
         }
       ]
     },
@@ -128,7 +132,8 @@
       "description": "唐睿宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·睿宗：嗣圣元年（684）则天临朝立豫王为皇帝至改国号周（690）降为皇嗣；景云元年（710）六月复位，先天元年（712）八月传位于皇太子隆基"
         }
       ]
     },
@@ -143,7 +148,12 @@
       "description": "唐殇帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·中宗/睿宗：景龙四年（710）六月中宗崩、温王李重茂即皇帝位改元唐隆，同月临淄王隆基起兵平韦氏后让位于相王旦（睿宗）"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷四·中宗本纪与卷五·睿宗本纪：景龙四年（710）六月温王重茂即位改元唐隆、同月退位归藩"
         }
       ]
     },
@@ -156,7 +166,8 @@
       "description": "唐玄宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷八至卷九·本纪第八至第九·玄宗上/下：先天元年（712）八月受禅即皇帝位，天宝十五载（756）安史之乱西幸蜀、七月肃宗即位灵武遥尊为上皇天帝"
         }
       ]
     },
@@ -169,7 +180,8 @@
       "description": "唐肃宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十·本纪第十·肃宗：至德元载（756）七月即皇帝位于灵武，宝应元年（762）四月崩于长生殿"
         }
       ]
     },
@@ -182,7 +194,8 @@
       "description": "唐代宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十一·本纪第十一·代宗：宝应元年（762）四月即皇帝位，大历十四年（779）五月崩于紫宸之内殿"
         }
       ]
     },
@@ -195,7 +208,8 @@
       "description": "唐德宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十二至卷十三·本纪第十二至第十三·德宗上/下：大历十四年（779）五月即皇帝位，贞元二十一年（805）正月崩于会宁殿"
         }
       ]
     },
@@ -208,7 +222,8 @@
       "description": "唐顺宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十四·本纪第十四·顺宗：贞元二十一年（805）正月即皇帝位、八月传位于皇太子纯自称太上皇并改元永贞"
         }
       ]
     },
@@ -221,7 +236,8 @@
       "description": "唐宪宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十四至卷十五·本纪第十四至第十五·宪宗上/下：永贞元年（805）八月即皇帝位，元和十五年（820）正月崩于大明宫之中和殿"
         }
       ]
     },
@@ -234,7 +250,8 @@
       "description": "唐穆宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十六·本纪第十六·穆宗：元和十五年（820）正月丙午即皇帝位于太极殿东序，长庆四年（824）正月崩于寝殿"
         }
       ]
     },
@@ -247,7 +264,8 @@
       "description": "唐敬宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十七上·本纪第十七上·敬宗：长庆四年（824）正月即皇帝位，宝历二年（826）十二月遇弑崩"
         }
       ]
     },
@@ -260,7 +278,8 @@
       "description": "唐文宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十七上/下·本纪第十七上/下·文宗上/下：宝历二年（826）十二月即皇帝位，开成五年（840）正月崩于太和殿"
         }
       ]
     },
@@ -273,7 +292,8 @@
       "description": "唐武宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十八上·本纪第十八上·武宗：开成五年（840）正月即皇帝位，会昌六年（846）三月崩"
         }
       ]
     },
@@ -286,7 +306,8 @@
       "description": "唐宣宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十八下·本纪第十八下·宣宗：会昌六年（846）三月即皇帝位，大中十三年（859）八月崩于大明宫"
         }
       ]
     },
@@ -299,7 +320,8 @@
       "description": "唐懿宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十九上·本纪第十九上·懿宗：大中十三年（859）八月即皇帝位，咸通十四年（873）七月崩于咸宁殿"
         }
       ]
     },
@@ -312,7 +334,8 @@
       "description": "唐僖宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十九下·本纪第十九下·僖宗：咸通十四年（873）七月即皇帝位，文德元年（888）三月崩于武德殿"
         }
       ]
     },
@@ -325,7 +348,8 @@
       "description": "唐昭宗，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二十上·本纪第二十上·昭宗：文德元年（888）三月即皇帝位，天祐元年（904）八月迁洛后为朱全忠所弑"
         }
       ]
     },
@@ -338,7 +362,8 @@
       "description": "唐哀帝，该政权通行年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二十下·本纪第二十下·哀帝：天祐元年（904）八月即皇帝位，天祐四年（907）四月禅位于后梁"
         }
       ]
     }
@@ -367,7 +392,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷一·本纪第一·高祖：武德元年（618）五月受隋禅即皇帝位，武德九年（626）八月传位于皇太子世民自称太上皇"
         }
       ],
       "confidence": "high"
@@ -395,7 +421,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二至卷三·本纪第二至第三·太宗上/下：武德九年（626）八月即皇帝位，贞观二十三年（649）四月幸翠微宫、五月崩于含风殿"
         }
       ],
       "confidence": "high"
@@ -423,7 +450,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷四至卷五·本纪第四至第五·高宗上/下：贞观二十三年（649）六月即皇帝位，弘道元年（683）十二月于东都崩于真观殿（即贞观殿）"
         }
       ],
       "confidence": "high"
@@ -461,7 +489,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·中宗：弘道元年（683）十二月即位、嗣圣元年（684）二月为武太后废为庐陵王；神龙元年（705）正月复位、二月复国号唐，景龙四年（710）六月崩"
         }
       ],
       "confidence": "high"
@@ -499,7 +528,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·睿宗：嗣圣元年（684）则天临朝立豫王为皇帝至改国号周（690）降为皇嗣；景云元年（710）六月复位，先天元年（712）八月传位于皇太子隆基"
         }
       ],
       "confidence": "high"
@@ -527,7 +557,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷七·本纪第七·中宗/睿宗：景龙四年（710）六月中宗崩、温王李重茂即皇帝位改元唐隆，同月临淄王隆基起兵平韦氏后让位于相王旦（睿宗）"
+        },
+        {
+          "sourceId": "source-wikisource-xin-tangshu",
+          "locator": "卷四·中宗本纪与卷五·睿宗本纪：景龙四年（710）六月温王重茂即位改元唐隆、同月退位归藩"
         }
       ],
       "confidence": "high"
@@ -555,7 +590,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷八至卷九·本纪第八至第九·玄宗上/下：先天元年（712）八月受禅即皇帝位，天宝十五载（756）安史之乱西幸蜀、七月肃宗即位灵武遥尊为上皇天帝"
         }
       ],
       "confidence": "high"
@@ -583,7 +619,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十·本纪第十·肃宗：至德元载（756）七月即皇帝位于灵武，宝应元年（762）四月崩于长生殿"
         }
       ],
       "confidence": "high"
@@ -611,7 +648,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十一·本纪第十一·代宗：宝应元年（762）四月即皇帝位，大历十四年（779）五月崩于紫宸之内殿"
         }
       ],
       "confidence": "high"
@@ -639,7 +677,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十二至卷十三·本纪第十二至第十三·德宗上/下：大历十四年（779）五月即皇帝位，贞元二十一年（805）正月崩于会宁殿"
         }
       ],
       "confidence": "high"
@@ -667,7 +706,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十四·本纪第十四·顺宗：贞元二十一年（805）正月即皇帝位、八月传位于皇太子纯自称太上皇并改元永贞"
         }
       ],
       "confidence": "high"
@@ -695,7 +735,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十四至卷十五·本纪第十四至第十五·宪宗上/下：永贞元年（805）八月即皇帝位，元和十五年（820）正月崩于大明宫之中和殿"
         }
       ],
       "confidence": "high"
@@ -723,7 +764,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十六·本纪第十六·穆宗：元和十五年（820）正月丙午即皇帝位于太极殿东序，长庆四年（824）正月崩于寝殿"
         }
       ],
       "confidence": "high"
@@ -751,7 +793,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十七上·本纪第十七上·敬宗：长庆四年（824）正月即皇帝位，宝历二年（826）十二月遇弑崩"
         }
       ],
       "confidence": "high"
@@ -779,7 +822,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十七上/下·本纪第十七上/下·文宗上/下：宝历二年（826）十二月即皇帝位，开成五年（840）正月崩于太和殿"
         }
       ],
       "confidence": "high"
@@ -807,7 +851,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十八上·本纪第十八上·武宗：开成五年（840）正月即皇帝位，会昌六年（846）三月崩"
         }
       ],
       "confidence": "high"
@@ -835,7 +880,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十八下·本纪第十八下·宣宗：会昌六年（846）三月即皇帝位，大中十三年（859）八月崩于大明宫"
         }
       ],
       "confidence": "high"
@@ -863,7 +909,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十九上·本纪第十九上·懿宗：大中十三年（859）八月即皇帝位，咸通十四年（873）七月崩于咸宁殿"
         }
       ],
       "confidence": "high"
@@ -891,7 +938,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷十九下·本纪第十九下·僖宗：咸通十四年（873）七月即皇帝位，文德元年（888）三月崩于武德殿"
         }
       ],
       "confidence": "high"
@@ -919,7 +967,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二十上·本纪第二十上·昭宗：文德元年（888）三月即皇帝位，天祐元年（904）八月迁洛后为朱全忠所弑"
         }
       ],
       "confidence": "high"
@@ -947,7 +996,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chinese-monarchs-reference"
+          "sourceId": "source-wikisource-jiu-tangshu",
+          "locator": "卷二十下·本纪第二十下·哀帝：天祐元年（904）八月即皇帝位，天祐四年（907）四月禅位于后梁"
         }
       ],
       "confidence": "high"

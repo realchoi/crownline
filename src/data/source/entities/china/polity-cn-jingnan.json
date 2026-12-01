@@ -64,7 +64,12 @@
       "description": "荆南武信王（高季兴），荆南在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴：后唐同光年间（本卷作同光三年）封南平王，天成三年（928年末/929年初）卒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百七十三（同光二年/924年三月封南平王）与卷二百七十六（天成三年十二月/929年1月季兴卒）"
         }
       ]
     },
@@ -79,7 +84,8 @@
       "description": "荆南文献王（高从诲），荆南在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附子从诲）：929年嗣立荆南节度使、后唐封渤海王/南平王，乾祐元年（948）十月卒"
         }
       ]
     },
@@ -94,7 +100,8 @@
       "description": "荆南贞懿王（高保融），荆南在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附从诲子保融）：乾祐元年（948）嗣立、后周封南平王，建隆元年（960）以疾卒"
         }
       ]
     },
@@ -107,7 +114,8 @@
       "description": "高保勖，荆南在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附从诲子保勖）：建隆元年（960）嗣领荆南节度使，建隆三年（962）卒"
         }
       ]
     },
@@ -122,7 +130,8 @@
       "description": "高继冲（荆南末主），荆南在位统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附保融子继冲）：建隆三年（962）权知军府事，乾德元年（963）纳印归宋、九月朝于京师"
         }
       ]
     }
@@ -151,7 +160,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴：后唐同光年间（本卷作同光三年）封南平王，天成三年（928年末/929年初）卒"
+        },
+        {
+          "sourceId": "source-wikisource-zizhi-tongjian",
+          "locator": "卷二百七十三（同光二年/924年三月封南平王）与卷二百七十六（天成三年十二月/929年1月季兴卒）"
         }
       ],
       "confidence": "medium"
@@ -179,7 +193,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附子从诲）：929年嗣立荆南节度使、后唐封渤海王/南平王，乾祐元年（948）十月卒"
         }
       ],
       "confidence": "medium"
@@ -207,7 +222,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附从诲子保融）：乾祐元年（948）嗣立、后周封南平王，建隆元年（960）以疾卒"
         }
       ],
       "confidence": "medium"
@@ -235,7 +251,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附从诲子保勖）：建隆元年（960）嗣领荆南节度使，建隆三年（962）卒"
         }
       ],
       "confidence": "medium"
@@ -263,7 +280,8 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ucsd-five-dynasties"
+          "sourceId": "source-wikisource-xin-wudaishi",
+          "locator": "卷六十九·南平世家第九·高季兴（附保融子继冲）：建隆三年（962）权知军府事，乾德元年（963）纳印归宋、九月朝于京师"
         }
       ],
       "confidence": "medium"

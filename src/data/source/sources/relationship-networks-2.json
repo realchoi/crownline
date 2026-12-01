@@ -93,24 +93,6 @@
     "accessedAt": "2026-09-03"
   },
   {
-    "id": "source-sahistory-zulu-ndebele",
-    "title": "Political changes from 1750 to 1835",
-    "sourceType": "institutional",
-    "citation": "South African History Online: ‘Political changes from 1750 to 1835’；记录姆济利卡齐脱离沙卡及1832年祖鲁军进攻北恩德贝莱。",
-    "publisher": "South African History Online",
-    "url": "https://sahistory.org.za/article/political-changes-1750-1835",
-    "accessedAt": "2026-09-03"
-  },
-  {
-    "id": "source-met-chimu-inca-conquest",
-    "title": "Golden Kingdoms: Chan Chan and the Chimú Empire",
-    "sourceType": "institutional",
-    "citation": "The Metropolitan Museum of Art: Golden Kingdoms exhibition, ‘Chan Chan and the Chimú Empire’；记录约1470年印加征服奇穆北海岸。",
-    "publisher": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/exhibitions/listings/2018/golden-kingdoms/exhibition-galleries",
-    "accessedAt": "2026-09-03"
-  },
-  {
     "id": "source-cambridge-teotihuacan-tikal",
     "title": "A Teotihuacan complex at the Classic Maya city of Tikal, Guatemala",
     "sourceType": "secondary",
