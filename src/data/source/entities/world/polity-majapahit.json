@@ -69,7 +69,16 @@
       "description": "克尔塔拉阇萨·阇耶跋檀那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Kertarajasa Jayawardhana，1293—1309）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Kertarajasa Jayawardhana，1293—1309）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Saṅgrāmavijaya, styled Kṛtarājasa Jayavardhana（Kertarajasa Jayawardhana，1293–1309）"
         }
       ]
     },
@@ -84,7 +93,16 @@
       "description": "阇耶那伽罗，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Jayanagara，1309—1328）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Jayanagara，1309—1328）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Jayanagara, styled Sundarapāṇḍyadevādhīśvara（1309–1328）"
         }
       ]
     },
@@ -100,7 +118,16 @@
       "description": "特里布婆那·毗阇耶通伽提毗，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Tribhuwana Wijayatunggadewi，1328—约1350）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Tribhuwana Wijayatunggadewi，1328—约1350）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Gitārjā, styled Tribhuvanottuṅgadevī Jayaviṣṇuvardhanī（Tribhuwana Wijayatunggadewi，1328–1350s）"
         }
       ]
     },
@@ -116,7 +143,16 @@
       "description": "哈亚姆·乌鲁克，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Hayam Wuruk，1350—1389）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Hayam Wuruk，1350—1389）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Hayam Wuruk, styled Rājasanagara（1350s–1389/1399；注：维基表注记1389/1399卒年分歧，本库主区间作1350—1389）"
         }
       ]
     },
@@ -131,7 +167,16 @@
       "description": "维克拉玛瓦尔达那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Wikramawardhana，约1389—1429）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Wikramawardhana，约1389—1429）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Vikramavardhana, styled Bhaṭāra Viśeṣa（Wikramawardhana，1389/1399–1429）"
         }
       ]
     },
@@ -146,7 +191,16 @@
       "description": "苏希塔，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Suhita，1429—1447）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Suhita，1429—1447）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Suhitā（Suhita，1429–1447）"
         }
       ]
     },
@@ -161,7 +215,16 @@
       "description": "克尔塔维阇耶，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Kertawijaya，1447—1451）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Kertawijaya，1447—1451）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Kṛtavijaya, styled Vijayaparākramavardhana（Kertawijaya，1447–1451）"
         }
       ]
     },
@@ -177,7 +240,16 @@
       "description": "罗阇萨瓦尔达那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Rajasawardhana，1451—1453）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Rajasawardhana，1451—1453）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Vijayakumāra, styled Rājasavardhana（Rajasawardhana，1451–1453；注：表列1453–1456年王位空悬）"
         }
       ]
     },
@@ -193,7 +265,16 @@
       "description": "吉里沙瓦尔达那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Girishawardhana，1456—1466）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Girishawardhana，1456—1466）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Sūryavikrama, styled Girīśavardhana（Girishawardhana，1456–1466）"
         }
       ]
     },
@@ -209,7 +290,16 @@
       "description": "僧哈维克拉玛瓦尔达那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Singhawikramawardhana，1466—1478）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Singhawikramawardhana，1466—1478）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Suraprabhāva, styled Siṅhavikramavardhana（Singhawikramawardhana，1466–1478）"
         }
       ]
     },
@@ -224,7 +314,16 @@
       "description": "吉林德拉瓦尔达那，满者伯夷主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Girindrawardhana，约1486—约1527）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500) 及 Ch. 4 (The Rise of New States, c.1500–1650；Crossref 章节目录定位，无公开单页页码)：满者伯夷晚期王统与淡目兴起（Girindrawardhana，约1486—约1527）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Girīndravardhana（Girindrawardhana，c. 1486–1527）"
         }
       ]
     }
@@ -253,7 +352,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Kertarajasa Jayawardhana，1293—1309）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Kertarajasa Jayawardhana，1293—1309）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Saṅgrāmavijaya, styled Kṛtarājasa Jayavardhana（Kertarajasa Jayawardhana，1293–1309）"
         }
       ],
       "confidence": "medium"
@@ -281,7 +389,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Jayanagara，1309—1328）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Jayanagara，1309—1328）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Jayanagara, styled Sundarapāṇḍyadevādhīśvara（1309–1328）"
         }
       ],
       "confidence": "medium"
@@ -309,7 +426,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Tribhuwana Wijayatunggadewi，1328—约1350）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Tribhuwana Wijayatunggadewi，1328—约1350）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Gitārjā, styled Tribhuvanottuṅgadevī Jayaviṣṇuvardhanī（Tribhuwana Wijayatunggadewi，1328–1350s）"
         }
       ],
       "confidence": "medium"
@@ -337,7 +463,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Hayam Wuruk，1350—1389）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Hayam Wuruk，1350—1389）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Hayam Wuruk, styled Rājasanagara（1350s–1389/1399；注：维基表注记1389/1399卒年分歧，本库主区间作1350—1389）"
         }
       ],
       "confidence": "medium"
@@ -366,7 +501,16 @@
       "note": "来源列表对其起年存在1389或稍后的不同写法，此处采用与哈亚姆·乌鲁克交接的常见口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Wikramawardhana，约1389—1429）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Wikramawardhana，约1389—1429）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Vikramavardhana, styled Bhaṭāra Viśeṣa（Wikramawardhana，1389/1399–1429）"
         }
       ],
       "confidence": "low",
@@ -395,7 +539,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Suhita，1429—1447）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Suhita，1429—1447）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Suhitā（Suhita，1429–1447）"
         }
       ],
       "confidence": "medium"
@@ -423,7 +576,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Kertawijaya，1447—1451）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Kertawijaya，1447—1451）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Kṛtavijaya, styled Vijayaparākramavardhana（Kertawijaya，1447–1451）"
         }
       ],
       "confidence": "medium"
@@ -451,7 +613,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Rajasawardhana，1451—1453）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Rajasawardhana，1451—1453）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Vijayakumāra, styled Rājasavardhana（Rajasawardhana，1451–1453；注：表列1453–1456年王位空悬）"
         }
       ],
       "confidence": "medium"
@@ -479,7 +650,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Girishawardhana，1456—1466）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Girishawardhana，1456—1466）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Sūryavikrama, styled Girīśavardhana（Girishawardhana，1456–1466）"
         }
       ],
       "confidence": "medium"
@@ -507,7 +687,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Singhawikramawardhana，1466—1478）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500；Crossref 章节目录定位，无公开单页页码)：满者伯夷君主世系与东爪哇帝国体制（Singhawikramawardhana，1466—1478）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Suraprabhāva, styled Siṅhavikramavardhana（Singhawikramawardhana，1466–1478）"
         }
       ],
       "confidence": "medium"
@@ -536,7 +725,16 @@
       "note": "1478年后满者伯夷宫廷连续性和最终终局存在不同史学口径，此处保留常见的吉林德拉瓦尔达那续统说。",
       "sourceRefs": [
         {
-          "sourceId": "source-majapahit-rulers"
+          "sourceId": "source-hall-majapahit-2016",
+          "locator": "Majapahit Empire, pp. 1–3：满者伯夷王统、盛期与晚期延续（Girindrawardhana，约1486—约1527）"
+        },
+        {
+          "sourceId": "source-ricklefs-indonesia-2008",
+          "locator": "Ch. 2 (General Aspects of Pre-colonial States and Major Empires, c.1300–1500) 及 Ch. 4 (The Rise of New States, c.1500–1650；Crossref 章节目录定位，无公开单页页码)：满者伯夷晚期王统与淡目兴起（Girindrawardhana，约1486—约1527）"
+        },
+        {
+          "sourceId": "source-majapahit-rulers",
+          "locator": "§ List of rulers：Girīndravardhana（Girindrawardhana，c. 1486–1527）"
         }
       ],
       "confidence": "disputed",

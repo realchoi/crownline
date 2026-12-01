@@ -69,7 +69,16 @@
       "description": "拉玛铁菩提一世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第1项：สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)，佛历1893—1912（19年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Ramathibodi I，1351—1369）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 1st Uthong dynasty (1351–1370)：#1 Ramathibodi I of Lavo-Ayutthaya / Uthong V（reigned 1351–1369）"
         }
       ]
     },
@@ -84,7 +93,16 @@
       "description": "博罗玛拉查一世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第3项：สมเด็จพระบรมราชาธิราชที่ 1 (ขุนหลวงพะงั่ว)，佛历1913—1931（18年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Borommaracha I，1370—1388）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 1st Suphannaphum dynasty (1370–1388)：#3 Borommarachathirat I / Pha Ngua（Borommaracha I，reigned 1370–1388）"
         }
       ]
     },
@@ -99,7 +117,16 @@
       "description": "因陀罗阇，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第6项：สมเด็จพระอินราชาธิราช (เจ้านครอินทร์)，佛历1952—1967（16年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Intharacha，1409—1424）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#6 Nakhon Intharachathirat / Nakhon In（reigned 1409–1424）"
         }
       ]
     },
@@ -114,7 +141,16 @@
       "description": "博罗玛拉查二世，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第7项：สมเด็จพระบรมราชาธิราชที่ 2 (เจ้าสามพระยา)，佛历1967—1991；注：原表括号内误印作“16 ปี”，依佛历起讫实为24年"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Borommaracha II，1424—1448）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#7 Borommarachathirat II / Sam Phraya（Borommaracha II，reigned 1424–1448）"
         }
       ]
     },
@@ -130,7 +166,16 @@
       "description": "特莱洛卡纳，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第8项：สมเด็จพระบรมไตรโลกนาถ，佛历1991—2031（40年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Trailokanat，1448—1488）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#8 Borommatrailokkanat（Trailokanat，reigned 1448–1488）"
         }
       ]
     },
@@ -145,7 +190,16 @@
       "description": "纳瑞宣，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第18项：สมเด็จพระนเรศวรมหาราช，佛历2133—2148（15年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 3 (An Age of Warfare, pp. 85–118)：缅暹战争、复国与扩张时期（Naresuan，1590—1605）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Sukhothai dynasty (1569–1629)：#18 Sanphet II / Naresuan the Great（reigned 1590–1605）"
         }
       ]
     },
@@ -160,7 +214,16 @@
       "description": "艾卡托沙罗，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第19项：สมเด็จพระเอกาทศรถ，佛历2148—2153（5年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 3 (An Age of Warfare, pp. 85–118)：缅暹战争、复国与扩张时期（Ekathotsarot，1605—1610）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Sukhothai dynasty (1569–1629)：#19 Sanphet III / Ekathotsarot（reigned 1605–1610）"
         }
       ]
     },
@@ -175,7 +238,16 @@
       "description": "帕赛通，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第24项：สมเด็จพระเจ้าปราสาททอง，佛历2172—2199（27年，公历1629—1656）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 4 (Peace and Commerce, pp. 119–172)：17世纪阿瑜陀耶贸易繁荣与巴沙通王朝（Prasat Thong，1629—1656）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Prasat Thong dynasty (1629–1688)：#24 Sanphet V / Prasat Thong（reigned 1629–1655；注：维基表卒年作1655，大城府王表作佛历2199/公历1656，本库从大城府王表）"
         }
       ]
     },
@@ -190,7 +262,16 @@
       "description": "那莱，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第27项：สมเด็จพระนารายณ์มหาราช，佛历2199—2231（32年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 4 (Peace and Commerce, pp. 119–172)：17世纪阿瑜陀耶贸易繁荣与巴沙通王朝（Narai，1656—1688）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Prasat Thong dynasty (1629–1688)：#27 Ramathibodi III / Narai the Great（reigned 1656–1688）"
         }
       ]
     },
@@ -205,7 +286,16 @@
       "description": "佩差，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第28项：สมเด็จพระเพทราชา，佛历2231—2246（15年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Phetracha，1688—1703）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#28 Phetracha the Wise（reigned 1688–1703）"
         }
       ]
     },
@@ -220,7 +310,16 @@
       "description": "博隆玛固，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第31项：สมเด็จพระเจ้าอยู่หัวบรมโกศ，佛历2275—2301（26年）；注：按泰国旧历四月岁首折合公历1733—1758，另原表第30项泰沙误重印作“2275 - 2301”"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Borommakot，1733—1758）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#31 Maha Thammarachathirat II / Borommakot（reigned 1733–1758）"
         }
       ]
     },
@@ -235,7 +334,16 @@
       "description": "艾卡塔，阿瑜陀耶王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第33项：สมเด็จพระที่นั่งสุริยาสน์อมรินทร์ (พระเจ้าเอกทัศน์)，佛历2301—2310（9年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Ekkathat，1758—1767）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#33 Borommaracha III / Ekkathat（reigned 1758–1767）"
         }
       ]
     },
@@ -390,7 +498,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第1项：สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)，佛历1893—1912（19年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Ramathibodi I，1351—1369）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 1st Uthong dynasty (1351–1370)：#1 Ramathibodi I of Lavo-Ayutthaya / Uthong V（reigned 1351–1369）"
         }
       ],
       "confidence": "medium"
@@ -433,7 +550,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第3项：สมเด็จพระบรมราชาธิราชที่ 1 (ขุนหลวงพะงั่ว)，佛历1913—1931（18年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Borommaracha I，1370—1388）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 1st Suphannaphum dynasty (1370–1388)：#3 Borommarachathirat I / Pha Ngua（Borommaracha I，reigned 1370–1388）"
         }
       ],
       "confidence": "medium"
@@ -484,7 +610,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第6项：สมเด็จพระอินราชาธิราช (เจ้านครอินทร์)，佛历1952—1967（16年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Intharacha，1409—1424）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#6 Nakhon Intharachathirat / Nakhon In（reigned 1409–1424）"
         }
       ],
       "confidence": "medium"
@@ -512,7 +647,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第7项：สมเด็จพระบรมราชาธิราชที่ 2 (เจ้าสามพระยา)，佛历1967—1991；注：原表括号内误印作“16 ปี”，依佛历起讫实为24年"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Borommaracha II，1424—1448）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#7 Borommarachathirat II / Sam Phraya（Borommaracha II，reigned 1424–1448）"
         }
       ],
       "confidence": "medium"
@@ -540,7 +684,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第8项：สมเด็จพระบรมไตรโลกนาถ，佛历1991—2031（40年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 2 (Ayutthaya Rising, pp. 43–84)：阿瑜陀耶早期王统与制度形成（Trailokanat，1448—1488）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → 2nd Suphannaphum dynasty (1409–1569)：#8 Borommatrailokkanat（Trailokanat，reigned 1448–1488）"
         }
       ],
       "confidence": "medium"
@@ -670,7 +823,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第18项：สมเด็จพระนเรศวรมหาราช，佛历2133—2148（15年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 3 (An Age of Warfare, pp. 85–118)：缅暹战争、复国与扩张时期（Naresuan，1590—1605）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Sukhothai dynasty (1569–1629)：#18 Sanphet II / Naresuan the Great（reigned 1590–1605）"
         }
       ],
       "confidence": "medium"
@@ -698,7 +860,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第19项：สมเด็จพระเอกาทศรถ，佛历2148—2153（5年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 3 (An Age of Warfare, pp. 85–118)：缅暹战争、复国与扩张时期（Ekathotsarot，1605—1610）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Sukhothai dynasty (1569–1629)：#19 Sanphet III / Ekathotsarot（reigned 1605–1610）"
         }
       ],
       "confidence": "medium"
@@ -773,7 +944,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第24项：สมเด็จพระเจ้าปราสาททอง，佛历2172—2199（27年，公历1629—1656）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 4 (Peace and Commerce, pp. 119–172)：17世纪阿瑜陀耶贸易繁荣与巴沙通王朝（Prasat Thong，1629—1656）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Prasat Thong dynasty (1629–1688)：#24 Sanphet V / Prasat Thong（reigned 1629–1655；注：维基表卒年作1655，大城府王表作佛历2199/公历1656，本库从大城府王表）"
         }
       ],
       "confidence": "medium"
@@ -825,7 +1005,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第27项：สมเด็จพระนารายณ์มหาราช，佛历2199—2231（32年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 4 (Peace and Commerce, pp. 119–172)：17世纪阿瑜陀耶贸易繁荣与巴沙通王朝（Narai，1656—1688）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Prasat Thong dynasty (1629–1688)：#27 Ramathibodi III / Narai the Great（reigned 1656–1688）"
         }
       ],
       "confidence": "medium"
@@ -853,7 +1042,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第28项：สมเด็จพระเพทราชา，佛历2231—2246（15年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Phetracha，1688—1703）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#28 Phetracha the Wise（reigned 1688–1703）"
         }
       ],
       "confidence": "medium"
@@ -867,7 +1065,7 @@
       "periods": [{ "start": { "year": 1703, "precision": "exact" }, "end": { "year": 1709, "precision": "exact" } }],
       "chronologyStatus": "accepted",
       "note": "大城府王表本行佛历终年排印与其‘6年’时长不一致；公历端点按现有泰王表交叉核对为1703—1709。",
-      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第29项：สมเด็จพระสรรเพชญ์ที่ 8（พระเจ้าเสือ），时长6年" }, { "sourceId": "source-thai-monarchs", "locator": "§ Ayutthaya Kingdom：Sanphet VIII" }],
+      "sourceRefs": [{ "sourceId": "source-ayutthaya-provincial-kings", "locator": "王表第29项：สมเด็จพระสรรเพชญ์ที่ 8（พระเจ้าเสือ），时长6年" }, { "sourceId": "source-thai-monarchs", "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#29 Sanphet VIII / Suriyenthrathibodi（Seua / Suea，reigned 1703–1709）" }],
       "confidence": "medium"
     },
     {
@@ -905,7 +1103,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第31项：สมเด็จพระเจ้าอยู่หัวบรมโกศ，佛历2275—2301（26年）；注：按泰国旧历四月岁首折合公历1733—1758，另原表第30项泰沙误重印作“2275 - 2301”"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Borommakot，1733—1758）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#31 Maha Thammarachathirat II / Borommakot（reigned 1733–1758）"
         }
       ],
       "confidence": "medium"
@@ -945,7 +1152,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-ayutthaya-provincial-kings",
+          "locator": "王表第33项：สมเด็จพระที่นั่งสุริยาสน์อมรินทร์ (พระเจ้าเอกทัศน์)，佛历2301—2310（9年）"
+        },
+        {
+          "sourceId": "source-baker-phongpaichit-ayutthaya-2017",
+          "locator": "Ch. 6 (Ayutthaya Falling, pp. 211–260)：班普銮王朝与1767年王都陷落（Ekkathat，1758—1767）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Ayutthaya Kingdom (1351–1767) → Ban Phlu Luang dynasty (1688–1767)：#33 Borommaracha III / Ekkathat（reigned 1758–1767）"
         }
       ],
       "confidence": "medium"

@@ -65,10 +65,20 @@
       "description": "伊茨科阿特尔，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Itzcoatl，1428—1439）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Itzcoatl，1428—1439）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Itzcoatl，1428—1439）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Itzcoatl / Itzcōhuātl（1427–1440；注：本库主区间作1428—1439）"
         }
       ]
     },
@@ -86,10 +96,20 @@
       "description": "蒙特苏马一世，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Motecuhzoma I，1440—1468）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Motecuhzoma I，1440—1468）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Motecuhzoma I，1440—1468）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Moctezuma I / Motēuczōma Ilhuicamīna（Motecuhzoma I，1440–1466；注：维基表另于1466–1472列 Atotoztli，本库沿用1440—1468常规区间）"
         }
       ]
     },
@@ -104,10 +124,20 @@
       "description": "阿沙亚卡特尔，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Axayacatl，1469—1480）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Axayacatl，1469—1480）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Axayacatl，1469—1480）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Axayacatl / Āxāyacatl（1472–1481；注：本库主区间沿用1469—1480常规口径）"
         }
       ]
     },
@@ -123,10 +153,20 @@
       "description": "蒂索克，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Tizoc，1481—1485）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Tizoc，1481—1485）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Tizoc，1481—1485）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Tizoc / Tīzocic（1481–1486；注：本库主区间作1481—1485）"
         }
       ]
     },
@@ -141,10 +181,20 @@
       "description": "阿维特索特尔，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Ahuitzotl，1486—1501）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Ahuitzotl，1486—1501）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Ahuitzotl，1486—1501）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Ahuitzotl / Āhuitzotl（1486–1502；注：本库主区间作1486—1501）"
         }
       ]
     },
@@ -162,10 +212,20 @@
       "description": "蒙特苏马二世，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Motecuhzoma II，1502—1519）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Motecuhzoma II，1502—1519）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Motecuhzoma II，1502—1519）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Moctezuma II / Motēuczōma Xōcoyōtl（Motecuhzoma II，1502–1520；注：本库主区间止于1519年西班牙人进入特诺奇蒂特兰）"
         }
       ]
     },
@@ -181,10 +241,20 @@
       "description": "奎特拉瓦克，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Cuitlahuac，1520）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Cuitlahuac，1520）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Cuitlahuac，1520）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Cuitláhuac / Cuitlāhuac（Cuitlahuac，1520，80 days）"
         }
       ]
     },
@@ -200,10 +270,20 @@
       "description": "夸乌特莫克，阿兹特克帝国主线大特拉托阿尼序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Cuauhtemoc，1521）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Cuauhtemoc，1521）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Cuauhtemoc，1521）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Cuauhtémoc / Cuāuhtēmoc（Cuauhtemoc，1520–1525；注：本库仅录1521年特诺奇蒂特兰陷落前的帝国主线任期）"
         }
       ]
     }
@@ -235,10 +315,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Itzcoatl，1428—1439）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Itzcoatl，1428—1439）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Itzcoatl，1428—1439）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Itzcoatl / Itzcōhuātl（1427–1440；注：本库主区间作1428—1439）"
         }
       ],
       "confidence": "medium"
@@ -269,10 +359,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Motecuhzoma I，1440—1468）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Motecuhzoma I，1440—1468）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Motecuhzoma I，1440—1468）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Moctezuma I / Motēuczōma Ilhuicamīna（Motecuhzoma I，1440–1466；注：维基表另于1466–1472列 Atotoztli，本库沿用1440—1468常规区间）"
         }
       ],
       "confidence": "medium"
@@ -303,10 +403,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Axayacatl，1469—1480）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Axayacatl，1469—1480）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Axayacatl，1469—1480）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Axayacatl / Āxāyacatl（1472–1481；注：本库主区间沿用1469—1480常规口径）"
         }
       ],
       "confidence": "medium"
@@ -337,10 +447,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Tizoc，1481—1485）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Tizoc，1481—1485）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Tizoc，1481—1485）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Tizoc / Tīzocic（1481–1486；注：本库主区间作1481—1485）"
         }
       ],
       "confidence": "medium"
@@ -371,10 +491,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Ahuitzotl，1486—1501）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Ahuitzotl，1486—1501）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Ahuitzotl，1486—1501）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Ahuitzotl / Āhuitzotl（1486–1502；注：本库主区间作1486—1501）"
         }
       ],
       "confidence": "medium"
@@ -405,10 +535,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Motecuhzoma II，1502—1519）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Motecuhzoma II，1502—1519）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Motecuhzoma II，1502—1519）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Moctezuma II / Motēuczōma Xōcoyōtl（Motecuhzoma II，1502–1520；注：本库主区间止于1519年西班牙人进入特诺奇蒂特兰）"
         }
       ],
       "confidence": "medium"
@@ -440,10 +580,20 @@
       "note": "常见叙述多把其在位压缩为1520年的数月；本分片按整年快照模型把1520年归入奎特拉瓦克。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Cuitlahuac，1520）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Cuitlahuac，1520）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Cuitlahuac，1520）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Cuitláhuac / Cuitlāhuac（Cuitlahuac，1520，80 days）"
         }
       ],
       "confidence": "medium"
@@ -475,10 +625,20 @@
       "note": "常见人物年表会把夸乌特莫克写到1524或1525；此处分片只记录1521年特诺奇蒂特兰陷落前后的帝国末段，不把其被俘后的名义地位视作阿兹特克帝国延续。",
       "sourceRefs": [
         {
-          "sourceId": "source-aztec-history"
+          "sourceId": "source-smith-aztecs-oxford-2011",
+          "locator": "Aztecs：1428—1521年三方同盟与特诺奇蒂特兰大特拉托阿尼世系（Cuauhtemoc，1521）"
         },
         {
-          "sourceId": "source-aztec-rulers"
+          "sourceId": "source-berdan-aztec-2014",
+          "locator": "Ch. 5 (City-States and Imperial Rule, pp. 135–175)：阿兹特克帝国大特拉托阿尼统治与城邦同盟制度（Cuauhtemoc，1521）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 11 (Charlton: The Aztecs and Their Contemporaries: The Central and Eastern Mexican Highlands, pp. 500–558)：特诺奇蒂特兰帝国兴衰（Cuauhtemoc，1521）"
+        },
+        {
+          "sourceId": "source-aztec-rulers",
+          "locator": "§ Aztec Empire (1427–1521)：Cuauhtémoc / Cuāuhtēmoc（Cuauhtemoc，1520–1525；注：本库仅录1521年特诺奇蒂特兰陷落前的帝国主线任期）"
         }
       ],
       "confidence": "medium"

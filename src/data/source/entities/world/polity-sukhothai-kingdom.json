@@ -65,7 +65,16 @@
       "description": "室因陀罗提，素可泰王国主要君主序列中的统治人物，1238年独立建国的开国君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Si Inthrathit，1238—1270）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Si Inthrathit，1238—1270）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#1 Inthrabodinthrathit / Si Inthrathit（reigned 1238–1270）"
         }
       ]
     },
@@ -81,7 +90,16 @@
       "description": "班孟，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Ban Mueang，1270—1279）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Ban Mueang，1270—1279）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#2 Ban Mueang（reigned 1270–1279）"
         }
       ]
     },
@@ -98,7 +116,16 @@
       "description": "兰甘亨，素可泰王国主要君主序列中的统治人物，以扩张版图、创制泰文字及与元朝往来著称。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Ramkhamhaeng，1279—1298）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Ramkhamhaeng，1279—1298）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#3 Rammarat / Ram Khamhaeng the Great（Ramkhamhaeng，reigned 1279–1298）"
         }
       ]
     },
@@ -114,7 +141,16 @@
       "description": "勒泰，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Loethai，1298—1346）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Loethai，1298—1346）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#4 Loe Thai（Loethai，reigned 1298–1323；注：维基表其后另列 #5 Ngua Nam Thum 1323–1347，本库未单列而将 Loethai 区间延续至1346）"
         }
       ]
     },
@@ -130,7 +166,16 @@
       "description": "利泰，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Lithai，1346—1368）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Lithai，1346—1368）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#6 Maha Thammaracha I / Li Thai（Lithai，reigned 1347–1368；注：维基表将 Lithai 计为 Maha Thammaracha I，起年作1347）"
         }
       ]
     },
@@ -146,7 +191,16 @@
       "description": "摩诃达摩罗阇一世，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha I，1368—1399）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha I，1368—1399）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#7 Maha Thammaracha II / Lue Thai（reigned 1368–1400；注：因维基表已将前任 Lithai 编号为 Maha Thammaracha I，本库 Maha Thammaracha I 对应维基 #7 Maha Thammaracha II，止年作1399）"
         }
       ]
     },
@@ -161,7 +215,16 @@
       "description": "摩诃达摩罗阇二世，素可泰王国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha II，1399—1419）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha II，1399—1419）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#8 Maha Thammaracha III / Sai Lue Thai（reigned 1400–1419；注：因顺延一世编号差异，本库 Maha Thammaracha II 对应维基 #8 Maha Thammaracha III，起年作1399）"
         }
       ]
     },
@@ -176,7 +239,16 @@
       "description": "摩诃达摩罗阇三世，素可泰王国末代君主，1438年素可泰并入阿瑜陀耶。",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha III，1419—1438）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha III，1419—1438）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#9 Maha Thammaracha IV / Borommapan（reigned 1419–1438；注：因顺延一世编号差异，本库 Maha Thammaracha III 对应维基 #9 Maha Thammaracha IV）"
         }
       ]
     }
@@ -208,7 +280,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Si Inthrathit，1238—1270）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Si Inthrathit，1238—1270）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#1 Inthrabodinthrathit / Si Inthrathit（reigned 1238–1270）"
         }
       ],
       "confidence": "medium"
@@ -239,7 +320,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Ban Mueang，1270—1279）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Ban Mueang，1270—1279）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#2 Ban Mueang（reigned 1270–1279）"
         }
       ],
       "confidence": "medium"
@@ -270,7 +360,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Ramkhamhaeng，1279—1298）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Ramkhamhaeng，1279—1298）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#3 Rammarat / Ram Khamhaeng the Great（Ramkhamhaeng，reigned 1279–1298）"
         }
       ],
       "confidence": "medium"
@@ -301,7 +400,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Loethai，1298—1346）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Loethai，1298—1346）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#4 Loe Thai（Loethai，reigned 1298–1323；注：维基表其后另列 #5 Ngua Nam Thum 1323–1347，本库未单列而将 Loethai 区间延续至1346）"
         }
       ],
       "confidence": "medium"
@@ -332,7 +440,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Lithai，1346—1368）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Lithai，1346—1368）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#6 Maha Thammaracha I / Li Thai（Lithai，reigned 1347–1368；注：维基表将 Lithai 计为 Maha Thammaracha I，起年作1347）"
         }
       ],
       "confidence": "medium"
@@ -360,7 +477,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha I，1368—1399）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha I，1368—1399）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#7 Maha Thammaracha II / Lue Thai（reigned 1368–1400；注：因维基表已将前任 Lithai 编号为 Maha Thammaracha I，本库 Maha Thammaracha I 对应维基 #7 Maha Thammaracha II，止年作1399）"
         }
       ],
       "confidence": "medium"
@@ -388,7 +514,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha II，1399—1419）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha II，1399—1419）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#8 Maha Thammaracha III / Sai Lue Thai（reigned 1400–1419；注：因顺延一世编号差异，本库 Maha Thammaracha II 对应维基 #8 Maha Thammaracha III，起年作1399）"
         }
       ],
       "confidence": "medium"
@@ -416,7 +551,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-thai-monarchs"
+          "sourceId": "source-baker-thailand-2014",
+          "locator": "Ch. 1 (Before Bangkok, pp. 1–24)：素可泰王国早期泰族王权与阿瑜陀耶兴起（Maha Thammaracha III，1419—1438）"
+        },
+        {
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 3 (A Stable, Maritime Consolidation: The Central Mainland, pp. 212–337)：素可泰王统与湄南河流域整合（Maha Thammaracha III，1419—1438）"
+        },
+        {
+          "sourceId": "source-thai-monarchs",
+          "locator": "§ Sukhothai Kingdom (1238–1438) → Phra Ruang dynasty：#9 Maha Thammaracha IV / Borommapan（reigned 1419–1438；注：因顺延一世编号差异，本库 Maha Thammaracha III 对应维基 #9 Maha Thammaracha IV）"
         }
       ],
       "confidence": "medium"

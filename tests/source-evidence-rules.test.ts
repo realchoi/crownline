@@ -24,7 +24,20 @@ const NAMED_ENTRY_RULER_LISTS = [
   "source-sasanian-rulers",
   "source-seljuk-rulers",
   "source-fatimid-rulers",
-  "source-safavid-rulers"
+  "source-safavid-rulers",
+  "source-delhi-sultanate-ruler-list",
+  "source-mughal-rulers",
+  "source-gupta-rulers",
+  "source-maurya-rulers",
+  "source-khmer-rulers",
+  "source-majapahit-rulers",
+  "source-thai-monarchs",
+  "source-mali-rulers",
+  "source-ethiopian-empire-rulers",
+  "source-mutapa-rulers",
+  "source-aksum-rulers",
+  "source-aztec-rulers",
+  "source-inca-rulers"
 ] as const;
 
 const REMOVED_BROKEN_INSTITUTIONAL_SOURCES = [
@@ -1446,5 +1459,345 @@ describe("来源定位规则", () => {
     ];
     expect(docIds.length).toBeGreaterThan(50);
     expect(docIds.filter((id) => !documentedRetiredIds.has(id) && !liveIds.has(id))).toEqual([]);
+  });
+
+  it("阶段 6（七）：余下 22 个世界政权 270 人物与 281 任期 100% 闭环，全库全维度 3948 条记录达成 100% 全引用已定位", async () => {
+    const finalTargetPolityIds = new Set([
+      // 南亚与贵霜（7 国：105 人物 / 115 任期）
+      "polity-delhi-sultanate",
+      "polity-chola-empire",
+      "polity-mughal-empire",
+      "polity-gupta-empire",
+      "polity-maurya-empire",
+      "polity-chalukya-dynasty",
+      "polity-kushan-empire",
+      // 东南亚（6 国：85 目标人物 / 85 目标任期，另含阿瑜陀耶既有 21 位已定位君主）
+      "polity-khmer-empire",
+      "polity-ayutthaya-kingdom",
+      "polity-majapahit",
+      "polity-pagan-kingdom",
+      "polity-champa-kingdom",
+      "polity-sukhothai-kingdom",
+      // 东亚（1 国：15 人物 / 15 任期）
+      "polity-tokugawa-shogunate",
+      // 非洲（5 国：46 人物 / 46 任期）
+      "polity-mali-empire",
+      "polity-ethiopian-empire",
+      "polity-kanem-bornu-empire",
+      "polity-mutapa-empire",
+      "polity-aksumite-kingdom",
+      // 美洲（3 国：19 人物 / 20 任期）
+      "polity-aztec-empire",
+      "polity-inca-empire",
+      "polity-toltec-state"
+    ]);
+    expect(finalTargetPolityIds.size).toBe(22);
+
+    const ayutthayaTargetPersonIds = new Set([
+      "person-ayutthaya-ramathibodi-i",
+      "person-ayutthaya-borommaracha-i",
+      "person-ayutthaya-intharacha",
+      "person-ayutthaya-borommaracha-ii",
+      "person-ayutthaya-trailokanat",
+      "person-ayutthaya-naresuan",
+      "person-ayutthaya-ekathotsarot",
+      "person-ayutthaya-prasat-thong",
+      "person-ayutthaya-narai",
+      "person-ayutthaya-phetracha",
+      "person-ayutthaya-borommakot",
+      "person-ayutthaya-ekkathat"
+    ]);
+
+    const personById = new Map(data.persons.map((person) => [person.id, person]));
+    const batchReigns = data.reigns.filter(
+      ({ polityId, personId }) =>
+        finalTargetPolityIds.has(polityId) &&
+        (polityId !== "polity-ayutthaya-kingdom" || ayutthayaTargetPersonIds.has(personId))
+    );
+    const batchPersonIds = new Set(batchReigns.map(({ personId }) => personId));
+    const batchPersons = data.persons.filter(({ id }) => batchPersonIds.has(id));
+
+    expect(batchPersons).toHaveLength(270);
+    expect(batchReigns).toHaveLength(281);
+
+    // 本批 270 人物与 281 任期 100% 已定位且 sourceRefs 严格同步
+    for (const reign of batchReigns) {
+      const person = personById.get(reign.personId);
+      expect(person, reign.id).toBeDefined();
+      expect(reign.sourceRefs, `${reign.id} 与 ${reign.personId} sourceRefs 须同步`).toEqual(
+        person?.sourceRefs
+      );
+      expect(
+        reign.sourceRefs.every(({ locator }) => Boolean(locator?.trim())),
+        reign.id
+      ).toBe(true);
+    }
+
+    // 全库终局闭环：全部 3948 条业务记录与全部替代口径 100% 全引用已定位
+    expect(data.entities).toHaveLength(171);
+    expect(data.persons).toHaveLength(1608);
+    expect(data.reigns).toHaveLength(1647);
+    expect(data.reignVacancies).toHaveLength(6);
+    expect(data.regions).toHaveLength(14);
+    expect(data.relationships).toHaveLength(190);
+    expect(data.events).toHaveLength(58);
+    expect(data.geographicSnapshots).toHaveLength(254);
+    expect(citedRecords).toHaveLength(3948);
+
+    const anyUnlocatedRecordRef = citedRecords.flatMap((record) =>
+      record.sourceRefs
+        .filter((ref) => !ref.locator?.trim())
+        .map((ref) => `${record.id} → ${ref.sourceId}`)
+    );
+    const anyUnlocatedAltRef = allEntityAlternativeRefs
+      .filter(({ sourceRef }) => !sourceRef.locator?.trim())
+      .map(({ id, sourceRef }) => `${id}(alt) → ${sourceRef.sourceId}`);
+    expect(anyUnlocatedRecordRef).toEqual([]);
+    expect(anyUnlocatedAltRef).toEqual([]);
+
+    // 15 项失效/低阶/无剩余引用旧源彻底清除
+    const retiredFinalClosureSources = [
+      "source-champa-rulers",
+      "source-champa-history",
+      "source-kanem-bornu-rulers",
+      "source-kanem-bornu-history",
+      "source-pagan-rulers",
+      "source-toltec-rulers",
+      "source-toltec-history",
+      "source-kushan-rulers",
+      "source-maurya-history",
+      "source-wikipedia-chola-dynasty",
+      "source-chalukya-rulers",
+      "source-delhi-sultanate-britannica",
+      "source-ethiopian-empire-history",
+      "source-gupta-history",
+      "source-mutapa-history"
+    ] as const;
+    const allCitedSourceIds = new Set<string>([
+      ...citedRecords.flatMap(({ sourceRefs }) => sourceRefs.map(({ sourceId }) => sourceId)),
+      ...allEntityAlternativeRefs.map(({ sourceRef }) => sourceRef.sourceId)
+    ]);
+    for (const retiredId of retiredFinalClosureSources) {
+      expect(sourceById.has(retiredId), `${retiredId} 应已从来源表移除`).toBe(false);
+      expect(allCitedSourceIds.has(retiredId), `${retiredId} 不得再被引用`).toBe(false);
+    }
+
+    // 8 项泛化/局部旧源仅保留于政权实体/地理/关系，彻底剥离出本批人物与任期
+    const strippedOverviewSources = new Set([
+      "source-mali-history",
+      "source-mughal-history",
+      "source-inflibnet-chola",
+      "source-chalukya-history",
+      "source-pagan-history",
+      "source-aksum-history",
+      "source-aztec-history",
+      "source-inca-history"
+    ]);
+    const strippedLeftovers = [...batchPersons, ...batchReigns].flatMap((record) =>
+      record.sourceRefs
+        .filter((ref) => strippedOverviewSources.has(ref.sourceId))
+        .map((ref) => `${record.id} → ${ref.sourceId}`)
+    );
+    expect(strippedLeftovers).toEqual([]);
+    for (const keptId of strippedOverviewSources) {
+      expect(sourceById.has(keptId), `${keptId} 仍被实体/地理/关系引用，应保留于来源表`).toBe(true);
+    }
+
+    // 本批新增 19 项学术 DOI 来源零悬空未使用条目，全库继续维持 0 重复 URL
+    const rawFinalSources = await readFile(
+      path.join(
+        process.cwd(),
+        "src/data/source/sources/evidence-governance-world-rulers-final-closure.json"
+      ),
+      "utf8"
+    );
+    const finalNewSources = JSON.parse(rawFinalSources) as Source[];
+    expect(finalNewSources).toHaveLength(19);
+    const unusedFinalSources = finalNewSources
+      .map(({ id }) => id)
+      .filter((id) => !allCitedSourceIds.has(id));
+    expect(unusedFinalSources).toEqual([]);
+
+    // 锁定严格断代边界与防伪引门禁
+    expect(
+      personById
+        .get("person-delhi-sultanate-nasir-ud-din-nusrat-shah")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-delhi-sultanate-ruler-list")
+    ).toBe(false);
+    expect(
+      personById
+        .get("person-inca-amaru-inca-yupanqui")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-inca-rulers")
+    ).toBe(false);
+    for (const lateMaliId of [
+      "person-mali-musa-iii",
+      "person-mali-uli-ii",
+      "person-mali-mahmud-ii",
+      "person-mali-mahmud-iii",
+      "person-mali-mahmud-iv"
+    ]) {
+      expect(
+        personById
+          .get(lateMaliId)
+          ?.sourceRefs.some(({ sourceId }) => sourceId === "source-gomez-african-dominion-2019"),
+        `${lateMaliId} 晚于 1404 年，不得越界引用 Gomez Ch. 5–7`
+      ).toBe(false);
+    }
+    for (const gondarId of [
+      "person-ethiopian-susenyos-i",
+      "person-ethiopian-fasilides",
+      "person-ethiopian-iyasu-i",
+      "person-ethiopian-iyasu-ii"
+    ]) {
+      const refs = personById.get(gondarId)?.sourceRefs ?? [];
+      expect(refs.some(({ sourceId }) => sourceId === "source-kelly-medieval-ethiopia-2020")).toBe(
+        false
+      );
+      expect(refs.some(({ sourceId }) => sourceId === "source-cambridge-africa-v3-1977")).toBe(
+        false
+      );
+      expect(refs.some(({ sourceId }) => sourceId === "source-cambridge-africa-v4-1975")).toBe(
+        true
+      );
+    }
+    expect(
+      personById
+        .get("person-aksum-armah")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-cambridge-africa-v2-1979")
+    ).toBe(false);
+    for (const pre1500IncaId of [
+      "person-inca-pachacuti",
+      "person-inca-amaru-inca-yupanqui",
+      "person-inca-topa-inca-yupanqui"
+    ]) {
+      const loc =
+        personById
+          .get(pre1500IncaId)
+          ?.sourceRefs.find(
+            ({ sourceId }) => sourceId === "source-salomon-schwartz-south-america-1999"
+          )?.locator ?? "";
+      expect(loc).toContain("Ch. 10");
+      expect(loc).not.toContain("Ch. 12");
+      const julienLoc =
+        personById
+          .get(pre1500IncaId)
+          ?.sourceRefs.find(({ sourceId }) => sourceId === "source-julien-inca-history-2009")
+          ?.locator ?? "";
+      expect(julienLoc).toContain("Ch. 3 (Genealogy, pp. 49–90)");
+      expect(julienLoc).toContain("Ch. 4 (Life History, pp. 91–165)");
+      expect(julienLoc).not.toContain("Ch. 2 (Genealogy");
+    }
+    for (const post1500IncaId of [
+      "person-inca-huayna-capac",
+      "person-inca-huascar",
+      "person-inca-atahualpa",
+      "person-inca-tupac-huallpa",
+      "person-inca-manco-inca-yupanqui"
+    ]) {
+      const julienLoc =
+        personById
+          .get(post1500IncaId)
+          ?.sourceRefs.find(({ sourceId }) => sourceId === "source-julien-inca-history-2009")
+          ?.locator ?? "";
+      expect(julienLoc).toContain("Ch. 3 (Genealogy, pp. 49–90)");
+      expect(julienLoc).toContain("Ch. 5 (Composition, pp. 166–232)");
+      expect(julienLoc).not.toContain("Ch. 2 (Genealogy");
+    }
+    const champaLastLockhartLoc =
+      personById
+        .get("person-champa-jaya-simhavarman-vi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-lockhart-cham-vietnam-2011")
+        ?.locator ?? "";
+    expect(champaLastLockhartLoc).toContain("Lockhart");
+    expect(champaLastLockhartLoc).not.toContain("Whitmore");
+    for (const lateMughalId of [
+      "person-mughal-ahmad-shah-bahadur",
+      "person-mughal-alamgir-ii",
+      "person-mughal-shah-alam-ii",
+      "person-mughal-akbar-ii",
+      "person-mughal-bahadur-shah-ii"
+    ]) {
+      expect(
+        personById
+          .get(lateMughalId)
+          ?.sourceRefs.some(({ sourceId }) => sourceId === "source-richards-mughal-empire-1993"),
+        `${lateMughalId} 晚于 Richards 1720 年叙事下限，不得越界引用`
+      ).toBe(false);
+    }
+    const aliDunamaIds =
+      personById.get("person-kanem-bornu-ali-dunama")?.sourceRefs.map(({ sourceId }) => sourceId) ??
+      [];
+    expect(aliDunamaIds).toEqual([
+      "source-dewiere-kanem-borno-oreah-2024",
+      "source-cambridge-africa-v5-1977"
+    ]);
+
+    // 锁定关键年代与编号口径差异透明披露（不改既有 periods）
+    expect(
+      personById
+        .get("person-sukhothai-maha-thammaracha-i")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-thai-monarchs")?.locator
+    ).toContain("#7 Maha Thammaracha II");
+    expect(
+      personById
+        .get("person-mutapa-chikuyo-chivere")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-mutapa-rulers")?.locator
+    ).toContain("Chikuyo Chisamarengu");
+    expect(
+      personById
+        .get("person-mutapa-siti-kazuru")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-mutapa-rulers")?.locator
+    ).toContain("Dehwe Mapunzaguta");
+    expect(
+      personById
+        .get("person-kanem-bornu-ali-gazi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-dewiere-kanem-borno-oreah-2024")
+        ?.locator
+    ).toContain("1465/1472—1503");
+    expect(
+      personById
+        .get("person-mughal-jahangir")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-mughal-rulers")?.locator
+    ).toContain("3 November 1605");
+    expect(
+      personById
+        .get("person-champa-indravarman-vi")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-vickery-champa-revised-2011")
+        ?.locator
+    ).toContain("1400—1441");
+    expect(
+      personById
+        .get("person-aztec-moctezuma-i")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-aztec-rulers")?.locator
+    ).toContain("Atotoztli");
+
+    // 校验阶段 6（七）审查文档中全部反引号记录 ID 均真实存在或属已登记退役旧源
+    const finalClosureDoc = await readFile(
+      path.join(process.cwd(), "docs/evidence-governance-world-rulers-final-closure.md"),
+      "utf8"
+    );
+    const liveIds = new Set<string>([
+      ...data.entities.map(({ id }) => id),
+      ...data.persons.map(({ id }) => id),
+      ...data.reigns.map(({ id }) => id),
+      ...data.reignVacancies.map(({ id }) => id),
+      ...data.regions.map(({ id }) => id),
+      ...data.relationships.map(({ id }) => id),
+      ...data.events.map(({ id }) => id),
+      ...data.geographicSnapshots.map(({ id }) => id),
+      ...data.sources.map(({ id }) => id)
+    ]);
+    const retiredFinalSet = new Set<string>(retiredFinalClosureSources);
+    const finalDocIds = [
+      ...new Set(
+        [
+          ...finalClosureDoc.matchAll(
+            /`((?:polity|period|person|reign|vacancy|region|relationship|event|geo|source)-[a-z0-9-]+)`/g
+          )
+        ].map((match) => match[1]!)
+      )
+    ];
+    expect(finalDocIds.length).toBeGreaterThan(60);
+    expect(finalDocIds.filter((id) => !retiredFinalSet.has(id) && !liveIds.has(id))).toEqual([]);
   });
 });

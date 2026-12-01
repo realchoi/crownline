@@ -19,12 +19,19 @@ const reignPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.reigns;
 const geoPartialBudget = SOURCE_EVIDENCE_PARTIAL_BUDGET.geographicSnapshots;
 
 describe("来源证据非回归预算", () => {
-  it("当前来源定位缺口不超过已登记预算且全库实体、人物、任期与地理快照部分定位均为零", () => {
+  it("当前全库所有维度无定位与部分定位预算均已归零锁定", () => {
     const report = buildDataCoverageReport(data, coverageReview);
 
+    expect(Object.keys(SOURCE_EVIDENCE_PARTIAL_BUDGET).sort()).toEqual(
+      Object.keys(SOURCE_EVIDENCE_BUDGET).sort()
+    );
+    expect(Object.values(SOURCE_EVIDENCE_BUDGET).every((budget) => budget === 0)).toBe(true);
+    expect(Object.values(SOURCE_EVIDENCE_PARTIAL_BUDGET).every((budget) => budget === 0)).toBe(
+      true
+    );
     expect(SOURCE_EVIDENCE_BUDGET.entities).toBe(0);
-    expect(SOURCE_EVIDENCE_BUDGET.persons).toBe(270);
-    expect(SOURCE_EVIDENCE_BUDGET.reigns).toBe(281);
+    expect(SOURCE_EVIDENCE_BUDGET.persons).toBe(0);
+    expect(SOURCE_EVIDENCE_BUDGET.reigns).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.entities).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.persons).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.reigns).toBe(0);
@@ -35,10 +42,21 @@ describe("来源证据非回归预算", () => {
 
   it("证据改善后要求同步收紧预算", () => {
     const report = buildDataCoverageReport(data, coverageReview);
-    report.sourceReferenceQuality.persons.recordsWithoutLocatedSourceRefs = personBudget - 1;
-    expect(checkSourceEvidenceBudget(report)[0]).toContain(
-      `已由 ${personBudget} 降至 ${personBudget - 1}`
-    );
+    const missingTightenIssues = checkSourceEvidenceBudget(report, {
+      ...SOURCE_EVIDENCE_BUDGET,
+      persons: 1
+    });
+    expect(missingTightenIssues).toEqual([
+      expect.stringContaining("persons 无定位记录已由 1 降至 0")
+    ]);
+
+    const partialTightenIssues = checkSourceEvidenceBudget(report, SOURCE_EVIDENCE_BUDGET, {
+      ...SOURCE_EVIDENCE_PARTIAL_BUDGET,
+      relationships: 1
+    });
+    expect(partialTightenIssues).toEqual([
+      expect.stringContaining("relationships 部分定位记录已由 1 降至 0")
+    ]);
   });
 
   it("新增无定位人物记录时拒绝通过", () => {
@@ -123,6 +141,22 @@ describe("来源证据非回归预算", () => {
     reignUnlocatedRegressed.sourceReferenceQuality.reigns.recordsWithoutLocatedSourceRefs += 1;
     expect(checkSourceEvidenceBudget(reignUnlocatedRegressed)).toEqual([
       expect.stringContaining(`reigns 无定位记录由 ${reignBudget} 增至 ${reignBudget + 1}`)
+    ]);
+  });
+
+  it("关系、事件、地区与空位出现部分定位退化时同样拒绝通过", () => {
+    const report = buildDataCoverageReport(data, coverageReview);
+    const partialRegressed = structuredClone(report);
+    partialRegressed.sourceReferenceQuality.relationships.recordsWithAllSourceRefsLocated -= 1;
+    partialRegressed.sourceReferenceQuality.events.recordsWithAllSourceRefsLocated -= 1;
+    partialRegressed.sourceReferenceQuality.regions.recordsWithAllSourceRefsLocated -= 1;
+    partialRegressed.sourceReferenceQuality.reignVacancies.recordsWithAllSourceRefsLocated -= 1;
+
+    expect(checkSourceEvidenceBudget(partialRegressed)).toEqual([
+      expect.stringContaining("reignVacancies 部分定位记录由 0 增至 1"),
+      expect.stringContaining("regions 部分定位记录由 0 增至 1"),
+      expect.stringContaining("relationships 部分定位记录由 0 增至 1"),
+      expect.stringContaining("events 部分定位记录由 0 增至 1")
     ]);
   });
 });

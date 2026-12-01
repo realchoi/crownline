@@ -447,7 +447,21 @@ describe("生产历史数据", () => {
     );
     expect(data.relationships).toHaveLength(190);
     expect(data.events).toHaveLength(58);
-    expect(data.sources).toHaveLength(812);
+    expect(data.sources).toHaveLength(816);
+    expect(
+      [
+        ...data.entities,
+        ...data.persons,
+        ...data.reigns,
+        ...data.reignVacancies,
+        ...data.regions,
+        ...data.relationships,
+        ...data.events,
+        ...data.geographicSnapshots
+      ].every(({ sourceRefs }) => {
+        return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));
+      })
+    ).toBe(true);
     expect(
       data.relationships.every(({ sourceRefs }) => {
         return sourceRefs.length > 0 && sourceRefs.every(({ locator }) => Boolean(locator?.trim()));

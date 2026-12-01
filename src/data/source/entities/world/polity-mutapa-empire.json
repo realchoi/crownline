@@ -68,10 +68,20 @@
       "description": "尼亚齐姆巴·穆托塔，穆塔帕帝国传说与史学中的奠基者，通常被视为自津巴布韦高原向东扩张并建立新政治中心的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：15世纪中叶穆塔帕国家在赞比西河谷南岸兴起与创国传统（Nyatsimba Mutota，约1430—约1450）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 5 (Cattle, Gold, and Copper—Traders, Chiefs, and Kings, pp. 123–156)：穆塔帕国家奠基传统与北部高原迁移（Nyatsimba Mutota，约1430—约1450）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：后大津巴布韦与穆塔帕早期建国传统（Nyatsimba Mutota，约1430—约1450）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Nyatsimba Mutota, Great Zimbabwe（c. 1430 to c. 1450）"
         }
       ]
     },
@@ -87,10 +97,20 @@
       "description": "马托佩，穆塔帕帝国主要 Mwene Mutapa 序列中的统治人物，通常被视为15世纪末—16世纪初扩张帝国的君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：穆塔帕早期向赞比西下游扩张阶段（Matope；注：维基及部分通史作约1450—1480，本库主区间沿用约1480—约1520）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 5 (Cattle, Gold, and Copper—Traders, Chiefs, and Kings, pp. 123–156)：穆塔帕扩张传统与马托佩时代（Matope）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：15世纪后期穆塔帕对外扩张与裂变（Matope）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Matope Nyanhehwe Nebedza, Mwenemutapa（Matope，c. 1450 to 1480；注：与本库约1480—约1520存在约三十年口径差异）"
         }
       ]
     },
@@ -106,10 +126,20 @@
       "description": "奇库约·奇维雷，穆塔帕帝国主要 Mwene Mutapa 序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：16世纪前半期葡萄牙文献记录下的穆塔帕王权（Chikuyo Chivere，约1535—约1560）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (Kings, Conquistadores, and Rebels, pp. 157–196)：16世纪穆塔帕与葡萄牙早期接触期诸王（Chikuyo Chisamarengu 与 Chivere Nyasoro）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：16世纪赞比西流域穆塔帕与葡商互动（Chikuyo Chivere）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Chikuyo Chisamarengu（1494 to c. 1530）及 Chivere Nyasoro（c. 1550 to 1560；注：本库 Chikuyo Chivere 约1535—约1560 将两位16世纪君主合并称谓，在此透明披露）"
         }
       ]
     },
@@ -125,10 +155,20 @@
       "description": "马武拉一世，穆塔帕帝国主要 Mwene Mutapa 序列中的统治人物。1629年受葡萄牙支持即位，是16—17世纪葡萄牙—穆塔帕关系史中的关键人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：1629年葡萄牙扶立马武拉与穆塔帕附庸化（Mavura I，1629—约1652）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (Kings, Conquistadores, and Rebels, pp. 157–196)：1629年马武拉条约与葡萄牙军事干预（Mavura I / Mavura Mhande Felipe，1629—约1652）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 6 (Marks & Gray: Southern Africa and Madagascar, pp. 384–468)：17世纪穆塔帕臣服葡萄牙与马武拉统治（Mavura I，1629—约1652）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Mavura Mhande Felipe, Mwenemutapa（Mavura I，1629 to 1652）"
         }
       ]
     },
@@ -144,10 +184,20 @@
       "description": "西蒂·卡祖鲁，穆塔帕帝国晚期主要 Mwene Mutapa 序列中的统治人物之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：17—18世纪穆塔帕衰微与高原政局重构（Siti Kazuru）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (pp. 157–196) 及 Ch. 8 (Merchant Capital, Karanga Migrations, and the Arrival of the Nguni and the British, pp. 221–244)：穆塔帕中晚期王统与18世纪中叶内乱衰落（Siti Kazuru）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 6 (Marks & Gray: Southern Africa and Madagascar, pp. 384–468)：17世纪中叶至18世纪穆塔帕王权衰落与罗兹维崛起（Siti Kazuru）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Siti Kazurukamusapa, Mwenemutapa（Siti Kazuru，1652 to 1663；注：维基表 1740 to 1759 实列 Dehwe Mapunzaguta，本库主区间约1740—约1760与维基王表存在近九十年口径偏移，在此透明披露）"
         }
       ]
     }
@@ -177,10 +227,20 @@
       "note": "奠基年代主要依赖口传与后出整理，常见写法为约1430年前后。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：15世纪中叶穆塔帕国家在赞比西河谷南岸兴起与创国传统（Nyatsimba Mutota，约1430—约1450）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 5 (Cattle, Gold, and Copper—Traders, Chiefs, and Kings, pp. 123–156)：穆塔帕国家奠基传统与北部高原迁移（Nyatsimba Mutota，约1430—约1450）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：后大津巴布韦与穆塔帕早期建国传统（Nyatsimba Mutota，约1430—约1450）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Nyatsimba Mutota, Great Zimbabwe（c. 1430 to c. 1450）"
         }
       ],
       "confidence": "low",
@@ -209,10 +269,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：穆塔帕早期向赞比西下游扩张阶段（Matope；注：维基及部分通史作约1450—1480，本库主区间沿用约1480—约1520）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 5 (Cattle, Gold, and Copper—Traders, Chiefs, and Kings, pp. 123–156)：穆塔帕扩张传统与马托佩时代（Matope）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：15世纪后期穆塔帕对外扩张与裂变（Matope）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Matope Nyanhehwe Nebedza, Mwenemutapa（Matope，c. 1450 to 1480；注：与本库约1480—约1520存在约三十年口径差异）"
         }
       ],
       "confidence": "medium"
@@ -241,10 +311,20 @@
       "note": "1520—1535年间的若干君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：16世纪前半期葡萄牙文献记录下的穆塔帕王权（Chikuyo Chivere，约1535—约1560）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (Kings, Conquistadores, and Rebels, pp. 157–196)：16世纪穆塔帕与葡萄牙早期接触期诸王（Chikuyo Chisamarengu 与 Chivere Nyasoro）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 8 (Birmingham & Marks: Southern Africa, pp. 567–620)：16世纪赞比西流域穆塔帕与葡商互动（Chikuyo Chivere）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Chikuyo Chisamarengu（1494 to c. 1530）及 Chivere Nyasoro（c. 1550 to 1560；注：本库 Chikuyo Chivere 约1535—约1560 将两位16世纪君主合并称谓，在此透明披露）"
         }
       ],
       "confidence": "medium"
@@ -273,10 +353,20 @@
       "note": "1560—1629年间的若干君主未逐一列入；1629年即位的年份有葡萄牙文献支持。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：1629年葡萄牙扶立马武拉与穆塔帕附庸化（Mavura I，1629—约1652）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (Kings, Conquistadores, and Rebels, pp. 157–196)：1629年马武拉条约与葡萄牙军事干预（Mavura I / Mavura Mhande Felipe，1629—约1652）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 6 (Marks & Gray: Southern Africa and Madagascar, pp. 384–468)：17世纪穆塔帕臣服葡萄牙与马武拉统治（Mavura I，1629—约1652）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Mavura Mhande Felipe, Mwenemutapa（Mavura I，1629 to 1652）"
         }
       ],
       "confidence": "medium"
@@ -305,10 +395,20 @@
       "note": "1652—1740年间的若干君主未逐一列入；1740—1760年为帝国晚期的代表性约年口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-mutapa-history"
+          "sourceId": "source-pikirayi-zimbabwe-oxford-2013",
+          "locator": "The Zimbabwe Culture and its Neighbours：17—18世纪穆塔帕衰微与高原政局重构（Siti Kazuru）"
         },
         {
-          "sourceId": "source-mutapa-rulers"
+          "sourceId": "source-pikirayi-zimbabwe-culture-2001",
+          "locator": "Ch. 6 (pp. 157–196) 及 Ch. 8 (Merchant Capital, Karanga Migrations, and the Arrival of the Nguni and the British, pp. 221–244)：穆塔帕中晚期王统与18世纪中叶内乱衰落（Siti Kazuru）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 6 (Marks & Gray: Southern Africa and Madagascar, pp. 384–468)：17世纪中叶至18世纪穆塔帕王权衰落与罗兹维崛起（Siti Kazuru）"
+        },
+        {
+          "sourceId": "source-mutapa-rulers",
+          "locator": "§ List of rulers of Kingdom of Mutapa：Siti Kazurukamusapa, Mwenemutapa（Siti Kazuru，1652 to 1663；注：维基表 1740 to 1759 实列 Dehwe Mapunzaguta，本库主区间约1740—约1760与维基王表存在近九十年口径偏移，在此透明披露）"
         }
       ],
       "confidence": "low",

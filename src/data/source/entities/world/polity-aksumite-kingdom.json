@@ -65,10 +65,16 @@
       "description": "加达拉斯，阿克苏姆早期铭文中的统治人物，通常被视为3世纪阿克苏姆扩张与红海贸易参与的重要君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 7 (The Emergence and Expansion of the Aksumite State, pp. 69–78) 及 Ch. 8 (Aksumite Kingship and Politics, pp. 79–90)：3世纪初南阿拉伯与吉兹碑铭所载阿克苏姆王 GDRT（约200—约230）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：公元3世纪早期阿克苏姆红海与南阿拉伯干预（GDRT，约200—约230）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § CE Era (Pre-Christian)：GDRT (vocalized by historians as Gadarat)（Early 3rd century；注：本库主区间作约200—约230）"
         }
       ]
     },
@@ -85,10 +91,16 @@
       "description": "埃扎纳，阿克苏姆主要君主序列中的统治人物。其铭文显示国家转向基督教，是阿克苏姆政治与宗教史上的关键节点。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 8 (Aksumite Kingship and Politics, pp. 79–90) 及 Ch. 9 (Aksumite Religion, pp. 91–106)：4世纪埃扎纳征麦罗埃与改宗基督教碑铭钱币证据（Ezana，约320—约360）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：埃扎纳时期阿克苏姆基督教化与努比亚征战（Ezana）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Ezana / Ezanas（mid 340s–380；注：维基表作340年代中叶—380，本库主区间作约320—约360）"
         }
       ]
     },
@@ -105,10 +117,16 @@
       "description": "卡勒布，阿克苏姆主要君主序列中的统治人物。6世纪初曾远征也门，是阿克苏姆对外军事影响力的高峰之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 8 (Aksumite Kingship and Politics, pp. 79–90) 及 Ch. 15 (Foreign Contacts of the Aksumite State, pp. 195–208)：6世纪卡勒布远征希木叶尔与红海外交（Kaleb，约514—约544）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：卡勒布跨海远征南阿拉伯与拜占庭联手（Kaleb）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Kaleb / K(h)aleb（510s–late 530s；注：本库主区间作约514—约544）"
         }
       ]
     },
@@ -124,10 +142,12 @@
       "description": "阿尔马，阿克苏姆主要君主序列中的统治人物。7世纪初在位，通常被视为阿克苏姆晚期仍见铭文记录的重要君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 14 (Aksumite Coinage, pp. 181–194) 及 Ch. 16 (Decline and Transformation of the Aksumite State, pp. 209–224)：7世纪初晚期钱币所见阿尔玛赫及阿克苏姆铸币终止（Armah，约614—约631）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Armah（late 6th century/early 7th century；注：维基表将伊斯兰传统中之 Najashi 614–630 另行单列，本库主区间作约614—约631）"
         }
       ]
     }
@@ -160,10 +180,16 @@
       "note": "GDRT 铭文年代通常落在3世纪；此处按代表性年表保守记为约200—230年，100—200年间的早期君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 7 (The Emergence and Expansion of the Aksumite State, pp. 69–78) 及 Ch. 8 (Aksumite Kingship and Politics, pp. 79–90)：3世纪初南阿拉伯与吉兹碑铭所载阿克苏姆王 GDRT（约200—约230）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：公元3世纪早期阿克苏姆红海与南阿拉伯干预（GDRT，约200—约230）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § CE Era (Pre-Christian)：GDRT (vocalized by historians as Gadarat)（Early 3rd century；注：本库主区间作约200—约230）"
         }
       ],
       "confidence": "low",
@@ -195,10 +221,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 8 (Aksumite Kingship and Politics, pp. 79–90) 及 Ch. 9 (Aksumite Religion, pp. 91–106)：4世纪埃扎纳征麦罗埃与改宗基督教碑铭钱币证据（Ezana，约320—约360）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：埃扎纳时期阿克苏姆基督教化与努比亚征战（Ezana）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Ezana / Ezanas（mid 340s–380；注：维基表作340年代中叶—380，本库主区间作约320—约360）"
         }
       ],
       "confidence": "medium"
@@ -230,10 +262,16 @@
       "note": "360—514年间的若干君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 8 (Aksumite Kingship and Politics, pp. 79–90) 及 Ch. 15 (Foreign Contacts of the Aksumite State, pp. 195–208)：6世纪卡勒布远征希木叶尔与红海外交（Kaleb，约514—约544）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-cambridge-africa-v2-1979",
+          "locator": "Ch. 4 (Shinnie: The Nilotic Sudan and Ethiopia, c. 660 BC to c. AD 600, pp. 210–271)：卡勒布跨海远征南阿拉伯与拜占庭联手（Kaleb）"
+        },
+        {
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Kaleb / K(h)aleb（510s–late 530s；注：本库主区间作约514—约544）"
         }
       ],
       "confidence": "medium"
@@ -265,10 +303,12 @@
       "note": "544—614年间的若干君主未逐一列入；631年后至约940年阿克苏姆衰落阶段亦未单列。",
       "sourceRefs": [
         {
-          "sourceId": "source-aksum-history"
+          "sourceId": "source-phillipson-aksum-2012",
+          "locator": "Ch. 14 (Aksumite Coinage, pp. 181–194) 及 Ch. 16 (Decline and Transformation of the Aksumite State, pp. 209–224)：7世纪初晚期钱币所见阿尔玛赫及阿克苏姆铸币终止（Armah，约614—约631）"
         },
         {
-          "sourceId": "source-aksum-rulers"
+          "sourceId": "source-aksum-rulers",
+          "locator": "List of kings of Axum § Christian Monarchs (4th–10th centuries)：Armah（late 6th century/early 7th century；注：维基表将伊斯兰传统中之 Najashi 614–630 另行单列，本库主区间作约614—约631）"
         }
       ],
       "confidence": "medium"

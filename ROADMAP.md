@@ -4,7 +4,7 @@
 
 <!-- crownline-data-stats:start -->
 
-当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、812 项来源。
+当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、816 项来源。
 <!-- crownline-data-stats:end -->
 
 ## 愿景
@@ -308,6 +308,8 @@
 
 **阶段 6 · 数据证据治理收口（六）（2026-12-01）：** 完成欧洲、西亚、北非与帖木儿 **`15`** 个世界政权（欧洲 7 国 161 人物 / 186 任期：神圣罗马帝国、英格兰王国、法兰克王国、基辅罗斯、第一保加利亚帝国、卡斯蒂利亚王国、莱昂王国；西亚/北非/中亚 8 国 159 人物 / 159 任期：阿拔斯哈里发、奥斯曼帝国、萨珊帝国、塞尔柱帝国、法蒂玛王朝、倭马亚哈里发国、萨法维王朝、帖木儿帝国）共 **`320`** 位人物与 **`345`** 条任期 **100% 全引用已定位**，将 `SOURCE_EVIDENCE_BUDGET.persons` 由 `590` 收紧至 **`270`**、`reigns` 由 `626` 收紧至 **`281`**，并维持 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 全维度为 `0`。复用阶段 6（四）权威学术专著 DOI 并新增 **`13`** 项经 Crossref API 实测核验的权威王表与断代专著 DOI（Bosworth *The New Islamic Dynasties*、Whaley *HRE Vol. I*、*NCMH* Vol. 1/3/4p2/5/6/7、*Cambridge History of Turkey* Vol. 1/2/3、Newman *Safavid Iran* 与 Manz *Tamerlane and the Timurids*，零悬空），同时移除 9 项实测 404 失效、正文漏录大量君主或仅作博物馆词汇表/镜像站的旧世界君主来源（含 404 的 `source-kievan-rus-rulers` 与 `source-umayyad-caliphs`），将 `source-dhm-hre` 剥离出神圣罗马帝国人物/任期、将 `source-wikipedia-holy-roman-emperors` 严格收窄至表中确载的 34 位加冕/当选皇帝并剔除 `source-castile-rulers` 上无独立行的斐迪南一世，同时更正 `source-safavid-rulers` 等级为 `tertiary`；全库总来源调整为 **`812`** 项、维持 **0 重复 URL**，并复核 `source-imber-ottoman-empire-2009` 状态保持审慎口径。详见 [数据证据治理收口（六）审查记录](docs/evidence-governance-world-rulers-eu-mena-closure.md)。
 
+**阶段 6 · 数据证据治理收口（七）（2026-12-01，全库终局闭环）：** 完成南亚（含贵霜）7 国（`105 / 115`）、东南亚 6 国（`85 / 85`）、东亚德川幕府（`15 / 15`）、非洲 5 国（`46 / 46`）与美洲 3 国（`19 / 20`）余下 **`22`** 个世界政权共 **`270`** 位人物与 **`281`** 条任期 **100% 全引用已定位**，将 `SOURCE_EVIDENCE_BUDGET.persons` 由 `270` 收紧至 **`0`**、`reigns` 由 `281` 收紧至 **`0`**，正式实现 `SOURCE_EVIDENCE_BUDGET` 与 `SOURCE_EVIDENCE_PARTIAL_BUDGET` **全维度归零锁定**——全库全部 **`3948`** 条业务记录（171 实体［含替代口径］、1608 人物、1647 任期、254 地理快照、6 保留空位、14 历史地区、190 关系、58 事件）达成 **100% 全引用已定位**。新增 **`19`** 项经 Crossref API 实测核验的权威学术专著、辞书与编年史 DOI（零悬空），永久移除 15 项实测 404 失效（`source-champa-rulers`、`source-kanem-bornu-rulers`、`source-pagan-rulers`、`source-toltec-rulers`）、业余论坛维基（`source-kushan-rulers`）、缺载君主（`source-maurya-history`、`source-wikipedia-chola-dynasty`、`source-chalukya-rulers`）或无剩余引用的概览旧源，将 `source-mali-history`、`source-mughal-history`、`source-inflibnet-chola` 等 8 项泛化/局部旧源精准剥离出人物与任期，严格剔除无独立表行的 `person-delhi-sultanate-nasir-ud-din-nusrat-shah` 与 `person-inca-amaru-inca-yupanqui` 对维基王表的伪引，并将本批保留并经 MediaWiki API 逐王核验的 13 项 Wikipedia 王表全部纳入 `NAMED_ENTRY_RULER_LISTS` 具名条目防回退门禁；全库总来源调整为 **`816`** 项、继续维持 **0 重复 URL**。详见 [数据证据治理收口（七）审查记录](docs/evidence-governance-world-rulers-final-closure.md)。
+
 ## 能力依赖关系
 
 ```text
@@ -325,7 +327,7 @@
 持续质量门禁贯穿所有阶段
 ```
 
-阶段 0.5–5 的核心能力已基本落地：时间点与多地区全览、统治者详情、双政权对比、结构化历史关系，以及点位式离线历史地图均已可用。全库 `entities`（171 条）、`geographicSnapshots`（254 条，105 条中国 + 149 条世界）、`regions`（14 条）、`reignVacancies`（6 条）、`relationships`（190 条）与 `events`（58 条）现均已实现无定位 `0`，全部 71 个中国政权的 470 位人物与 470 条任期以及欧洲、西亚、北非与帖木儿 15 个世界政权的 320 位人物与 345 条任期亦已实现 **100% 全引用已定位**，全库 812 项来源维持零重复 URL，实体、人物、任期与地理快照的部分定位预算全部锁定为 `0`；近期优先按已收紧预算继续处理余下 22 个世界政权的人物（`270`）与任期（`281`）定位缺口，并按 `temporalCoverage` 处理仍有未知年份的统治者与地理分段，未知状态继续保留，不按覆盖率补造记录。带适用时间的疆域图层已经实现，原试点数据因证据不足退出生产，须经逐条证据复核后才可重新收录；空间关系仍不推断。多语言界面仍待数据契约与本地名称覆盖进一步稳定后评估。
+阶段 0.5–5 的核心能力已基本落地：时间点与多地区全览、统治者详情、双政权对比、结构化历史关系，以及点位式离线历史地图均已可用。全库全部 **`3948`** 条业务记录——`entities`（171 条，含替代口径）、`persons`（1608 条）、`reigns`（1647 条）、`geographicSnapshots`（254 条，105 条中国 + 149 条世界）、`regions`（14 条）、`reignVacancies`（6 条）、`relationships`（190 条）与 `events`（58 条）——现已全部实现 **100% 全引用已定位**，全库 816 项来源维持零重复 URL，`SOURCE_EVIDENCE_BUDGET` 与 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 全维度永久锁定为 `0`；后续优先按 `temporalCoverage` 处理仍有未知年份的统治者与地理分段、持续推进本地名称覆盖审查，未知状态继续保留，不按覆盖率补造记录。带适用时间的疆域图层已经实现，原试点数据因证据不足退出生产，须经逐条证据复核后才可重新收录；空间关系仍不推断。多语言界面仍待数据契约与本地名称覆盖进一步稳定后评估。
 
 ## 非目标（近期不做）
 

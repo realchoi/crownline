@@ -67,7 +67,20 @@
       "description": "阇耶跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#1 Jayavarman II（802–850）"
         }
       ]
     },
@@ -82,7 +95,20 @@
       "description": "阇耶跋摩三世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#2 Jayavarman III（850–877）"
         }
       ]
     },
@@ -97,7 +123,20 @@
       "description": "因陀罗跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#3 Indravarman I（877–889）"
         }
       ]
     },
@@ -112,7 +151,20 @@
       "description": "耶输跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#4 Yasovarman I（889–910）"
         }
       ]
     },
@@ -127,7 +179,20 @@
       "description": "哈尔沙跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#5 Harshavarman I（910–923）"
         }
       ]
     },
@@ -142,7 +207,20 @@
       "description": "伊奢那跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#6 Ishanavarman II（923–928）"
         }
       ]
     },
@@ -157,7 +235,20 @@
       "description": "阇耶跋摩四世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#7 Jayavarman IV（928–941）"
         }
       ]
     },
@@ -172,7 +263,20 @@
       "description": "哈尔沙跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#8 Harshavarman II（941–944）"
         }
       ]
     },
@@ -187,7 +291,20 @@
       "description": "罗真陀罗跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#9 Rajendravarman II（944–968）"
         }
       ]
     },
@@ -202,7 +319,20 @@
       "description": "阇耶跋摩五世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#10 Jayavarman V（968–1001）"
         }
       ]
     },
@@ -217,7 +347,20 @@
       "description": "优陀耶迭多跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#11 Udayadityavarman I（1001–1002）"
         }
       ]
     },
@@ -232,7 +375,20 @@
       "description": "阇耶毗罗跋摩，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#12 Jayavirahvarman（Jayaviravarman，1002–1006；注：维基表拼作 Jayavirahvarman）"
         }
       ]
     },
@@ -247,7 +403,20 @@
       "description": "苏利耶跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#13 Suryavarman I（1006–1050）"
         }
       ]
     },
@@ -262,7 +431,20 @@
       "description": "优陀耶迭多跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#14 Udayadityavarman II（1050–1066）"
         }
       ]
     },
@@ -277,7 +459,20 @@
       "description": "哈尔沙跋摩三世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#15 Harshavarman III（1066–1080）"
         }
       ]
     },
@@ -292,7 +487,20 @@
       "description": "阇耶跋摩六世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#17 Jayavarman VI（1080–1107；注：维基表另于 #16 列出并行君主 Nripatindravarman（1080–1113），本库未单列）"
         }
       ]
     },
@@ -307,7 +515,20 @@
       "description": "陀罗尼因陀罗跋摩一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#18 Dharanindravarman I（1107–1113）"
         }
       ]
     },
@@ -322,7 +543,20 @@
       "description": "苏利耶跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#19 Suryavarman II（1113–1150）"
         }
       ]
     },
@@ -337,7 +571,20 @@
       "description": "陀罗尼因陀罗跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#20 Dharanindravarman II（1150–1156）"
         }
       ]
     },
@@ -352,7 +599,20 @@
       "description": "耶输跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#21 Yasovarman II（1156–1165）"
         }
       ]
     },
@@ -367,7 +627,20 @@
       "description": "特里布婆那迭多跋摩，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#22 Tribhuvanadityavarman（1165–1177）"
         }
       ]
     },
@@ -382,7 +655,20 @@
       "description": "阇耶跋摩七世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#23 Jayavarman VII（1181–1218）"
         }
       ]
     },
@@ -397,7 +683,20 @@
       "description": "因陀罗跋摩二世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#24 Indravarman II（1218–1243）"
         }
       ]
     },
@@ -412,7 +711,20 @@
       "description": "阇耶跋摩八世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#25 Jayavarman VIII（1243–1295）"
         }
       ]
     },
@@ -427,7 +739,20 @@
       "description": "因陀罗跋摩三世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#26 Indravarman III（1295–1308）"
         }
       ]
     },
@@ -442,7 +767,20 @@
       "description": "因陀阇耶跋摩，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#27 Indrajayavarman（1308–1327）"
         }
       ]
     },
@@ -457,7 +795,20 @@
       "description": "阇耶跋摩九世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#28 Jayavarman IX（1327–1336）"
         }
       ]
     },
@@ -472,7 +823,16 @@
       "description": "特拉萨克·拜姆，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Trasak Paem，1336—1340）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Trasak Paem，1336—1340）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#29 Śri Suriyobandhu I (Trasak Paem)（1336–1340；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -487,7 +847,16 @@
       "description": "涅边·跋，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Nippean Bat，1340—1346）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Nippean Bat，1340—1346）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#30 Parama Nibbanpada (Nippean Bat)（1340–1346；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -502,7 +871,16 @@
       "description": "西甸·列乍，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Sithean Reachea，1346—1347）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Sithean Reachea，1346—1347）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#31 Siddhanaraja (Sithean Reachea)（1346–1347；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -517,7 +895,16 @@
       "description": "隆蓬·列乍，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Lompong Reachea，1347—1352）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Lompong Reachea，1347—1352）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#32 Lambamsaraja (Lompong Reachea)（1347–1352；注：后碑铭时代编年史王统，其后为1352—1357年阿瑜陀耶占领）"
         }
       ]
     },
@@ -532,7 +919,16 @@
       "description": "梭里翁，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Soryavong，1357—1363）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Soryavong，1357—1363）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#33 Suryavamśa (Soryavong)（1357–1363；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -547,7 +943,16 @@
       "description": "波隆·罗摩提波提，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Barom Reameathibtei，1363—1373）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Barom Reameathibtei，1363—1373）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#34 Parama Ramadhipati (Barom Reameathibtei)（1363–1373；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -562,7 +967,16 @@
       "description": "托玛·索克，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Thomma Saok，1373—1393）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Thomma Saok，1373—1393）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#35 Dhammaśoka (Thomma Saok)（1373–1393；注：后碑铭时代编年史王统）"
         }
       ]
     },
@@ -578,7 +992,16 @@
       "description": "波隆·列乍一世，高棉帝国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Borom Reachea I，1394—1431）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Borom Reachea I，1394—1431）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#36 Paramaraja I (Borom Reachea I) / Ponhea Yat（1394–1431；注：维基表接续1431年后迁都四臂湾（Chaktomuk）时期至1463年，本库止于1431年吴哥陷落）"
         }
       ]
     }
@@ -607,7 +1030,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman II，802—850）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#1 Jayavarman II（802–850）"
         }
       ],
       "confidence": "medium"
@@ -635,7 +1071,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman III，850—877）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#2 Jayavarman III（850–877）"
         }
       ],
       "confidence": "medium"
@@ -663,7 +1112,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman I，877—889）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#3 Indravarman I（877–889）"
         }
       ],
       "confidence": "medium"
@@ -691,7 +1153,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Yasovarman I，889—910）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#4 Yasovarman I（889–910）"
         }
       ],
       "confidence": "medium"
@@ -719,7 +1194,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman I，910—923）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#5 Harshavarman I（910–923）"
         }
       ],
       "confidence": "medium"
@@ -747,7 +1235,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Ishanavarman II，923—928）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#6 Ishanavarman II（923–928）"
         }
       ],
       "confidence": "medium"
@@ -775,7 +1276,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman IV，928—941）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#7 Jayavarman IV（928–941）"
         }
       ],
       "confidence": "medium"
@@ -803,7 +1317,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman II，941—944）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#8 Harshavarman II（941–944）"
         }
       ],
       "confidence": "medium"
@@ -831,7 +1358,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Rajendravarman II，944—968）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#9 Rajendravarman II（944–968）"
         }
       ],
       "confidence": "medium"
@@ -859,7 +1399,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman V，968—1001）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#10 Jayavarman V（968–1001）"
         }
       ],
       "confidence": "medium"
@@ -887,7 +1440,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Udayadityavarman I，1001—1002）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#11 Udayadityavarman I（1001–1002）"
         }
       ],
       "confidence": "medium"
@@ -915,7 +1481,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayaviravarman，1002—1006）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#12 Jayavirahvarman（Jayaviravarman，1002–1006；注：维基表拼作 Jayavirahvarman）"
         }
       ],
       "confidence": "medium"
@@ -943,7 +1522,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Suryavarman I，1006—1050）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#13 Suryavarman I（1006–1050）"
         }
       ],
       "confidence": "medium"
@@ -971,7 +1563,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Udayadityavarman II，1050—1066）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#14 Udayadityavarman II（1050–1066）"
         }
       ],
       "confidence": "medium"
@@ -999,7 +1604,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Harshavarman III，1066—1080）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#15 Harshavarman III（1066–1080）"
         }
       ],
       "confidence": "medium"
@@ -1027,7 +1645,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VI，1080—1107）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#17 Jayavarman VI（1080–1107；注：维基表另于 #16 列出并行君主 Nripatindravarman（1080–1113），本库未单列）"
         }
       ],
       "confidence": "medium"
@@ -1055,7 +1686,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Dharanindravarman I，1107—1113）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#18 Dharanindravarman I（1107–1113）"
         }
       ],
       "confidence": "medium"
@@ -1083,7 +1727,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Suryavarman II，1113—1150）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#19 Suryavarman II（1113–1150）"
         }
       ],
       "confidence": "medium"
@@ -1111,7 +1768,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Dharanindravarman II，1150—1156）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#20 Dharanindravarman II（1150–1156）"
         }
       ],
       "confidence": "medium"
@@ -1139,7 +1809,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Yasovarman II，1156—1165）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#21 Yasovarman II（1156–1165）"
         }
       ],
       "confidence": "medium"
@@ -1167,7 +1850,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 3 (Kingship and Society at Angkor, pp. 35–64)：吴哥早期与盛期高棉王统（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Tribhuvanadityavarman，1165—1177）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#22 Tribhuvanadityavarman（1165–1177）"
         }
       ],
       "confidence": "medium"
@@ -1195,7 +1891,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VII，1181—1218）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#23 Jayavarman VII（1181–1218）"
         }
       ],
       "confidence": "medium"
@@ -1223,7 +1932,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman II，1218—1243）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#24 Indravarman II（1218–1243）"
         }
       ],
       "confidence": "medium"
@@ -1251,7 +1973,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 4 (Jayavarman VII and the Crisis of the Thirteenth Century, pp. 65–90)：阇耶跋摩七世至13世纪末高棉王统（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman VIII，1243—1295）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#25 Jayavarman VIII（1243–1295）"
         }
       ],
       "confidence": "medium"
@@ -1279,7 +2014,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indravarman III，1295—1308）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#26 Indravarman III（1295–1308）"
         }
       ],
       "confidence": "medium"
@@ -1307,7 +2055,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Indrajayavarman，1308—1327）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#27 Indrajayavarman（1308–1327）"
         }
       ],
       "confidence": "medium"
@@ -1335,7 +2096,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：吴哥碑铭时代高棉王权（Jayavarman IX，1327—1336）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#28 Jayavarman IX（1327–1336）"
         }
       ],
       "confidence": "medium"
@@ -1363,7 +2137,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Trasak Paem，1336—1340）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Trasak Paem，1336—1340）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#29 Śri Suriyobandhu I (Trasak Paem)（1336–1340；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1391,7 +2174,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Nippean Bat，1340—1346）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Nippean Bat，1340—1346）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#30 Parama Nibbanpada (Nippean Bat)（1340–1346；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1419,7 +2211,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Sithean Reachea，1346—1347）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Sithean Reachea，1346—1347）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#31 Siddhanaraja (Sithean Reachea)（1346–1347；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1447,7 +2248,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Lompong Reachea，1347—1352）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Lompong Reachea，1347—1352）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#32 Lambamsaraja (Lompong Reachea)（1347–1352；注：后碑铭时代编年史王统，其后为1352—1357年阿瑜陀耶占领）"
         }
       ],
       "confidence": "medium"
@@ -1475,7 +2285,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Soryavong，1357—1363）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Soryavong，1357—1363）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#33 Suryavamśa (Soryavong)（1357–1363；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1503,7 +2322,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Barom Reameathibtei，1363—1373）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Barom Reameathibtei，1363—1373）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#34 Parama Ramadhipati (Barom Reameathibtei)（1363–1373；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1531,7 +2359,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Thomma Saok，1373—1393）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Thomma Saok，1373—1393）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#35 Dhammaśoka (Thomma Saok)（1373–1393；注：后碑铭时代编年史王统）"
         }
       ],
       "confidence": "medium"
@@ -1559,7 +2396,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-khmer-rulers"
+          "sourceId": "source-jacobsen-khmer-2016",
+          "locator": "Khmer Empire, pp. 1–12：吴哥高棉帝国君主世系与王权演进（Borom Reachea I，1394—1431）"
+        },
+        {
+          "sourceId": "source-chandler-cambodia-2018",
+          "locator": "Ch. 5 (Cambodia After Angkor, pp. 91–118)：吴哥晚期诸王与后吴哥转型（Borom Reachea I，1394—1431）"
+        },
+        {
+          "sourceId": "source-khmer-rulers",
+          "locator": "Monarchy of Cambodia § Khmer Empire (802–1431)：#36 Paramaraja I (Borom Reachea I) / Ponhea Yat（1394–1431；注：维基表接续1431年后迁都四臂湾（Chaktomuk）时期至1463年，本库止于1431年吴哥陷落）"
         }
       ],
       "confidence": "medium"

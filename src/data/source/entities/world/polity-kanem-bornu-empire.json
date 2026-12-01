@@ -67,10 +67,16 @@
       "description": "杜纳马·迪巴勒米，卡涅姆-博尔努赛法瓦王朝主要 Mai 序列中的统治人物。13世纪扩张卡涅姆势力并扩大对乍得湖盆地的影响。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：13世纪卡涅姆极盛期与杜纳马·迪巴勒米（Dunama Dibbalemi，约1221—约1259）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：赛法瓦王朝杜纳马·迪巴勒米扩张与伊斯兰化（Dunama Dibbalemi，约1221—约1259）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：博尔努苏丹王表所载 Dunama Dibbalemi 世系与在位记录"
         }
       ]
     },
@@ -86,10 +92,16 @@
       "description": "乌马里，卡涅姆-博尔努赛法瓦王朝主要 Mai 序列中的统治人物。14世纪中后期在位，与迁都博尔努前后的动荡期相关。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：14世纪末撤出卡涅姆西迁博尔努的赛法瓦麦伊乌马里（Umari；注：学界通行约作1382—1387，本库主区间沿用约1372—约1380）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：布拉拉战争与赛法瓦王朝西迁博尔努（Umari / Umar b. Idris）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：王表所载 Umar ibn Idris（Umari）迁往博尔努记录"
         }
       ]
     },
@@ -105,10 +117,16 @@
       "description": "阿里·加齐，卡涅姆-博尔努赛法瓦王朝主要 Mai 序列中的统治人物。16世纪初巩固博尔努政权并推动伊斯兰化。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：营建新都恩加扎尔加穆的阿里·加齐（Ali Gazi；注：学界通行约作1465/1472—1503，本库主区间作约1503—约1538，存约三十年口径偏移）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：阿里·加齐结束内乱并建都恩加扎尔加穆（Ali Gazi / Ali Gaji）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：王表所载 Ali Gaji（Ali Gazi）在位与建都记录"
         }
       ]
     },
@@ -125,10 +143,20 @@
       "description": "伊德里斯·阿拉乌马，卡涅姆-博尔努赛法瓦王朝最著名的 Mai 之一。推行伊斯兰法律、改革军队并扩大博尔努在萨赫勒的影响力。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：博尔努鼎盛君主伊德里斯·阿拉乌马火器改革与军事扩张（Idris Alauma，约1571—约1603）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：16世纪末博尔努中兴（Idris Alauma，约1571—约1603）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 2 (Fisher: The central Sahara and Sudan, pp. 58–141)：伊德里斯·阿拉乌马后期统治及17世纪初承接（Idris Alauma，约1571—约1603）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "History of the First Twelve Years of the Reign of Mai Idris Alooma (pp. 8–55) 及 Diwan of the Sultans of Bornu (pp. 84–91)：伊本·法尔图阿当代纪事与王表所载 Idris Alauma"
         }
       ]
     },
@@ -144,10 +172,12 @@
       "description": "阿里·杜纳马，卡涅姆-博尔努赛法瓦王朝晚期主要 Mai 序列中的统治人物。19世纪上半叶在位，面临富拉尼圣战与区域权力重组。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：19世纪赛法瓦王室末期与卡内米谢胡政权替代（Ali ibn Dunama；注：末代赛法瓦麦伊阿里四/五世实于1846年继伊卜拉欣四世短暂在位后战死，本库主区间约1835—约1853系宽泛晚期代表口径）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v5-1977",
+          "locator": "Ch. 4 (Hiskett: The nineteenth-century jihads in West Africa, pp. 125–169)：19世纪富拉尼圣战冲击下博尔努赛法瓦麦伊王统终结与卡内米家族掌权（Ali ibn Dunama）"
         }
       ]
     }
@@ -177,10 +207,16 @@
       "note": "700—1221年间的早期 Mai 未逐一列入；1221—1259年为杜纳马·迪巴勒米的常见约年在位区间。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：13世纪卡涅姆极盛期与杜纳马·迪巴勒米（Dunama Dibbalemi，约1221—约1259）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：赛法瓦王朝杜纳马·迪巴勒米扩张与伊斯兰化（Dunama Dibbalemi，约1221—约1259）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：博尔努苏丹王表所载 Dunama Dibbalemi 世系与在位记录"
         }
       ],
       "confidence": "medium"
@@ -208,10 +244,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：14世纪末撤出卡涅姆西迁博尔努的赛法瓦麦伊乌马里（Umari；注：学界通行约作1382—1387，本库主区间沿用约1372—约1380）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：布拉拉战争与赛法瓦王朝西迁博尔努（Umari / Umar b. Idris）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：王表所载 Umar ibn Idris（Umari）迁往博尔努记录"
         }
       ],
       "confidence": "medium"
@@ -240,10 +282,16 @@
       "note": "1380—1503年间的若干 Mai 未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：营建新都恩加扎尔加穆的阿里·加齐（Ali Gazi；注：学界通行约作1465/1472—1503，本库主区间作约1503—约1538，存约三十年口径偏移）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：阿里·加齐结束内乱并建都恩加扎尔加穆（Ali Gazi / Ali Gaji）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "Diwan of the Sultans of Bornu, pp. 84–91：王表所载 Ali Gaji（Ali Gazi）在位与建都记录"
         }
       ],
       "confidence": "medium"
@@ -271,10 +319,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：博尔努鼎盛君主伊德里斯·阿拉乌马火器改革与军事扩张（Idris Alauma，约1571—约1603）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 4 (Fisher: The eastern Maghrib and the central Sudan, pp. 232–330)：16世纪末博尔努中兴（Idris Alauma，约1571—约1603）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 2 (Fisher: The central Sahara and Sudan, pp. 58–141)：伊德里斯·阿拉乌马后期统治及17世纪初承接（Idris Alauma，约1571—约1603）"
+        },
+        {
+          "sourceId": "source-palmer-bornu-diwan-2019",
+          "locator": "History of the First Twelve Years of the Reign of Mai Idris Alooma (pp. 8–55) 及 Diwan of the Sultans of Bornu (pp. 84–91)：伊本·法尔图阿当代纪事与王表所载 Idris Alauma"
         }
       ],
       "confidence": "medium"
@@ -303,10 +361,12 @@
       "note": "1603—1835年间的若干 Mai 未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-kanem-bornu-history"
+          "sourceId": "source-dewiere-kanem-borno-oreah-2024",
+          "locator": "The Kanem and Borno Sultanates (11th–19th Centuries)：19世纪赛法瓦王室末期与卡内米谢胡政权替代（Ali ibn Dunama；注：末代赛法瓦麦伊阿里四/五世实于1846年继伊卜拉欣四世短暂在位后战死，本库主区间约1835—约1853系宽泛晚期代表口径）"
         },
         {
-          "sourceId": "source-kanem-bornu-rulers"
+          "sourceId": "source-cambridge-africa-v5-1977",
+          "locator": "Ch. 4 (Hiskett: The nineteenth-century jihads in West Africa, pp. 125–169)：19世纪富拉尼圣战冲击下博尔努赛法瓦麦伊王统终结与卡内米家族掌权（Ali ibn Dunama）"
         }
       ],
       "confidence": "medium"

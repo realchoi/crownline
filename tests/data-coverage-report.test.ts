@@ -131,7 +131,7 @@ describe("数据覆盖报告 v4", () => {
         relationships: 190,
         events: 58,
         geographicSnapshots: 254,
-        sources: 812
+        sources: 816
       },
       polityCoverage: {
         rulerDetails: {
@@ -201,11 +201,11 @@ describe("数据覆盖报告 v4", () => {
       )
     );
     expect(report.sourceQuality).toEqual({
-      total: 812,
-      byType: { primary: 43, secondary: 254, tertiary: 69, dataset: 164, institutional: 282 },
-      withUrl: 811,
+      total: 816,
+      byType: { primary: 43, secondary: 273, tertiary: 62, dataset: 164, institutional: 274 },
+      withUrl: 815,
       withoutUrl: 1,
-      withAccessedAt: 811,
+      withAccessedAt: 815,
       withoutAccessedAt: 1
     });
     expect(report.sourceReferenceQuality).toMatchObject({
@@ -217,37 +217,41 @@ describe("数据覆盖报告 v4", () => {
       },
       persons: {
         records: 1608,
-        recordsWithLocatedSourceRefs: 1338,
-        recordsWithoutLocatedSourceRefs: 270,
-        recordsWithAllSourceRefsLocated: 1338
+        recordsWithLocatedSourceRefs: 1608,
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 1608
       },
       reigns: {
         records: 1647,
-        recordsWithLocatedSourceRefs: 1366,
-        recordsWithoutLocatedSourceRefs: 281,
-        recordsWithAllSourceRefsLocated: 1366
+        recordsWithLocatedSourceRefs: 1647,
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 1647
       },
       reignVacancies: {
         records: 6,
         recordsWithLocatedSourceRefs: 6,
-        recordsWithoutLocatedSourceRefs: 0
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 6
       },
       regions: {
         records: 14,
         recordsWithLocatedSourceRefs: 14,
-        recordsWithoutLocatedSourceRefs: 0
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 14
       },
       relationships: {
         records: 190,
         recordsWithSourceRefs: 190,
         recordsWithLocatedSourceRefs: 190,
-        recordsWithoutLocatedSourceRefs: 0
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 190
       },
       events: {
         records: 58,
         recordsWithSourceRefs: 58,
         recordsWithLocatedSourceRefs: 58,
-        recordsWithoutLocatedSourceRefs: 0
+        recordsWithoutLocatedSourceRefs: 0,
+        recordsWithAllSourceRefsLocated: 58
       },
       geographicSnapshots: {
         records: 254,
@@ -258,6 +262,8 @@ describe("数据覆盖报告 v4", () => {
       }
     });
     expect(report.sourceReferenceQuality.entities.recordIdsWithoutLocatedSourceRefs).toEqual([]);
+    expect(report.sourceReferenceQuality.persons.recordIdsWithoutLocatedSourceRefs).toEqual([]);
+    expect(report.sourceReferenceQuality.reigns.recordIdsWithoutLocatedSourceRefs).toEqual([]);
   });
 
   it("按六个时代段生成顶层地区覆盖矩阵", () => {

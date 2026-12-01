@@ -64,10 +64,16 @@
       "description": "阿奴律陀，蒲甘王朝主要君主序列中的统治人物。1044年即位后统一缅甸各地，引入上座部佛教并推动大规模造塔，被视为蒲甘王朝的奠基者与最强君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Anawrahta，1044—1077）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Anawrahta，1044—1077）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Anawrahta，1044—1077）"
         }
       ]
     },
@@ -82,10 +88,16 @@
       "description": "苏卢，蒲甘王朝主要君主序列中的统治人物。他是阿奴律陀之子，在位期间继续维护蒲甘对缅甸中北部的控制。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Saw Lu，1077—1084）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Saw Lu，1077—1084）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Saw Lu，1077—1084）"
         }
       ]
     },
@@ -101,10 +113,16 @@
       "description": "江喜陀，蒲甘王朝主要君主序列中的统治人物。他巩固并扩展蒲甘势力，继续推动佛教建筑与对外联系，其治下蒲甘仍保持强盛。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Kyanzittha，1084—1113）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Kyanzittha，1084—1113）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Kyanzittha，1084—1113）"
         }
       ]
     },
@@ -120,10 +138,16 @@
       "description": "阿隆悉都，蒲甘王朝主要君主序列中的统治人物。他在位时间较长，继续推进造塔与水利建设，蒲甘作为佛教中心的影响进一步扩大。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Alaungsithu，1113—1167）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Alaungsithu，1113—1167）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Alaungsithu，1113—1167）"
         }
       ]
     },
@@ -138,10 +162,16 @@
       "description": "拿罗胡，蒲甘王朝主要君主序列中的统治人物。他以篡位上台，在位短暂且以暴虐著称，终被刺杀。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Narathu，1167—1170）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narathu，1167—1170）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narathu，1167—1170）"
         }
       ]
     },
@@ -156,10 +186,16 @@
       "description": "拿罗定迦，蒲甘王朝主要君主序列中的统治人物。他是阿隆悉都之子，仅在位约一年。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Naratheinkha，1170—1171；注：碑铭/学界通行在位约作1170/1171—1173/1174，本库沿用1170—1171简化口径）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Naratheinkha，1170—1171）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Naratheinkha，1170—1171）"
         }
       ]
     },
@@ -175,10 +211,16 @@
       "description": "拿罗帕蒂·悉都，蒲甘王朝主要君主序列中的统治人物。他在位期间蒲甘仍维持相当国力，并与南宋等外部政权保持往来。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Narapati Sithu，1171—1211；注：学界通行即位年多作1173/1174，本库与前任衔接作1171—1211）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narapati Sithu，1171—1211）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narapati Sithu，1171—1211）"
         }
       ]
     },
@@ -193,10 +235,16 @@
       "description": "梯莱明劳，蒲甘王朝主要君主序列中的统治人物。其名意为受三界庇护，在位期间继续兴建佛塔，蒲甘佛教文化仍盛。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Htilominlo，1211—1235）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Htilominlo，1211—1235）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Htilominlo，1211—1235）"
         }
       ]
     },
@@ -211,10 +259,16 @@
       "description": "迦叟，蒲甘王朝主要君主序列中的统治人物。他在位期间国家已显衰落迹象，对外抵御压力增大。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Decline of Pagan (pp. 182–199)：蒲甘晚期王统与1287年危机（Kyaswa，1235—1250）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Kyaswa，1235—1250）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Kyaswa，1235—1250）"
         }
       ]
     },
@@ -229,10 +283,16 @@
       "description": "拿罗梯诃波，蒲甘王朝主要君主序列中的末代统治人物。1287年面对元朝入侵，他弃城南逃，蒲甘王朝由此实质终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Decline of Pagan (pp. 182–199)：蒲甘晚期王统与1287年危机（Narathihapate，1250—1287；注：学界通行在位多作1254/1256—1287，其间另有乌扎纳（Uzana，约1249/1251—1256）本库未单列）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narathihapate，1250—1287）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narathihapate，1250—1287）"
         }
       ]
     }
@@ -264,10 +324,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Anawrahta，1044—1077）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Anawrahta，1044—1077）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Anawrahta，1044—1077）"
         }
       ],
       "confidence": "medium"
@@ -298,10 +364,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Saw Lu，1077—1084）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Saw Lu，1077—1084）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Saw Lu，1077—1084）"
         }
       ],
       "confidence": "medium"
@@ -332,10 +404,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Kyanzittha，1084—1113）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Kyanzittha，1084—1113）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Kyanzittha，1084—1113）"
         }
       ],
       "confidence": "medium"
@@ -366,10 +444,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Alaungsithu，1113—1167）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Alaungsithu，1113—1167）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Alaungsithu，1113—1167）"
         }
       ],
       "confidence": "medium"
@@ -400,10 +484,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Narathu，1167—1170）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narathu，1167—1170）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narathu，1167—1170）"
         }
       ],
       "confidence": "medium"
@@ -434,10 +524,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Naratheinkha，1170—1171；注：碑铭/学界通行在位约作1170/1171—1173/1174，本库沿用1170—1171简化口径）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Naratheinkha，1170—1171）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Naratheinkha，1170—1171）"
         }
       ],
       "confidence": "medium"
@@ -468,10 +564,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Narapati Sithu，1171—1211；注：学界通行即位年多作1173/1174，本库与前任衔接作1171—1211）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narapati Sithu，1171—1211）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narapati Sithu，1171—1211）"
         }
       ],
       "confidence": "medium"
@@ -502,10 +604,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Arrangement of Political Power (pp. 128–164)：蒲甘王朝王统与政治架构（Htilominlo，1211—1235）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Htilominlo，1211—1235）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Htilominlo，1211—1235）"
         }
       ],
       "confidence": "medium"
@@ -536,10 +644,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Decline of Pagan (pp. 182–199)：蒲甘晚期王统与1287年危机（Kyaswa，1235—1250）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Kyaswa，1235—1250）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Kyaswa，1235—1250）"
         }
       ],
       "confidence": "medium"
@@ -570,10 +684,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-pagan-history"
+          "sourceId": "source-aung-thwin-pagan-1985",
+          "locator": "The Historical Framework (pp. 15–29) 及 The Decline of Pagan (pp. 182–199)：蒲甘晚期王统与1287年危机（Narathihapate，1250—1287；注：学界通行在位多作1254/1256—1287，其间另有乌扎纳（Uzana，约1249/1251—1256）本库未单列）"
         },
         {
-          "sourceId": "source-pagan-rulers"
+          "sourceId": "source-lieberman-strange-parallels-2003",
+          "locator": "Ch. 2 (One Basin, Two Poles: The Western Mainland and the Formation of Burma, pp. 85–211)：蒲甘王朝兴衰与伊洛瓦底盆地整合（Narathihapate，1250—1287）"
+        },
+        {
+          "sourceId": "source-cambridge-sea-vol1-1993",
+          "locator": "Ch. 3 (Taylor: The Early Kingdoms, pp. 137–182)：蒲甘王朝主要君主脉络（Narathihapate，1250—1287）"
         }
       ],
       "confidence": "medium"

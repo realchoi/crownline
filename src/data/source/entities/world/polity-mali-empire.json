@@ -66,10 +66,20 @@
       "description": "松迪亚塔·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sundiata Keita，约1235—1255）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sundiata Keita，约1235—1255）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Sundiata Keita，约1235—1255）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mari Djata I (Sundiata)（Sundiata Keita，c. 1235–1255）"
         }
       ]
     },
@@ -85,10 +95,20 @@
       "description": "乌利·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Uli Keita，约1255—1270）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Uli Keita，约1255—1270）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Uli Keita，约1255—1270）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Uli Keita（c. 1255–1270）"
         }
       ]
     },
@@ -103,10 +123,20 @@
       "description": "瓦蒂·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Wati Keita，约1270—1274）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Wati Keita，约1270—1274）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Wati Keita，约1270—1274）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Wati Keita（c. 1270–1274）"
         }
       ]
     },
@@ -121,10 +151,20 @@
       "description": "哈利法·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Khalifa Keita，约1274—1275）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Khalifa Keita，约1274—1275）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Khalifa Keita，约1274—1275）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Khalifa Keita（c. 1274–1275）"
         }
       ]
     },
@@ -140,10 +180,20 @@
       "description": "阿布巴卡里一世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Abubakari Keita I，约1275—1285）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Abubakari Keita I，约1275—1285）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Abubakari Keita I，约1275—1285）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Abubakari Keita I（c. 1275–1285）"
         }
       ]
     },
@@ -158,10 +208,20 @@
       "description": "萨库拉，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sakura，约1285—1300）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sakura，约1285—1300）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Sakura，约1285—1300）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Sakura（c. 1285–1300）"
         }
       ]
     },
@@ -177,10 +237,20 @@
       "description": "加奥·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Gao Keita，约1300—1305）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Gao Keita，约1300—1305）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Gao Keita，约1300—1305）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Gao Keita（c. 1300–1305）"
         }
       ]
     },
@@ -196,10 +266,20 @@
       "description": "穆罕默德·伊本·加奥·凯塔，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Muhammad ibn Gao Keita，约1305—1312）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Muhammad ibn Gao Keita，约1305—1312）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Muhammad ibn Gao Keita，约1305—1312）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mohammed ibn Gao Keita（Muhammad ibn Gao Keita，c. 1305–1312）"
         }
       ]
     },
@@ -216,10 +296,20 @@
       "description": "曼萨·穆萨，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mansa Musa，1312—1337）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mansa Musa，1312—1337）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 6 (Mansā Mūsā and Global Mali, pp. 92–143)：曼萨·穆萨朝觐与马里极盛期（Mansa Musa，1312—1337）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mansa Musa Keita I（Mansa Musa，1312–1337）"
         }
       ]
     },
@@ -235,10 +325,20 @@
       "description": "马甘一世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Maghan Keita I，1337—1341）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Maghan Keita I，1337—1341）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Maghan Keita I，1337—1341）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita I（1337–1341）"
         }
       ]
     },
@@ -255,10 +355,20 @@
       "description": "苏莱曼，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Souleyman Keita，1341—1359）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Souleyman Keita，1341—1359）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Souleyman Keita，1341—1359）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Souleyman Keita（1341–1360；注：维基表作1360年卒，本库主区间作1341—1359）"
         }
       ]
     },
@@ -274,10 +384,20 @@
       "description": "坎巴，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Camba Keita，1360）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Camba Keita，1360）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Camba Keita，1360）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Camba Keita（1360）"
         }
       ]
     },
@@ -293,10 +413,20 @@
       "description": "马里·贾塔二世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mari Djata Keita II，1361—1374）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mari Djata Keita II，1361—1374）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Mari Djata Keita II，1361—1374）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mari Djata Keita II（1360–1374；注：维基表作1360年即位，本库主区间作1361—1374）"
         }
       ]
     },
@@ -312,10 +442,20 @@
       "description": "穆萨二世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Musa Keita II，1374—1387）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Musa Keita II，1374—1387）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Musa Keita II，1374—1387）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Musa Keita II（1374–1387）"
         }
       ]
     },
@@ -331,10 +471,20 @@
       "description": "马甘二世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Maghan Keita II，1387—1389）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Maghan Keita II，1387—1389）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Maghan Keita II，1387—1389）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita II（1387–1389）"
         }
       ]
     },
@@ -349,10 +499,20 @@
       "description": "桑达基，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sandaki，1389—1390）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sandaki，1389—1390）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Sandaki，1389—1390）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Sandaki（1389–1390）"
         }
       ]
     },
@@ -369,10 +529,20 @@
       "description": "马哈茂德一世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita I，1390—1404）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita I，1390—1404）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Mahmud Keita I，1390—1404）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita III (also known as Mahmud Keita I)（1390–1404）"
         }
       ]
     },
@@ -388,10 +558,16 @@
       "description": "穆萨三世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Musa Keita III，1404—约1440）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Musa Keita III，1404—约1440）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Musa Keita III（1404–c. 1440）"
         }
       ]
     },
@@ -407,10 +583,16 @@
       "description": "乌利二世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Uli Keita II，约1460—1480）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Uli Keita II，约1460—1480）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Uli Keita II（c. 1460–1480/1481；注：维基表止年作1480/1481，本库主区间作约1460—1480）"
         }
       ]
     },
@@ -427,10 +609,16 @@
       "description": "马哈茂德二世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita II，1481—1496）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita II，1481—1496）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita II (also known as Mamadou Keita)（1480/1481–1496；注：维基表起年作1480/1481，本库主区间作1481—1496）"
         }
       ]
     },
@@ -446,10 +634,16 @@
       "description": "马哈茂德三世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita III，1496—1559）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita III，1496—1559）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita III（1496–1559）"
         }
       ]
     },
@@ -465,10 +659,20 @@
       "description": "马哈茂德四世，马里帝国主要曼萨序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita IV，约1590—约1610）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita IV，约1590—约1610）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 3 (Levtzion: North-West Africa: from the Maghrib to the fringes of the forest, pp. 142–222)：16世纪末至17世纪初马里帝国瓦解（Mahmud Keita IV，约1590—约1610）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita IV（c. 1590–c. 1610）"
         }
       ]
     }
@@ -498,10 +702,20 @@
       "note": "松迪亚塔的起年通常与基里纳战役和索索覆灭联系在一起，常见写法为约1235年；更早生卒和即位年并不稳定。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sundiata Keita，约1235—1255）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sundiata Keita，约1235—1255）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Sundiata Keita，约1235—1255）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mari Djata I (Sundiata)（Sundiata Keita，c. 1235–1255）"
         }
       ],
       "confidence": "medium"
@@ -530,10 +744,20 @@
       "note": "乌利的起年常随松迪亚塔终年取整方式略有浮动，此处沿用常见约1255—1270年表。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Uli Keita，约1255—1270）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Uli Keita，约1255—1270）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Uli Keita，约1255—1270）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Uli Keita（c. 1255–1270）"
         }
       ],
       "confidence": "medium"
@@ -561,10 +785,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Wati Keita，约1270—1274）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Wati Keita，约1270—1274）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Wati Keita，约1270—1274）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Wati Keita（c. 1270–1274）"
         }
       ],
       "confidence": "medium"
@@ -592,10 +826,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Khalifa Keita，约1274—1275）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Khalifa Keita，约1274—1275）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Khalifa Keita，约1274—1275）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Khalifa Keita（c. 1274–1275）"
         }
       ],
       "confidence": "medium"
@@ -623,10 +867,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Abubakari Keita I，约1275—1285）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Abubakari Keita I，约1275—1285）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Abubakari Keita I，约1275—1285）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Abubakari Keita I（c. 1275–1285）"
         }
       ],
       "confidence": "medium"
@@ -655,10 +909,20 @@
       "note": "萨库拉通常被视为篡位而来的强势统治者，但其起年同样只见约略口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sakura，约1285—1300）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sakura，约1285—1300）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Sakura，约1285—1300）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Sakura（c. 1285–1300）"
         }
       ],
       "confidence": "medium"
@@ -686,10 +950,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Gao Keita，约1300—1305）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Gao Keita，约1300—1305）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Gao Keita，约1300—1305）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Gao Keita（c. 1300–1305）"
         }
       ],
       "confidence": "medium"
@@ -718,10 +992,20 @@
       "note": "部分通俗叙述把穆萨前任与所谓“阿布巴卡尔二世”远航故事合并；此处按较常见的王表整理记为穆罕默德·伊本·加奥·凯塔，并保留其身份对应存在争议的事实。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Muhammad ibn Gao Keita，约1305—1312）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Muhammad ibn Gao Keita，约1305—1312）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 5 (The Meanings of Sunjata and the Dawn of Imperial Mali, pp. 61–91)：马里帝国早期曼萨世系（Muhammad ibn Gao Keita，约1305—1312）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mohammed ibn Gao Keita（Muhammad ibn Gao Keita，c. 1305–1312）"
         }
       ],
       "confidence": "medium"
@@ -749,10 +1033,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mansa Musa，1312—1337）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mansa Musa，1312—1337）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 6 (Mansā Mūsā and Global Mali, pp. 92–143)：曼萨·穆萨朝觐与马里极盛期（Mansa Musa，1312—1337）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mansa Musa Keita I（Mansa Musa，1312–1337）"
         }
       ],
       "confidence": "medium"
@@ -780,10 +1074,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Maghan Keita I，1337—1341）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Maghan Keita I，1337—1341）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Maghan Keita I，1337—1341）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita I（1337–1341）"
         }
       ],
       "confidence": "medium"
@@ -812,10 +1116,20 @@
       "note": "常见王表作1341—1360。为在整年闭区间模型中给1360年的坎巴短暂统治留出独立快照，此处分片把苏莱曼主段写到1359年；1350年快照仍稳定落在苏莱曼任内。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Souleyman Keita，1341—1359）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Souleyman Keita，1341—1359）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Souleyman Keita，1341—1359）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Souleyman Keita（1341–1360；注：维基表作1360年卒，本库主区间作1341—1359）"
         }
       ],
       "confidence": "medium"
@@ -844,10 +1158,20 @@
       "note": "坎巴通常仅被记作1360年的极短统治者；这里把整个1360年归入其名下，以避免与前后君主发生三重年度重叠。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Camba Keita，1360）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Camba Keita，1360）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Camba Keita，1360）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Camba Keita（1360）"
         }
       ],
       "confidence": "medium"
@@ -876,10 +1200,20 @@
       "note": "常见王表会把其起年写成1360；为给坎巴保留单独的1360年快照，此处在整年模型中从1361年起算。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mari Djata Keita II，1361—1374）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mari Djata Keita II，1361—1374）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Mari Djata Keita II，1361—1374）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mari Djata Keita II（1360–1374；注：维基表作1360年即位，本库主区间作1361—1374）"
         }
       ],
       "confidence": "medium"
@@ -907,10 +1241,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Musa Keita II，1374—1387）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Musa Keita II，1374—1387）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Musa Keita II，1374—1387）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Musa Keita II（1374–1387）"
         }
       ],
       "confidence": "medium"
@@ -938,10 +1282,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Maghan Keita II，1387—1389）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Maghan Keita II，1387—1389）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Maghan Keita II，1387—1389）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita II（1387–1389）"
         }
       ],
       "confidence": "medium"
@@ -970,10 +1324,20 @@
       "note": "桑达基通常被视为篡位或摄政转为夺位者，资料虽简略，但王表普遍承认其短期在位。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Sandaki，1389—1390）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Sandaki，1389—1390）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Sandaki，1389—1390）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Sandaki（1389–1390）"
         }
       ],
       "confidence": "medium"
@@ -1001,10 +1365,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita I，1390—1404）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita I，1390—1404）"
+        },
+        {
+          "sourceId": "source-gomez-african-dominion-2019",
+          "locator": "Ch. 7 (Intrigue, Islam, and Ibn Baṭṭūṭa, pp. 144–166)：14世纪中后期马里宫廷与曼萨世系（Mahmud Keita I，1390—1404）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Maghan Keita III (also known as Mahmud Keita I)（1390–1404）"
         }
       ],
       "confidence": "medium"
@@ -1033,10 +1407,16 @@
       "note": "穆萨三世的终年通常只写作约1440年，之后一段王统文献明显残缺。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Musa Keita III，1404—约1440）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Musa Keita III，1404—约1440）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Musa Keita III（1404–c. 1440）"
         }
       ],
       "confidence": "low",
@@ -1066,10 +1446,16 @@
       "note": "乌利二世的起年通常只写作约1460年，终年在部分王表中作1480/1481；此处按便于与马哈茂德二世衔接的口径记为约1460—1480。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Uli Keita II，约1460—1480）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Uli Keita II，约1460—1480）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Uli Keita II（c. 1460–1480/1481；注：维基表止年作1480/1481，本库主区间作约1460—1480）"
         }
       ],
       "confidence": "low",
@@ -1099,10 +1485,16 @@
       "note": "其起年常被写为1480/1481，此处取1481以与乌利二世的终段分离。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita II，1481—1496）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita II，1481—1496）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita II (also known as Mamadou Keita)（1480/1481–1496；注：维基表起年作1480/1481，本库主区间作1481—1496）"
         }
       ],
       "confidence": "medium"
@@ -1130,10 +1522,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita III，1496—1559）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita III，1496—1559）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita III（1496–1559）"
         }
       ],
       "confidence": "medium"
@@ -1162,10 +1560,20 @@
       "note": "马哈茂德四世通常被视为帝国主线的最后一位已知曼萨，帝国在其去世后不久即分裂为若干后继支系。",
       "sourceRefs": [
         {
-          "sourceId": "source-mali-history"
+          "sourceId": "source-canos-donnay-mali-oreah-2019",
+          "locator": "The Empire of Mali：马里帝国曼萨世系、阿拉伯编年史与考古证据边界（Mahmud Keita IV，约1590—约1610）"
         },
         {
-          "sourceId": "source-mali-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 5 (Levtzion: The western Maghrib and Sudan, pp. 331–462)：马里帝国曼萨世系与西苏丹格局（Mahmud Keita IV，约1590—约1610）"
+        },
+        {
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 3 (Levtzion: North-West Africa: from the Maghrib to the fringes of the forest, pp. 142–222)：16世纪末至17世纪初马里帝国瓦解（Mahmud Keita IV，约1590—约1610）"
+        },
+        {
+          "sourceId": "source-mali-rulers",
+          "locator": "§ List of imperial mansas of Mali：Mahmud Keita IV（c. 1590–c. 1610）"
         }
       ],
       "confidence": "low",

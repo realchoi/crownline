@@ -67,10 +67,20 @@
       "description": "Ce Acatl Topiltzin Quetzalcoatl，托尔特克编年史中最著名的统治人物。在后出史料中被描述为图拉的改革者与羽蛇神崇拜者，其历史性与年代仍有争议。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：图拉考古分期与后征服时期纳瓦文献中托皮尔钦·羽蛇神传说之证据边界（Topiltzin Quetzalcoatl，约923—约947）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：图拉早期考古年代与托尔特克文献王表考辨（Topiltzin Quetzalcoatl）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：图拉兴起与托尔特克民族史传说（Topiltzin Quetzalcoatl）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 1 (The Sources: From Storybook to Encyclopedia, pp. 11–62) 及 Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103)：纳瓦特尔编年史中羽蛇神托皮尔钦建都图兰传统（Topiltzin Quetzalcoatl）"
         }
       ]
     },
@@ -86,10 +96,20 @@
       "description": "Matlac Cihuatl，托尔特克编年史主要统治者序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：图拉鼎盛期考古脉络及纳瓦王表文献名号异写边界（Matlatzincatl / Matlacxochitl，约947—约983）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：后征服时期托尔特克王表与考古实证的区分（Matlatzincatl；注：纳瓦编年史多作 Matlacxochitl 等变体，本库沿用既有译名口径并注明传说文献性质）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：托尔特克编年史世系传统（Matlatzincatl，约947—约983）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 1 (The Sources: From Storybook to Encyclopedia, pp. 11–62) 及 Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103)：图兰王统文献传承与异本差异（Matlatzincatl）"
         }
       ]
     },
@@ -105,10 +125,20 @@
       "description": "Huemac，托尔特克编年史中末代主要统治者之一。通常与图拉衰落、内乱与外来压力联系在一起。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：12世纪中叶图拉遗址衰落考古测年与文献末王韦马克传说（Huemac of Tollan，约1122—约1150）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：图拉终结年代与纳瓦编年史末代统治者韦马克考辨（Huemac of Tollan）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：图拉衰落与韦马克传说（Huemac of Tollan，约1122—约1150）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103) 及 Ch. 4 (The Return of Quetzalcoatl and the Irony of Empire, pp. 148–204)：纳瓦文献中末王韦马克统治危机与图兰倾覆叙事（Huemac of Tollan）"
         }
       ]
     }
@@ -141,10 +171,20 @@
       "note": "年代主要依常见纳瓦特尔编年史；Topiltzin Quetzalcoatl 的历史真实性与具体年表在学界仍有分歧。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：图拉考古分期与后征服时期纳瓦文献中托皮尔钦·羽蛇神传说之证据边界（Topiltzin Quetzalcoatl，约923—约947）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：图拉早期考古年代与托尔特克文献王表考辨（Topiltzin Quetzalcoatl）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：图拉兴起与托尔特克民族史传说（Topiltzin Quetzalcoatl）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 1 (The Sources: From Storybook to Encyclopedia, pp. 11–62) 及 Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103)：纳瓦特尔编年史中羽蛇神托皮尔钦建都图兰传统（Topiltzin Quetzalcoatl）"
         }
       ],
       "confidence": "low",
@@ -176,10 +216,20 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：图拉鼎盛期考古脉络及纳瓦王表文献名号异写边界（Matlatzincatl / Matlacxochitl，约947—约983）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：后征服时期托尔特克王表与考古实证的区分（Matlatzincatl；注：纳瓦编年史多作 Matlacxochitl 等变体，本库沿用既有译名口径并注明传说文献性质）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：托尔特克编年史世系传统（Matlatzincatl，约947—约983）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 1 (The Sources: From Storybook to Encyclopedia, pp. 11–62) 及 Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103)：图兰王统文献传承与异本差异（Matlatzincatl）"
         }
       ],
       "confidence": "low",
@@ -212,10 +262,20 @@
       "note": "983—1122年间的多位托尔特克统治者未逐一列入；Huemac 通常被视为图拉衰落时期的末代主要统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-toltec-history"
+          "sourceId": "source-healan-tula-2012",
+          "locator": "The Archaeology of Tula, Hidalgo, Mexico, pp. 53–115：12世纪中叶图拉遗址衰落考古测年与文献末王韦马克传说（Huemac of Tollan，约1122—约1150）"
         },
         {
-          "sourceId": "source-toltec-rulers"
+          "sourceId": "source-healan-cobean-toltecs-2012",
+          "locator": "Tula and the Toltecs, pp. 372–384：图拉终结年代与纳瓦编年史末代统治者韦马克考辨（Huemac of Tollan）"
+        },
+        {
+          "sourceId": "source-adams-macleod-mesoamerica-2000",
+          "locator": "Ch. 6 (Cowgill: The Central Mexican Highlands from the Rise of Teotihuacan to the Decline of Tula, pp. 250–317)：图拉衰落与韦马克传说（Huemac of Tollan，约1122—约1150）"
+        },
+        {
+          "sourceId": "source-carrasco-quetzalcoatl-2001",
+          "locator": "Ch. 2 (Quetzalcoatl and the Foundation of Tollan, pp. 63–103) 及 Ch. 4 (The Return of Quetzalcoatl and the Irony of Empire, pp. 148–204)：纳瓦文献中末王韦马克统治危机与图兰倾覆叙事（Huemac of Tollan）"
         }
       ],
       "confidence": "low",

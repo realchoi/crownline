@@ -186,15 +186,6 @@
     "accessedAt": "2026-08-06"
   },
   {
-    "id": "source-wikipedia-chola-dynasty",
-    "title": "Chola dynasty",
-    "sourceType": "tertiary",
-    "citation": "Wikipedia contributors: Chola dynasty；用于交叉核对中世纪朱罗统治者姓名、共治关系与任期区间。",
-    "publisher": "Wikimedia Foundation",
-    "url": "https://en.wikipedia.org/wiki/Chola_dynasty",
-    "accessedAt": "2026-08-09"
-  },
-  {
     "id": "source-moe-emperor-chronology",
     "title": "Chronology of Chinese Emperors’ Reigns",
     "sourceType": "institutional",
@@ -451,7 +442,7 @@
     "citation": "Wikipedia contributors: List of monarchs of Cambodia；用于交叉核对吴哥时期高棉君主姓名与在位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Cambodia",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-majapahit-history",
@@ -469,7 +460,7 @@
     "citation": "Wikipedia contributors: Majapahit；用于交叉核对满者伯夷主要君主姓名与在位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/Majapahit",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-kushan-history",
@@ -481,25 +472,7 @@
     ],
     "publisher": "Encyclopaedia Iranica Foundation",
     "url": "https://www.iranicaonline.org/articles/kushan-dynasty-i-history",
-    "accessedAt": "2026-08-09"
-  },
-  {
-    "id": "source-kushan-rulers",
-    "title": "Kushan",
-    "sourceType": "tertiary",
-    "citation": "NumisWiki, The Collaborative Numismatics Project: Kushan；用于交叉核对主要贵霜君主的通行近似年表。",
-    "publisher": "Forum Ancient Coins",
-    "url": "https://www.forumancientcoins.com/numiswiki/view.asp?key=Kushan",
-    "accessedAt": "2026-08-09"
-  },
-  {
-    "id": "source-maurya-history",
-    "title": "Mauryan Empire",
-    "sourceType": "institutional",
-    "citation": "National Geographic Society: Mauryan Empire.",
-    "publisher": "National Geographic Society",
-    "url": "https://education.nationalgeographic.org/resource/mauryan-empire/",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-maurya-rulers",
@@ -508,7 +481,7 @@
     "citation": "Wikipedia contributors: List of Maurya emperors；用于交叉核对孔雀帝国主要君主姓名与常见在位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_Maurya_emperors",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-mughal-history",
@@ -526,7 +499,7 @@
     "citation": "Wikipedia contributors: List of emperors of the Mughal Empire；用于交叉核对莫卧儿皇帝序列、复辟与晚期在位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_emperors_of_the_Mughal_Empire",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-seljuk-rulers",
@@ -598,7 +571,7 @@
     "citation": "Wikipedia contributors: Keita dynasty；用于交叉核对马里帝国 imperial mansas 序列、早期约年与王朝分支说明。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/Keita_dynasty",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-aztec-history",
@@ -616,7 +589,7 @@
     "citation": "Wikipedia contributors: List of tlatoque of Tenochtitlan；用于交叉核对阿兹特克帝国主线大特拉托阿尼序列与交接年份。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_tlatoque_of_Tenochtitlan",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-inca-history",
@@ -634,7 +607,7 @@
     "citation": "Wikipedia contributors: Sapa Inca；用于交叉核对印加帝国主要统治者序列、共治与1530年代争位／扶立阶段。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/Sapa_Inca",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-worldhistory-manzikert",

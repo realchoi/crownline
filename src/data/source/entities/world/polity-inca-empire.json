@@ -65,10 +65,16 @@
       "description": "帕查库提，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：帕查库提1438年开启塔万廷苏尤帝国扩张（Pachacuti，1438—1471）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：帕查库提王统谱系与帝国重构文献考证（Pachacuti，1438—1471）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Pachacuti (Pachakuti)（1438–1471）"
         }
       ]
     },
@@ -85,10 +91,12 @@
       "description": "阿马鲁·印加·尤潘基，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：印加储君共治与帕查库提之子阿马鲁·印加·尤潘基继位争议（Amaru Inca Yupanqui，共治约1463—1471；注：维基 Sapa Inca 简表未单列，故不引该页）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：西班牙编年史中阿马鲁·印加·尤潘基共治及改立图帕克·印加·尤潘基记载（Amaru Inca Yupanqui）"
         }
       ]
     },
@@ -106,10 +114,16 @@
       "description": "托帕·印加·尤潘基，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：图帕克·印加·尤潘基南北大扩张（Topa Inca Yupanqui，1471—1493）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：图帕克·印加·尤潘基王统与征战文献（Topa Inca Yupanqui，1471—1493）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Topa Inca Yupanqui (Thupa Inka Yupanki)（1471–1493）"
         }
       ]
     },
@@ -126,10 +140,16 @@
       "description": "瓦伊纳·卡帕克，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: The Crises and Transformations of Invaded Societies: Andean Area (1500–1580), pp. 904–972)：瓦伊纳·卡帕克北部巩固与1527年前后疫情驾崩（Huayna Capac，1493—1527）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：瓦伊纳·卡帕克统治及继位分裂文献脉络（Huayna Capac，1493—1527）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Huayna Capac (Wayna Qhapaq)（1493–1527）"
         }
       ]
     },
@@ -146,10 +166,16 @@
       "description": "瓦斯卡尔，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：瓦斯卡尔库斯科即位与印加内战（Huascar，1527—1532）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：瓦斯卡尔与阿塔瓦尔帕继位内战史料分析（Huascar，1527—1532）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Huascar (Waskhar)（1527–1532）"
         }
       ]
     },
@@ -166,10 +192,16 @@
       "description": "阿塔瓦尔帕，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：阿塔瓦尔帕内战争位（1529—1531）、获胜即位（1532—1533）及卡哈马卡被杀（Atahualpa）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：阿塔瓦尔帕争位与西班牙征服文献考订（Atahualpa）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Atahualpa (Ataw Wallpa)（1532–1533；注：本库另将内战争位阶段单列为 contender 1529—1531）"
         }
       ]
     },
@@ -187,10 +219,16 @@
       "description": "图帕克·瓦尔帕，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：1533年皮萨罗扶立图帕克·瓦尔帕（Túpac Huallpa，1533）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：西班牙征服初期傀儡萨帕·印加图帕克·瓦尔帕（Túpac Huallpa，1533）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Post-Conquest Sapa Incas：Túpac Huallpa (Tupa Wallpa)（1533）"
         }
       ]
     },
@@ -207,10 +245,16 @@
       "description": "曼科·印加·尤潘基，印加帝国主要统治者序列中的君主或共治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：1533年曼科·印加在库斯科即位及后续维尔卡班巴反抗（Manco Inca Yupanqui）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：曼科·印加·尤潘基与帝国终结过渡（Manco Inca Yupanqui）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Post-Conquest Sapa Incas：Manco Inca Yupanqui (Manqu Inka Yupanki)（1533–1544；注：维基表含1536年起维尔卡班巴新印加国家时期，本库主线仅录1533年帝国阶段）"
         }
       ]
     }
@@ -242,10 +286,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：帕查库提1438年开启塔万廷苏尤帝国扩张（Pachacuti，1438—1471）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：帕查库提王统谱系与帝国重构文献考证（Pachacuti，1438—1471）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Pachacuti (Pachakuti)（1438–1471）"
         }
       ],
       "confidence": "medium"
@@ -277,10 +327,12 @@
       "note": "部分编年把阿马鲁视为帕查库提晚年的共治太子，甚至短暂受立的继承人；也有口径完全不把他列入萨帕·印加序列。此处仅以共治者记录，用来表达晚期 succession experiment，不把他写成明确单独统治全国的君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：印加储君共治与帕查库提之子阿马鲁·印加·尤潘基继位争议（Amaru Inca Yupanqui，共治约1463—1471；注：维基 Sapa Inca 简表未单列，故不引该页）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：西班牙编年史中阿马鲁·印加·尤潘基共治及改立图帕克·印加·尤潘基记载（Amaru Inca Yupanqui）"
         }
       ],
       "confidence": "low",
@@ -312,10 +364,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris: The Fourfold Domain: Inka Power and Its Social Foundations, pp. 769–863)：图帕克·印加·尤潘基南北大扩张（Topa Inca Yupanqui，1471—1493）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 4 (Life History, pp. 91–165)：图帕克·印加·尤潘基王统与征战文献（Topa Inca Yupanqui，1471—1493）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Topa Inca Yupanqui (Thupa Inka Yupanki)（1471–1493）"
         }
       ],
       "confidence": "medium"
@@ -347,10 +405,16 @@
       "note": "瓦伊纳·卡帕克的末年与死年在常见工具书中常见 1525、1527 或 1528 等差异；此处采用便于与后续内战段衔接的 1493—1527 口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: The Crises and Transformations of Invaded Societies: Andean Area (1500–1580), pp. 904–972)：瓦伊纳·卡帕克北部巩固与1527年前后疫情驾崩（Huayna Capac，1493—1527）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：瓦伊纳·卡帕克统治及继位分裂文献脉络（Huayna Capac，1493—1527）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Huayna Capac (Wayna Qhapaq)（1493–1527）"
         }
       ],
       "confidence": "medium"
@@ -382,10 +446,16 @@
       "note": "瓦斯卡尔代表库斯科本部承认的萨帕·印加序列；其末段与阿塔瓦尔帕北方军政集团的胜利重叠于 1532 年内，因此本记录保留该闭区间年份。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：瓦斯卡尔库斯科即位与印加内战（Huascar，1527—1532）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：瓦斯卡尔与阿塔瓦尔帕继位内战史料分析（Huascar，1527—1532）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Huascar (Waskhar)（1527–1532）"
         }
       ],
       "confidence": "medium"
@@ -417,10 +487,16 @@
       "note": "这里用 1529—1531 年表达阿塔瓦尔帕在北方军事集团支持下与瓦斯卡尔公开争位的阶段，不试图把危机前的地方军政影响力回推成全国统治。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：阿塔瓦尔帕内战争位（1529—1531）、获胜即位（1532—1533）及卡哈马卡被杀（Atahualpa）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：阿塔瓦尔帕争位与西班牙征服文献考订（Atahualpa）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Atahualpa (Ataw Wallpa)（1532–1533；注：本库另将内战争位阶段单列为 contender 1529—1531）"
         }
       ],
       "confidence": "medium"
@@ -452,10 +528,16 @@
       "note": "本记录把 1532 年按闭区间模型归给战胜瓦斯卡尔后的阿塔瓦尔帕，但 1533 年又出现西班牙扶立的新继位者，因此该年快照应理解为征服期的争议状态。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：阿塔瓦尔帕内战争位（1529—1531）、获胜即位（1532—1533）及卡哈马卡被杀（Atahualpa）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：阿塔瓦尔帕争位与西班牙征服文献考订（Atahualpa）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Second dynasty：Atahualpa (Ataw Wallpa)（1532–1533；注：本库另将内战争位阶段单列为 contender 1529—1531）"
         }
       ],
       "confidence": "medium"
@@ -487,10 +569,16 @@
       "note": "图帕克·瓦尔帕由皮萨罗阵营扶立，统治极短且高度依附征服军；按年粒度无法与阿塔瓦尔帕同年的处决和稍后曼科的加冕完全分离。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：1533年皮萨罗扶立图帕克·瓦尔帕（Túpac Huallpa，1533）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：西班牙征服初期傀儡萨帕·印加图帕克·瓦尔帕（Túpac Huallpa，1533）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Post-Conquest Sapa Incas：Túpac Huallpa (Tupa Wallpa)（1533）"
         }
       ],
       "confidence": "low",
@@ -523,10 +611,16 @@
       "note": "本分片只把曼科·印加记作 1533 年征服转折中的又一次扶立即位；1536 年后的独立抵抗与维尔卡班巴政权另属“新印加国”口径，不在此继续延长。",
       "sourceRefs": [
         {
-          "sourceId": "source-inca-history"
+          "sourceId": "source-salomon-schwartz-south-america-1999",
+          "locator": "Ch. 10 (Rostworowski & Morris, pp. 769–863) 及 Ch. 12 (Spalding: Andean Area (1500–1580), pp. 904–972)：1533年曼科·印加在库斯科即位及后续维尔卡班巴反抗（Manco Inca Yupanqui）"
         },
         {
-          "sourceId": "source-inca-rulers"
+          "sourceId": "source-julien-inca-history-2009",
+          "locator": "Ch. 3 (Genealogy, pp. 49–90) 及 Ch. 5 (Composition, pp. 166–232)：曼科·印加·尤潘基与帝国终结过渡（Manco Inca Yupanqui）"
+        },
+        {
+          "sourceId": "source-inca-rulers",
+          "locator": "§ Post-Conquest Sapa Incas：Manco Inca Yupanqui (Manqu Inka Yupanki)（1533–1544；注：维基表含1536年起维尔卡班巴新印加国家时期，本库主线仅录1533年帝国阶段）"
         }
       ],
       "confidence": "low",

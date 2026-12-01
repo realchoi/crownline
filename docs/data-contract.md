@@ -10,7 +10,7 @@
 
 <!-- crownline-data-stats:start -->
 
-当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、812 项来源。
+当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、816 项来源。
 <!-- crownline-data-stats:end -->
 
 截至 2026-08-22 的扩容批次和地图样本说明保留在历史记录中；当前可机器校验的数据摘要见上方标记区块。疆域试点与来源审查见 [`docs/boundary-pilot.md`](boundary-pilot.md)。新增点位仍只表示历史地点浏览定位；新增疆域也只是带年份的简化示意。
@@ -189,6 +189,8 @@
 阶段 6 · 数据证据治理收口（五）（2026-12-01）：实现全库全部 **`71`** 个中国政权共 **`470`** 位人物与 **`470`** 条任期 **100% 全引用已定位**（清零余下 70 个中国政权的 465 位无定位人物与 465 条无定位任期，替换 15 项低阶/泛化无定位来源，依据维基文库 28 部典籍 465 卷/页在线实测正文与 Crossref DOI 逐条核验并纠正多处卷次、年号、世系与崩逝殿名错配），将 `SOURCE_EVIDENCE_BUDGET.persons` 收紧至 **`590`**、`reigns` 收紧至 **`626`**（余下缺口全部位于 37 个世界政权），并在 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 中新增 `persons: 0` 与 `reigns: 0`。新增 10 项在线核验权威来源（《北史》《南史》《南诏野史（胡蔚本）》《滇载记》及 6 项学术专著/论文 DOI，零悬空）并彻底合并/移除全库遗留的 5 对历史重复 URL（`source-thai-monarchs`、`source-chimu-history`、`source-ndebele-history`、`source-history-korea-nikh` 与唯一保留 `source-p1-geonames`），总来源调整为 **`808`** 项并锁定**全库零重复 URL**；同步完成 `source-imber-ottoman-empire-2009` 落地页 404 债务在线核查记录。详见[数据证据治理收口（五）审查记录](evidence-governance-china-rulers-closure.md)。
 
 阶段 6 · 数据证据治理收口（六）（2026-12-01）：完成欧洲、西亚、北非与帖木儿 **`15`** 个世界政权共 **`320`** 位人物与 **`345`** 条任期 **100% 全引用已定位**（欧洲 7 国 161 人物 / 186 任期 + 西亚/北非/中亚 8 国 159 人物 / 159 任期，人物与任期 `sourceRefs` 严格同步且不改变既有 `periods` 口径），将 `SOURCE_EVIDENCE_BUDGET.persons` 收紧至 **`270`**、`reigns` 收紧至 **`281`**，并维持 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 全维度为 `0`。新增 13 项经 Crossref API 实测核验的权威王表与断代专著 DOI（零悬空），移除 9 项实测 404、漏录君主或仅作博物馆词汇表/镜像站的旧来源，将 `source-dhm-hre` 剥离出神圣罗马帝国人物/任期、收窄 `source-wikipedia-holy-roman-emperors` 至表中确载的 34 位皇帝与 `source-castile-rulers` 至表内确有独立行的 9 位君主，更正 `source-safavid-rulers` 为 `tertiary`；全库总来源调整为 **`812`** 项并维持零重复 URL，同步更新 `source-imber-ottoman-empire-2009` 复核记录。详见[数据证据治理收口（六）审查记录](evidence-governance-world-rulers-eu-mena-closure.md)。
+
+阶段 6 · 数据证据治理收口（七）（2026-12-01，全库终局闭环）：完成南亚（含贵霜）、东南亚、东亚、非洲与美洲余下 **`22`** 个世界政权共 **`270`** 位人物与 **`281`** 条任期 **100% 全引用已定位**（人物与任期 `sourceRefs` 严格同步且不改变既有 `periods` 口径），将 `SOURCE_EVIDENCE_BUDGET.persons` 与 `reigns` 均收紧至 **`0`**，实现 `SOURCE_EVIDENCE_BUDGET` 与 `SOURCE_EVIDENCE_PARTIAL_BUDGET` **全维度归零锁定**，全库 171 实体、1608 人物、1647 任期、254 地理快照、6 空位、14 地区、190 关系与 58 事件共计 **3948** 条业务记录全部达成 **100% 全引用已定位**。新增 19 项经 Crossref API 实测核验的权威学术专著/辞书/编年史 DOI（零悬空），永久移除 15 项实测 404 失效、业余论坛维基、非完整王表或无剩余引用的旧来源，将 `source-mali-history`、`source-mughal-history`、`source-inflibnet-chola` 等 8 项泛化/局部旧源剥离出人物与任期，并将本批保留并经 MediaWiki API 实测核验的 13 项 Wikipedia 王表来源全部纳入 `NAMED_ENTRY_RULER_LISTS` 具名条目门禁；全库总来源调整为 **`816`** 项并继续维持零重复 URL。详见[数据证据治理收口（七）审查记录](evidence-governance-world-rulers-final-closure.md)。
 
 ## 8. 四层校验边界
 

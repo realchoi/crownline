@@ -74,10 +74,20 @@
       "description": "叶库诺·阿姆拉克，所罗门王朝主要皇帝序列中的统治人物。1270年前后推翻扎格维王朝，重建以所罗门血统为正统的埃塞俄比亚皇权。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Yekuno Amlak，1270—1285）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Yekuno Amlak，1270—1285）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Yekuno Amlak，1270—1285）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Yekuno Amlak（10 August 1270 – 19 June 1285）"
         }
       ]
     },
@@ -93,10 +103,20 @@
       "description": "阿姆达·塞翁一世，所罗门王朝主要皇帝序列中的统治人物。通过对外征伐与教会整合扩张帝国势力，被视为中世纪埃塞俄比亚最强盛的君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Amda Seyon I，1314—1344）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Amda Seyon I，1314—1344）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Amda Seyon I，1314—1344）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Amda Seyon I（1314–1344）"
         }
       ]
     },
@@ -112,10 +132,20 @@
       "description": "达维特一世，所罗门王朝主要皇帝序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Dawit I，1382—1413）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Dawit I，1382—1413）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Dawit I，1382—1413）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Dawit I（1382 – 6 October 1413）"
         }
       ]
     },
@@ -131,10 +161,20 @@
       "description": "札拉·雅各布，所罗门王朝主要皇帝序列中的统治人物。以宗教改革与中央集权著称，是15世纪埃塞俄比亚政治与教会史上的关键人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Zara Yaqob，1434—1468）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Zara Yaqob，1434—1468）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Zara Yaqob，1434—1468）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Zara Yaqob（19/20 June 1434 – 26 August 1468）"
         }
       ]
     },
@@ -151,10 +191,20 @@
       "description": "勒布纳·登格尔，所罗门王朝主要皇帝序列中的统治人物。在位期间与阿达勒苏丹国及葡萄牙势力发生多次冲突。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 16 (Chekroun & Hirsch: The Muslim-Christian Wars and the Oromo Expansion, ca. 1500–ca. 1560, pp. 454–476)：16世纪前半期埃塞俄比亚—阿达尔战争（Lebna Dengel，1508—1540）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：16世纪宗教战争与所罗门王朝守势（Lebna Dengel，1508—1540）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：16世纪阿达尔战争与王权转型（Lebna Dengel，1508—1540）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Dawit II or Libne Dengel（Lebna Dengel，1508 – 2 September 1540；注：维基表作 Dawit II or Libne Dengel）"
         }
       ]
     },
@@ -171,10 +221,20 @@
       "description": "加尔纳德沃斯，所罗门王朝主要皇帝序列中的统治人物。在对抗阿达勒与奥斯曼支持的穆斯林势力中重建部分帝国权威。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 16 (Chekroun & Hirsch: The Muslim-Christian Wars and the Oromo Expansion, ca. 1500–ca. 1560, pp. 454–476)：16世纪前半期埃塞俄比亚—阿达尔战争（Gelawdewos，1540—1559）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：16世纪宗教战争与所罗门王朝守势（Gelawdewos，1540—1559）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：16世纪阿达尔战争与王权转型（Gelawdewos，1540—1559）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Gelawdewos（3 September 1540 – 23 March 1559）"
         }
       ]
     },
@@ -190,10 +250,16 @@
       "description": "苏斯尼约斯一世，所罗门王朝主要皇帝序列中的统治人物。1620年代短暂改宗天主教，后恢复埃塞俄比亚正教，引发长期宗教与政治震荡。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Susenyos I，1607—1632）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Susenyos I，1607—1632）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Susenyos I（1606 – 17 September 1632；注：维基表起年作1606，本库主区间作1607—1632）"
         }
       ]
     },
@@ -210,10 +276,16 @@
       "description": "法西利德斯，所罗门王朝主要皇帝序列中的统治人物。1636年定都贡德尔，开启贡德尔时期相对稳定的宫廷政治。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Fasilides，1632—1667）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Fasilides，1632—1667）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Fasilides（1632 – 18 October 1667）"
         }
       ]
     },
@@ -230,10 +302,16 @@
       "description": "伊亚苏一世，所罗门王朝主要皇帝序列中的统治人物。贡德尔时期的重要君主，以军事胜利与宫廷文化著称。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Iyasu I，1682—1706）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Iyasu I，1682—1706）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Iyasu I（19 July 1682 – 13 October 1706）"
         }
       ]
     },
@@ -249,10 +327,16 @@
       "description": "伊亚苏二世，所罗门王朝主要皇帝序列中的统治人物。18世纪贡德尔宫廷政治的代表君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Iyasu II，1730—1755）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Iyasu II，1730—1755）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Iyasu II（19 September 1730 – 27 June 1755）"
         }
       ]
     }
@@ -284,10 +368,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Yekuno Amlak，1270—1285）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Yekuno Amlak，1270—1285）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Yekuno Amlak，1270—1285）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Yekuno Amlak（10 August 1270 – 19 June 1285）"
         }
       ],
       "confidence": "medium"
@@ -319,10 +413,20 @@
       "note": "1285—1314年间的叶格贝乌·塞翁、温德姆·阿拉德等君主未逐一列入；1314年阿姆达·塞翁即位前存在常见一年左右的年表浮动。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Amda Seyon I，1314—1344）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Amda Seyon I，1314—1344）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Amda Seyon I，1314—1344）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Amda Seyon I（1314–1344）"
         }
       ],
       "confidence": "medium"
@@ -353,10 +457,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Dawit I，1382—1413）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Dawit I，1382—1413）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Dawit I，1382—1413）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Dawit I（1382 – 6 October 1413）"
         }
       ],
       "confidence": "medium"
@@ -387,10 +501,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 3 (Ayenachew: Territorial Expansion and Administrative Evolution under the \"Solomonic\" Dynasty, pp. 57–85)：所罗门王朝复辟与中世纪扩张（Zara Yaqob，1434—1468）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：中世纪所罗门王朝诸帝（Zara Yaqob，1434—1468）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 2 (The Golden Age of the Solomonic Dynasty, to 1500, pp. 17–29)：1270—1500年所罗门王朝盛期（Zara Yaqob，1434—1468）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Zara Yaqob（19/20 June 1434 – 26 August 1468）"
         }
       ],
       "confidence": "medium"
@@ -422,10 +546,20 @@
       "note": "1468—1508年间的拜达·马里亚姆、埃斯肯德尔、阿姆达·塞翁二世与纳奥德等君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 16 (Chekroun & Hirsch: The Muslim-Christian Wars and the Oromo Expansion, ca. 1500–ca. 1560, pp. 454–476)：16世纪前半期埃塞俄比亚—阿达尔战争（Lebna Dengel，1508—1540）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：16世纪宗教战争与所罗门王朝守势（Lebna Dengel，1508—1540）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：16世纪阿达尔战争与王权转型（Lebna Dengel，1508—1540）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Dawit II or Libne Dengel（Lebna Dengel，1508 – 2 September 1540；注：维基表作 Dawit II or Libne Dengel）"
         }
       ],
       "confidence": "medium"
@@ -456,10 +590,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-kelly-medieval-ethiopia-2020",
+          "locator": "Ch. 16 (Chekroun & Hirsch: The Muslim-Christian Wars and the Oromo Expansion, ca. 1500–ca. 1560, pp. 454–476)：16世纪前半期埃塞俄比亚—阿达尔战争（Gelawdewos，1540—1559）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-cambridge-africa-v3-1977",
+          "locator": "Ch. 2 (Tamrat: Ethiopia, the Red Sea and the Horn, pp. 98–182)：16世纪宗教战争与所罗门王朝守势（Gelawdewos，1540—1559）"
+        },
+        {
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：16世纪阿达尔战争与王权转型（Gelawdewos，1540—1559）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Gelawdewos（3 September 1540 – 23 March 1559）"
         }
       ],
       "confidence": "medium"
@@ -491,10 +635,16 @@
       "note": "1559—1607年间的米纳斯、萨尔萨·登格尔、雅各布与苏斯尼约斯之间的若干君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Susenyos I，1607—1632）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Susenyos I，1607—1632）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Solomonic dynasty：Susenyos I（1606 – 17 September 1632；注：维基表起年作1606，本库主区间作1607—1632）"
         }
       ],
       "confidence": "medium"
@@ -525,10 +675,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Fasilides，1632—1667）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Fasilides，1632—1667）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Fasilides（1632 – 18 October 1667）"
         }
       ],
       "confidence": "medium"
@@ -560,10 +716,16 @@
       "note": "1667—1682年间的约翰内斯一世、伊亚苏一世（1682年前）等君主未逐一列入。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Iyasu I，1682—1706）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Iyasu I，1682—1706）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Iyasu I（19 July 1682 – 13 October 1706）"
         }
       ],
       "confidence": "medium"
@@ -595,10 +757,16 @@
       "note": "1706—1730年间的特沃德罗斯一世、贝扎布、伊亚苏一世（第二次）等君主未逐一列入；1755年后至1769年前仍有若干短 reign 未单列。",
       "sourceRefs": [
         {
-          "sourceId": "source-ethiopian-empire-history"
+          "sourceId": "source-cambridge-africa-v4-1975",
+          "locator": "Ch. 8 (Abir: Ethiopia and the Horn of Africa, pp. 537–577)：17—18世纪所罗门—贡德尔时期皇帝（Iyasu II，1730—1755）"
         },
         {
-          "sourceId": "source-ethiopian-empire-rulers"
+          "sourceId": "source-marcus-ethiopia-1994",
+          "locator": "Ch. 3 (The Decline of the Solomonic Dynasty, to 1769, pp. 30–47)：苏塞尼奥斯改宗危机与贡德尔时期（Iyasu II，1730—1755）"
+        },
+        {
+          "sourceId": "source-ethiopian-empire-rulers",
+          "locator": "§ Gondarine period：Iyasu II（19 September 1730 – 27 June 1755）"
         }
       ],
       "confidence": "medium"

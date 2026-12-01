@@ -63,10 +63,16 @@
       "description": "旃陀罗笈多一世，笈多帝国主要君主序列中的统治人物。他通过与栗呫毗公主鸠摩罗提毗的联姻扩张势力，并采用「摩诃罗阇提罗阇」（众王之王）称号，被视为笈多帝国的实际奠基者。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Chandragupta I，约320—约335）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Chandragupta I，约320—约335）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Chandragupta I（Altekar 320–330、Chhabra 305–325、Goyal 319–350、Thaplyal/Kumar 319–343；Family tree 作 c. 319–335/50）"
         }
       ]
     },
@@ -82,10 +88,16 @@
       "description": "沙摩陀罗笈多，笈多帝国主要君主序列中的统治人物。他通过大规模征伐吞并北印度诸国，并使东南沿海诸王称臣纳贡，被后世视为笈多最伟大的征服者之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Samudragupta，约335—约375）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Samudragupta，约335—约375）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Samudragupta（Altekar/Chhabra 330–370、Goyal 350、Thaplyal 344–374、Kumar 344–378；Family tree 作 c. 335/50–375）"
         }
       ]
     },
@@ -103,10 +115,16 @@
       "description": "旃陀罗笈多二世，笈多帝国主要君主序列中的统治人物。他灭西萨特拉普（西郡守）政权，将帝国势力延伸至印度西部，其统治时期以文化繁荣著称，号「超日王」（Vikramaditya）。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Chandragupta II，约375—约415）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Chandragupta II，约375—约415）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Chandragupta II（Altekar 375–412、Chhabra 375–414、Goyal 376–413、Thaplyal 376–412、Kumar 383–412；Family tree 作 c. 375–415）"
         }
       ]
     },
@@ -122,10 +140,16 @@
       "description": "鸠摩罗笈多一世，笈多帝国主要君主序列中的统治人物。他大体维持了继承自父辈的版图，在位晚期帝国可能已受到普舍耶密多罗或嚈哒势力的冲击。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta I，约415—约455）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta I，约415—约455）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta I（Kumaragupta I；Chhabra 414–455、Thaplyal 415–455、Altekar 416–450、Goyal 415–449、Kumar 407–450）"
         }
       ]
     },
@@ -141,10 +165,16 @@
       "description": "塞建陀笈多，笈多帝国主要君主序列中的统治人物。他击退了嚈哒（Huna）的入侵，一度重振笈多王朝的声势，通常被视为笈多最后一位伟大君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Skandagupta，约455—约467）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Skandagupta，约455—约467）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Skandagupta（Altekar/Goyal/Thaplyal 455–467、Chhabra 456–468、Kumar 449–468）"
         }
       ]
     },
@@ -160,10 +190,16 @@
       "description": "补罗笈多，笈多帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Purugupta，约467—约473）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Purugupta，约467—约473）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Purugupta（Altekar 468–470*、Thaplyal 467、Kumar 456；Family tree 作 c. 467–473）"
         }
       ]
     },
@@ -180,10 +216,16 @@
       "description": "鸠摩罗笈多二世，笈多帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta II，约473—约476）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta II，约473—约476）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta II alias Kramāditya（Kumaragupta II；Thaplyal 473–476、Altekar 472–475、Goyal 467–476、Kumar 470–476）"
         }
       ]
     },
@@ -199,10 +241,16 @@
       "description": "佛陀笈多，笈多帝国主要君主序列中的统治人物。他与曲女城（Kannauj）统治者关系密切，共同抵御阿尔匈嚈哒（Alchon Huns）对北印度平原的侵袭。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Budhagupta，约476—约495）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Budhagupta，约476—约495）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Budhagupta（Goyal/Thaplyal 476–494、Altekar 475–496、Kumar 476–488；Family tree 作 c. 476–495）"
         }
       ]
     },
@@ -219,10 +267,16 @@
       "description": "那罗僧诃笈多，笈多帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Narasimhagupta，约495—约530）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Narasimhagupta，约495—约530）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Narasiṁhagupta I（Altekar 470–472、Goyal 517、Thaplyal 510、Kumar 470–474）及 Narasiṁhagupta II alias Balāditya（Altekar 518–532、Kumar 518–532(?)；Narasimhagupta，Family tree 作 c. 495–530，注：学界对一世/二世合分存在争议）"
         }
       ]
     },
@@ -238,10 +292,16 @@
       "description": "鸠摩罗笈多三世，笈多帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta III，约530—约540）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta III，约530—约540）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta III（Kumaragupta III；Altekar 532–540、Goyal 532–550、Thaplyal ?–before 543、Kumar ?–543；Family tree 作 c. 530–540）"
         }
       ]
     },
@@ -258,10 +318,16 @@
       "description": "毗湿奴笈多，笈多帝国主要君主序列中的统治人物。他通常被视为笈多主系的末代君主，此后帝国版图萎缩解体。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Vishnugupta，约540—约550）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Vishnugupta，约540—约550）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Viṣṇugupta alias Candrāditya（Vishnugupta；Altekar 540–550、Goyal 532–550、Thaplyal 543、Kumar 540–543）"
         }
       ]
     }
@@ -294,10 +360,16 @@
       "note": "旃陀罗笈多一世的即位年有319年与320年两种通行说法，本条目采用约320年。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Chandragupta I，约320—约335）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Chandragupta I，约320—约335）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Chandragupta I（Altekar 320–330、Chhabra 305–325、Goyal 319–350、Thaplyal/Kumar 319–343；Family tree 作 c. 319–335/50）"
         }
       ],
       "confidence": "medium"
@@ -328,10 +400,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Samudragupta，约335—约375）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Samudragupta，约335—约375）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Samudragupta（Altekar/Chhabra 330–370、Goyal 350、Thaplyal 344–374、Kumar 344–378；Family tree 作 c. 335/50–375）"
         }
       ],
       "confidence": "medium"
@@ -362,10 +440,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Chandragupta II，约375—约415）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Chandragupta II，约375—约415）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Chandragupta II（Altekar 375–412、Chhabra 375–414、Goyal 376–413、Thaplyal 376–412、Kumar 383–412；Family tree 作 c. 375–415）"
         }
       ],
       "confidence": "medium"
@@ -396,10 +480,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta I，约415—约455）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta I，约415—约455）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta I（Kumaragupta I；Chhabra 414–455、Thaplyal 415–455、Altekar 416–450、Goyal 415–449、Kumar 407–450）"
         }
       ],
       "confidence": "medium"
@@ -430,10 +520,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Skandagupta，约455—约467）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Skandagupta，约455—约467）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Skandagupta（Altekar/Goyal/Thaplyal 455–467、Chhabra 456–468、Kumar 449–468）"
         }
       ],
       "confidence": "medium"
@@ -465,10 +561,16 @@
       "note": "塞建陀笈多之后的继承关系在史料中记载不一，本条目按通行序列收录，各年份均为约年。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Purugupta，约467—约473）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Purugupta，约467—约473）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Purugupta（Altekar 468–470*、Thaplyal 467、Kumar 456；Family tree 作 c. 467–473）"
         }
       ],
       "confidence": "medium"
@@ -499,10 +601,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta II，约473—约476）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta II，约473—约476）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta II alias Kramāditya（Kumaragupta II；Thaplyal 473–476、Altekar 472–475、Goyal 467–476、Kumar 470–476）"
         }
       ],
       "confidence": "medium"
@@ -533,10 +641,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Budhagupta，约476—约495）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Budhagupta，约476—约495）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Budhagupta（Goyal/Thaplyal 476–494、Altekar 475–496、Kumar 476–488；Family tree 作 c. 476–495）"
         }
       ],
       "confidence": "medium"
@@ -567,10 +681,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Narasimhagupta，约495—约530）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Narasimhagupta，约495—约530）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Narasiṁhagupta I（Altekar 470–472、Goyal 517、Thaplyal 510、Kumar 470–474）及 Narasiṁhagupta II alias Balāditya（Altekar 518–532、Kumar 518–532(?)；Narasimhagupta，Family tree 作 c. 495–530，注：学界对一世/二世合分存在争议）"
         }
       ],
       "confidence": "medium"
@@ -601,10 +721,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Kumaragupta III，约530—约540）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Kumaragupta III，约530—约540）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Kumāragupta III（Kumaragupta III；Altekar 532–540、Goyal 532–550、Thaplyal ?–before 543、Kumar ?–543；Family tree 作 c. 530–540）"
         }
       ],
       "confidence": "medium"
@@ -636,10 +762,16 @@
       "note": "毗湿奴笈多一般被视为笈多主系末代君主；此后摩揭陀一带的后笈多诸王（Later Guptas）与主系的关系尚存争议，未计入本条目。",
       "sourceRefs": [
         {
-          "sourceId": "source-gupta-history"
+          "sourceId": "source-agrawal-gupta-2016",
+          "locator": "Gupta Empire, pp. 1–11：笈多帝国君主世系与年代框架（Vishnugupta，约540—约550）"
         },
         {
-          "sourceId": "source-gupta-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：古典笈多王朝诸王兴衰（Vishnugupta，约540—约550）"
+        },
+        {
+          "sourceId": "source-gupta-rulers",
+          "locator": "§ List of rulers（并参照 § Family tree）：Viṣṇugupta alias Candrāditya（Vishnugupta；Altekar 540–550、Goyal 532–550、Thaplyal 543、Kumar 540–543）"
         }
       ],
       "confidence": "medium"

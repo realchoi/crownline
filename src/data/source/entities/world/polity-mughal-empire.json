@@ -68,10 +68,20 @@
       "description": "巴布尔，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Babur，1526—1530）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1 (Conquest and stability, pp. 6–28)：巴布尔1526年帕尼帕特建国至1530年逝世（Babur）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：巴布尔奠基莫卧儿帝国（Babur，1526—1530）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#1 Babur（21 April 1526 – 26 December 1530）"
         }
       ]
     },
@@ -86,10 +96,20 @@
       "description": "胡马雍，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Humayun，1530—1540及1555—1556，中隔苏尔王朝）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1 (Conquest and stability, pp. 6–28)：胡马雍两度在位与1540—1555年苏尔间歇期（Humayun）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：胡马雍流亡与1555年复辟（Humayun，1530—1540、1555—1556）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#2 及 (2) Humayun（26 December 1530 – 17 May 1540；Suri Interregnum 1540–1555；22 February 1555 – 27 January 1556）"
         }
       ]
     },
@@ -105,10 +125,20 @@
       "description": "阿克巴，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Akbar，1556—1605）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 2 (The new empire, pp. 29–57) 及 Ch. 3 (Autocratic centralism, pp. 58–78)：阿克巴帝国体制确立与扩张（Akbar，1556—1605）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：阿克巴大帝统治与帝国整合（Akbar，1556—1605）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#3 Akbar（11 February 1556 – 27 October 1605）"
         }
       ]
     },
@@ -123,10 +153,20 @@
       "description": "贾汉吉尔，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Jahangir，1605—1627；注：本库主区间作1606—1627）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 5 (Jahangir 1605–1627, pp. 94–118)：贾汉吉尔统治时期（Jahangir；注：Richards 与维基均作1605年11月即位，本库年度区间作1606—1627）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：贾汉吉尔统治时期（Jahangir，1605—1627；注：本库主区间作1606—1627）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#4 Jahangir（3 November 1605 – 28 October 1627；注：本库主区间作1606—1627）"
         }
       ]
     },
@@ -141,10 +181,20 @@
       "description": "沙贾汗，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Shah Jahan，1628—1658）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 6 (Shah Jahan 1628–1658, pp. 119–150)：沙贾汗统治与沙贾汗纳巴德建都（Shah Jahan，1628—1658）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：沙贾汗盛期统治（Shah Jahan，1628—1658）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#5 Shah Jahan（19 January 1628 – 31 July 1658）"
         }
       ]
     },
@@ -160,10 +210,20 @@
       "description": "奥朗则布，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Aurangzeb / Alamgir I，1658—1707）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 8 (Imperial expansion under Aurangzeb 1658–1689, pp. 165–184) 及 Ch. 11 (The Deccan Wars, pp. 225–252)：奥朗则布极盛扩张与德干战事（Aurangzeb，1658—1707）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：奥朗则布统治与1707年转折（Aurangzeb，1658—1707）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#6 Aurangzeb Alamgir（Aurangzeb，31 July 1658 – 3 March 1707）"
         }
       ]
     },
@@ -179,10 +239,24 @@
       "description": "巴哈杜尔·沙一世，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Bahadur Shah I / Shah Alam I，1707—1712）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281)：奥朗则布身后继位危机与巴哈杜尔·沙一世统治（Bahadur Shah I，1707—1712）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：18世纪初帝国转型期的巴哈杜尔·沙一世（Bahadur Shah I，1707—1712）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1707年后莫卧儿帝国衰微初期（Bahadur Shah I）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#8 Bahadur Shah（Bahadur Shah I，19 June 1707 – 27 February 1712；注：维基表作 Bahadur Shah）"
         }
       ]
     },
@@ -197,10 +271,24 @@
       "description": "法鲁赫西亚尔，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Farrukhsiyar，1713—1719）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281)：法鲁赫希亚尔在位与赛义德兄弟专权（Farrukhsiyar，1713—1719）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：1713—1719年法鲁赫希亚尔统治与朝政危机（Farrukhsiyar）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1717年特许状与晚期莫卧儿分权（Farrukhsiyar）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#10 Farrukhsiyar（11 February 1713 – 28 February 1719）"
         }
       ]
     },
@@ -215,10 +303,28 @@
       "description": "穆罕默德·沙，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Muhammad Shah，1719—1748）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281) 及 Conclusion (pp. 282–297)：穆罕默德·沙1719年即位及1720年后帝国解体重心（Muhammad Shah）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：穆罕默德·沙统治与1739年纳迪尔沙劫掠德里（Muhammad Shah，1719—1748）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：区域邦国独立与1739年德里之劫（Muhammad Shah，1719—1748）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1739年纳迪尔沙入侵后的沙贾汗纳巴德皇廷（Muhammad Shah）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#13 Muhammad Shah（27 September 1719 – 26 April 1748）"
         }
       ]
     },
@@ -233,10 +339,24 @@
       "description": "艾哈迈德·沙·巴哈杜尔，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Ahmad Shah Bahadur，1748—1754）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：18世纪中叶晚期莫卧儿皇廷与阿赫迈德·沙·巴哈杜尔（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：18世纪中叶莫卧儿王权危机（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1739年后德里皇廷变迁（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#14 Ahmad Shah Bahadur（29 April 1748 – 2 June 1754）"
         }
       ]
     },
@@ -251,10 +371,24 @@
       "description": "阿拉姆吉尔二世，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Alamgir II，1754—1759）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：阿拉姆吉尔二世时期德里政治与马拉塔/杜兰尼干预（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1750年代普拉西战役前后的莫卧儿皇廷（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：德里皇廷动荡与阿拉姆吉尔二世（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#15 Alamgir II（3 June 1754 – 29 November 1759）"
         }
       ]
     },
@@ -269,10 +403,24 @@
       "description": "沙阿拉姆二世，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Shah Alam II，1759/1760—1806）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：沙·阿拉姆二世、1765年孟加拉迪瓦尼敕令与1803年英军进驻德里（Shah Alam II，1760—1806）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (pp. 29–55) 及 Ch. 3 (The East India Company Raj, 1772–1850, pp. 56–91)：沙·阿拉姆二世与东印度公司权力转移（Shah Alam II，1760—1806）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：18世纪后期至1803年德里皇廷（Shah Alam II）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#17 及 (17) Shah Alam II（10 October 1760 – 31 July 1788 及 16 October 1788 – 19 November 1806，中隔 #18 Jahan Shah 短暂篡位；本库合记为1760—1806连续区间）"
         }
       ]
     },
@@ -287,10 +435,24 @@
       "description": "阿克巴二世，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Akbar II，1806—1837）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：东印度公司保护下的德里皇廷与阿克巴二世（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 3 (The East India Company Raj, 1772–1850, pp. 56–91)：公司治下德里莫卧儿礼仪权威（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：19世纪前期红堡皇廷（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#19 Akbar Shah II（Akbar II，19 November 1806 – 28 September 1837；注：维基表作 Akbar Shah II）"
         }
       ]
     },
@@ -306,10 +468,24 @@
       "description": "巴哈杜尔·沙二世，莫卧儿帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝末代皇帝王表（Bahadur Shah II / Zafar，1837—1857）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：巴哈杜尔·沙二世与1857年大起义后王朝废黜（Bahadur Shah II，1837—1857）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 3 (pp. 56–91) 及 Ch. 4 (Revolt, the Modern State, and Colonized Subjects, 1848–1885, pp. 92–122)：1857年起义与巴哈杜尔·沙二世退位流放（Bahadur Shah II，1837—1857）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1857年沙贾汗纳巴德莫卧儿皇廷终结（Bahadur Shah II）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#20 Bahadur Shah II（28 September 1837 – 21 September 1857）"
         }
       ]
     }
@@ -338,10 +514,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Babur，1526—1530）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1 (Conquest and stability, pp. 6–28)：巴布尔1526年帕尼帕特建国至1530年逝世（Babur）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：巴布尔奠基莫卧儿帝国（Babur，1526—1530）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#1 Babur（21 April 1526 – 26 December 1530）"
         }
       ],
       "confidence": "medium"
@@ -380,10 +566,20 @@
       "note": "胡马雍在1540年失去德里与阿格拉，1555年在波斯支持下复辟；两段在位在同一王朝实体下合并展示。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Humayun，1530—1540及1555—1556，中隔苏尔王朝）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 1 (Conquest and stability, pp. 6–28)：胡马雍两度在位与1540—1555年苏尔间歇期（Humayun）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：胡马雍流亡与1555年复辟（Humayun，1530—1540、1555—1556）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#2 及 (2) Humayun（26 December 1530 – 17 May 1540；Suri Interregnum 1540–1555；22 February 1555 – 27 January 1556）"
         }
       ],
       "confidence": "medium"
@@ -411,10 +607,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Akbar，1556—1605）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 2 (The new empire, pp. 29–57) 及 Ch. 3 (Autocratic centralism, pp. 58–78)：阿克巴帝国体制确立与扩张（Akbar，1556—1605）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：阿克巴大帝统治与帝国整合（Akbar，1556—1605）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#3 Akbar（11 February 1556 – 27 October 1605）"
         }
       ],
       "confidence": "medium"
@@ -443,10 +649,20 @@
       "note": "贾汉吉尔于1605年末继位；为避免年度闭区间快照在1605年同时命中阿克巴与贾汉吉尔，这里将其完整在位年从1606年起算。",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Jahangir，1605—1627；注：本库主区间作1606—1627）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 5 (Jahangir 1605–1627, pp. 94–118)：贾汉吉尔统治时期（Jahangir；注：Richards 与维基均作1605年11月即位，本库年度区间作1606—1627）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：贾汉吉尔统治时期（Jahangir，1605—1627；注：本库主区间作1606—1627）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#4 Jahangir（3 November 1605 – 28 October 1627；注：本库主区间作1606—1627）"
         }
       ],
       "confidence": "medium"
@@ -474,10 +690,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Shah Jahan，1628—1658）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 6 (Shah Jahan 1628–1658, pp. 119–150)：沙贾汗统治与沙贾汗纳巴德建都（Shah Jahan，1628—1658）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：沙贾汗盛期统治（Shah Jahan，1628—1658）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#5 Shah Jahan（19 January 1628 – 31 July 1658）"
         }
       ],
       "confidence": "medium"
@@ -505,10 +731,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Aurangzeb / Alamgir I，1658—1707）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 8 (Imperial expansion under Aurangzeb 1658–1689, pp. 165–184) 及 Ch. 11 (The Deccan Wars, pp. 225–252)：奥朗则布极盛扩张与德干战事（Aurangzeb，1658—1707）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：奥朗则布统治与1707年转折（Aurangzeb，1658—1707）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#6 Aurangzeb Alamgir（Aurangzeb，31 July 1658 – 3 March 1707）"
         }
       ],
       "confidence": "medium"
@@ -536,10 +772,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Bahadur Shah I / Shah Alam I，1707—1712）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281)：奥朗则布身后继位危机与巴哈杜尔·沙一世统治（Bahadur Shah I，1707—1712）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：18世纪初帝国转型期的巴哈杜尔·沙一世（Bahadur Shah I，1707—1712）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1707年后莫卧儿帝国衰微初期（Bahadur Shah I）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#8 Bahadur Shah（Bahadur Shah I，19 June 1707 – 27 February 1712；注：维基表作 Bahadur Shah）"
         }
       ],
       "confidence": "medium"
@@ -567,10 +817,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Farrukhsiyar，1713—1719）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281)：法鲁赫希亚尔在位与赛义德兄弟专权（Farrukhsiyar，1713—1719）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：1713—1719年法鲁赫希亚尔统治与朝政危机（Farrukhsiyar）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1717年特许状与晚期莫卧儿分权（Farrukhsiyar）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#10 Farrukhsiyar（11 February 1713 – 28 February 1719）"
         }
       ],
       "confidence": "medium"
@@ -598,10 +862,28 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Muhammad Shah，1719—1748）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-richards-mughal-empire-1993",
+          "locator": "Ch. 12 (Imperial decline and collapse, 1707–1720, pp. 253–281) 及 Conclusion (pp. 282–297)：穆罕默德·沙1719年即位及1720年后帝国解体重心（Muhammad Shah）"
+        },
+        {
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：穆罕默德·沙统治与1739年纳迪尔沙劫掠德里（Muhammad Shah，1719—1748）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：区域邦国独立与1739年德里之劫（Muhammad Shah，1719—1748）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1739年纳迪尔沙入侵后的沙贾汗纳巴德皇廷（Muhammad Shah）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#13 Muhammad Shah（27 September 1719 – 26 April 1748）"
         }
       ],
       "confidence": "medium"
@@ -629,10 +911,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Ahmad Shah Bahadur，1748—1754）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：18世纪中叶晚期莫卧儿皇廷与阿赫迈德·沙·巴哈杜尔（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：18世纪中叶莫卧儿王权危机（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1739年后德里皇廷变迁（Ahmad Shah Bahadur，1748—1754）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#14 Ahmad Shah Bahadur（29 April 1748 – 2 June 1754）"
         }
       ],
       "confidence": "medium"
@@ -660,10 +956,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Alamgir II，1754—1759）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：阿拉姆吉尔二世时期德里政治与马拉塔/杜兰尼干预（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (Mughal Twilight: The Emergence of Regional States and the East India Company, pp. 29–55)：1750年代普拉西战役前后的莫卧儿皇廷（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：德里皇廷动荡与阿拉姆吉尔二世（Alamgir II，1754—1759）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#15 Alamgir II（3 June 1754 – 29 November 1759）"
         }
       ],
       "confidence": "medium"
@@ -691,10 +1001,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Shah Alam II，1759/1760—1806）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：沙·阿拉姆二世、1765年孟加拉迪瓦尼敕令与1803年英军进驻德里（Shah Alam II，1760—1806）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 2 (pp. 29–55) 及 Ch. 3 (The East India Company Raj, 1772–1850, pp. 56–91)：沙·阿拉姆二世与东印度公司权力转移（Shah Alam II，1760—1806）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：18世纪后期至1803年德里皇廷（Shah Alam II）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#17 及 (17) Shah Alam II（10 October 1760 – 31 July 1788 及 16 October 1788 – 19 November 1806，中隔 #18 Jahan Shah 短暂篡位；本库合记为1760—1806连续区间）"
         }
       ],
       "confidence": "medium"
@@ -722,10 +1046,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝王表（Akbar II，1806—1837）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：东印度公司保护下的德里皇廷与阿克巴二世（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 3 (The East India Company Raj, 1772–1850, pp. 56–91)：公司治下德里莫卧儿礼仪权威（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：19世纪前期红堡皇廷（Akbar II，1806—1837）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#19 Akbar Shah II（Akbar II，19 November 1806 – 28 September 1837；注：维基表作 Akbar Shah II）"
         }
       ],
       "confidence": "medium"
@@ -753,10 +1091,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-mughal-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 16 (Afghanistan and the Indian Subcontinent, pp. 296–343)：莫卧儿王朝末代皇帝王表（Bahadur Shah II / Zafar，1837—1857）"
         },
         {
-          "sourceId": "source-mughal-rulers"
+          "sourceId": "source-fisher-mughal-oreah-2019",
+          "locator": "The Mughal Empire：巴哈杜尔·沙二世与1857年大起义后王朝废黜（Bahadur Shah II，1837—1857）"
+        },
+        {
+          "sourceId": "source-metcalf-modern-india-2012",
+          "locator": "Ch. 3 (pp. 56–91) 及 Ch. 4 (Revolt, the Modern State, and Colonized Subjects, 1848–1885, pp. 92–122)：1857年起义与巴哈杜尔·沙二世退位流放（Bahadur Shah II，1837—1857）"
+        },
+        {
+          "sourceId": "source-blake-shahjahanabad-1991",
+          "locator": "Ch. 6 (Aftermath of imperium, 1739–1857, pp. 161–182)：1857年沙贾汗纳巴德莫卧儿皇廷终结（Bahadur Shah II）"
+        },
+        {
+          "sourceId": "source-mughal-rulers",
+          "locator": "§ List of emperors：#20 Bahadur Shah II（28 September 1837 – 21 September 1857）"
         }
       ],
       "confidence": "medium"

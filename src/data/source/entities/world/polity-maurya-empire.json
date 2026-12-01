@@ -65,10 +65,16 @@
       "description": "旃陀罗笈多·孔雀，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 1 (The Background and the Source, pp. 1–24) 及 Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69)：孔雀帝国早期君主与年代考订（Chandragupta Maurya，约前322—前297）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Chandragupta Maurya，约前322—前297）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Chandragupta Maurya（322–297 BCE）"
         }
       ]
     },
@@ -83,10 +89,16 @@
       "description": "宾头娑罗，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 1 (The Background and the Source, pp. 1–24) 及 Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69)：孔雀帝国早期君主与年代考订（Bindusara，前297—前273）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Bindusara，前297—前273）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Bindusara（297–273 BCE）"
         }
       ]
     },
@@ -102,10 +114,16 @@
       "description": "阿育王，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69) 及 Ch. 5 (The Policy of Dhamma, pp. 173–227)：阿育王即位与加冕年代考订（Ashoka，约前273—前232）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Ashoka，约前273—前232）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Ashoka（268–232 BCE 加冕纪年口径；注：本库主区间按即位争位始年起作约前273—前232）"
         }
       ]
     },
@@ -120,10 +138,16 @@
       "description": "达沙罗陀·孔雀，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Dasharatha Maurya，前232—前224）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Dasharatha Maurya，前232—前224）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Dasharatha Maurya（232–224 BCE）"
         }
       ]
     },
@@ -138,10 +162,16 @@
       "description": "三波罗帝，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Samprati，前224—前215）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Samprati，前224—前215）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Samprati（224–215 BCE）"
         }
       ]
     },
@@ -156,10 +186,16 @@
       "description": "沙利叔迦，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Shalishuka，前215—前202）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Shalishuka，前215—前202）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Shalishuka（215–202 BCE）"
         }
       ]
     },
@@ -174,10 +210,16 @@
       "description": "提婆伐摩，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Devavarman，前202—前195）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Devavarman，前202—前195）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Devavarman（202–195 BCE）"
         }
       ]
     },
@@ -192,10 +234,16 @@
       "description": "沙多檀婆，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Shatadhanvan，前195—前187）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Shatadhanvan，前195—前187）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Shatadhanvan（195–187 BCE）"
         }
       ]
     },
@@ -211,10 +259,16 @@
       "description": "布里哈德罗陀，孔雀帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Brihadratha Maurya，前187—前185）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Brihadratha Maurya，前187—前185）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Brihadratha（Brihadratha Maurya；表栏作 187–184 BCE，同栏注释记前185年被普沙密多罗·巽伽推翻，本库主区间作前187—前185）"
         }
       ]
     }
@@ -244,10 +298,16 @@
       "note": "旃陀罗笈多建立孔雀帝国的时间常见前322年与前321年两种写法；此处按通行王朝年表以约前322年记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 1 (The Background and the Source, pp. 1–24) 及 Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69)：孔雀帝国早期君主与年代考订（Chandragupta Maurya，约前322—前297）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Chandragupta Maurya，约前322—前297）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Chandragupta Maurya（322–297 BCE）"
         }
       ],
       "confidence": "medium"
@@ -275,10 +335,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 1 (The Background and the Source, pp. 1–24) 及 Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69)：孔雀帝国早期君主与年代考订（Bindusara，前297—前273）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Bindusara，前297—前273）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Bindusara（297–273 BCE）"
         }
       ],
       "confidence": "medium"
@@ -307,10 +373,16 @@
       "note": "资料常将阿育王的即位与加冕分别记为约前273年与前268年；此处按王朝承袭口径把其在位起点前移到约前273年。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 2 (Early Life, Accession, and Chronology of the Reign of Aśoka, pp. 25–69) 及 Ch. 5 (The Policy of Dhamma, pp. 173–227)：阿育王即位与加冕年代考订（Ashoka，约前273—前232）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Ashoka，约前273—前232）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Ashoka（268–232 BCE 加冕纪年口径；注：本库主区间按即位争位始年起作约前273—前232）"
         }
       ],
       "confidence": "medium"
@@ -338,10 +410,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Dasharatha Maurya，前232—前224）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Dasharatha Maurya，前232—前224）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Dasharatha Maurya（232–224 BCE）"
         }
       ],
       "confidence": "medium"
@@ -369,10 +447,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Samprati，前224—前215）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Samprati，前224—前215）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Samprati（224–215 BCE）"
         }
       ],
       "confidence": "medium"
@@ -400,10 +484,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Shalishuka，前215—前202）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Shalishuka，前215—前202）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Shalishuka（215–202 BCE）"
         }
       ],
       "confidence": "medium"
@@ -431,10 +521,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Devavarman，前202—前195）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Devavarman，前202—前195）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Devavarman（202–195 BCE）"
         }
       ],
       "confidence": "medium"
@@ -462,10 +558,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Shatadhanvan，前195—前187）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Shatadhanvan，前195—前187）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Shatadhanvan（195–187 BCE）"
         }
       ],
       "confidence": "medium"
@@ -494,10 +596,16 @@
       "note": "末王被弑年份常见前185年与前184年两种写法；此处依帝国终结于前185年的通行口径记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-maurya-history"
+          "sourceId": "source-thapar-asoka-2012",
+          "locator": "Ch. 6 (The Later Mauryas, pp. 228–246) 及 Ch. 7 (The Decline of the Mauryas, pp. 247–266)：阿育王之后孔雀晚期君主世系与衰落（Brihadratha Maurya，前187—前185）"
         },
         {
-          "sourceId": "source-maurya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 2 (The Great Ancient Empires, pp. 27–76)：孔雀帝国世系与政治演变（Brihadratha Maurya，前187—前185）"
+        },
+        {
+          "sourceId": "source-maurya-rulers",
+          "locator": "§ List of emperors：Brihadratha（Brihadratha Maurya；表栏作 187–184 BCE，同栏注释记前185年被普沙密多罗·巽伽推翻，本库主区间作前187—前185）"
         }
       ],
       "confidence": "medium"

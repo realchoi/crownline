@@ -27,7 +27,7 @@ Crownline（王冠纪）是一个面向全球历史的交互式王朝图谱项�
 - 支持传统纪年输入、逐年增减和连续滑杆，跨公元前后时自动跳过公元 0 年
 - 时间点结果将真实政权与历史分期背景分开，并提示约年、争议与端点口径；卡片按主线王朝、主要并立政权、区域政权依次排列，同类按起始年代，阶段与地区合并为一行不重复，对比入口位于卡片右上角；当年没有历史分期时背景区收为一行说明
 - 政权详情在全览模式展示可筛选、可展开的已收录统治序列，并披露正式统治者覆盖政权年、未知年份与区间；时间点模式聚焦指定年份的在位者、共治者、摄政者与争位者
-- 71 个中国政权与 89 个世界政权已接入统治者任期；当前数据集累计 171 个实体、1608 位人物、1647 条任期、190 条关系、58 个事件、254 条地理快照、0 条疆域快照与 812 项来源，数据契约为 v5。关系案例涉及 141 个政权并覆盖全部 13 个顶层地区；大津巴布韦王国与特奥蒂瓦坎的结论见 [统治者资料缺口审查](docs/ruler-gap-review.md)，夏的地图结论见 [地理点位缺口审查](docs/geography-gap-review.md)。
+- 71 个中国政权与 89 个世界政权已接入统治者任期；当前数据集累计 171 个实体、1608 位人物、1647 条任期、190 条关系、58 个事件、254 条地理快照、0 条疆域快照与 816 项来源，数据契约为 v5。关系案例涉及 141 个政权并覆盖全部 13 个顶层地区；大津巴布韦王国与特奥蒂瓦坎的结论见 [统治者资料缺口审查](docs/ruler-gap-review.md)，夏的地图结论见 [地理点位缺口审查](docs/geography-gap-review.md)。
 - 68 个有可靠本地名称的实体会在详情、地图聚合与对比中显示原名，并携带语言标签与文字方向；无法可靠恢复历史自称的条目保持缺省
 - 支持名称、别名、年份和说明搜索，以及展示类别筛选
 - 点击时间条查看存在区间、政权形态、地区、校订说明、统治者与可追溯来源；中断或复立政权可显示多个存在区间
@@ -120,14 +120,14 @@ npm run preview
 
 <!-- crownline-data-stats:start -->
 
-当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、812 项来源。
+当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、816 项来源。
 <!-- crownline-data-stats:end -->
 
 `src/data/source/coverage/coverage-review.json` 是工具侧人工审查目录，不进入浏览器运行时数据。覆盖报告 v4 对统治者详情、本地名称和地理维度分别给出 `available`、`reviewed-unavailable`、`not-applicable`、`pending-review` 四种状态；已有业务数据自动为 `available`，缺少记录且没有审查条目则为 `pending-review`。`reviewed-unavailable` 表示当前审查后无法可靠补充，不表示历史上不存在；`not-applicable` 不进入适用分母。关系只报告已收录案例的类型、可信度、参与政权和顶层地区分布，参与比例不是关系完成率。
 
 覆盖报告 v4 另有 `temporalCoverage`、全记录类型的 `sourceReferenceQuality` 与 `globalCoverageMatrix`，分别报告逐年资料覆盖、来源定位缺口，以及六个时代段和顶层地区的政权分布。`boundaryEvidence` 汇总生产疆域的批准、退役和归档情况。报告不进入浏览器包；运行时数据契约仍为 v5。全球扩充顺序见 [全球政权覆盖矩阵](docs/global-coverage-plan.md)，分期地理审查见 [第二批分期地图点位审查](docs/archive/temporal-geography-p1-review.md)。
 
-地理来源定位审查已为原 100 条完全缺少定位的基线点位建立证据账本，并已全部核查闭环（`100 verified / 0 pending-evidence`）。当前全部 **171 个实体（168 个政权 + 3 个历史分期）**、**254 条生产点位（105 条中国 + 149 条世界）**、**71 个中国政权全部 470 位人物与 470 条任期**，以及 **欧洲、西亚、北非与帖木儿 15 个世界政权全部 320 位人物与 345 条任期**均已实现 **100% 全引用已定位**（`entities`、`geographicSnapshots` 无定位 `0`、部分定位 `0`，零 `source-cn-chronology-table` 与 `source-geonames` 生产残留）；全部 14 个历史地区、6 条保留空位、190 条关系与 58 个事件均已实现零无定位，历史误链及失效机构来源已完成专项审计清债，全库 812 项来源维持零重复 URL，无定位人物与任期预算分别收紧至 **270** 与 **281** 条（余下缺口全部位于其余 22 个世界政权，且人物与任期部分定位预算锁定为 `0`）。详见 [第一批](docs/archive/source-evidence-p0.md)、[第二批](docs/archive/source-evidence-p0-2.md)、[第三批](docs/archive/source-evidence-p0-3.md)、[第四批](docs/archive/source-evidence-p0-4.md) 来源定位、[数据证据治理收口（一）](docs/evidence-governance-world-geo-vacancies.md)、[数据证据治理收口（二）](docs/evidence-governance-china-geo-closure.md)、[数据证据治理收口（三）](docs/evidence-governance-world-geo-partial-closure.md)、[数据证据治理收口（四）](docs/evidence-governance-entities-closure.md)、[数据证据治理收口（五）](docs/evidence-governance-china-rulers-closure.md) 与 [数据证据治理收口（六）](docs/evidence-governance-world-rulers-eu-mena-closure.md)。未定位不表示记录已判错，也不能用通用来源页自动补齐。
+地理来源定位审查已为原 100 条完全缺少定位的基线点位建立证据账本，并已全部核查闭环（`100 verified / 0 pending-evidence`）。当前全库全部 **3948 条业务记录**——包括 **171 个实体（168 个政权 + 3 个历史分期，含替代口径）**、**1608 位人物**、**1647 条任期**、**254 条生产点位（105 条中国 + 149 条世界）**、**6 条保留空位**、**14 个历史地区**、**190 条关系**与 **58 个事件**——均已实现 **100% 全引用已定位**（`SOURCE_EVIDENCE_BUDGET` 与 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 全维度归零锁定，零 `source-cn-chronology-table` 与 `source-geonames` 生产残留）；历史误链、404 失效与非完整王表旧源已完成专项审计清债，全库 **816** 项来源维持零重复 URL。详见 [第一批](docs/archive/source-evidence-p0.md)、[第二批](docs/archive/source-evidence-p0-2.md)、[第三批](docs/archive/source-evidence-p0-3.md)、[第四批](docs/archive/source-evidence-p0-4.md) 来源定位、[数据证据治理收口（一）](docs/evidence-governance-world-geo-vacancies.md)、[数据证据治理收口（二）](docs/evidence-governance-china-geo-closure.md)、[数据证据治理收口（三）](docs/evidence-governance-world-geo-partial-closure.md)、[数据证据治理收口（四）](docs/evidence-governance-entities-closure.md)、[数据证据治理收口（五）](docs/evidence-governance-china-rulers-closure.md)、[数据证据治理收口（六）](docs/evidence-governance-world-rulers-eu-mena-closure.md) 与 [数据证据治理收口（七）](docs/evidence-governance-world-rulers-final-closure.md)。未定位不表示记录已判错，也不能用通用来源页自动补齐。
 
 实体分片中的 `order` 是唯一正整数，控制聚合后的稳定顺序。现有记录以 10 为间隔；插入记录时优先使用相邻值之间的空位。所有分片仍共享全局 ID 命名空间，跨文件引用只能使用稳定 ID。
 

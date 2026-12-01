@@ -64,7 +64,16 @@
       "description": "跋陀罗跋摩一世，占婆王国通行君主年表中的统治人物。四世纪在位，以美山地区印度教建筑与铭文著称，通常被视为占婆早期有明确史料支撑的重要君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Bhadravarman I（约380—约413；美山早期梵文与占语碑铭所见君主）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Bhadravarman I，约380—约413）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137)：占婆早期王统与史料框架（Bhadravarman I，约380—约413）"
         }
       ]
     },
@@ -79,7 +88,16 @@
       "description": "辛哈跋摩二世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Simhavarman II（约875—约900；注：本库区间约875—900对应同阳王朝因陀罗跋摩二世/阇耶僧伽跋摩一世时代，碑铭所称 Jaya Simhavarman II 实居1041—1044，存传统王表编号与年代偏移）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Simhavarman II，约875—约900）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137)：占婆早期王统与史料框架（Simhavarman II，约875—约900）"
         }
       ]
     },
@@ -94,7 +112,16 @@
       "description": "阇耶因陀罗跋摩一世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Indravarman I（986—1007；注：碑铭所称 Jaya Indravarman I 在位约959—965，989—1007年为 Harivarman II 与 Yang Pu Ku Vijaya 时期，本库沿用旧综合表口径并在此披露差异）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Indravarman I，986—1007）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Indravarman I，986—1007）"
         }
       ]
     },
@@ -109,7 +136,16 @@
       "description": "哈里跋摩四世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Harivarman IV（1074—1080；11世纪后期重振毗阇耶与同阳政治中心（碑铭多作1074—1080/1081））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Harivarman IV，1074—1080）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Harivarman IV，1074—1080）"
         }
       ]
     },
@@ -124,7 +160,16 @@
       "description": "阇耶波罗摩湿伐罗跋摩一世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Paramesvaravarman I（1080—1107；注：碑铭所称 Jaya Paramesvaravarman I 实居1044—1060，1080—1113年为 Jaya Indravarman II 与 Paramabodhisattva 时期，存传统王表编号错位）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Paramesvaravarman I，1080—1107）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Paramesvaravarman I，1080—1107）"
         }
       ]
     },
@@ -139,7 +184,16 @@
       "description": "阇耶哈里跋摩一世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Harivarman I（1147—1167；击退高棉入侵并重建毗阇耶统治（碑铭约1147—1166/1167））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Harivarman I，1147—1167）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Harivarman I，1147—1167）"
         }
       ]
     },
@@ -154,7 +208,16 @@
       "description": "因陀罗跋摩六世，占婆王国通行君主年表中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Indravarman VI（1294—1318；注：碑铭所称 Indravarman VI（巴的赖）实居约1400—1441，1288—1318年为 Jaya Simhavarman III（制旻）、IV（制至）与制能时期，存编号与年代偏移）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Indravarman VI，1294—1318）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Whitmore (The Last Great King of Classical Southeast Asia: \"Chế Bồng Nga\" and Fourteenth-century Champa, pp. 168–203；含14世纪初越占互动背景)：13—14世纪占婆王统及本库1294—1318与1400—1441编号口径差异（Indravarman VI）"
         }
       ]
     },
@@ -170,7 +233,16 @@
       "description": "制蓬峨，占婆王国通行君主年表中的统治人物。十四世纪后期曾多次率军袭击越南北方，是占婆晚期最具军事影响力的君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Che Bong Nga（1360—1390；14世纪后期占婆强主制蓬峨（越南史料称 Chế Bồng Nga，多次北伐大越并于1390年阵亡））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Che Bong Nga，1360—1390）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Whitmore (The Last Great King of Classical Southeast Asia: \"Chế Bồng Nga\" and Fourteenth-century Champa, pp. 168–203) 及 Lockhart (pp. 1–53)：14世纪后期占婆强主制蓬峨与越占战事（Che Bong Nga，1360—1390）"
         }
       ]
     },
@@ -185,7 +257,16 @@
       "description": "阇耶辛哈跋摩六世，占婆王国通行君主年表中的统治人物。1471年毗阇耶陷落时在位，通常被视为占婆独立王国末代君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Simhavarman VI（约1446—1471；注：1446—1471年毗阇耶陷落前夕先后历摩诃贲该、摩诃贵来、盘罗茶全等王，本库以该名号概括末期王统并披露与越/明史料名称差异）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Simhavarman VI，约1446—1471）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53)：15世纪毗阇耶晚期王统与1471年陷落史学述评（Jaya Simhavarman VI，约1446—1471）"
         }
       ]
     }
@@ -215,7 +296,16 @@
       "note": "四世纪早期君主，在位年份按通行约年收录。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Bhadravarman I（约380—约413；美山早期梵文与占语碑铭所见君主）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Bhadravarman I，约380—约413）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137)：占婆早期王统与史料框架（Bhadravarman I，约380—约413）"
         }
       ],
       "confidence": "medium"
@@ -243,7 +333,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Simhavarman II（约875—约900；注：本库区间约875—900对应同阳王朝因陀罗跋摩二世/阇耶僧伽跋摩一世时代，碑铭所称 Jaya Simhavarman II 实居1041—1044，存传统王表编号与年代偏移）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Simhavarman II，约875—约900）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137)：占婆早期王统与史料框架（Simhavarman II，约875—约900）"
         }
       ],
       "confidence": "medium"
@@ -271,7 +370,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Indravarman I（986—1007；注：碑铭所称 Jaya Indravarman I 在位约959—965，989—1007年为 Harivarman II 与 Yang Pu Ku Vijaya 时期，本库沿用旧综合表口径并在此披露差异）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Indravarman I，986—1007）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Indravarman I，986—1007）"
         }
       ],
       "confidence": "medium"
@@ -299,7 +407,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Harivarman IV（1074—1080；11世纪后期重振毗阇耶与同阳政治中心（碑铭多作1074—1080/1081））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Harivarman IV，1074—1080）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Harivarman IV，1074—1080）"
         }
       ],
       "confidence": "medium"
@@ -327,7 +444,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Paramesvaravarman I（1080—1107；注：碑铭所称 Jaya Paramesvaravarman I 实居1044—1060，1080—1113年为 Jaya Indravarman II 与 Paramabodhisattva 时期，存传统王表编号错位）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Paramesvaravarman I，1080—1107）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Paramesvaravarman I，1080—1107）"
         }
       ],
       "confidence": "medium"
@@ -355,7 +481,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Harivarman I（1147—1167；击退高棉入侵并重建毗阇耶统治（碑铭约1147—1166/1167））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Harivarman I，1147—1167）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Momoki Shiro (\"Mandala Champa\" Seen from Chinese Sources, pp. 120–137) 及 Wade (The \"Account of Champa\" in the Song Huiyao Jigao, pp. 138–167)：10—12世纪占婆诸王与宋朝朝贡记录（Jaya Harivarman I，1147—1167）"
         }
       ],
       "confidence": "medium"
@@ -383,7 +518,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Indravarman VI（1294—1318；注：碑铭所称 Indravarman VI（巴的赖）实居约1400—1441，1288—1318年为 Jaya Simhavarman III（制旻）、IV（制至）与制能时期，存编号与年代偏移）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Indravarman VI，1294—1318）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53) 及 Whitmore (The Last Great King of Classical Southeast Asia: \"Chế Bồng Nga\" and Fourteenth-century Champa, pp. 168–203；含14世纪初越占互动背景)：13—14世纪占婆王统及本库1294—1318与1400—1441编号口径差异（Indravarman VI）"
         }
       ],
       "confidence": "medium"
@@ -411,7 +555,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Che Bong Nga（1360—1390；14世纪后期占婆强主制蓬峨（越南史料称 Chế Bồng Nga，多次北伐大越并于1390年阵亡））"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Che Bong Nga，1360—1390）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Whitmore (The Last Great King of Classical Southeast Asia: \"Chế Bồng Nga\" and Fourteenth-century Champa, pp. 168–203) 及 Lockhart (pp. 1–53)：14世纪后期占婆强主制蓬峨与越占战事（Che Bong Nga，1360—1390）"
         }
       ],
       "confidence": "medium"
@@ -440,7 +593,16 @@
       "note": "末代君主之一，1471年毗阇耶陷落于大越黎圣宗。",
       "sourceRefs": [
         {
-          "sourceId": "source-champa-rulers"
+          "sourceId": "source-vickery-champa-revised-2011",
+          "locator": "Champa Revised, pp. 363–420：占婆碑铭王统重审——Jaya Simhavarman VI（约1446—1471；注：1446—1471年毗阇耶陷落前夕先后历摩诃贲该、摩诃贵来、盘罗茶全等王，本库以该名号概括末期王统并披露与越/明史料名称差异）"
+        },
+        {
+          "sourceId": "source-southworth-champa-2022",
+          "locator": "Champa, pp. 732–747：占婆诸政治中心与王权演进（Jaya Simhavarman VI，约1446—1471）"
+        },
+        {
+          "sourceId": "source-lockhart-cham-vietnam-2011",
+          "locator": "Lockhart (Colonial and Post-Colonial Constructions of \"Champa\", pp. 1–53)：15世纪毗阇耶晚期王统与1471年陷落史学述评（Jaya Simhavarman VI，约1446—1471）"
         }
       ],
       "confidence": "medium"

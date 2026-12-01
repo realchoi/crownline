@@ -66,10 +66,16 @@
       "description": "丘就却，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——大月氏贵霜翕侯统一诸部建国（Kujula Kadphises）（约50—约90）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Kujula Kadphises，约50—约90）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Kujula Kadphises，约50—约90）"
         }
       ]
     },
@@ -87,10 +93,16 @@
       "description": "毗摩·塔克图，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——拉巴塔克碑铭所载 Vima Taktu 及无名王钱币考订（Vima Takto）（约90—约113）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vima Takto，约90—约113）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vima Takto，约90—约113）"
         }
       ]
     },
@@ -105,10 +117,16 @@
       "description": "毗摩·卡德菲塞斯，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——推行贵霜金币体系与北印扩张（Vima Kadphises）（约113—约127）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vima Kadphises，约113—约127）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vima Kadphises，约113—约127）"
         }
       ]
     },
@@ -124,10 +142,16 @@
       "description": "迦腻色伽一世，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——迦腻色伽大帝、拉巴塔克碑铭与迦腻色伽纪元争议（Kanishka I；注：学界仍存公元78年与约127年等纪元分歧）（约127—约150）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Kanishka I，约127—约150）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Kanishka I，约127—约150）"
         }
       ]
     },
@@ -142,10 +166,16 @@
       "description": "胡毗色迦，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——胡维什卡时期多元宗教钱币与帝国盛期延续（Huvishka）（约151—约190）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Huvishka，约151—约190）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Huvishka，约151—约190）"
         }
       ]
     },
@@ -160,10 +190,16 @@
       "description": "婆苏提婆一世，贵霜帝国通行君主年表中的统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——大贵霜末期最后一位强盛君主与萨珊兴起前夕（Vasudeva I）（约190—约230）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vasudeva I，约190—约230）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vasudeva I，约190—约230）"
         }
       ]
     }
@@ -192,10 +228,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——大月氏贵霜翕侯统一诸部建国（Kujula Kadphises）（约50—约90）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Kujula Kadphises，约50—约90）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Kujula Kadphises，约50—约90）"
         }
       ],
       "confidence": "medium"
@@ -223,10 +265,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——拉巴塔克碑铭所载 Vima Taktu 及无名王钱币考订（Vima Takto）（约90—约113）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vima Takto，约90—约113）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vima Takto，约90—约113）"
         }
       ],
       "confidence": "medium"
@@ -254,10 +302,16 @@
       "chronologyStatus": "disputed",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——推行贵霜金币体系与北印扩张（Vima Kadphises）（约113—约127）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vima Kadphises，约113—约127）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vima Kadphises，约113—约127）"
         }
       ],
       "confidence": "medium"
@@ -286,10 +340,16 @@
       "note": "迦腻色伽纪元起算与在位终年存在多种换算；此处按常见约127至150年的近似口径展示，以保留二世纪中叶的争议状态。",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——迦腻色伽大帝、拉巴塔克碑铭与迦腻色伽纪元争议（Kanishka I；注：学界仍存公元78年与约127年等纪元分歧）（约127—约150）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Kanishka I，约127—约150）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Kanishka I，约127—约150）"
         }
       ],
       "confidence": "medium"
@@ -317,10 +377,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——胡维什卡时期多元宗教钱币与帝国盛期延续（Huvishka）（约151—约190）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Huvishka，约151—约190）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Huvishka，约151—约190）"
         }
       ],
       "confidence": "medium"
@@ -348,10 +414,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-kushan-history"
+          "sourceId": "source-kushan-history",
+          "locator": "i. Dynastic History：Bivar 论述贵霜王统与钱币/碑铭纪年——大贵霜末期最后一位强盛君主与萨珊兴起前夕（Vasudeva I）（约190—约230）"
         },
         {
-          "sourceId": "source-kushan-rulers"
+          "sourceId": "source-liu-kushan-oreah-2020",
+          "locator": "The Kushan Empire：贵霜王统、拉巴塔克碑铭与迦腻色伽纪年框架（Vasudeva I，约190—约230）"
+        },
+        {
+          "sourceId": "source-benjamin-ancient-eurasia-2018",
+          "locator": "Ch. 7 (The Kushan Empire, pp. 176–203)：贵霜帝国世系与第一丝绸之路时代政治脉络（Vasudeva I，约190—约230）"
         }
       ],
       "confidence": "medium"

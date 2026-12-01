@@ -70,10 +70,12 @@
       "description": "补罗稽舍一世，西遮娄其王朝主要君主序列中的统治人物。他约于543年在巴达米（Vatapi）建立遮娄其政权，被视为西遮娄其王朝的奠基者。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——建都瓦塔皮（巴达米）奠基西遮娄其（Pulakesi I，约543—约566）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Pulakesi I，约543—约566）"
         }
       ]
     },
@@ -88,10 +90,12 @@
       "description": "羯梨跋摩一世，西遮娄其王朝主要君主序列中的统治人物。他继承补罗稽舍一世的基业，继续巩固并扩张遮娄其在德干地区的势力。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——拓展德干中部与贡根沿海势力（Kirtivarman I，约566—约597）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Kirtivarman I，约566—约597）"
         }
       ]
     },
@@ -107,10 +111,12 @@
       "description": "曼伽罗舍，西遮娄其王朝主要君主序列中的统治人物。他原为羯梨跋摩一世之弟，后亲政并在位期间继续推进遮娄其的领土扩张。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——摄政继位并与补罗稽舍二世争位（Mangalesha，约597—约610）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Mangalesha，约597—约610）"
         }
       ]
     },
@@ -126,10 +132,12 @@
       "description": "补罗稽舍二世，西遮娄其王朝主要君主序列中的统治人物。他是遮娄其最伟大的君主之一，曾北征击败北印度旃陀罗设赏伽（戒日王），并将势力扩展至德干广大区域；其治下艾荷莱、巴达米等地的石窟寺亦颇具盛名。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——鼎盛期君主，纳尔默达河阻戒日王南下（Pulakesi II，约610—约642）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Pulakesi II，约610—约642）"
         }
       ]
     },
@@ -145,10 +153,12 @@
       "description": "超日王一世，西遮娄其王朝主要君主序列中的统治人物。他在642—655年间的王位空位或争位期后恢复遮娄其统治，并重新整合王朝势力。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——光复巴达米并重振西遮娄其统治（Vikramaditya I，约655—约680）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vikramaditya I，约655—约680）"
         }
       ]
     },
@@ -164,10 +174,12 @@
       "description": "维阇耶阿提毗，西遮娄其王朝主要君主序列中的统治人物。他在位时间较长，大体维持了遮娄其在德干地区的版图与影响力。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——长期相对稳定与帕塔达卡尔营建期（Vijayaditya，约696—约733）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vijayaditya，约696—约733）"
         }
       ]
     },
@@ -183,10 +195,12 @@
       "description": "超日王二世，西遮娄其王朝主要君主序列中的统治人物。他曾南征并洗劫朱罗都城甘吉布勒姆（Kanchi），是遮娄其晚期的重要军事君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——攻克甘吉布勒姆与建筑兴盛期（Vikramaditya II，约733—约746）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vikramaditya II，约733—约746）"
         }
       ]
     },
@@ -201,10 +215,12 @@
       "description": "羯梨跋摩二世，西遮娄其王朝主要君主序列中的统治人物。他通常被视为西遮娄其末代君主，约于753年被拉什特拉库塔击败，王朝随之终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——巴达米遮娄其末王，753年为拉什特拉库塔取代（Kirtivarman II，约746—约753）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Kirtivarman II，约746—约753）"
         }
       ]
     }
@@ -236,10 +252,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——建都瓦塔皮（巴达米）奠基西遮娄其（Pulakesi I，约543—约566）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Pulakesi I，约543—约566）"
         }
       ],
       "confidence": "medium"
@@ -270,10 +288,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——拓展德干中部与贡根沿海势力（Kirtivarman I，约566—约597）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Kirtivarman I，约566—约597）"
         }
       ],
       "confidence": "medium"
@@ -304,10 +324,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——摄政继位并与补罗稽舍二世争位（Mangalesha，约597—约610）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Mangalesha，约597—约610）"
         }
       ],
       "confidence": "medium"
@@ -339,10 +361,12 @@
       "note": "补罗稽舍二世约于642年去世后，642—655年间存在王位空位或争位期，本条目未单独列出该段空缺君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——鼎盛期君主，纳尔默达河阻戒日王南下（Pulakesi II，约610—约642）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Pulakesi II，约610—约642）"
         }
       ],
       "confidence": "medium"
@@ -374,10 +398,12 @@
       "note": "超日王一世约于655年即位，接续642—655年间的王位空位或争位期。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——光复巴达米并重振西遮娄其统治（Vikramaditya I，约655—约680）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vikramaditya I，约655—约680）"
         }
       ],
       "confidence": "medium"
@@ -408,10 +434,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——长期相对稳定与帕塔达卡尔营建期（Vijayaditya，约696—约733）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vijayaditya，约696—约733）"
         }
       ],
       "confidence": "medium"
@@ -442,10 +470,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——攻克甘吉布勒姆与建筑兴盛期（Vikramaditya II，约733—约746）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Vikramaditya II，约733—约746）"
         }
       ],
       "confidence": "medium"
@@ -477,10 +507,12 @@
       "note": "羯梨跋摩二世一般被视为西遮娄其末代君主；约于753年被拉什特拉库塔击败，王朝终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-chalukya-history"
+          "sourceId": "source-mahalakshmi-chalukya-2016",
+          "locator": "Chalukya dynasty, pp. 1–3：巴达米（西）遮娄其王朝君主世系——巴达米遮娄其末王，753年为拉什特拉库塔取代（Kirtivarman II，约746—约753）"
         },
         {
-          "sourceId": "source-chalukya-rulers"
+          "sourceId": "source-kulke-rothermund-india-2016",
+          "locator": "Ch. 3 (The Regional Kingdoms of Early Medieval India, pp. 77–120)：德干巴达米遮娄其王朝与帕拉瓦/拉什特拉库塔竞争（Kirtivarman II，约746—约753）"
         }
       ],
       "confidence": "medium"
