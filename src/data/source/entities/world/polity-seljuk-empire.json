@@ -68,10 +68,20 @@
       "description": "图格里勒一世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：图格里勒一世（Tughril I，在位1037—1063）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒一世（Tughril I，在位1037—1063）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒一世（Tughril I，在位1037—1063）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Toghrul I（Tughril I） 条目（2026-12-01检索）"
         }
       ]
     },
@@ -86,10 +96,20 @@
       "description": "阿尔普·阿尔斯兰，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Alp Arslan 条目（2026-12-01检索）"
         }
       ]
     },
@@ -105,10 +125,20 @@
       "description": "马立克沙一世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：马立克沙一世（Malik Shah I，在位1072—1092）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙一世（Malik Shah I，在位1072—1092）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙一世（Malik Shah I，在位1072—1092）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah I（Malik Shah I） 条目（2026-12-01检索）"
         }
       ]
     },
@@ -123,10 +153,20 @@
       "description": "马哈茂德一世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马哈茂德一世（Mahmud I，在位1092—1094）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马哈茂德一世（Mahmud I，在位1092—1094）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马哈茂德一世（Mahmud I，在位1092—1094）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Mahmud I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -142,10 +182,20 @@
       "description": "贝尔基亚鲁克，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Barkiyaruq 条目（2026-12-01检索）"
         }
       ]
     },
@@ -161,10 +211,20 @@
       "description": "马立克沙二世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马立克沙二世（Malik Shah II，1104年末—1105年初短暂即位，本库录1105）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙二世（Malik Shah II，在位1105）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙二世（Malik Shah II，在位1105）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah II（Malik Shah II） 条目（王表作1104年12月—1105年2月，本库采1105年）（2026-12-01检索）"
         }
       ]
     },
@@ -180,10 +240,20 @@
       "description": "穆罕默德一世·塔帕尔，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Muhammad I（Muhammad I Tapar） 条目（2026-12-01检索）"
         }
       ]
     },
@@ -200,10 +270,20 @@
       "description": "艾哈迈德·桑贾尔，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153（王表大塞尔柱苏丹任期作1118—1157、1153—1156被乌古斯人俘获，本库自1097年领呼罗珊起算至1153年））"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Ahmad Sanjar 条目（王表大塞尔柱苏丹任期作1118—1157、1153—1156被乌古斯人俘获，本库自1097年领呼罗珊起算至1153年）（2026-12-01检索）"
         }
       ]
     },
@@ -218,10 +298,20 @@
       "description": "马哈茂德二世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马哈茂德二世（Mahmud II，在位1118—1131）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马哈茂德二世（Mahmud II，在位1118—1131）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马哈茂德二世（Mahmud II，在位1118—1131）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Mahmud II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -236,10 +326,20 @@
       "description": "达乌德，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：达乌德（Dawud，在位1131—1132）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：达乌德（Dawud，在位1131—1132）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：达乌德（Dawud，在位1131—1132）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Dawud 条目（2026-12-01检索）"
         }
       ]
     },
@@ -254,10 +354,20 @@
       "description": "图格里勒二世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：图格里勒二世（Tughril II，在位1132—1134）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒二世（Tughril II，在位1132—1134）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒二世（Tughril II，在位1132—1134）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Tughril II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -273,10 +383,20 @@
       "description": "马苏德，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马苏德（Masud，在位1134—1152）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马苏德（Masud，在位1134—1152）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马苏德（Masud，在位1134—1152）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Masud 条目（2026-12-01检索）"
         }
       ]
     },
@@ -292,10 +412,20 @@
       "description": "马立克沙三世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马立克沙三世（Malik Shah III，在位1152—1153）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙三世（Malik Shah III，在位1152—1153）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙三世（Malik Shah III，在位1152—1153）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah III（Malik Shah III） 条目（2026-12-01检索）"
         }
       ]
     },
@@ -311,10 +441,20 @@
       "description": "穆罕默德二世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：穆罕默德二世（Muhammad II，在位1153—1159）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：穆罕默德二世（Muhammad II，在位1153—1159）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：穆罕默德二世（Muhammad II，在位1153—1159）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Muhammad II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -330,10 +470,20 @@
       "description": "苏莱曼沙，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：苏莱曼沙（Suleiman Shah，1159—1160/1161，本库采1159—1161）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：苏莱曼沙（Suleiman Shah，在位1159—1161）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：苏莱曼沙（Suleiman Shah，在位1159—1161）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Suleiman-Shah（Suleiman Shah） 条目（王表作1159—1160，本库采1159—1161）（2026-12-01检索）"
         }
       ]
     },
@@ -349,10 +499,20 @@
       "description": "阿尔斯兰沙，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：阿尔斯兰沙（Arslan Shah，在位1161—1176（王表作1160—1176，本库采1161—1176））"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：阿尔斯兰沙（Arslan Shah，在位1161—1176）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：阿尔斯兰沙（Arslan Shah，在位1161—1176）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Arslan-Shah（Arslan Shah） 条目（王表作1160—1176，本库采1161—1176）（2026-12-01检索）"
         }
       ]
     },
@@ -368,10 +528,20 @@
       "description": "图格里勒三世，塞尔柱帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：图格里勒三世（Tughril III，在位1176—1194，含1191年短暂被废复立）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒三世（Tughril III，在位1176—1194）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒三世（Tughril III，在位1176—1194）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Toghrul III（Tughril III） 条目（王表分记1176—1191与1192—1194，间有1191年 Qizil Arslan 争位；本库合并作1176—1194）（2026-12-01检索）"
         }
       ]
     }
@@ -400,10 +570,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：图格里勒一世（Tughril I，在位1037—1063）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒一世（Tughril I，在位1037—1063）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒一世（Tughril I，在位1037—1063）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Toghrul I（Tughril I） 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -431,10 +611,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：阿尔普·阿尔斯兰（Alp Arslan，在位1063—1072）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Alp Arslan 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -462,10 +652,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 1 (The Rise of the Seljuks, c. 965–1092, pp. 20–71)：马立克沙一世（Malik Shah I，在位1072—1092）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙一世（Malik Shah I，在位1072—1092）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙一世（Malik Shah I，在位1072—1092）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah I（Malik Shah I） 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -494,10 +694,20 @@
       "note": "马立克沙一世死后，马哈茂德一世在伊斯法罕一系被拥立，与贝尔基亚鲁克等竞争者并行争位。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马哈茂德一世（Mahmud I，在位1092—1094）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马哈茂德一世（Mahmud I，在位1092—1094）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马哈茂德一世（Mahmud I，在位1092—1094）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Mahmud I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -526,10 +736,20 @@
       "note": "贝尔基亚鲁克的在位贯穿塞尔柱王族的长期内战；穆罕默德·塔帕尔与桑贾尔在东部逐步形成独立军政基础。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：贝尔基亚鲁克（Barkiyaruq，在位1094—1105）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Barkiyaruq 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -558,10 +778,20 @@
       "note": "马立克沙二世在1105年短暂继位，很快被穆罕默德·塔帕尔取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马立克沙二世（Malik Shah II，1104年末—1105年初短暂即位，本库录1105）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙二世（Malik Shah II，在位1105）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙二世（Malik Shah II，在位1105）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah II（Malik Shah II） 条目（王表作1104年12月—1105年2月，本库采1105年）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -589,10 +819,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：穆罕默德一世·塔帕尔（Muhammad I Tapar，在位1105—1118）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Muhammad I（Muhammad I Tapar） 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -621,10 +861,20 @@
       "note": "桑贾尔自1097年起作为呼罗珊的附属苏丹执政，1118年后成为塞尔柱王族公认的最高苏丹；此任期有意与西部苏丹线并列，以披露帝国后期的多中心结构。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153（王表大塞尔柱苏丹任期作1118—1157、1153—1156被乌古斯人俘获，本库自1097年领呼罗珊起算至1153年））"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：艾哈迈德·桑贾尔（Ahmad Sanjar，在位1097—1153）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Ahmad Sanjar 条目（王表大塞尔柱苏丹任期作1118—1157、1153—1156被乌古斯人俘获，本库自1097年领呼罗珊起算至1153年）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -653,10 +903,20 @@
       "note": "1118年后马哈茂德二世在伊拉克—伊朗西部被立为苏丹，其地位低于东部的最高苏丹桑贾尔。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马哈茂德二世（Mahmud II，在位1118—1131）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马哈茂德二世（Mahmud II，在位1118—1131）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马哈茂德二世（Mahmud II，在位1118—1131）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Mahmud II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -685,10 +945,20 @@
       "note": "达乌德在西部苏丹继承战中短暂获立，很快被图格里勒二世取代。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：达乌德（Dawud，在位1131—1132）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：达乌德（Dawud，在位1131—1132）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：达乌德（Dawud，在位1131—1132）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Dawud 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -716,10 +986,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：图格里勒二世（Tughril II，在位1132—1134）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒二世（Tughril II，在位1132—1134）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒二世（Tughril II，在位1132—1134）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Tughril II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -747,10 +1027,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马苏德（Masud，在位1134—1152）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马苏德（Masud，在位1134—1152）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马苏德（Masud，在位1134—1152）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Masud 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -778,10 +1068,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：马立克沙三世（Malik Shah III，在位1152—1153）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：马立克沙三世（Malik Shah III，在位1152—1153）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：马立克沙三世（Malik Shah III，在位1152—1153）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Malik-Shah III（Malik Shah III） 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -809,10 +1109,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：穆罕默德二世（Muhammad II，在位1153—1159）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：穆罕默德二世（Muhammad II，在位1153—1159）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：穆罕默德二世（Muhammad II，在位1153—1159）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Muhammad II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -840,10 +1150,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：苏莱曼沙（Suleiman Shah，1159—1160/1161，本库采1159—1161）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：苏莱曼沙（Suleiman Shah，在位1159—1161）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：苏莱曼沙（Suleiman Shah，在位1159—1161）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Suleiman-Shah（Suleiman Shah） 条目（王表作1159—1160，本库采1159—1161）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -871,10 +1191,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：阿尔斯兰沙（Arslan Shah，在位1161—1176（王表作1160—1176，本库采1161—1176））"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：阿尔斯兰沙（Arslan Shah，在位1161—1176）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：阿尔斯兰沙（Arslan Shah，在位1161—1176）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Arslan-Shah（Arslan Shah） 条目（王表作1160—1176，本库采1161—1176）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -903,10 +1233,20 @@
       "note": "图格里勒三世在1191年曾被伊勒德尼兹诸王朝权臣奇兹勒·阿尔斯兰废黜，1192年复位；但按当前整年闭区间模型与项目校验规则，这一短暂中断在概览任期中合并记作1176—1194的连续单段。1194年败亡后塞尔柱主体政权终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-seljuk-history"
+          "sourceId": "source-peacock-great-seljuk-2015",
+          "locator": "Appendix I (Regnal Dates of Seljuk Sultans, pp. 323–325)；Appendix II (Genealogical Chart, p. 326)；Ch. 2 (Crisis, Consolidation and Collapse: The Great Seljuk Empire and the Sultanate of Iraq, 1092–1194, pp. 72–123)：图格里勒三世（Tughril III，在位1176—1194，含1191年短暂被废复立）"
         },
         {
-          "sourceId": "source-seljuk-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 11 (The Seljuqs, Their Dependants and the Atabegs, pp. 185–212)：图格里勒三世（Tughril III，在位1176—1194）"
+        },
+        {
+          "sourceId": "source-bosworth-iranian-world-1968",
+          "locator": "The Political and Dynastic History of the Iranian World (A.D. 1000–1217, pp. 1–202)：图格里勒三世（Tughril III，在位1176—1194）"
+        },
+        {
+          "sourceId": "source-seljuk-rulers",
+          "locator": "List of sultans of the Seljuk Empire § List of sultans，Toghrul III（Tughril III） 条目（王表分记1176—1191与1192—1194，间有1191年 Qizil Arslan 争位；本库合并作1176—1194）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"

@@ -12,7 +12,19 @@ const sourceById = new Map(data.sources.map((source) => [source.id, source]));
 /** 同一网页列出全部君主的王表：定位必须写明具体条目，不能用整页通用定位掩盖不可复核的引用。 */
 const NAMED_ENTRY_RULER_LISTS = [
   "source-wikipedia-byzantine-emperors",
-  "source-goryeo-rulers"
+  "source-goryeo-rulers",
+  "source-wikipedia-holy-roman-emperors",
+  "source-england-rulers",
+  "source-frankish-rulers",
+  "source-first-bulgarian-rulers",
+  "source-castile-rulers",
+  "source-leon-rulers",
+  "source-wikipedia-abbasid-caliphs",
+  "source-ottoman-rulers",
+  "source-sasanian-rulers",
+  "source-seljuk-rulers",
+  "source-fatimid-rulers",
+  "source-safavid-rulers"
 ] as const;
 
 const REMOVED_BROKEN_INSTITUTIONAL_SOURCES = [
@@ -581,7 +593,7 @@ describe("来源定位规则", () => {
     );
     expect(lowTierChinaLeftovers).toEqual([]);
 
-    // 全库 808 项来源实现真正意义上的零重复 URL（同时归一化协议、www. 前缀、路径尾斜杠与百分号编码，保留页面内锚点区分）
+    // 全库来源实现真正意义上的零重复 URL（同时归一化协议、www. 前缀、路径尾斜杠与百分号编码，保留页面内锚点区分）
     const urlOwners = new Map<string, string[]>();
     for (const source of data.sources) {
       if (!source.url?.trim()) continue;
@@ -1118,5 +1130,321 @@ describe("来源定位规则", () => {
 
     expect(closureDoc).toContain("精装 `9781352004960`");
     expect(closureDoc).toContain("电子书 `9781352004144`");
+  });
+
+  it("阶段 6（六）：欧洲、西亚、北非与帖木儿 15 个世界政权全部 320 人物与 345 任期 100% 全引用已定位，且新源零悬空、退役旧源零残留", async () => {
+    const targetPolityIds = new Set([
+      "polity-holy-roman-empire",
+      "polity-kingdom-of-england",
+      "polity-frankish-kingdom",
+      "polity-kievan-rus",
+      "polity-first-bulgarian-empire",
+      "polity-kingdom-of-castile",
+      "polity-kingdom-of-leon",
+      "polity-abbasid-caliphate",
+      "polity-ottoman-empire",
+      "polity-sasanian-empire",
+      "polity-seljuk-empire",
+      "polity-fatimid-caliphate",
+      "polity-umayyad-caliphate",
+      "polity-safavid-iran",
+      "polity-timurid-empire"
+    ]);
+
+    const targetReigns = data.reigns.filter(({ polityId }) => targetPolityIds.has(polityId));
+    const targetPersonIds = new Set(targetReigns.map(({ personId }) => personId));
+    const targetPersons = data.persons.filter(({ id }) => targetPersonIds.has(id));
+    const personById = new Map(data.persons.map((person) => [person.id, person]));
+
+    expect(targetPersons).toHaveLength(320);
+    expect(targetReigns).toHaveLength(345);
+
+    const unlocatedPersons = targetPersons.flatMap((person) =>
+      person.sourceRefs
+        .filter((ref) => !ref.locator?.trim())
+        .map((ref) => `${person.id} → ${ref.sourceId}`)
+    );
+    const unlocatedReigns = targetReigns.flatMap((reign) =>
+      reign.sourceRefs
+        .filter((ref) => !ref.locator?.trim())
+        .map((ref) => `${reign.id} → ${ref.sourceId}`)
+    );
+    expect(unlocatedPersons).toEqual([]);
+    expect(unlocatedReigns).toEqual([]);
+
+    // 人物与任期 sourceRefs 保持严格同步
+    for (const reign of targetReigns) {
+      const person = personById.get(reign.personId);
+      expect(person, reign.id).toBeDefined();
+      expect(reign.sourceRefs, `${reign.id} 与 ${reign.personId} sourceRefs 须同步`).toEqual(
+        person?.sourceRefs
+      );
+    }
+
+    // 9 项失效/退役旧世界君主来源彻底清除
+    const retiredStage6WorldRulerSources = [
+      "source-kievan-rus-rulers",
+      "source-kievan-rus-history",
+      "source-umayyad-caliphs",
+      "source-england-history",
+      "source-frankish-history",
+      "source-seljuk-history",
+      "source-fatimid-history",
+      "source-timurid-history",
+      "source-timurid-rulers"
+    ] as const;
+    const allCitedSourceIds = new Set<string>([
+      ...citedRecords.flatMap(({ sourceRefs }) => sourceRefs.map(({ sourceId }) => sourceId)),
+      ...allEntityAlternativeRefs.map(({ sourceRef }) => sourceRef.sourceId)
+    ]);
+    for (const retiredId of retiredStage6WorldRulerSources) {
+      expect(sourceById.has(retiredId), `${retiredId} 应已从来源表移除`).toBe(false);
+      expect(allCitedSourceIds.has(retiredId), `${retiredId} 不得再被引用`).toBe(false);
+    }
+
+    // 精确边界：DHM 仅保留于 HRE 政权实体；14 位未加冕国王不引 Holy Roman Emperor 表；斐迪南一世不引 Castile 王表；1200 后基辅罗斯不引 Franklin & Shepard
+    const hrePersonReignDhmCites = [...targetPersons, ...targetReigns]
+      .filter(({ sourceRefs }) => sourceRefs.some(({ sourceId }) => sourceId === "source-dhm-hre"))
+      .map(({ id }) => id);
+    expect(hrePersonReignDhmCites).toEqual([]);
+
+    const hreUncrownedIds = [
+      "person-hre-conrad-iii",
+      "person-hre-philip-of-swabia",
+      "person-hre-conrad-iv",
+      "person-hre-william-of-holland",
+      "person-hre-richard-of-cornwall",
+      "person-hre-rudolf-i",
+      "person-hre-adolf",
+      "person-hre-albert-i",
+      "person-hre-wenceslaus",
+      "person-hre-rupert",
+      "person-hre-albert-ii",
+      "person-hre-alfonso-x",
+      "person-hre-frederick-the-fair",
+      "person-hre-jobst-of-moravia"
+    ] as const;
+    for (const pid of hreUncrownedIds) {
+      const refs = personById.get(pid)?.sourceRefs ?? [];
+      expect(
+        refs.some(({ sourceId }) => sourceId === "source-wikipedia-holy-roman-emperors"),
+        `${pid} 未载于 Holy Roman Emperor 皇帝表，不得引用该页`
+      ).toBe(false);
+      expect(
+        refs.some(
+          ({ sourceId, locator }) =>
+            sourceId === "source-wilson-heart-of-europe-2016" &&
+            locator?.includes("Appendix 2: German Kings")
+        ),
+        `${pid} 应引 Wilson Appendix 2`
+      ).toBe(true);
+    }
+
+    expect(
+      personById
+        .get("person-castile-ferdinand-i")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-castile-rulers")
+    ).toBe(false);
+
+    for (const lateRusId of ["person-kievan-rus-yaroslav-ii", "person-kievan-rus-michael"]) {
+      expect(
+        personById
+          .get(lateRusId)
+          ?.sourceRefs.some(({ sourceId }) => sourceId === "source-franklin-shepard-rus-2014"),
+        `${lateRusId} 晚于 1200 年，不得越界引用 Franklin & Shepard`
+      ).toBe(false);
+    }
+
+    // 修正 source-safavid-rulers 来源等级
+    expect(sourceById.get("source-safavid-rulers")?.sourceType).toBe("tertiary");
+
+    // 本批新增 13 项来源零悬空未使用条目
+    const rawNewSources = await readFile(
+      path.join(
+        process.cwd(),
+        "src/data/source/sources/evidence-governance-world-rulers-eu-mena-closure.json"
+      ),
+      "utf8"
+    );
+    const newSources = JSON.parse(rawNewSources) as Source[];
+    expect(newSources).toHaveLength(13);
+    const unusedNewSources = newSources
+      .map(({ id }) => id)
+      .filter((id) => !allCitedSourceIds.has(id));
+    expect(unusedNewSources).toEqual([]);
+
+    // 锁定关键年代口径差异透明披露与复核纠偏（不改既有 periods）
+    const hrePost1519Ids = [
+      "person-hre-charles-v",
+      "person-hre-ferdinand-i",
+      "person-hre-maximilian-ii",
+      "person-hre-rudolf-ii",
+      "person-hre-matthias",
+      "person-hre-ferdinand-ii",
+      "person-hre-ferdinand-iii",
+      "person-hre-leopold-i",
+      "person-hre-joseph-i",
+      "person-hre-charles-vi",
+      "person-hre-charles-vii",
+      "person-hre-francis-i",
+      "person-hre-joseph-ii",
+      "person-hre-leopold-ii",
+      "person-hre-francis-ii"
+    ] as const;
+    for (const pid of hrePost1519Ids) {
+      const wilsonLoc =
+        personById
+          .get(pid)
+          ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wilson-heart-of-europe-2016")
+          ?.locator ?? "";
+      expect(wilsonLoc, `${pid} 应引 Wilson Appendix 1`).toContain("Appendix 1: Emperors");
+      expect(
+        wilsonLoc,
+        `${pid} 晚于 1519 年，不得越界引用止于 1519 年的 Appendix 2: German Kings`
+      ).not.toContain("Appendix 2: German Kings");
+    }
+    expect(
+      personById
+        .get("person-hre-henry-iv")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-wikipedia-holy-roman-emperors")
+        ?.locator
+    ).toContain("1106年8月7日");
+    expect(
+      personById
+        .get("person-hre-matthias")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-whaley-hre-v1-2011")?.locator
+    ).toContain("Part VII");
+    expect(
+      personById
+        .get("person-hre-maximilian-i")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-ncmh-v7-1998")
+    ).toBe(true);
+    expect(
+      personById
+        .get("person-england-harthacnut")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-england-rulers")?.locator
+    ).toContain("1040年3月");
+    expect(
+      personById
+        .get("person-england-edward-the-confessor")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-england-rulers")?.locator
+    ).toContain("1066年1月5日");
+    expect(
+      personById
+        .get("person-england-edward-iv")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-england-rulers")?.locator
+    ).toContain("1483年4月9日");
+    expect(
+      personById
+        .get("person-frankish-clovis-i")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-frankish-rulers")?.locator
+    ).toContain("481—511");
+    expect(
+      personById
+        .get("person-frankish-childebert-iii")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-frankish-rulers")?.locator
+    ).toContain('Childebert IV "the Just"');
+    expect(
+      personById
+        .get("person-frankish-louis-the-german")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-frankish-rulers")?.locator
+    ).toContain('Louis II "the German"');
+    expect(
+      personById
+        .get("person-frankish-charles-the-bald")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-frankish-rulers")?.locator
+    ).toContain('Charles II "the Bald"');
+    expect(
+      personById
+        .get("person-castile-alfonso-viii")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-ncmh-v5-1999")
+    ).toBe(true);
+    expect(
+      personById
+        .get("person-leon-alfonso-ix")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-ncmh-v5-1999")
+    ).toBe(true);
+    expect(
+      personById
+        .get("person-leon-ramiro-ii")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-leon-rulers")?.locator
+    ).toContain("931—950");
+    expect(
+      personById
+        .get("person-abbasid-al-mansur")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-robinson-new-cambridge-islam-2010")
+        ?.locator
+    ).toContain("Ch. 7 (El-Hibri)");
+    expect(
+      personById
+        .get("person-abbasid-al-qaim")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-robinson-new-cambridge-islam-2010")
+        ?.locator
+    ).toContain("1031—1050");
+    expect(
+      personById
+        .get("person-ottoman-mehmed-ii")
+        ?.sourceRefs.some(({ sourceId }) => sourceId === "source-cambridge-turkey-v1-2009")
+    ).toBe(true);
+    expect(
+      personById
+        .get("person-sasanian-khosrow-ii")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-sasanian-rulers")?.locator
+    ).toContain("591—628");
+    expect(
+      personById
+        .get("person-seljuk-malik-shah-ii")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-seljuk-rulers")?.locator
+    ).toContain("1104年12月");
+    expect(
+      personById
+        .get("person-seljuk-ahmad-sanjar")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-seljuk-rulers")?.locator
+    ).toContain("1118—1157");
+    expect(
+      personById
+        .get("person-seljuk-suleiman-shah")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-seljuk-rulers")?.locator
+    ).toContain("1159—1160");
+    expect(
+      personById
+        .get("person-seljuk-tughril-iii")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-seljuk-rulers")?.locator
+    ).toContain("1176—1191");
+    const safavidHusaynLoc =
+      personById
+        .get("person-safavid-sultan-husayn")
+        ?.sourceRefs.find(({ sourceId }) => sourceId === "source-safavid-rulers")?.locator ?? "";
+    expect(safavidHusaynLoc).toContain("Hussain（Sultan Husayn）");
+    expect(safavidHusaynLoc).not.toContain("Soltan Hoseyn");
+
+    // 校验阶段 6（六）审查文档中全部在用记录 ID 均真实存在
+    const closureDoc = await readFile(
+      path.join(process.cwd(), "docs/evidence-governance-world-rulers-eu-mena-closure.md"),
+      "utf8"
+    );
+    const liveIds = new Set<string>([
+      ...data.entities.map(({ id }) => id),
+      ...data.persons.map(({ id }) => id),
+      ...data.reigns.map(({ id }) => id),
+      ...data.reignVacancies.map(({ id }) => id),
+      ...data.regions.map(({ id }) => id),
+      ...data.relationships.map(({ id }) => id),
+      ...data.events.map(({ id }) => id),
+      ...data.geographicSnapshots.map(({ id }) => id),
+      ...data.sources.map(({ id }) => id)
+    ]);
+    const documentedRetiredIds = new Set<string>(retiredStage6WorldRulerSources);
+    const docIds = [
+      ...new Set(
+        [
+          ...closureDoc.matchAll(
+            /`((?:polity|period|person|reign|vacancy|region|relationship|event|geo|source)-[a-z0-9-]+)`/g
+          )
+        ].map((match) => match[1]!)
+      )
+    ];
+    expect(docIds.length).toBeGreaterThan(50);
+    expect(docIds.filter((id) => !documentedRetiredIds.has(id) && !liveIds.has(id))).toEqual([]);
   });
 });

@@ -66,10 +66,20 @@
       "description": "阿斯帕鲁赫，第一保加利亚帝国主要君主序列中的统治人物。681年在多瑙河下游建立保加利亚汗国，为帝国奠基者。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 2 (Southeast European \"Dark Ages\" (c. 600–c. 800), pp. 70–110)：阿斯帕鲁赫（Asparuh，在位681—701）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：阿斯帕鲁赫（Asparuh，在位681—701）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：阿斯帕鲁赫（Asparuh，在位681—701）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § Early Bulgarian rulers (c. 680–803)，Asparuh 条目（王表列诸家口径681—约701/680—700，本库采681—701）（2026-12-01检索）"
         }
       ]
     },
@@ -85,10 +95,20 @@
       "description": "特尔韦尔，第一保加利亚帝国主要君主序列中的统治人物。705年曾援立查士丁尼二世复位，718年于君士坦丁堡城外击退阿拉伯围攻。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 2 (Southeast European \"Dark Ages\" (c. 600–c. 800), pp. 70–110)：特尔韦尔（Tervel，在位700—721）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：特尔韦尔（Tervel，在位700—721）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：特尔韦尔（Tervel，在位700—721）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § Early Bulgarian rulers (c. 680–803)，Tervel 条目（王表列诸家口径700—721/约701—约718，本库采700—721）（2026-12-01检索）"
         }
       ]
     },
@@ -104,10 +124,20 @@
       "description": "克鲁姆，第一保加利亚帝国主要君主序列中的统治人物。811年在瓦西利采拉战役中击杀拜占庭皇帝尼基弗鲁斯一世，并制定著名的《克鲁姆法典》。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：克鲁姆（Krum，在位803—814）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：克鲁姆（Krum，在位803—814）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：克鲁姆（Krum，在位803—814）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Krum 条目（2026-12-01检索）"
         }
       ]
     },
@@ -123,10 +153,20 @@
       "description": "奥穆尔塔格，第一保加利亚帝国主要君主序列中的统治人物。在位期间与拜占庭缔和并大兴土木，普列斯拉夫成为重要政治中心。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：奥穆尔塔格（Omurtag，在位814—831）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：奥穆尔塔格（Omurtag，在位814—831）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：奥穆尔塔格（Omurtag，在位814—831）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Omurtag 条目（2026-12-01检索）"
         }
       ]
     },
@@ -143,10 +183,20 @@
       "description": "鲍里斯一世，第一保加利亚帝国主要君主序列中的统治人物。864年前后接受基督教，推动斯拉夫化改革，并引入拜占庭式教会组织。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：鲍里斯一世（Boris I，在位852—889）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：鲍里斯一世（Boris I，在位852—889）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：鲍里斯一世（Boris I，在位852—889）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Boris I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -162,10 +212,20 @@
       "description": "弗拉基米尔，第一保加利亚帝国主要君主序列中的统治人物。鲍里斯一世之子，曾试图恢复旧教，后被废黜。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：弗拉基米尔（Vladimir，在位889—893）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：弗拉基米尔（Vladimir，在位889—893）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：弗拉基米尔（Vladimir，在位889—893）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Vladimir 条目（2026-12-01检索）"
         }
       ]
     },
@@ -182,10 +242,20 @@
       "description": "西蒙一世，第一保加利亚帝国主要君主序列中的统治人物。893年即位后扩张至鼎盛，自称「保加利亚人与罗马人皇帝」，普列斯拉夫成为斯拉夫文化与学术中心。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：西蒙一世（Simeon I，在位893—927）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：西蒙一世（Simeon I，在位893—927）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：西蒙一世（Simeon I，在位893—927）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Simeon I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -201,10 +271,20 @@
       "description": "彼得一世，第一保加利亚帝国主要君主序列中的统治人物。西蒙一世之子，在位期间帝国渐趋衰落，927年与拜占庭缔和。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：彼得一世（Peter I，在位927—969）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：彼得一世（Peter I，在位927—969）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：彼得一世（Peter I，在位927—969）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Peter I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -220,10 +300,20 @@
       "description": "鲍里斯二世，第一保加利亚帝国主要君主序列中的统治人物。969年拜占庭皇帝约翰一世入侵，972年被俘，保加利亚中央政权瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：鲍里斯二世（Boris II，在位969—977）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：鲍里斯二世（Boris II，在位969—977）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：鲍里斯二世（Boris II，在位969—977）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Boris II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -240,10 +330,20 @@
       "description": "萨穆埃尔，第一保加利亚帝国主要君主序列中的统治人物。997年起重建保加利亚政权，与拜占庭皇帝巴希尔二世长期争战，1014年克雷西昂之战惨败后帝国迅速瓦解。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4–5 (pp. 180–247；The first Byzantine century (1000–1100), pp. 248–310)：萨穆埃尔（Samuel，在位997—1014）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：萨穆埃尔（Samuel，在位997—1014）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：萨穆埃尔（Samuel，在位997—1014）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Cometopuli (997–1018)，Samuel 条目（2026-12-01检索）"
         }
       ]
     }
@@ -276,10 +376,20 @@
       "note": "681年在多瑙河下游建立保加利亚汗国，为帝国始年。701年交接年归入特尔韦尔。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 2 (Southeast European \"Dark Ages\" (c. 600–c. 800), pp. 70–110)：阿斯帕鲁赫（Asparuh，在位681—701）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：阿斯帕鲁赫（Asparuh，在位681—701）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：阿斯帕鲁赫（Asparuh，在位681—701）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § Early Bulgarian rulers (c. 680–803)，Asparuh 条目（王表列诸家口径681—约701/680—700，本库采681—701）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -311,10 +421,20 @@
       "note": "700—701年与阿斯帕鲁赫存在短暂并立或共治阶段；按代表节点口径自700年起记入主序列。721年后至803年前间的君主未逐一收录。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 2 (Southeast European \"Dark Ages\" (c. 600–c. 800), pp. 70–110)：特尔韦尔（Tervel，在位700—721）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：特尔韦尔（Tervel，在位700—721）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：特尔韦尔（Tervel，在位700—721）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § Early Bulgarian rulers (c. 680–803)，Tervel 条目（王表列诸家口径700—721/约701—约718，本库采700—721）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -346,10 +466,20 @@
       "note": "811年击杀拜占庭皇帝尼基弗鲁斯一世；814年交接年归入奥穆尔塔格。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：克鲁姆（Krum，在位803—814）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：克鲁姆（Krum，在位803—814）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：克鲁姆（Krum，在位803—814）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Krum 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -380,10 +510,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：奥穆尔塔格（Omurtag，在位814—831）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：奥穆尔塔格（Omurtag，在位814—831）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：奥穆尔塔格（Omurtag，在位814—831）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Omurtag 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -415,10 +555,20 @@
       "note": "864年前后接受基督教，称号由可汗转为沙皇（此前亦曾使用「大公」）；889年交接年归入弗拉基米尔。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：鲍里斯一世（Boris I，在位852—889）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：鲍里斯一世（Boris I，在位852—889）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：鲍里斯一世（Boris I，在位852—889）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Boris I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -450,10 +600,20 @@
       "note": "893年交接年归入西蒙一世。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 3 (The rise of new powers (800–900), pp. 111–179)：弗拉基米尔（Vladimir，在位889—893）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：弗拉基米尔（Vladimir，在位889—893）"
+        },
+        {
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 9 (Shepard): Slavs and Bulgars (pp. 228–248)：弗拉基米尔（Vladimir，在位889—893）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Vladimir 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -485,10 +645,20 @@
       "note": "893年即位，帝国达于鼎盛；927年交接年归入彼得一世。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：西蒙一世（Simeon I，在位893—927）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：西蒙一世（Simeon I，在位893—927）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：西蒙一世（Simeon I，在位893—927）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Simeon I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -520,10 +690,20 @@
       "note": "969年交接年归入鲍里斯二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：彼得一世（Peter I，在位927—969）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：彼得一世（Peter I，在位927—969）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：彼得一世（Peter I，在位927—969）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Peter I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -555,10 +735,20 @@
       "note": "972年被拜占庭俘掳，保加利亚中央政权瓦解；977年后至997年前间的诸王未逐一收录。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4 (Iron century or golden age (900–1000)?, pp. 180–247)：鲍里斯二世（Boris II，在位969—977）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：鲍里斯二世（Boris II，在位969—977）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：鲍里斯二世（Boris II，在位969—977）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Krum (803–997)，Boris II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -590,10 +780,20 @@
       "note": "997年起重建保加利亚政权，与拜占庭皇帝巴希尔二世长期争战；1014年克雷西昂之战惨败，1018年帝国最终被拜占庭吞并。",
       "sourceRefs": [
         {
-          "sourceId": "source-first-bulgarian-history"
+          "sourceId": "source-curta-se-europe-2006",
+          "locator": "Ch. 4–5 (pp. 180–247；The first Byzantine century (1000–1100), pp. 248–310)：萨穆埃尔（Samuel，在位997—1014）"
         },
         {
-          "sourceId": "source-first-bulgarian-rulers"
+          "sourceId": "source-fine-early-medieval-balkans-1991",
+          "locator": "The Early Medieval Balkans：萨穆埃尔（Samuel，在位997—1014）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Shepard: Bulgaria: the other Balkan ‘empire’ (pp. 567–585)：萨穆埃尔（Samuel，在位997—1014）"
+        },
+        {
+          "sourceId": "source-first-bulgarian-rulers",
+          "locator": "List of Bulgarian monarchs § House of Cometopuli (997–1018)，Samuel 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"

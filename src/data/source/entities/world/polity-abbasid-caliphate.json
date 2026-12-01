@@ -68,7 +68,20 @@
       "description": "萨法赫，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Revolution to Foundations (750–775), pp. 28–68：萨法赫（al-Saffah，在位750—754）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：萨法赫（al-Saffah，第1任阿拔斯哈里发，在位750—754）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：萨法赫（al-Saffah，在位750—754）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第1位 al-Saffah 条目（在位750—754，2026-12-01检索）"
         }
       ]
     },
@@ -83,7 +96,20 @@
       "description": "曼苏尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Revolution to Foundations (750–775), pp. 28–68：曼苏尔（al-Mansur，在位754—775）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：曼苏尔（al-Mansur，第2任阿拔斯哈里发，在位754—775）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)；Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：曼苏尔（al-Mansur，在位754—775）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第2位 al-Mansur 条目（在位754—775，2026-12-01检索）"
         }
       ]
     },
@@ -98,7 +124,20 @@
       "description": "马赫迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：马赫迪（al-Mahdi，在位775—785）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马赫迪（al-Mahdi，第3任阿拔斯哈里发，在位775—785）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：马赫迪（al-Mahdi，在位775—785）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第3位 al-Mahdi 条目（在位775—785，2026-12-01检索）"
         }
       ]
     },
@@ -113,7 +152,20 @@
       "description": "哈迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：哈迪（al-Hadi，在位785—786）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：哈迪（al-Hadi，第4任阿拔斯哈里发，在位785—786）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：哈迪（al-Hadi，在位785—786）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第4位 al-Hadi 条目（在位785—786，2026-12-01检索）"
         }
       ]
     },
@@ -128,7 +180,20 @@
       "description": "哈伦·拉希德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：哈伦·拉希德（Harun al-Rashid，在位786—809）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：哈伦·拉希德（Harun al-Rashid，第5任阿拔斯哈里发，在位786—809）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：哈伦·拉希德（Harun al-Rashid，在位786—809）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第5位 Harun al-Rashid 条目（在位786—809，2026-12-01检索）"
         }
       ]
     },
@@ -143,7 +208,20 @@
       "description": "阿明，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：阿明（al-Amin，在位809—813）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：阿明（al-Amin，第6任阿拔斯哈里发，在位809—813）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：阿明（al-Amin，在位809—813）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第6位 al-Amin 条目（在位809—813，2026-12-01检索）"
         }
       ]
     },
@@ -158,7 +236,20 @@
       "description": "马蒙，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：马蒙（al-Ma'mun，在位813—833）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马蒙（al-Ma'mun，第7任阿拔斯哈里发，在位813—833）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：马蒙（al-Ma'mun，在位813—833）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第7位 al-Ma'mun 条目（在位813—833，2026-12-01检索）"
         }
       ]
     },
@@ -173,7 +264,20 @@
       "description": "穆阿台绥姆，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台绥姆（al-Mu'tasim，在位833—842）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台绥姆（al-Mu'tasim，第8任阿拔斯哈里发，在位833—842）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：穆阿台绥姆（al-Mu'tasim，在位833—842）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第8位 al-Mu'tasim 条目（在位833—842，2026-12-01检索）"
         }
       ]
     },
@@ -188,7 +292,20 @@
       "description": "瓦西格，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：瓦西格（al-Wathiq，在位842—847）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦西格（al-Wathiq，第9任阿拔斯哈里发，在位842—847）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：瓦西格（al-Wathiq，在位842—847）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第9位 al-Wathiq 条目（在位842—847，2026-12-01检索）"
         }
       ]
     },
@@ -203,7 +320,20 @@
       "description": "穆塔瓦基勒，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆塔瓦基勒（al-Mutawakkil，在位847—861）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆塔瓦基勒（al-Mutawakkil，第10任阿拔斯哈里发，在位847—861）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：穆塔瓦基勒（al-Mutawakkil，在位847—861）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第10位 al-Mutawakkil 条目（在位847—861，2026-12-01检索）"
         }
       ]
     },
@@ -218,7 +348,20 @@
       "description": "蒙塔西尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：蒙塔西尔（al-Muntasir，在位861—862）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：蒙塔西尔（al-Muntasir，第11任阿拔斯哈里发，在位861—862）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：蒙塔西尔（al-Muntasir，在位861—862）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第11位 al-Muntasir 条目（在位861—862，2026-12-01检索）"
         }
       ]
     },
@@ -233,7 +376,20 @@
       "description": "穆斯塔因，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆斯塔因（al-Musta'in，在位862—866）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔因（al-Musta'in，第12任阿拔斯哈里发，在位862—866）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆斯塔因（al-Musta'in，在位862—866）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第12位 al-Musta'in 条目（在位862—866，2026-12-01检索）"
         }
       ]
     },
@@ -248,7 +404,20 @@
       "description": "穆阿台兹，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台兹（al-Mu'tazz，在位866—869）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台兹（al-Mu'tazz，第13任阿拔斯哈里发，在位866—869）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台兹（al-Mu'tazz，在位866—869）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第13位 al-Mu'tazz 条目（在位866—869，2026-12-01检索）"
         }
       ]
     },
@@ -263,7 +432,20 @@
       "description": "穆赫塔迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆赫塔迪（al-Muhtadi，在位869—870）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆赫塔迪（al-Muhtadi，第14任阿拔斯哈里发，在位869—870）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆赫塔迪（al-Muhtadi，在位869—870）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第14位 al-Muhtadi 条目（在位869—870，2026-12-01检索）"
         }
       ]
     },
@@ -278,7 +460,20 @@
       "description": "穆阿台米德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台米德（al-Mu'tamid，在位870—892）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台米德（al-Mu'tamid，第15任阿拔斯哈里发，在位870—892）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台米德（al-Mu'tamid，在位870—892）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第15位 al-Mu'tamid 条目（在位870—892，2026-12-01检索）"
         }
       ]
     },
@@ -293,7 +488,20 @@
       "description": "穆阿台迪德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台迪德（al-Mu'tadid，在位892—902）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台迪德（al-Mu'tadid，第16任阿拔斯哈里发，在位892—902）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台迪德（al-Mu'tadid，在位892—902）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第16位 al-Mu'tadid 条目（在位892—902，2026-12-01检索）"
         }
       ]
     },
@@ -308,7 +516,20 @@
       "description": "穆克塔菲，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆克塔菲（al-Muktafi，在位902—908）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔菲（al-Muktafi，第17任阿拔斯哈里发，在位902—908）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆克塔菲（al-Muktafi，在位902—908）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第17位 al-Muktafi 条目（在位902—908，2026-12-01检索）"
         }
       ]
     },
@@ -323,7 +544,20 @@
       "description": "穆克塔迪尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆克塔迪尔（al-Muqtadir，在位908—932）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔迪尔（al-Muqtadir，第18任阿拔斯哈里发，在位908—932）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆克塔迪尔（al-Muqtadir，在位908—932）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第18位 al-Muqtadir 条目（在位908—932，2026-12-01检索）"
         }
       ]
     },
@@ -338,7 +572,20 @@
       "description": "卡希尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：卡希尔（al-Qahir，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡希尔（al-Qahir，第19任阿拔斯哈里发，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：卡希尔（al-Qahir，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第19位 al-Qahir 条目（在位929、932—934，2026-12-01检索）"
         }
       ]
     },
@@ -353,7 +600,20 @@
       "description": "拉迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：拉迪（al-Radi，在位934—940）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：拉迪（al-Radi，第20任阿拔斯哈里发，在位934—940）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：拉迪（al-Radi，在位934—940）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第20位 al-Radi 条目（在位934—940，2026-12-01检索）"
         }
       ]
     },
@@ -368,7 +628,20 @@
       "description": "穆塔基，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆塔基（al-Muttaqi，在位940—944）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆塔基（al-Muttaqi，第21任阿拔斯哈里发，在位940—944）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆塔基（al-Muttaqi，在位940—944）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第21位 al-Muttaqi 条目（在位940—944，2026-12-01检索）"
         }
       ]
     },
@@ -383,7 +656,20 @@
       "description": "穆斯塔克菲，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆斯塔克菲（al-Mustakfi，在位944—946）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔克菲（al-Mustakfi，第22任阿拔斯哈里发，在位944—946）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)；Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：穆斯塔克菲（al-Mustakfi，在位944—946）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第22位 al-Mustakfi 条目（在位944—946，2026-12-01检索）"
         }
       ]
     },
@@ -398,7 +684,20 @@
       "description": "穆提，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆提（al-Muti，在位946—974）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆提（al-Muti，第23任阿拔斯哈里发，在位946—974）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：穆提（al-Muti，在位946—974）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第23位 al-Muti 条目（在位946—974，2026-12-01检索）"
         }
       ]
     },
@@ -413,7 +712,20 @@
       "description": "塔伊，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：塔伊（al-Ta'i，在位974—991）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：塔伊（al-Ta'i，第24任阿拔斯哈里发，在位974—991）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：塔伊（al-Ta'i，在位974—991）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第24位 al-Ta'i 条目（在位974—991，2026-12-01检索）"
         }
       ]
     },
@@ -428,7 +740,20 @@
       "description": "卡迪尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：卡迪尔（al-Qadir，在位991—1031）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡迪尔（al-Qadir，第25任阿拔斯哈里发，在位991—1031）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：卡迪尔（al-Qadir，在位991—1031）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第25位 al-Qadir 条目（在位991—1031，2026-12-01检索）"
         }
       ]
     },
@@ -443,7 +768,20 @@
       "description": "卡伊姆，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：卡伊姆（al-Qa'im，在位1031—1075）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡伊姆（al-Qa'im，第26任阿拔斯哈里发，在位1031—1075）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：卡伊姆（al-Qa'im，该章覆盖1031—1050前期统治，全任期1031—1075由 El-Hibri 与 Bosworth 补足）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第26位 al-Qa'im 条目（在位1031—1075，2026-12-01检索）"
         }
       ]
     },
@@ -458,7 +796,16 @@
       "description": "穆克塔迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆克塔迪（al-Muqtadi，在位1075—1094）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔迪（al-Muqtadi，第27任阿拔斯哈里发，在位1075—1094）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第27位 al-Muqtadi 条目（在位1075—1094，2026-12-01检索）"
         }
       ]
     },
@@ -473,7 +820,16 @@
       "description": "穆斯塔兹希尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔兹希尔（al-Mustazhir，在位1094—1118）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔兹希尔（al-Mustazhir，第28任阿拔斯哈里发，在位1094—1118）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第28位 al-Mustazhir 条目（在位1094—1118，2026-12-01检索）"
         }
       ]
     },
@@ -488,7 +844,16 @@
       "description": "穆斯塔尔希德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔尔希德（al-Mustarshid，在位1118—1135）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔尔希德（al-Mustarshid，第29任阿拔斯哈里发，在位1118—1135）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第29位 al-Mustarshid 条目（在位1118—1135，2026-12-01检索）"
         }
       ]
     },
@@ -503,7 +868,16 @@
       "description": "拉希德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：拉希德（al-Rashid，在位1135—1136）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：拉希德（al-Rashid，第30任阿拔斯哈里发，在位1135—1136）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第30位 al-Rashid 条目（在位1135—1136，2026-12-01检索）"
         }
       ]
     },
@@ -518,7 +892,16 @@
       "description": "穆克塔菲，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆克塔菲（al-Muqtafi，在位1136—1160）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔菲（al-Muqtafi，第31任阿拔斯哈里发，在位1136—1160）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第31位 al-Muqtafi 条目（在位1136—1160，2026-12-01检索）"
         }
       ]
     },
@@ -533,7 +916,16 @@
       "description": "穆斯坦吉德，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯坦吉德（al-Mustanjid，在位1160—1170）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯坦吉德（al-Mustanjid，第32任阿拔斯哈里发，在位1160—1170）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第32位 al-Mustanjid 条目（在位1160—1170，2026-12-01检索）"
         }
       ]
     },
@@ -548,7 +940,16 @@
       "description": "穆斯塔迪，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔迪（al-Mustadi，在位1170—1180）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔迪（al-Mustadi，第33任阿拔斯哈里发，在位1170—1180）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第33位 al-Mustadi 条目（在位1170—1180，2026-12-01检索）"
         }
       ]
     },
@@ -563,7 +964,16 @@
       "description": "纳赛尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：纳赛尔（al-Nasir，在位1180—1225）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：纳赛尔（al-Nasir，第34任阿拔斯哈里发，在位1180—1225）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第34位 al-Nasir 条目（在位1180—1225，2026-12-01检索）"
         }
       ]
     },
@@ -578,7 +988,16 @@
       "description": "扎希尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：扎希尔（al-Zahir，在位1225—1226）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：扎希尔（al-Zahir，第35任阿拔斯哈里发，在位1225—1226）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第35位 al-Zahir 条目（在位1225—1226，2026-12-01检索）"
         }
       ]
     },
@@ -593,7 +1012,16 @@
       "description": "穆斯坦绥尔，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：穆斯坦绥尔（al-Mustansir，在位1226—1242）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯坦绥尔（al-Mustansir，第36任阿拔斯哈里发，在位1226—1242）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第36位 al-Mustansir 条目（在位1226—1242，2026-12-01检索）"
         }
       ]
     },
@@ -608,7 +1036,16 @@
       "description": "穆斯台绥木，阿拔斯哈里发巴格达时期通行年表中的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：穆斯台绥木（al-Musta'sim，在位1242—1258）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯台绥木（al-Musta'sim，第37任阿拔斯哈里发，在位1242—1258）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第37位 al-Musta'sim 条目（在位1242—1258，2026-12-01检索）"
         }
       ]
     }
@@ -640,7 +1077,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Revolution to Foundations (750–775), pp. 28–68：萨法赫（al-Saffah，在位750—754）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：萨法赫（al-Saffah，第1任阿拔斯哈里发，在位750—754）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：萨法赫（al-Saffah，在位750—754）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第1位 al-Saffah 条目（在位750—754，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -671,7 +1121,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Revolution to Foundations (750–775), pp. 28–68：曼苏尔（al-Mansur，在位754—775）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：曼苏尔（al-Mansur，第2任阿拔斯哈里发，在位754—775）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)；Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：曼苏尔（al-Mansur，在位754—775）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第2位 al-Mansur 条目（在位754—775，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -702,7 +1165,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：马赫迪（al-Mahdi，在位775—785）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马赫迪（al-Mahdi，第3任阿拔斯哈里发，在位775—785）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：马赫迪（al-Mahdi，在位775—785）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第3位 al-Mahdi 条目（在位775—785，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -733,7 +1209,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：哈迪（al-Hadi，在位785—786）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：哈迪（al-Hadi，第4任阿拔斯哈里发，在位785—786）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：哈迪（al-Hadi，在位785—786）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第4位 al-Hadi 条目（在位785—786，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -764,7 +1253,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：哈伦·拉希德（Harun al-Rashid，在位786—809）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：哈伦·拉希德（Harun al-Rashid，第5任阿拔斯哈里发，在位786—809）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：哈伦·拉希德（Harun al-Rashid，在位786—809）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第5位 Harun al-Rashid 条目（在位786—809，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -795,7 +1297,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：阿明（al-Amin，在位809—813）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：阿明（al-Amin，第6任阿拔斯哈里发，在位809—813）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：阿明（al-Amin，在位809—813）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第6位 al-Amin 条目（在位809—813，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -826,7 +1341,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Golden Age of the Abbasid Caliphate (775–833), pp. 69–130：马蒙（al-Ma'mun，在位813—833）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马蒙（al-Ma'mun，第7任阿拔斯哈里发，在位813—833）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：马蒙（al-Ma'mun，在位813—833）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第7位 al-Ma'mun 条目（在位813—833，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -857,7 +1385,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台绥姆（al-Mu'tasim，在位833—842）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台绥姆（al-Mu'tasim，第8任阿拔斯哈里发，在位833—842）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：穆阿台绥姆（al-Mu'tasim，在位833—842）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第8位 al-Mu'tasim 条目（在位833—842，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -888,7 +1429,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：瓦西格（al-Wathiq，在位842—847）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦西格（al-Wathiq，第9任阿拔斯哈里发，在位842—847）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：瓦西格（al-Wathiq，在位842—847）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第9位 al-Wathiq 条目（在位842—847，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -919,7 +1473,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆塔瓦基勒（al-Mutawakkil，在位847—861）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆塔瓦基勒（al-Mutawakkil，第10任阿拔斯哈里发，在位847—861）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 7 (El-Hibri): The empire in Iraq, 763–861 (pp. 269–304)：穆塔瓦基勒（al-Mutawakkil，在位847—861）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第10位 al-Mutawakkil 条目（在位847—861，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -950,7 +1517,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：蒙塔西尔（al-Muntasir，在位861—862）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：蒙塔西尔（al-Muntasir，第11任阿拔斯哈里发，在位861—862）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：蒙塔西尔（al-Muntasir，在位861—862）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第11位 al-Muntasir 条目（在位861—862，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -981,7 +1561,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆斯塔因（al-Musta'in，在位862—866）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔因（al-Musta'in，第12任阿拔斯哈里发，在位862—866）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆斯塔因（al-Musta'in，在位862—866）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第12位 al-Musta'in 条目（在位862—866，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1012,7 +1605,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台兹（al-Mu'tazz，在位866—869）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台兹（al-Mu'tazz，第13任阿拔斯哈里发，在位866—869）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台兹（al-Mu'tazz，在位866—869）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第13位 al-Mu'tazz 条目（在位866—869，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1043,7 +1649,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆赫塔迪（al-Muhtadi，在位869—870）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆赫塔迪（al-Muhtadi，第14任阿拔斯哈里发，在位869—870）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆赫塔迪（al-Muhtadi，在位869—870）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第14位 al-Muhtadi 条目（在位869—870，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1074,7 +1693,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台米德（al-Mu'tamid，在位870—892）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台米德（al-Mu'tamid，第15任阿拔斯哈里发，在位870—892）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台米德（al-Mu'tamid，在位870—892）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第15位 al-Mu'tamid 条目（在位870—892，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1105,7 +1737,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆阿台迪德（al-Mu'tadid，在位892—902）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿台迪德（al-Mu'tadid，第16任阿拔斯哈里发，在位892—902）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆阿台迪德（al-Mu'tadid，在位892—902）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第16位 al-Mu'tadid 条目（在位892—902，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1136,7 +1781,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆克塔菲（al-Muktafi，在位902—908）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔菲（al-Muktafi，第17任阿拔斯哈里发，在位902—908）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆克塔菲（al-Muktafi，在位902—908）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第17位 al-Muktafi 条目（在位902—908，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1167,7 +1825,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆克塔迪尔（al-Muqtadir，在位908—932）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔迪尔（al-Muqtadir，第18任阿拔斯哈里发，在位908—932）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆克塔迪尔（al-Muqtadir，在位908—932）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第18位 al-Muqtadir 条目（在位908—932，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1208,7 +1879,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：卡希尔（al-Qahir，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡希尔（al-Qahir，第19任阿拔斯哈里发，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：卡希尔（al-Qahir，在位929、932—934）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第19位 al-Qahir 条目（在位929、932—934，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1239,7 +1923,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：拉迪（al-Radi，在位934—940）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：拉迪（al-Radi，第20任阿拔斯哈里发，在位934—940）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：拉迪（al-Radi，在位934—940）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第20位 al-Radi 条目（在位934—940，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1270,7 +1967,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆塔基（al-Muttaqi，在位940—944）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆塔基（al-Muttaqi，第21任阿拔斯哈里发，在位940—944）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)：穆塔基（al-Muttaqi，在位940—944）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第21位 al-Muttaqi 条目（在位940—944，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1301,7 +2011,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆斯塔克菲（al-Mustakfi，在位944—946）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔克菲（al-Mustakfi，第22任阿拔斯哈里发，在位944—946）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 8 (Bonner): The waning of empire, 861–945 (pp. 305–359)；Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：穆斯塔克菲（al-Mustakfi，在位944—946）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第22位 al-Mustakfi 条目（在位944—946，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1332,7 +2055,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：穆提（al-Muti，在位946—974）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆提（al-Muti，第23任阿拔斯哈里发，在位946—974）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：穆提（al-Muti，在位946—974）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第23位 al-Muti 条目（在位946—974，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1363,7 +2099,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；From Triumph to Tribulation (833–990), pp. 131–192：塔伊（al-Ta'i，在位974—991）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：塔伊（al-Ta'i，第24任阿拔斯哈里发，在位974—991）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：塔伊（al-Ta'i，在位974—991）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第24位 al-Ta'i 条目（在位974—991，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1394,7 +2143,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：卡迪尔（al-Qadir，在位991—1031）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡迪尔（al-Qadir，第25任阿拔斯哈里发，在位991—1031）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：卡迪尔（al-Qadir，在位991—1031）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第25位 al-Qadir 条目（在位991—1031，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1425,7 +2187,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：卡伊姆（al-Qa'im，在位1031—1075）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：卡伊姆（al-Qa'im，第26任阿拔斯哈里发，在位1031—1075）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 9 (Kennedy): The late ʿAbbāsid pattern, 945–1050 (pp. 360–394)：卡伊姆（al-Qa'im，该章覆盖1031—1050前期统治，全任期1031—1075由 El-Hibri 与 Bosworth 补足）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第26位 al-Qa'im 条目（在位1031—1075，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1456,7 +2231,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆克塔迪（al-Muqtadi，在位1075—1094）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔迪（al-Muqtadi，第27任阿拔斯哈里发，在位1075—1094）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第27位 al-Muqtadi 条目（在位1075—1094，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1487,7 +2271,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔兹希尔（al-Mustazhir，在位1094—1118）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔兹希尔（al-Mustazhir，第28任阿拔斯哈里发，在位1094—1118）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第28位 al-Mustazhir 条目（在位1094—1118，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1518,7 +2311,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔尔希德（al-Mustarshid，在位1118—1135）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔尔希德（al-Mustarshid，第29任阿拔斯哈里发，在位1118—1135）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第29位 al-Mustarshid 条目（在位1118—1135，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1549,7 +2351,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：拉希德（al-Rashid，在位1135—1136）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：拉希德（al-Rashid，第30任阿拔斯哈里发，在位1135—1136）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第30位 al-Rashid 条目（在位1135—1136，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1580,7 +2391,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆克塔菲（al-Muqtafi，在位1136—1160）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆克塔菲（al-Muqtafi，第31任阿拔斯哈里发，在位1136—1160）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第31位 al-Muqtafi 条目（在位1136—1160，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1611,7 +2431,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯坦吉德（al-Mustanjid，在位1160—1170）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯坦吉德（al-Mustanjid，第32任阿拔斯哈里发，在位1160—1170）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第32位 al-Mustanjid 条目（在位1160—1170，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1642,7 +2471,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：穆斯塔迪（al-Mustadi，在位1170—1180）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯塔迪（al-Mustadi，第33任阿拔斯哈里发，在位1170—1180）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第33位 al-Mustadi 条目（在位1170—1180，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1673,7 +2511,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Caliphate as a Religious Authority (990–1225), pp. 193–245：纳赛尔（al-Nasir，在位1180—1225）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：纳赛尔（al-Nasir，第34任阿拔斯哈里发，在位1180—1225）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第34位 al-Nasir 条目（在位1180—1225，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1704,7 +2551,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：扎希尔（al-Zahir，在位1225—1226）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：扎希尔（al-Zahir，第35任阿拔斯哈里发，在位1225—1226）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第35位 al-Zahir 条目（在位1225—1226，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1735,7 +2591,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：穆斯坦绥尔（al-Mustansir，在位1226—1242）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯坦绥尔（al-Mustansir，第36任阿拔斯哈里发，在位1226—1242）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第36位 al-Mustansir 条目（在位1226—1242，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1766,7 +2631,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-wikipedia-abbasid-caliphs"
+          "sourceId": "source-el-hibri-abbasid-2021",
+          "locator": "Appendix: The Abbasid Caliphs (pp. 286–287)；The Twilight of the Abbasid Caliphate (1225–1258), pp. 246–276：穆斯台绥木（al-Musta'sim，在位1242—1258）"
+        },
+        {
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆斯台绥木（al-Musta'sim，第37任阿拔斯哈里发，在位1242—1258）"
+        },
+        {
+          "sourceId": "source-wikipedia-abbasid-caliphs",
+          "locator": "List of Abbasid caliphs § Abbasid caliphs (750–1258)，第37位 al-Musta'sim 条目（在位1242—1258，2026-12-01检索）"
         }
       ],
       "confidence": "medium"

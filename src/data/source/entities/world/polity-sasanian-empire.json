@@ -69,10 +69,12 @@
       "description": "阿尔达希尔一世，萨珊帝国主要君主序列中的统治人物。224年在霍尔木兹甘击败帕提亚末王，建立萨珊王朝并自称「伊朗诸王之王」。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：阿尔达希尔一世（Ardashir I，在位224—242）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Ardashir I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -87,10 +89,12 @@
       "description": "沙普尔一世，萨珊帝国主要君主序列中的统治人物。240年起与父共治，多次击败罗马军队并于260年俘获皇帝瓦勒里安，帝国疆域与声望达于鼎盛。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔一世（Shapur I，在位240—270）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -106,10 +110,12 @@
       "description": "霍尔米兹德一世，萨珊帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德一世（Hormizd I，在位270—271）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -125,10 +131,12 @@
       "description": "巴赫拉姆一世，萨珊帝国主要君主序列中的统治人物。在位期间受琐罗亚斯德教祭司卡提尔影响，迫害摩尼教并处决摩尼。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆一世（Bahram I，在位271—274）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -144,10 +152,12 @@
       "description": "巴赫拉姆二世，萨珊帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆二世（Bahram II，在位274—293）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -163,10 +173,12 @@
       "description": "纳尔塞，萨珊帝国主要君主序列中的统治人物。298年在萨塔拉战役中败于罗马，被迫签订屈辱和约。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：纳尔塞（Narseh，在位293—303（王表作293—302，本库采293—303））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Narseh 条目（王表作293—302，本库采293—303）（2026-12-01检索）"
         }
       ]
     },
@@ -182,10 +194,12 @@
       "description": "霍尔米兹德二世，萨珊帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德二世（Hormizd II，在位303—309（王表作302—309，本库采303—309））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd II 条目（王表作302—309，本库采303—309）（2026-12-01检索）"
         }
       ]
     },
@@ -200,10 +214,12 @@
       "description": "沙普尔二世，萨珊帝国主要君主序列中的统治人物。幼年被拥立，在位七十年间多次对罗马作战并扩张帝国势力。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔二世（Shapur II，在位309—379）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -218,10 +234,12 @@
       "description": "阿尔达希尔二世，萨珊帝国主要君主序列中的统治人物。由兄长沙普尔二世任命摄政，后因试图削弱贵族权力而被废黜。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：阿尔达希尔二世（Ardashir II，在位379—383）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Ardashir II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -236,10 +254,12 @@
       "description": "沙普尔三世，萨珊帝国主要君主序列中的统治人物。387年与罗马皇帝狄奥多西一世缔和，亚美尼亚被萨珊与罗马瓜分。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔三世（Shapur III，在位383—388）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur III 条目（2026-12-01检索）"
         }
       ]
     },
@@ -255,10 +275,12 @@
       "description": "巴赫拉姆四世，萨珊帝国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆四世（Bahram IV，在位388—399）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram IV 条目（2026-12-01检索）"
         }
       ]
     },
@@ -274,10 +296,12 @@
       "description": "耶兹德格尔一世，萨珊帝国主要君主序列中的统治人物。与东罗马保持和平关系，并承认伊朗教会的独立地位。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔一世（Yazdegerd I，在位399—420）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -295,10 +319,12 @@
       "description": "巴赫拉姆五世，萨珊帝国主要君主序列中的统治人物。在拉赫姆王朝支持下即位，421年与拜占庭作战并吞并亚美尼亚。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆五世（Bahram V，在位420—438）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram V 条目（2026-12-01检索）"
         }
       ]
     },
@@ -314,10 +340,12 @@
       "description": "耶兹德格尔二世，萨珊帝国主要君主序列中的统治人物。440年与拜占庭开战，并加强对亚美尼亚的压迫。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔二世（Yazdegerd II，在位438—457）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd II 条目（2026-12-01检索）"
         }
       ]
     },
@@ -333,10 +361,12 @@
       "description": "佩罗兹一世，萨珊帝国主要君主序列中的统治人物。多次征讨嚈哒（Hephthalites）失败，484年在战斗中阵亡。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：佩罗兹一世（Peroz I，在位459—484（王表作457—484含内战期，本库采459—484））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Peroz I 条目（王表作457—484含内战期，本库采459—484）（2026-12-01检索）"
         }
       ]
     },
@@ -352,10 +382,16 @@
       "description": "卡瓦德一世，萨珊帝国主要君主序列中的统治人物。曾借助玛兹达克运动削弱贵族，被废后借嚈哒之力复位并进行行政改革。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：卡瓦德一世（Kavad I，在位488—496、498—531）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：卡瓦德一世（Kavad I，在位488—496、498—531）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Kavad I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -373,10 +409,16 @@
       "description": "霍斯劳一世，萨珊帝国主要君主序列中的统治人物。推行行政与军事改革，与拜占庭多次交战，其统治时期被视为萨珊帝国的黄金时代。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍斯劳一世（Khosrow I，在位531—579）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍斯劳一世（Khosrow I，在位531—579）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Khosrow I 条目（2026-12-01检索）"
         }
       ]
     },
@@ -392,10 +434,16 @@
       "description": "霍尔米兹德四世，萨珊帝国主要君主序列中的统治人物。继续与拜占庭作战，因罢免名将巴赫拉姆·楚宾而引发动乱，最终被推翻。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德四世（Hormizd IV，在位579—590）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍尔米兹德四世（Hormizd IV，在位579—590）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd IV 条目（2026-12-01检索）"
         }
       ]
     },
@@ -413,10 +461,16 @@
       "description": "霍斯劳二世，萨珊帝国主要君主序列中的统治人物。602年起大举入侵拜占庭并占领叙利亚、巴勒斯坦与埃及，627年遭希拉克略反击后败亡被弑。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍斯劳二世（Khosrow II，在位590—628（王表分记590及591—628含巴赫拉姆·楚宾插曲，本库合并作590—628））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍斯劳二世（Khosrow II，在位590—628）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Khosrow II 条目（王表分记590及591—628含巴赫拉姆·楚宾插曲，本库合并作590—628）（2026-12-01检索）"
         }
       ]
     },
@@ -432,10 +486,16 @@
       "description": "耶兹德格尔三世，萨珊帝国主要君主序列中的统治人物。632年被拥立为末代沙阿，在卡迪西亚与尼哈温等战役中败于阿拉伯军队，651年帝国终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔三世（Yazdegerd III，在位632—651）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：耶兹德格尔三世（Yazdegerd III，在位632—651）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd III 条目（2026-12-01检索）"
         }
       ]
     }
@@ -467,10 +527,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：阿尔达希尔一世（Ardashir I，在位224—242）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Ardashir I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -502,10 +564,12 @@
       "note": "240年起与父阿尔达希尔一世共治，242年后独掌大权。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔一世（Shapur I，在位240—270）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -536,10 +600,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德一世（Hormizd I，在位270—271）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -570,10 +636,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆一世（Bahram I，在位271—274）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -604,10 +672,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆二世（Bahram II，在位274—293）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -638,10 +708,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：纳尔塞（Narseh，在位293—303（王表作293—302，本库采293—303））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Narseh 条目（王表作293—302，本库采293—303）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -672,10 +744,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德二世（Hormizd II，在位303—309（王表作302—309，本库采303—309））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd II 条目（王表作302—309，本库采303—309）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -706,10 +780,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔二世（Shapur II，在位309—379）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -740,10 +816,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：阿尔达希尔二世（Ardashir II，在位379—383）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Ardashir II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -774,10 +852,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：沙普尔三世（Shapur III，在位383—388）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Shapur III 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -808,10 +888,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆四世（Bahram IV，在位388—399）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram IV 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -842,10 +924,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔一世（Yazdegerd I，在位399—420）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -876,10 +960,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：巴赫拉姆五世（Bahram V，在位420—438）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Bahram V 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -910,10 +996,12 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔二世（Yazdegerd II，在位438—457）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd II 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -945,10 +1033,12 @@
       "note": "457—459年霍尔米兹德三世在位，本条目未单独收录。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：佩罗兹一世（Peroz I，在位459—484（王表作457—484含内战期，本库采459—484））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Peroz I 条目（王表作457—484含内战期，本库采459—484）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -990,10 +1080,16 @@
       "note": "484—488年其叔巴拉什在位；496—498年被废期间由贾姆阿斯普（Djamasp）摄政。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：卡瓦德一世（Kavad I，在位488—496、498—531）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：卡瓦德一世（Kavad I，在位488—496、498—531）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Kavad I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1024,10 +1120,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍斯劳一世（Khosrow I，在位531—579）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍斯劳一世（Khosrow I，在位531—579）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Khosrow I 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1058,10 +1160,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍尔米兹德四世（Hormizd IV，在位579—590）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍尔米兹德四世（Hormizd IV，在位579—590）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Hormizd IV 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1093,10 +1201,16 @@
       "note": "590—591年曾被巴赫拉姆六世·楚宾短暂篡位，借拜占庭援助复位后长期执政；按当前整年闭区间模型合并记作590—628。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：霍斯劳二世（Khosrow II，在位590—628（王表分记590及591—628含巴赫拉姆·楚宾插曲，本库合并作590—628））"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：霍斯劳二世（Khosrow II，在位590—628）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Khosrow II 条目（王表分记590及591—628含巴赫拉姆·楚宾插曲，本库合并作590—628）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1128,10 +1242,16 @@
       "note": "628—632年霍斯劳二世被推翻后的内战诸王未计入本条目。",
       "sourceRefs": [
         {
-          "sourceId": "source-sasanian-history"
+          "sourceId": "source-cambridge-iran-v3p1-1983",
+          "locator": "Ch. 4 (Frye): The Political History of Iran under the Sasanians (pp. 116–180)：耶兹德格尔三世（Yazdegerd III，在位632—651）"
         },
         {
-          "sourceId": "source-sasanian-rulers"
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 3 (Wiesehöfer): The late Sasanian Near East (pp. 98–152)：耶兹德格尔三世（Yazdegerd III，在位632—651）"
+        },
+        {
+          "sourceId": "source-sasanian-rulers",
+          "locator": "List of monarchs of the Sasanian Empire § List of rulers，Yazdegerd III 条目（2026-12-01检索）"
         }
       ],
       "confidence": "medium"

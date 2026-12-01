@@ -67,10 +67,16 @@
       "description": "克洛维一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维一世（Clovis I，在位481—510（通行王表作481—511，本库采不重叠边界481—510））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：克洛维一世（Clovis I，c. 481–511）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § \"Salian Franks\" in Northern France / Merovingian dynasty (509–751)，Clovis I 条目：王表记 c. 481–511（通行王表作481—511，本库采不重叠边界481—510）（2026-12-01检索）"
         }
       ]
     },
@@ -86,10 +92,16 @@
       "description": "狄乌德里克一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克一世（Theuderic I，共治511—534）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：狄乌德里克一世（Theuderic I，511–534）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Theuderic I 条目：王表记 511–534（2026-12-01检索）"
         }
       ]
     },
@@ -104,10 +116,16 @@
       "description": "希尔德贝尔特一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特一世（Childebert I，共治511—557（通行王表作511—558，本库采不重叠边界511—557））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔德贝尔特一世（Childebert I，511–558）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Childebert I 条目：王表记 511–558（通行王表作511—558，本库采不重叠边界511—557）（2026-12-01检索）"
         }
       ]
     },
@@ -123,10 +141,16 @@
       "description": "克洛泰尔一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔一世（Chlothar I，共治511—557；在位558—561（通行王表共治至558年，本库分治段记511—557、统一段558—561））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：克洛泰尔一世（Chlothar I，511–558 / 558–561）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar I 条目：王表记 511–558 / 558–561（通行王表共治至558年，本库分治段记511—557、统一段558—561）（2026-12-01检索）"
         }
       ]
     },
@@ -141,10 +165,16 @@
       "description": "西吉贝尔特一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：西吉贝尔特一世（Sigebert I，共治561—575）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：西吉贝尔特一世（Sigebert I，561–575）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Sigebert I 条目：王表记 561–575（2026-12-01检索）"
         }
       ]
     },
@@ -159,10 +189,16 @@
       "description": "希尔佩里克一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔佩里克一世（Chilperic I，共治561—583（通行王表作561—584，本库采不重叠边界561—583））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔佩里克一世（Chilperic I，561–584）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chilperic I 条目：王表记 561–584（通行王表作561—584，本库采不重叠边界561—583）（2026-12-01检索）"
         }
       ]
     },
@@ -178,10 +214,16 @@
       "description": "冈特拉姆，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：冈特拉姆（Guntram，共治561—592）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：冈特拉姆（Guntram，561–592）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Guntram 条目：王表记 561–592（2026-12-01检索）"
         }
       ]
     },
@@ -196,10 +238,16 @@
       "description": "希尔德贝尔特二世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特二世（Childebert II，共治575—596）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔德贝尔特二世（Childebert II，575–596）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Childebert II 条目：王表记 575–596（2026-12-01检索）"
         }
       ]
     },
@@ -215,10 +263,16 @@
       "description": "克洛泰尔二世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔二世（Chlothar II，共治584—612；在位613—628（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛泰尔二世（Chlothar II，584–613 / 613–629）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar II 条目：王表记 584–613 / 613–629（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628）（2026-12-01检索）"
         }
       ]
     },
@@ -233,10 +287,16 @@
       "description": "达戈贝尔特一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：达戈贝尔特一世（Dagobert I，在位629—638（通行王表作629—639，本库采不重叠边界629—638））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：达戈贝尔特一世（Dagobert I，629–639）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Dagobert I 条目：王表记 623–639（奥斯特拉西亚王自623年起，纽斯特里亚王629—639、全法兰克王632—639；本库采不重叠边界629—638）（2026-12-01检索）"
         }
       ]
     },
@@ -251,10 +311,16 @@
       "description": "克洛维二世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维二世（Clovis II，共治639—656（通行王表作639—657，本库采不重叠边界639—656））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛维二世（Clovis II，639–657）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Clovis II 条目：王表记 639–657（通行王表作639—657，本库采不重叠边界639—656）（2026-12-01检索）"
         }
       ]
     },
@@ -270,10 +336,16 @@
       "description": "克洛泰尔三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔三世（Chlothar III，共治657—672（通行王表作657—673，本库采不重叠边界657—672））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛泰尔三世（Chlothar III，657–673）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Chlothar III 条目：王表记 657–673（通行王表作657—673，本库采不重叠边界657—672）（2026-12-01检索）"
         }
       ]
     },
@@ -288,10 +360,16 @@
       "description": "希尔德里克二世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德里克二世（Childeric II，在位673—674（通行王表全法兰克统治作673—675，本库采673—674））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：希尔德里克二世（Childeric II，673–675）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Childeric II 条目：王表记 673–675（通行王表全法兰克统治作673—675，本库采673—674）（2026-12-01检索）"
         }
       ]
     },
@@ -308,10 +386,16 @@
       "description": "狄乌德里克三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克三世（Theuderic III，共治675—678；在位679—690（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：狄乌德里克三世（Theuderic III，675–679 / 679–691）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Theuderic III 条目：王表记 675–679 / 679–691（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690）（2026-12-01检索）"
         }
       ]
     },
@@ -326,10 +410,16 @@
       "description": "克洛维四世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维四世（Clovis IV，在位691—694（通行王表作691—695，本库采不重叠边界691—694））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛维四世（Clovis IV，691–695）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Clovis IV 条目：王表记 691–695（通行王表作691—695，本库采不重叠边界691—694）（2026-12-01检索）"
         }
       ]
     },
@@ -344,10 +434,16 @@
       "description": "希尔德贝尔特三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特三世（Childebert III，在位695—710（通行王表作695—711，本库采不重叠边界695—710））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔德贝尔特三世（Childebert III，695–711）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Childebert IV \"the Just\"（本库称 Childebert III） 条目：王表因将养子希尔德贝尔特计作三世而编号作 Childebert IV，记 695–711（本库采不重叠边界695—710）（2026-12-01检索）"
         }
       ]
     },
@@ -362,10 +458,16 @@
       "description": "达戈贝尔特三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：达戈贝尔特三世（Dagobert III，在位711—714（通行王表作711—715，本库采不重叠边界711—714））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：达戈贝尔特三世（Dagobert III，711–715）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Dagobert III 条目：王表记 711–715（通行王表作711—715，本库采不重叠边界711—714）（2026-12-01检索）"
         }
       ]
     },
@@ -380,10 +482,16 @@
       "description": "希尔佩里克二世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔佩里克二世（Chilperic II，在位715—717、719—720（通行王表作715—721，含717—719克洛泰尔四世对立期；本库分段记715—717、719—720））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔佩里克二世（Chilperic II，715–721）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Chilperic II 条目：王表记 715–721（通行王表作715—721，含717—719克洛泰尔四世对立期；本库分段记715—717、719—720）（2026-12-01检索）"
         }
       ]
     },
@@ -400,10 +508,16 @@
       "description": "狄乌德里克四世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克四世（Theuderic IV，在位721—737）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：狄乌德里克四世（Theuderic IV，721–737）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Theuderic IV 条目：王表记 721–737（2026-12-01检索）"
         }
       ]
     },
@@ -418,10 +532,16 @@
       "description": "希尔德里克三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德里克三世（Childeric III，在位743—750（通行王表作743—751，本库采不重叠边界743—750））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔德里克三世（Childeric III，743–751）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Childeric III 条目：王表记 743–751（通行王表作743—751，本库采不重叠边界743—750）（2026-12-01检索）"
         }
       ]
     },
@@ -437,10 +557,12 @@
       "description": "丕平三世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：丕平三世（Pepin the Short，751–768（通行王表作751—768，本库采不重叠边界751—767））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Pepin the Short 条目：王表记 751–768（通行王表作751—768，本库采不重叠边界751—767）（2026-12-01检索）"
         }
       ]
     },
@@ -457,10 +579,16 @@
       "description": "查理曼，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：查理曼（Charlemagne，768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-charlemagne-2008",
+          "locator": "Ch. 2–4 (Pippinids, Arnulfings and Agilolfings / The royal court / The king and the kingdom, pp. 57–291)：查理曼（Charlemagne）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Charlemagne 条目：王表记 768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813）（2026-12-01检索）"
         }
       ]
     },
@@ -475,10 +603,12 @@
       "description": "卡洛曼一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：卡洛曼一世（Carloman I，768–771（通行王表作768—771，本库采不重叠边界768—770））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Carloman I 条目：王表记 768–771（通行王表作768—771，本库采不重叠边界768—770）（2026-12-01检索）"
         }
       ]
     },
@@ -495,10 +625,12 @@
       "description": "虔诚者路易，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：虔诚者路易（Louis I，814–840（通行王表作814—840，本库采不重叠边界814—839））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Louis I 条目：王表记 814–840（通行王表作814—840，本库采不重叠边界814—839）（2026-12-01检索）"
         }
       ]
     },
@@ -513,10 +645,12 @@
       "description": "洛泰尔一世，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：洛泰尔一世（Lothair I，840–843（内战至843《凡尔登条约》分治中法兰克至855））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Lothair I 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治中法兰克（843—855，图示列表记840—855），本库录840—843争位段（2026-12-01检索）"
         }
       ]
     },
@@ -532,10 +666,12 @@
       "description": "德意志人路易，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：德意志人路易（Louis the German，840–843（内战至843《凡尔登条约》分治东法兰克至876））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Louis II \"the German\"（Louis the German） 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治东法兰克（至876年，表内单元格误植882），本库录840—843争位段（2026-12-01检索）"
         }
       ]
     },
@@ -551,10 +687,12 @@
       "description": "秃头查理，法兰克王国主要统治者序列中的君主或并立统治者。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：秃头查理（Charles the Bald，840–843（内战至843《凡尔登条约》分治西法兰克至877））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Charles II \"the Bald\"（Charles the Bald） 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治西法兰克（843—877），本库录840—843争位段（2026-12-01检索）"
         }
       ]
     }
@@ -583,10 +721,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维一世（Clovis I，在位481—510（通行王表作481—511，本库采不重叠边界481—510））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：克洛维一世（Clovis I，c. 481–511）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § \"Salian Franks\" in Northern France / Merovingian dynasty (509–751)，Clovis I 条目：王表记 c. 481–511（通行王表作481—511，本库采不重叠边界481—510）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -615,10 +759,16 @@
       "note": "克洛维死后分王体系下的奥斯特拉西亚主线君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克一世（Theuderic I，共治511—534）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：狄乌德里克一世（Theuderic I，511–534）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Theuderic I 条目：王表记 511–534（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -647,10 +797,16 @@
       "note": "克洛维死后分王体系下的巴黎主线君主之一；558年交接年归入克洛泰尔一世的再统一王国。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特一世（Childebert I，共治511—557（通行王表作511—558，本库采不重叠边界511—557））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔德贝尔特一世（Childebert I，511–558）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Childebert I 条目：王表记 511–558（通行王表作511—558，本库采不重叠边界511—557）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -679,10 +835,16 @@
       "note": "克洛维死后分王体系下的索瓦松／纽斯特里亚主线君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔一世（Chlothar I，共治511—557；在位558—561（通行王表共治至558年，本库分治段记511—557、统一段558—561））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：克洛泰尔一世（Chlothar I，511–558 / 558–561）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar I 条目：王表记 511–558 / 558–561（通行王表共治至558年，本库分治段记511—557、统一段558—561）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -711,10 +873,16 @@
       "note": "558年在诸兄先后绝嗣后再度统一法兰克王国。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔一世（Chlothar I，共治511—557；在位558—561（通行王表共治至558年，本库分治段记511—557、统一段558—561））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：克洛泰尔一世（Chlothar I，511–558 / 558–561）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar I 条目：王表记 511–558 / 558–561（通行王表共治至558年，本库分治段记511—557、统一段558—561）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -743,10 +911,16 @@
       "note": "克洛泰尔一世死后分王体系下的奥斯特拉西亚主线君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：西吉贝尔特一世（Sigebert I，共治561—575）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：西吉贝尔特一世（Sigebert I，561–575）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Sigebert I 条目：王表记 561–575（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -775,10 +949,16 @@
       "note": "克洛泰尔一世死后分王体系下的纽斯特里亚主线君主之一；584年交接年归入克洛泰尔二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔佩里克一世（Chilperic I，共治561—583（通行王表作561—584，本库采不重叠边界561—583））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔佩里克一世（Chilperic I，561–584）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chilperic I 条目：王表记 561–584（通行王表作561—584，本库采不重叠边界561—583）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -807,10 +987,16 @@
       "note": "克洛泰尔一世死后分王体系下的勃艮第主线君主之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：冈特拉姆（Guntram，共治561—592）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：冈特拉姆（Guntram，561–592）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Guntram 条目：王表记 561–592（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -839,10 +1025,16 @@
       "note": "先后控制奥斯特拉西亚与勃艮第，是分治时期的关键主线之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特二世（Childebert II，共治575—596）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 8 (Van Dam): Merovingian Gaul and the Frankish conquests (pp. 193–231)：希尔德贝尔特二世（Childebert II，575–596）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Childebert II 条目：王表记 575–596（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -871,10 +1063,16 @@
       "note": "先以纽斯特里亚主线君主身份并立，613年起重建统一王国。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔二世（Chlothar II，共治584—612；在位613—628（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛泰尔二世（Chlothar II，584–613 / 613–629）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar II 条目：王表记 584–613 / 613–629（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -903,10 +1101,16 @@
       "note": "613年击败布伦希尔德一系后重建统一法兰克王国；629年交接年归入达戈贝尔特一世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔二世（Chlothar II，共治584—612；在位613—628（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛泰尔二世（Chlothar II，584–613 / 613–629）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Chlothar II 条目：王表记 584–613 / 613–629（通行王表作584—613、613—629，本库采不重叠边界584—612、613—628）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -935,10 +1139,16 @@
       "note": "常被视为晚期墨洛温王权高峰之一；639年交接年归入克洛维二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：达戈贝尔特一世（Dagobert I，在位629—638（通行王表作629—639，本库采不重叠边界629—638））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：达戈贝尔特一世（Dagobert I，629–639）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Merovingian dynasty (509–751)，Dagobert I 条目：王表记 623–639（奥斯特拉西亚王自623年起，纽斯特里亚王629—639、全法兰克王632—639；本库采不重叠边界629—638）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -967,10 +1177,16 @@
       "note": "其时奥斯特拉西亚仍有独立分王主线，因此按并立统治者记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维二世（Clovis II，共治639—656（通行王表作639—657，本库采不重叠边界639—656））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛维二世（Clovis II，639–657）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Clovis II 条目：王表记 639–657（通行王表作639—657，本库采不重叠边界639—656）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -999,10 +1215,16 @@
       "note": "主要统合纽斯特里亚与勃艮第主线；673年交接年归入希尔德里克二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛泰尔三世（Chlothar III，共治657—672（通行王表作657—673，本库采不重叠边界657—672））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛泰尔三世（Chlothar III，657–673）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Chlothar III 条目：王表记 657–673（通行王表作657—673，本库采不重叠边界657—672）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1031,10 +1253,16 @@
       "note": "673年短暂再度统一法兰克王国；675年交接年归入狄乌德里克三世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德里克二世（Childeric II，在位673—674（通行王表全法兰克统治作673—675，本库采673—674））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：希尔德里克二世（Childeric II，673–675）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Childeric II 条目：王表记 673–675（通行王表全法兰克统治作673—675，本库采673—674）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1063,10 +1291,16 @@
       "note": "675—678年主要控制纽斯特里亚／勃艮第主线，679年后另以统一王国任期记录。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克三世（Theuderic III，共治675—678；在位679—690（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：狄乌德里克三世（Theuderic III，675–679 / 679–691）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Theuderic III 条目：王表记 675–679 / 679–691（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1095,10 +1329,16 @@
       "note": "679年达戈贝尔特二世死后，再度把奥斯特拉西亚并入同一王统。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克三世（Theuderic III，共治675—678；在位679—690（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：狄乌德里克三世（Theuderic III，675–679 / 679–691）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Puppet kings (639–751) / Kings in Neustria，Theuderic III 条目：王表记 675–679 / 679–691（通行王表作675—679、679—691，本库采不重叠边界675—678、679—690）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1126,10 +1366,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：克洛维四世（Clovis IV，在位691—694（通行王表作691—695，本库采不重叠边界691—694））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-ncmh-v1-2005",
+          "locator": "Ch. 14 (Fouracre): Francia in the seventh century (pp. 371–396)：克洛维四世（Clovis IV，691–695）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Clovis IV 条目：王表记 691–695（通行王表作691—695，本库采不重叠边界691—694）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1158,10 +1404,16 @@
       "note": "711年交接年归入达戈贝尔特三世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德贝尔特三世（Childebert III，在位695—710（通行王表作695—711，本库采不重叠边界695—710））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔德贝尔特三世（Childebert III，695–711）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Childebert IV \"the Just\"（本库称 Childebert III） 条目：王表因将养子希尔德贝尔特计作三世而编号作 Childebert IV，记 695–711（本库采不重叠边界695—710）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1190,10 +1442,16 @@
       "note": "715年交接年归入希尔佩里克二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：达戈贝尔特三世（Dagobert III，在位711—714（通行王表作711—715，本库采不重叠边界711—714））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：达戈贝尔特三世（Dagobert III，711–715）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Dagobert III 条目：王表记 711–715（通行王表作711—715，本库采不重叠边界711—714）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1232,10 +1490,16 @@
       "note": "718年存在克洛泰尔四世的短暂对立王阶段；此处分片保留希尔佩里克二世的两段主要主线任期，并将721年交接年归入狄乌德里克四世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔佩里克二世（Chilperic II，在位715—717、719—720（通行王表作715—721，含717—719克洛泰尔四世对立期；本库分段记715—717、719—720））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔佩里克二世（Chilperic II，715–721）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Chilperic II 条目：王表记 715–721（通行王表作715—721，含717—719克洛泰尔四世对立期；本库分段记715—717、719—720）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1263,10 +1527,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：狄乌德里克四世（Theuderic IV，在位721—737）"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：狄乌德里克四世（Theuderic IV，721–737）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Theuderic IV 条目：王表记 721–737（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1295,10 +1565,16 @@
       "note": "743年在加洛林宫相支持下恢复墨洛温王号；751年交接年归入丕平三世。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-wood-merovingian-2014",
+          "locator": "The Merovingian Kingdoms 450–751：希尔德里克三世（Childeric III，在位743—750（通行王表作743—751，本库采不重叠边界743—750））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：希尔德里克三世（Childeric III，743–751）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Successors of Theuderic III (691–751)，Childeric III 条目：王表记 743–751（通行王表作743—751，本库采不重叠边界743—750）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1327,10 +1603,12 @@
       "note": "751年废黜墨洛温末王，开创加洛林王朝；768年交接年归入查理曼与卡洛曼一世的共治。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：丕平三世（Pepin the Short，751–768（通行王表作751—768，本库采不重叠边界751—767））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Pepin the Short 条目：王表记 751–768（通行王表作751—768，本库采不重叠边界751—767）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1359,10 +1637,16 @@
       "note": "与弟卡洛曼一世共治；771年后转入单独统治。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：查理曼（Charlemagne，768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-charlemagne-2008",
+          "locator": "Ch. 2–4 (Pippinids, Arnulfings and Agilolfings / The royal court / The king and the kingdom, pp. 57–291)：查理曼（Charlemagne）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Charlemagne 条目：王表记 768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1391,10 +1675,12 @@
       "note": "与兄查理曼共治；771年交接年归入查理曼的单独统治。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：卡洛曼一世（Carloman I，768–771（通行王表作768—771，本库采不重叠边界768—770））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Carloman I 条目：王表记 768–771（通行王表作768—771，本库采不重叠边界768—770）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1423,10 +1709,16 @@
       "note": "771年独掌王国，800年加冕为皇帝；此处分片仍按法兰克王国主线记录，因此800年快照对应查理曼单独统治阶段。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 3 (Fouracre): Frankish Gaul to 814 (pp. 85–109)：查理曼（Charlemagne，768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-mckitterick-charlemagne-2008",
+          "locator": "Ch. 2–4 (Pippinids, Arnulfings and Agilolfings / The royal court / The king and the kingdom, pp. 57–291)：查理曼（Charlemagne）"
+        },
+        {
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Charlemagne 条目：王表记 768–771 / 771–814（通行王表作768—771共治、771—814独治，本库采不重叠边界768—770、771—813）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1455,10 +1747,12 @@
       "note": "840年交接年归入诸子继承战争，以显式展示凡尔登分裂前的争位阶段。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：虔诚者路易（Louis I，814–840（通行王表作814—840，本库采不重叠边界814—839））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Louis I 条目：王表记 814–840（通行王表作814—840，本库采不重叠边界814—839）（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1487,10 +1781,12 @@
       "note": "路易一世死后继承战争中的主要竞争者之一；843年后转入中法兰克王国主线。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：洛泰尔一世（Lothair I，840–843（内战至843《凡尔登条约》分治中法兰克至855））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Lothair I 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治中法兰克（843—855，图示列表记840—855），本库录840—843争位段（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1519,10 +1815,12 @@
       "note": "路易一世死后继承战争中的主要竞争者之一；843年后转入东法兰克王国主线。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：德意志人路易（Louis the German，840–843（内战至843《凡尔登条约》分治东法兰克至876））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Louis II \"the German\"（Louis the German） 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治东法兰克（至876年，表内单元格误植882），本库录840—843争位段（2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1551,10 +1849,12 @@
       "note": "路易一世死后继承战争中的主要竞争者之一；843年后转入西法兰克王国主线。",
       "sourceRefs": [
         {
-          "sourceId": "source-frankish-history"
+          "sourceId": "source-mckitterick-ncmh2-1995",
+          "locator": "Ch. 4 (Nelson): The Frankish kingdoms, 814–898: the West (pp. 110–141)；Ch. 5 (Fried): The Frankish Kingdoms, 817–911: the East and Middle Kingdoms (pp. 142–168)：秃头查理（Charles the Bald，840–843（内战至843《凡尔登条约》分治西法兰克至877））"
         },
         {
-          "sourceId": "source-frankish-rulers"
+          "sourceId": "source-frankish-rulers",
+          "locator": "List of Frankish kings § Carolingian dynasty (751–987)，Charles II \"the Bald\"（Charles the Bald） 条目：表内载840—843年卡洛林内战及843年《凡尔登条约》后分治西法兰克（843—877），本库录840—843争位段（2026-12-01检索）"
         }
       ],
       "confidence": "medium"

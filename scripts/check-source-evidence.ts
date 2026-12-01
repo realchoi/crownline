@@ -7,8 +7,8 @@ import { loadSourceData } from "./data-source";
 
 export const SOURCE_EVIDENCE_BUDGET = {
   entities: 0,
-  persons: 590,
-  reigns: 626,
+  persons: 270,
+  reigns: 281,
   reignVacancies: 0,
   regions: 0,
   relationships: 0,

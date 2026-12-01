@@ -23,8 +23,8 @@ describe("来源证据非回归预算", () => {
     const report = buildDataCoverageReport(data, coverageReview);
 
     expect(SOURCE_EVIDENCE_BUDGET.entities).toBe(0);
-    expect(SOURCE_EVIDENCE_BUDGET.persons).toBe(590);
-    expect(SOURCE_EVIDENCE_BUDGET.reigns).toBe(626);
+    expect(SOURCE_EVIDENCE_BUDGET.persons).toBe(270);
+    expect(SOURCE_EVIDENCE_BUDGET.reigns).toBe(281);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.entities).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.persons).toBe(0);
     expect(SOURCE_EVIDENCE_PARTIAL_BUDGET.reigns).toBe(0);

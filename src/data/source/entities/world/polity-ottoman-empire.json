@@ -70,10 +70,16 @@
       "description": "奥斯曼一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼一世（Osman I，第1任奥斯曼苏丹，在位1299—1324）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：奥斯曼一世（Osman I，在位1299—1324）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第1位 Osman I 条目（在位1299—1324，2026-12-01检索）"
         }
       ]
     },
@@ -89,10 +95,16 @@
       "description": "奥尔汗，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥尔汗（Orhan，第2任奥斯曼苏丹，在位1324—1362）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：奥尔汗（Orhan，在位1324—1362）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第2位 Orhan 条目（在位1324—1362，2026-12-01检索）"
         }
       ]
     },
@@ -107,10 +119,16 @@
       "description": "穆拉德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德一世（Murad I，第3任奥斯曼苏丹，在位1362—1389）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆拉德一世（Murad I，在位1362—1389）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第3位 Murad I 条目（在位1362—1389，2026-12-01检索）"
         }
       ]
     },
@@ -126,10 +144,20 @@
       "description": "巴耶济德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：巴耶济德一世（Bayezid I，第4任奥斯曼苏丹，在位1389—1402）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：巴耶济德一世（Bayezid I，在位1389—1402）"
+        },
+        {
+          "sourceId": "source-kastritsis-sons-bayezid-2007",
+          "locator": "Introduction & Ch. 1–5 (pp. 1–194)：巴耶济德一世（Bayezid I，1402—1413年奥斯曼大空位期内战与复统脉络）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第4位 Bayezid I 条目（在位1389—1402，2026-12-01检索）"
         }
       ]
     },
@@ -145,10 +173,20 @@
       "description": "穆罕默德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德一世（Mehmed I，第5任奥斯曼苏丹，在位1413—1421）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆罕默德一世（Mehmed I，在位1413—1421）"
+        },
+        {
+          "sourceId": "source-kastritsis-sons-bayezid-2007",
+          "locator": "Introduction & Ch. 1–5 (pp. 1–194)：穆罕默德一世（Mehmed I，1402—1413年奥斯曼大空位期内战与复统脉络）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第5位 Mehmed I 条目（在位1413—1421，2026-12-01检索）"
         }
       ]
     },
@@ -163,10 +201,16 @@
       "description": "穆拉德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德二世（Murad II，第6任奥斯曼苏丹，在位1421—1444、1446—1451）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆拉德二世（Murad II，在位1421—1444、1446—1451）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第6位 Murad II 条目（在位1421—1444、1446—1451，2026-12-01检索）"
         }
       ]
     },
@@ -182,10 +226,20 @@
       "description": "穆罕默德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德二世（Mehmed II，第7任奥斯曼苏丹，在位1444—1446、1451—1481）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆罕默德二世（Mehmed II，首任1444—1446）"
+        },
+        {
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆罕默德二世（Mehmed II，二任1451—1481）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第7位 Mehmed II 条目（在位1444—1446、1451—1481，2026-12-01检索）"
         }
       ]
     },
@@ -200,10 +254,16 @@
       "description": "巴耶济德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：巴耶济德二世（Bayezid II，第8任奥斯曼苏丹，在位1481—1512）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：巴耶济德二世（Bayezid II，在位1481—1512）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第8位 Bayezid II 条目（在位1481—1512，2026-12-01检索）"
         }
       ]
     },
@@ -218,10 +278,16 @@
       "description": "塞利姆一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆一世（Selim I，第9任奥斯曼苏丹，在位1512—1520）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：塞利姆一世（Selim I，在位1512—1520）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第9位 Selim I 条目（在位1512—1520，2026-12-01检索）"
         }
       ]
     },
@@ -237,10 +303,16 @@
       "description": "苏莱曼一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：苏莱曼一世（Suleiman I，第10任奥斯曼苏丹，在位1520—1566）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：苏莱曼一世（Suleiman I，在位1520—1566）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第10位 Suleiman I 条目（在位1520—1566，2026-12-01检索）"
         }
       ]
     },
@@ -255,10 +327,16 @@
       "description": "塞利姆二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆二世（Selim II，第11任奥斯曼苏丹，在位1566—1574）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：塞利姆二世（Selim II，在位1566—1574）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第11位 Selim II 条目（在位1566—1574，2026-12-01检索）"
         }
       ]
     },
@@ -273,10 +351,16 @@
       "description": "穆拉德三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德三世（Murad III，第12任奥斯曼苏丹，在位1574—1595）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆拉德三世（Murad III，在位1574—1595）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第12位 Murad III 条目（在位1574—1595，2026-12-01检索）"
         }
       ]
     },
@@ -291,10 +375,16 @@
       "description": "穆罕默德三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德三世（Mehmed III，第13任奥斯曼苏丹，在位1595—1603）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆罕默德三世（Mehmed III，在位1595—1603）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第13位 Mehmed III 条目（在位1595—1603，2026-12-01检索）"
         }
       ]
     },
@@ -309,10 +399,16 @@
       "description": "艾哈迈德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德一世（Ahmed I，第14任奥斯曼苏丹，在位1603—1617）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德一世（Ahmed I，在位1603—1617）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第14位 Ahmed I 条目（在位1603—1617，2026-12-01检索）"
         }
       ]
     },
@@ -327,10 +423,16 @@
       "description": "穆斯塔法一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法一世（Mustafa I，第15任奥斯曼苏丹，在位1617—1618、1622—1623）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法一世（Mustafa I，在位1617—1618、1622—1623）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第15位 Mustafa I 条目（在位1617—1618、1622—1623，2026-12-01检索）"
         }
       ]
     },
@@ -345,10 +447,16 @@
       "description": "奥斯曼二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼二世（Osman II，第16任奥斯曼苏丹，在位1618—1622）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：奥斯曼二世（Osman II，在位1618—1622）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第16位 Osman II 条目（在位1618—1622，2026-12-01检索）"
         }
       ]
     },
@@ -363,10 +471,16 @@
       "description": "穆拉德四世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德四世（Murad IV，第17任奥斯曼苏丹，在位1623—1640）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆拉德四世（Murad IV，在位1623—1640）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第17位 Murad IV 条目（在位1623—1640，2026-12-01检索）"
         }
       ]
     },
@@ -381,10 +495,16 @@
       "description": "易卜拉欣，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：易卜拉欣（Ibrahim，第18任奥斯曼苏丹，在位1640—1648）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：易卜拉欣（Ibrahim，在位1640—1648）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第18位 Ibrahim 条目（在位1640—1648，2026-12-01检索）"
         }
       ]
     },
@@ -399,10 +519,16 @@
       "description": "穆罕默德四世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德四世（Mehmed IV，第19任奥斯曼苏丹，在位1648—1687）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆罕默德四世（Mehmed IV，在位1648—1687）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第19位 Mehmed IV 条目（在位1648—1687，2026-12-01检索）"
         }
       ]
     },
@@ -417,10 +543,16 @@
       "description": "苏莱曼二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：苏莱曼二世（Suleiman II，第20任奥斯曼苏丹，在位1687—1691）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：苏莱曼二世（Suleiman II，在位1687—1691）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第20位 Suleiman II 条目（在位1687—1691，2026-12-01检索）"
         }
       ]
     },
@@ -435,10 +567,16 @@
       "description": "艾哈迈德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德二世（Ahmed II，第21任奥斯曼苏丹，在位1691—1695）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德二世（Ahmed II，在位1691—1695）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第21位 Ahmed II 条目（在位1691—1695，2026-12-01检索）"
         }
       ]
     },
@@ -453,10 +591,16 @@
       "description": "穆斯塔法二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法二世（Mustafa II，第22任奥斯曼苏丹，在位1695—1703）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法二世（Mustafa II，在位1695—1703）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第22位 Mustafa II 条目（在位1695—1703，2026-12-01检索）"
         }
       ]
     },
@@ -471,10 +615,16 @@
       "description": "艾哈迈德三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德三世（Ahmed III，第23任奥斯曼苏丹，在位1703—1730）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德三世（Ahmed III，在位1703—1730）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第23位 Ahmed III 条目（在位1703—1730，2026-12-01检索）"
         }
       ]
     },
@@ -489,10 +639,16 @@
       "description": "马哈茂德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：马哈茂德一世（Mahmud I，第24任奥斯曼苏丹，在位1730—1754）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：马哈茂德一世（Mahmud I，在位1730—1754）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第24位 Mahmud I 条目（在位1730—1754，2026-12-01检索）"
         }
       ]
     },
@@ -507,10 +663,16 @@
       "description": "奥斯曼三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼三世（Osman III，第25任奥斯曼苏丹，在位1754—1757）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：奥斯曼三世（Osman III，在位1754—1757）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第25位 Osman III 条目（在位1754—1757，2026-12-01检索）"
         }
       ]
     },
@@ -525,10 +687,16 @@
       "description": "穆斯塔法三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法三世（Mustafa III，第26任奥斯曼苏丹，在位1757—1774）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法三世（Mustafa III，在位1757—1774）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第26位 Mustafa III 条目（在位1757—1774，2026-12-01检索）"
         }
       ]
     },
@@ -543,10 +711,16 @@
       "description": "阿卜杜勒-哈米德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-哈米德一世（Abdul Hamid I，第27任奥斯曼苏丹，在位1774—1789）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：阿卜杜勒-哈米德一世（Abdul Hamid I，在位1774—1789）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第27位 Abdul Hamid I 条目（在位1774—1789，2026-12-01检索）"
         }
       ]
     },
@@ -561,10 +735,16 @@
       "description": "塞利姆三世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆三世（Selim III，第28任奥斯曼苏丹，在位1789—1807）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：塞利姆三世（Selim III，在位1789—1807）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第28位 Selim III 条目（在位1789—1807，2026-12-01检索）"
         }
       ]
     },
@@ -579,10 +759,16 @@
       "description": "穆斯塔法四世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法四世（Mustafa IV，第29任奥斯曼苏丹，在位1807—1808）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法四世（Mustafa IV，在位1807—1808）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第29位 Mustafa IV 条目（在位1807—1808，2026-12-01检索）"
         }
       ]
     },
@@ -597,10 +783,16 @@
       "description": "马哈茂德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：马哈茂德二世（Mahmud II，第30任奥斯曼苏丹，在位1808—1839）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：马哈茂德二世（Mahmud II，在位1808—1839）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第30位 Mahmud II 条目（在位1808—1839，2026-12-01检索）"
         }
       ]
     },
@@ -616,10 +808,16 @@
       "description": "阿卜杜勒-迈吉德一世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-迈吉德一世（Abdulmejid I，第31任奥斯曼苏丹，在位1839—1861）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：阿卜杜勒-迈吉德一世（Abdulmejid I，在位1839—1861）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第31位 Abdul Mejid I（Abdulmejid I） 条目（在位1839—1861，2026-12-01检索）"
         }
       ]
     },
@@ -634,10 +832,16 @@
       "description": "阿卜杜勒-阿齐兹，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-阿齐兹（Abdulaziz，第32任奥斯曼苏丹，在位1861—1876）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：阿卜杜勒-阿齐兹（Abdulaziz，在位1861—1876）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第32位 Abdul Aziz（Abdulaziz） 条目（在位1861—1876，2026-12-01检索）"
         }
       ]
     },
@@ -652,10 +856,16 @@
       "description": "穆拉德五世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德五世（Murad V，第33任奥斯曼苏丹，在位1876）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：穆拉德五世（Murad V，在位1876）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第33位 Murad V 条目（在位1876，2026-12-01检索）"
         }
       ]
     },
@@ -671,10 +881,16 @@
       "description": "阿卜杜勒-哈米德二世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-哈米德二世（Abdul Hamid II，第34任奥斯曼苏丹，在位1876—1909）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 3 (Fortna): The reign of Abdülhamid II (pp. 38–61)：阿卜杜勒-哈米德二世（Abdul Hamid II，在位1876—1909）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第34位 Abdul Hamid II 条目（在位1876—1909，2026-12-01检索）"
         }
       ]
     },
@@ -690,10 +906,16 @@
       "description": "穆罕默德五世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德五世（Mehmed V，第35任奥斯曼苏丹，在位1909—1918）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 4 (Hanioğlu): The Second Constitutional Period, 1908–1918 (pp. 62–111)：穆罕默德五世（Mehmed V，在位1909—1918）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第35位 Mehmed V Reşâd（Mehmed V） 条目（在位1909—1918，2026-12-01检索）"
         }
       ]
     },
@@ -709,10 +931,16 @@
       "description": "穆罕默德六世，奥斯曼帝国主要苏丹序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德六世（Mehmed VI，第36任奥斯曼苏丹，在位1918—1922）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 5 (Kayalı): The struggle for independence (pp. 112–146)：穆罕默德六世（Mehmed VI，在位1918—1922）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第36位 Mehmed VI Vahideddin（Mehmed VI） 条目（在位1918—1922，2026-12-01检索）"
         }
       ]
     }
@@ -742,10 +970,16 @@
       "note": "早期奥斯曼文书稀少，奥斯曼一世的起讫年常见约1299至1323／1324等口径；此处采用通行的约1299—1324展示。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼一世（Osman I，第1任奥斯曼苏丹，在位1299—1324）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：奥斯曼一世（Osman I，在位1299—1324）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第1位 Osman I 条目（在位1299—1324，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -773,10 +1007,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥尔汗（Orhan，第2任奥斯曼苏丹，在位1324—1362）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：奥尔汗（Orhan，在位1324—1362）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第2位 Orhan 条目（在位1324—1362，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -804,10 +1044,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德一世（Murad I，第3任奥斯曼苏丹，在位1362—1389）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆拉德一世（Murad I，在位1362—1389）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第3位 Murad I 条目（在位1362—1389，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -835,10 +1081,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：巴耶济德一世（Bayezid I，第4任奥斯曼苏丹，在位1389—1402）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：巴耶济德一世（Bayezid I，在位1389—1402）"
+        },
+        {
+          "sourceId": "source-kastritsis-sons-bayezid-2007",
+          "locator": "Introduction & Ch. 1–5 (pp. 1–194)：巴耶济德一世（Bayezid I，1402—1413年奥斯曼大空位期内战与复统脉络）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第4位 Bayezid I 条目（在位1389—1402，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -867,10 +1123,20 @@
       "note": "此处以1413年记穆罕默德一世完成内战后重新统一奥斯曼主权。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德一世（Mehmed I，第5任奥斯曼苏丹，在位1413—1421）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆罕默德一世（Mehmed I，在位1413—1421）"
+        },
+        {
+          "sourceId": "source-kastritsis-sons-bayezid-2007",
+          "locator": "Introduction & Ch. 1–5 (pp. 1–194)：穆罕默德一世（Mehmed I，1402—1413年奥斯曼大空位期内战与复统脉络）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第5位 Mehmed I 条目（在位1413—1421，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -909,10 +1175,16 @@
       "note": "穆拉德二世曾于1444年让位于其子穆罕默德二世，1446年复位后继续统治至1451年。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德二世（Murad II，第6任奥斯曼苏丹，在位1421—1444、1446—1451）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆拉德二世（Murad II，在位1421—1444、1446—1451）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第6位 Murad II 条目（在位1421—1444、1446—1451，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -951,10 +1223,20 @@
       "note": "穆罕默德二世两度在位，第二段任内于1453年攻取君士坦丁堡并将帝国重心转向伊斯坦布尔。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德二世（Mehmed II，第7任奥斯曼苏丹，在位1444—1446、1451—1481）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v1-2009",
+          "locator": "Ch. 4 (Lindner): Anatolia, 1300–1451 (pp. 102–137)：穆罕默德二世（Mehmed II，首任1444—1446）"
+        },
+        {
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆罕默德二世（Mehmed II，二任1451—1481）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第7位 Mehmed II 条目（在位1444—1446、1451—1481，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -982,10 +1264,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：巴耶济德二世（Bayezid II，第8任奥斯曼苏丹，在位1481—1512）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：巴耶济德二世（Bayezid II，在位1481—1512）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第8位 Bayezid II 条目（在位1481—1512，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1013,10 +1301,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆一世（Selim I，第9任奥斯曼苏丹，在位1512—1520）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：塞利姆一世（Selim I，在位1512—1520）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第9位 Selim I 条目（在位1512—1520，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1044,10 +1338,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：苏莱曼一世（Suleiman I，第10任奥斯曼苏丹，在位1520—1566）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：苏莱曼一世（Suleiman I，在位1520—1566）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第10位 Suleiman I 条目（在位1520—1566，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1075,10 +1375,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆二世（Selim II，第11任奥斯曼苏丹，在位1566—1574）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：塞利姆二世（Selim II，在位1566—1574）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第11位 Selim II 条目（在位1566—1574，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1106,10 +1412,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德三世（Murad III，第12任奥斯曼苏丹，在位1574—1595）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆拉德三世（Murad III，在位1574—1595）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第12位 Murad III 条目（在位1574—1595，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1137,10 +1449,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德三世（Mehmed III，第13任奥斯曼苏丹，在位1595—1603）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v2-2012",
+          "locator": "Ch. 2 (Fleet): The Ottomans, 1451–1603 (pp. 19–43)：穆罕默德三世（Mehmed III，在位1595—1603）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第13位 Mehmed III 条目（在位1595—1603，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1168,10 +1486,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德一世（Ahmed I，第14任奥斯曼苏丹，在位1603—1617）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德一世（Ahmed I，在位1603—1617）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第14位 Ahmed I 条目（在位1603—1617，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1210,10 +1534,16 @@
       "note": "穆斯塔法一世两度在位，均因宫廷政变与身心状况问题被废黜。",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法一世（Mustafa I，第15任奥斯曼苏丹，在位1617—1618、1622—1623）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法一世（Mustafa I，在位1617—1618、1622—1623）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第15位 Mustafa I 条目（在位1617—1618、1622—1623，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1241,10 +1571,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼二世（Osman II，第16任奥斯曼苏丹，在位1618—1622）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：奥斯曼二世（Osman II，在位1618—1622）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第16位 Osman II 条目（在位1618—1622，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1272,10 +1608,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德四世（Murad IV，第17任奥斯曼苏丹，在位1623—1640）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆拉德四世（Murad IV，在位1623—1640）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第17位 Murad IV 条目（在位1623—1640，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1303,10 +1645,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：易卜拉欣（Ibrahim，第18任奥斯曼苏丹，在位1640—1648）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：易卜拉欣（Ibrahim，在位1640—1648）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第18位 Ibrahim 条目（在位1640—1648，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1334,10 +1682,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德四世（Mehmed IV，第19任奥斯曼苏丹，在位1648—1687）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆罕默德四世（Mehmed IV，在位1648—1687）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第19位 Mehmed IV 条目（在位1648—1687，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1365,10 +1719,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：苏莱曼二世（Suleiman II，第20任奥斯曼苏丹，在位1687—1691）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：苏莱曼二世（Suleiman II，在位1687—1691）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第20位 Suleiman II 条目（在位1687—1691，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1396,10 +1756,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德二世（Ahmed II，第21任奥斯曼苏丹，在位1691—1695）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德二世（Ahmed II，在位1691—1695）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第21位 Ahmed II 条目（在位1691—1695，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1427,10 +1793,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法二世（Mustafa II，第22任奥斯曼苏丹，在位1695—1703）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法二世（Mustafa II，在位1695—1703）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第22位 Mustafa II 条目（在位1695—1703，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1458,10 +1830,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：艾哈迈德三世（Ahmed III，第23任奥斯曼苏丹，在位1703—1730）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：艾哈迈德三世（Ahmed III，在位1703—1730）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第23位 Ahmed III 条目（在位1703—1730，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1489,10 +1867,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：马哈茂德一世（Mahmud I，第24任奥斯曼苏丹，在位1730—1754）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：马哈茂德一世（Mahmud I，在位1730—1754）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第24位 Mahmud I 条目（在位1730—1754，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1520,10 +1904,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：奥斯曼三世（Osman III，第25任奥斯曼苏丹，在位1754—1757）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：奥斯曼三世（Osman III，在位1754—1757）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第25位 Osman III 条目（在位1754—1757，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1551,10 +1941,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法三世（Mustafa III，第26任奥斯曼苏丹，在位1757—1774）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法三世（Mustafa III，在位1757—1774）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第26位 Mustafa III 条目（在位1757—1774，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1582,10 +1978,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-哈米德一世（Abdul Hamid I，第27任奥斯曼苏丹，在位1774—1789）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：阿卜杜勒-哈米德一世（Abdul Hamid I，在位1774—1789）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第27位 Abdul Hamid I 条目（在位1774—1789，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1613,10 +2015,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：塞利姆三世（Selim III，第28任奥斯曼苏丹，在位1789—1807）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：塞利姆三世（Selim III，在位1789—1807）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第28位 Selim III 条目（在位1789—1807，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1644,10 +2052,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆斯塔法四世（Mustafa IV，第29任奥斯曼苏丹，在位1807—1808）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：穆斯塔法四世（Mustafa IV，在位1807—1808）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第29位 Mustafa IV 条目（在位1807—1808，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1675,10 +2089,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：马哈茂德二世（Mahmud II，第30任奥斯曼苏丹，在位1808—1839）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v3-2006",
+          "locator": "Ch. 3 (Neumann): Political and diplomatic developments (pp. 44–62)：马哈茂德二世（Mahmud II，在位1808—1839）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第30位 Mahmud II 条目（在位1808—1839，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1706,10 +2126,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-迈吉德一世（Abdulmejid I，第31任奥斯曼苏丹，在位1839—1861）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：阿卜杜勒-迈吉德一世（Abdulmejid I，在位1839—1861）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第31位 Abdul Mejid I（Abdulmejid I） 条目（在位1839—1861，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1737,10 +2163,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-阿齐兹（Abdulaziz，第32任奥斯曼苏丹，在位1861—1876）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：阿卜杜勒-阿齐兹（Abdulaziz，在位1861—1876）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第32位 Abdul Aziz（Abdulaziz） 条目（在位1861—1876，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1768,10 +2200,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆拉德五世（Murad V，第33任奥斯曼苏丹，在位1876）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 2 (Findley): The Tanzimat II (pp. 9–37)：穆拉德五世（Murad V，在位1876）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第33位 Murad V 条目（在位1876，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1799,10 +2237,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：阿卜杜勒-哈米德二世（Abdul Hamid II，第34任奥斯曼苏丹，在位1876—1909）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 3 (Fortna): The reign of Abdülhamid II (pp. 38–61)：阿卜杜勒-哈米德二世（Abdul Hamid II，在位1876—1909）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第34位 Abdul Hamid II 条目（在位1876—1909，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1830,10 +2274,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德五世（Mehmed V，第35任奥斯曼苏丹，在位1909—1918）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 4 (Hanioğlu): The Second Constitutional Period, 1908–1918 (pp. 62–111)：穆罕默德五世（Mehmed V，在位1909—1918）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第35位 Mehmed V Reşâd（Mehmed V） 条目（在位1909—1918，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -1861,10 +2311,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-ottoman-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 12 (The Turks in Anatolia, pp. 213–242)：穆罕默德六世（Mehmed VI，第36任奥斯曼苏丹，在位1918—1922）"
         },
         {
-          "sourceId": "source-ottoman-rulers"
+          "sourceId": "source-cambridge-turkey-v4-2008",
+          "locator": "Ch. 5 (Kayalı): The struggle for independence (pp. 112–146)：穆罕默德六世（Mehmed VI，在位1918—1922）"
+        },
+        {
+          "sourceId": "source-ottoman-rulers",
+          "locator": "List of sultans of the Ottoman Empire § List of sultans，第36位 Mehmed VI Vahideddin（Mehmed VI） 条目（在位1918—1922，2026-12-01检索）"
         }
       ],
       "confidence": "medium"

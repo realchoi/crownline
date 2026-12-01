@@ -71,10 +71,20 @@
       "description": "帖木儿，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 2 (Roemer): Tīmūr in Iran (pp. 42–97)：帖木儿（Timur，在位1370—1405）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：帖木儿（Timur，在位1370—1405）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：帖木儿（Timur，在位1370—1405）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：帖木儿（Timur，在位1370—1405）"
         }
       ]
     },
@@ -89,10 +99,20 @@
       "description": "哈利勒·苏丹，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
         }
       ]
     },
@@ -108,10 +128,24 @@
       "description": "沙哈鲁赫，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：沙哈鲁赫（Shah Rukh，在位1409—1447（1405年起主赫拉特、1409年统合撒马尔罕至1447年，本库采1409—1447全帝国统合口径））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-manz-timurid-iran-2007",
+          "locator": "Ch. 1 (The formation of the Timurid state under Shahrukh, pp. 13–48)；Family tree of major Timurid princes (p. xviii)：沙哈鲁赫（Shah Rukh）"
         }
       ]
     },
@@ -127,10 +161,20 @@
       "description": "兀鲁伯，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：兀鲁伯（Ulugh Beg，在位1447—1449）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：兀鲁伯（Ulugh Beg，在位1447—1449）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：兀鲁伯（Ulugh Beg，在位1447—1449）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：兀鲁伯（Ulugh Beg，在位1447—1449）"
         }
       ]
     },
@@ -145,10 +189,20 @@
       "description": "阿卜杜·拉提夫，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
         }
       ]
     },
@@ -163,10 +217,20 @@
       "description": "阿卜杜拉，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
         }
       ]
     },
@@ -182,10 +246,20 @@
       "description": "阿布·赛义德·米尔扎，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469（1451年起主撒马尔罕、1459年兼领赫拉特至1469年））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
         }
       ]
     },
@@ -200,10 +274,20 @@
       "description": "亚德加尔·穆罕默德，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
         }
       ]
     },
@@ -219,10 +303,24 @@
       "description": "侯赛因·拜卡拉，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506（1469年初入赫拉特，1470年逐亚德加尔·穆罕默德后稳固统治赫拉特至1506年））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-subtelny-timurids-2007",
+          "locator": "Ch. 2 (From political vagabond to potentate: The career of Sultan-Husain Bayqara, pp. 43–73)：侯赛因·拜卡拉（Husayn Bayqara）"
         }
       ]
     },
@@ -237,10 +335,20 @@
       "description": "巴迪·乌兹-扎曼·米尔扎，帖木儿帝国概览年表中的核心君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
         }
       ]
     }
@@ -269,10 +377,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 2 (Roemer): Tīmūr in Iran (pp. 42–97)：帖木儿（Timur，在位1370—1405）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：帖木儿（Timur，在位1370—1405）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：帖木儿（Timur，在位1370—1405）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：帖木儿（Timur，在位1370—1405）"
         }
       ],
       "confidence": "medium"
@@ -300,10 +418,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：哈利勒·苏丹（Khalil Sultan，在位1405—1409）"
         }
       ],
       "confidence": "medium"
@@ -331,10 +459,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：沙哈鲁赫（Shah Rukh，在位1409—1447（1405年起主赫拉特、1409年统合撒马尔罕至1447年，本库采1409—1447全帝国统合口径））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：沙哈鲁赫（Shah Rukh，在位1409—1447）"
+        },
+        {
+          "sourceId": "source-manz-timurid-iran-2007",
+          "locator": "Ch. 1 (The formation of the Timurid state under Shahrukh, pp. 13–48)；Family tree of major Timurid princes (p. xviii)：沙哈鲁赫（Shah Rukh）"
         }
       ],
       "confidence": "medium"
@@ -362,10 +504,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：兀鲁伯（Ulugh Beg，在位1447—1449）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：兀鲁伯（Ulugh Beg，在位1447—1449）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：兀鲁伯（Ulugh Beg，在位1447—1449）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：兀鲁伯（Ulugh Beg，在位1447—1449）"
         }
       ],
       "confidence": "medium"
@@ -393,10 +545,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿卜杜·拉提夫（Abd al-Latif Mirza，在位1449—1450）"
         }
       ],
       "confidence": "medium"
@@ -424,10 +586,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿卜杜拉（Abdullah Mirza，在位1450—1451）"
         }
       ],
       "confidence": "medium"
@@ -455,10 +627,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469（1451年起主撒马尔罕、1459年兼领赫拉特至1469年））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：阿布·赛义德·米尔扎（Abu Sa'id Mirza，在位1451—1469）"
         }
       ],
       "confidence": "medium"
@@ -486,10 +668,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：亚德加尔·穆罕默德（Yadgar Muhammad，在位1470）"
         }
       ],
       "confidence": "medium"
@@ -517,10 +709,24 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506（1469年初入赫拉特，1470年逐亚德加尔·穆罕默德后稳固统治赫拉特至1506年））"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：侯赛因·拜卡拉（Husayn Bayqara，在位1470—1506）"
+        },
+        {
+          "sourceId": "source-subtelny-timurids-2007",
+          "locator": "Ch. 2 (From political vagabond to potentate: The career of Sultan-Husain Bayqara, pp. 43–73)：侯赛因·拜卡拉（Husayn Bayqara）"
         }
       ],
       "confidence": "medium"
@@ -548,10 +754,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-timurid-history"
+          "sourceId": "source-cambridge-iran-v6-1986",
+          "locator": "Ch. 3 (Roemer): The Successors of Tīmūr (pp. 98–146)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
         },
         {
-          "sourceId": "source-timurid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 14 (Persia after the Mongols, pp. 263–287)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
+        },
+        {
+          "sourceId": "source-manz-timurids-oreah-2018",
+          "locator": "Tamerlane and the Timurids：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
+        },
+        {
+          "sourceId": "source-new-cambridge-islam-v3-2010",
+          "locator": "Ch. 5 (Subtelny): Tamerlane and his descendants: from paladins to patrons (pp. 169–200)：巴迪·乌兹-扎曼·米尔扎（Badi al-Zaman Mirza，在位1506—1507）"
         }
       ],
       "confidence": "medium"

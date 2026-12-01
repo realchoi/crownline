@@ -66,10 +66,20 @@
       "description": "迈赫迪，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 1 (The Coming of the Mahdī, pp. 13–37)：迈赫迪（al-Mahdi bi'llah，第1任法蒂玛哈里发，在位909—934）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：迈赫迪（al-Mahdi bi'llah，在位909—934）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Caliph Al-Mahdī Billāh (909–934), pp. 141–274：迈赫迪（al-Mahdi bi'llah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第1位 al-Mahdi bi'llah 条目（在位909—934，2026-12-01检索）"
         }
       ]
     },
@@ -85,10 +95,20 @@
       "description": "卡伊姆，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 2 (The City of the Mahdī, pp. 38–59)：卡伊姆（al-Qa'im bi-Amr Allah，第2任法蒂玛哈里发，在位934—946）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：卡伊姆（al-Qa'im bi-Amr Allah，在位934—946）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Collapse of the Empire Al-Qāʾim Bi-Amr Allāh (934–946), pp. 275–309：卡伊姆（al-Qa'im bi-Amr Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第2位 al-Qa'im bi-Amr Allah 条目（在位934—946，2026-12-01检索）"
         }
       ]
     },
@@ -104,10 +124,20 @@
       "description": "曼苏尔，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 2–3 (pp. 38–83)：曼苏尔（al-Mansur bi-Nasr Allah，第3任法蒂玛哈里发，在位946—953）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：曼苏尔（al-Mansur bi-Nasr Allah，在位946—953）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "New Beginning Al-Manṣūr Bi-Naṣr Allāh (946–953), pp. 310–337：曼苏尔（al-Mansur bi-Nasr Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第3位 al-Mansur bi-Nasr Allah 条目（在位946—953，2026-12-01检索）"
         }
       ]
     },
@@ -123,10 +153,20 @@
       "description": "穆伊兹，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 3–4 (The Conquest of Egypt, pp. 60–105)：穆伊兹（al-Mu'izz li-Din Allah，第4任法蒂玛哈里发，在位953—975）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆伊兹（al-Mu'izz li-Din Allah，在位953—975）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Imam Al-Muʿizz Li-Dīn Allāh (953–975), pp. 338–422：穆伊兹（al-Mu'izz li-Din Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第4位 al-Mu'izz li-Din Allah 条目（在位953—975，2026-12-01检索）"
         }
       ]
     },
@@ -142,10 +182,16 @@
       "description": "阿齐兹，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 5 (The Formation of the Empire, pp. 106–124)：阿齐兹（al-Aziz bi'llah，第5任法蒂玛哈里发，在位975—996）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿齐兹（al-Aziz bi'llah，在位975—996）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第5位 al-Aziz bi'llah 条目（在位975—996，2026-12-01检索）"
         }
       ]
     },
@@ -161,10 +207,16 @@
       "description": "哈基姆，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 6 (A Failure of Direction: The Reign of al-Ḥākim bi Amr Allāh, pp. 125–156)：哈基姆（al-Hakim bi-Amr Allah，第6任法蒂玛哈里发，在位996—1021）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：哈基姆（al-Hakim bi-Amr Allah，在位996—1021）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第6位 al-Hakim bi-Amr Allah 条目（在位996—1021，2026-12-01检索）"
         }
       ]
     },
@@ -180,10 +232,16 @@
       "description": "扎希尔，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 7 (The Regime of the Pen, pp. 157–179)：扎希尔（al-Zahir li-I'zaz Din Allah，第7任法蒂玛哈里发，在位1021—1036）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：扎希尔（al-Zahir li-I'zaz Din Allah，在位1021—1036）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第7位 al-Zahir li-I'zaz Din Allah 条目（在位1021—1036，2026-12-01检索）"
         }
       ]
     },
@@ -199,10 +257,16 @@
       "description": "穆斯坦西尔，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 7–8 (The Regime of the Pen / The Crisis of the Empire, pp. 157–206)：穆斯坦西尔（al-Mustansir bi'llah，第8任法蒂玛哈里发，在位1036—1094）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆斯坦西尔（al-Mustansir bi'llah，在位1036—1094）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第8位 al-Mustansir bi'llah 条目（在位1036—1094，2026-12-01检索）"
         }
       ]
     },
@@ -218,10 +282,16 @@
       "description": "穆斯塔利，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 9 (The Fatimid Renascence, pp. 207–232)：穆斯塔利（al-Musta'li bi'llah，第9任法蒂玛哈里发，在位1094—1101）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆斯塔利（al-Musta'li bi'llah，在位1094—1101）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第9位 al-Musta'li bi'llah 条目（在位1094—1101，2026-12-01检索）"
         }
       ]
     },
@@ -237,10 +307,16 @@
       "description": "阿米尔，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 9 (The Fatimid Renascence, pp. 207–232)：阿米尔（al-Amir bi-Ahkam Allah，第10任法蒂玛哈里发，在位1101—1130）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿米尔（al-Amir bi-Ahkam Allah，在位1101—1130）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第10位 al-Amir bi-Ahkam Allah 条目（在位1101—1130，2026-12-01检索）"
         }
       ]
     },
@@ -256,10 +332,16 @@
       "description": "哈菲兹，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 10 (The Reorientation of the Dynasty, pp. 233–261)：哈菲兹（al-Hafiz li-Din Allah，第11任法蒂玛哈里发，在位1132—1149）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：哈菲兹（al-Hafiz li-Din Allah，在位1132—1149）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第11位 al-Hafiz li-Din Allah 条目（在位1132—1149，2026-12-01检索）"
         }
       ]
     },
@@ -275,10 +357,16 @@
       "description": "扎菲尔，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：扎菲尔（al-Zafir bi-Amr Allah，第12任法蒂玛哈里发，在位1149—1154）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：扎菲尔（al-Zafir bi-Amr Allah，在位1149—1154）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第12位 al-Zafir bi-Amr Allah 条目（在位1149—1154，2026-12-01检索）"
         }
       ]
     },
@@ -294,10 +382,16 @@
       "description": "法伊兹，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：法伊兹（al-Fa'iz bi-Nasr Allah，第13任法蒂玛哈里发，在位1154—1160）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：法伊兹（al-Fa'iz bi-Nasr Allah，在位1154—1160）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第13位 al-Fa'iz bi-Nasr Allah 条目（在位1154—1160，2026-12-01检索）"
         }
       ]
     },
@@ -313,10 +407,16 @@
       "description": "阿迪德，法蒂玛王朝主要哈里发序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：阿迪德（al-Adid li-Din Allah，第14任法蒂玛哈里发，在位1160—1171）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿迪德（al-Adid li-Din Allah，在位1160—1171）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第14位 al-Adid li-Din Allah 条目（在位1160—1171，2026-12-01检索）"
         }
       ]
     }
@@ -345,10 +445,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 1 (The Coming of the Mahdī, pp. 13–37)：迈赫迪（al-Mahdi bi'llah，第1任法蒂玛哈里发，在位909—934）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：迈赫迪（al-Mahdi bi'llah，在位909—934）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Caliph Al-Mahdī Billāh (909–934), pp. 141–274：迈赫迪（al-Mahdi bi'llah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第1位 al-Mahdi bi'llah 条目（在位909—934，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -376,10 +486,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 2 (The City of the Mahdī, pp. 38–59)：卡伊姆（al-Qa'im bi-Amr Allah，第2任法蒂玛哈里发，在位934—946）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：卡伊姆（al-Qa'im bi-Amr Allah，在位934—946）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Collapse of the Empire Al-Qāʾim Bi-Amr Allāh (934–946), pp. 275–309：卡伊姆（al-Qa'im bi-Amr Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第2位 al-Qa'im bi-Amr Allah 条目（在位934—946，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -407,10 +527,20 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 2–3 (pp. 38–83)：曼苏尔（al-Mansur bi-Nasr Allah，第3任法蒂玛哈里发，在位946—953）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：曼苏尔（al-Mansur bi-Nasr Allah，在位946—953）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "New Beginning Al-Manṣūr Bi-Naṣr Allāh (946–953), pp. 310–337：曼苏尔（al-Mansur bi-Nasr Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第3位 al-Mansur bi-Nasr Allah 条目（在位946—953，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -439,10 +569,20 @@
       "note": "穆伊兹在位时完成对埃及的征服，并于973年把法蒂玛宫廷重心迁往开罗。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 3–4 (The Conquest of Egypt, pp. 60–105)：穆伊兹（al-Mu'izz li-Din Allah，第4任法蒂玛哈里发，在位953—975）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆伊兹（al-Mu'izz li-Din Allah，在位953—975）"
+        },
+        {
+          "sourceId": "source-halm-empire-mahdi-1996",
+          "locator": "The Imam Al-Muʿizz Li-Dīn Allāh (953–975), pp. 338–422：穆伊兹（al-Mu'izz li-Din Allah）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第4位 al-Mu'izz li-Din Allah 条目（在位953—975，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -470,10 +610,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 5 (The Formation of the Empire, pp. 106–124)：阿齐兹（al-Aziz bi'llah，第5任法蒂玛哈里发，在位975—996）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿齐兹（al-Aziz bi'llah，在位975—996）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第5位 al-Aziz bi'llah 条目（在位975—996，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -502,10 +648,16 @@
       "note": "1000年年度快照按本分片口径命中哈基姆在位期。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 6 (A Failure of Direction: The Reign of al-Ḥākim bi Amr Allāh, pp. 125–156)：哈基姆（al-Hakim bi-Amr Allah，第6任法蒂玛哈里发，在位996—1021）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：哈基姆（al-Hakim bi-Amr Allah，在位996—1021）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第6位 al-Hakim bi-Amr Allah 条目（在位996—1021，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -533,10 +685,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 7 (The Regime of the Pen, pp. 157–179)：扎希尔（al-Zahir li-I'zaz Din Allah，第7任法蒂玛哈里发，在位1021—1036）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：扎希尔（al-Zahir li-I'zaz Din Allah，在位1021—1036）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第7位 al-Zahir li-I'zaz Din Allah 条目（在位1021—1036，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -565,10 +723,16 @@
       "note": "部分年表把其即位年记为1035年；本分片采用更常见的1036年主线。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 7–8 (The Regime of the Pen / The Crisis of the Empire, pp. 157–206)：穆斯坦西尔（al-Mustansir bi'llah，第8任法蒂玛哈里发，在位1036—1094）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆斯坦西尔（al-Mustansir bi'llah，在位1036—1094）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第8位 al-Mustansir bi'llah 条目（在位1036—1094，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -597,10 +761,16 @@
       "note": "阿尔-穆斯坦西尔去世与穆斯塔利即位在1094年末至1095年初之间存在细节分歧；此处沿用常见概览表的1094—1101口径。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 9 (The Fatimid Renascence, pp. 207–232)：穆斯塔利（al-Musta'li bi'llah，第9任法蒂玛哈里发，在位1094—1101）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：穆斯塔利（al-Musta'li bi'llah，在位1094—1101）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第9位 al-Musta'li bi'llah 条目（在位1094—1101，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -629,10 +799,16 @@
       "note": "阿米尔于1130年遇刺；其后到哈菲兹正式称哈里发前的宫廷危机，以1131年空位段表示。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 9 (The Fatimid Renascence, pp. 207–232)：阿米尔（al-Amir bi-Ahkam Allah，第10任法蒂玛哈里发，在位1101—1130）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿米尔（al-Amir bi-Ahkam Allah，在位1101—1130）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第10位 al-Amir bi-Ahkam Allah 条目（在位1101—1130，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -661,10 +837,16 @@
       "note": "哈菲兹在1130年后先以摄政者身份维持政局，1132年正式取得哈里发位号；本分片仅记录其正式哈里发任期。",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 10 (The Reorientation of the Dynasty, pp. 233–261)：哈菲兹（al-Hafiz li-Din Allah，第11任法蒂玛哈里发，在位1132—1149）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：哈菲兹（al-Hafiz li-Din Allah，在位1132—1149）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第11位 al-Hafiz li-Din Allah 条目（在位1132—1149，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -692,10 +874,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：扎菲尔（al-Zafir bi-Amr Allah，第12任法蒂玛哈里发，在位1149—1154）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：扎菲尔（al-Zafir bi-Amr Allah，在位1149—1154）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第12位 al-Zafir bi-Amr Allah 条目（在位1149—1154，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -723,10 +911,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：法伊兹（al-Fa'iz bi-Nasr Allah，第13任法蒂玛哈里发，在位1154—1160）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：法伊兹（al-Fa'iz bi-Nasr Allah，在位1154—1160）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第13位 al-Fa'iz bi-Nasr Allah 条目（在位1154—1160，2026-12-01检索）"
         }
       ],
       "confidence": "medium"
@@ -754,10 +948,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-fatimid-history"
+          "sourceId": "source-brett-fatimid-empire-2017",
+          "locator": "Genealogy of Fatimids (pp. 305–306)；Ch. 11 (The Final Failure, pp. 262–295)：阿迪德（al-Adid li-Din Allah，第14任法蒂玛哈里发，在位1160—1171）"
         },
         {
-          "sourceId": "source-fatimid-rulers"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 4 (Egypt and Syria, pp. 60–84)：阿迪德（al-Adid li-Din Allah，在位1160—1171）"
+        },
+        {
+          "sourceId": "source-fatimid-rulers",
+          "locator": "List of Fatimid caliphs § Fatimid Caliphs，第14位 al-Adid li-Din Allah 条目（在位1160—1171，2026-12-01检索）"
         }
       ],
       "confidence": "medium"

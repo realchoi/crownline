@@ -147,7 +147,7 @@
     "citation": "Wikipedia contributors: List of Abbasid caliphs；用于交叉核对巴格达时期哈里发姓名、称号与任期区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_Abbasid_caliphs",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-dhm-hre",
@@ -174,7 +174,7 @@
     "citation": "Wikipedia contributors: List of Holy Roman emperors；用于交叉核对罗马人的国王、皇帝、对立国王与任期区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_Holy_Roman_emperors",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-inflibnet-chola",
@@ -493,24 +493,6 @@
     "accessedAt": "2026-08-09"
   },
   {
-    "id": "source-timurid-history",
-    "title": "Timurid dynasty",
-    "sourceType": "institutional",
-    "citation": "The British Museum Collections Online: Timurid dynasty.",
-    "publisher": "The British Museum",
-    "url": "https://www.britishmuseum.org/collection/term/x23294",
-    "accessedAt": "2026-08-09"
-  },
-  {
-    "id": "source-timurid-rulers",
-    "title": "Timurid Dynasty",
-    "sourceType": "secondary",
-    "citation": "New World Encyclopedia: Timurid Dynasty；用于交叉核对主要帖木儿主君序列与在位区间。",
-    "publisher": "New World Encyclopedia",
-    "url": "https://www.newworldencyclopedia.org/entry/Timurid_Dynasty",
-    "accessedAt": "2026-08-09"
-  },
-  {
     "id": "source-maurya-history",
     "title": "Mauryan Empire",
     "sourceType": "institutional",
@@ -547,22 +529,13 @@
     "accessedAt": "2026-08-09"
   },
   {
-    "id": "source-seljuk-history",
-    "title": "Seljuq dynasty",
-    "sourceType": "institutional",
-    "citation": "The British Museum Collections Online: Seljuq dynasty.",
-    "publisher": "The British Museum",
-    "url": "https://www.britishmuseum.org/collection/term/x41057",
-    "accessedAt": "2026-08-09"
-  },
-  {
     "id": "source-seljuk-rulers",
     "title": "List of sultans of the Seljuk Empire",
     "sourceType": "tertiary",
     "citation": "Wikipedia contributors: List of sultans of the Seljuk Empire；用于交叉核对大塞尔柱苏丹序列、并行继承与复位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Seljuk_Empire",
-    "accessedAt": "2026-08-09"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-ottoman-history",
@@ -580,16 +553,7 @@
     "citation": "Wikipedia contributors: List of sultans of the Ottoman Empire；用于交叉核对奥斯曼苏丹序列、复位、废黜与终末年份。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire",
-    "accessedAt": "2026-08-09"
-  },
-  {
-    "id": "source-frankish-history",
-    "title": "Franks",
-    "sourceType": "tertiary",
-    "citation": "Wikipedia contributors: Franks；用于交叉核对法兰克王国形成、分治与843年前后的广义 Francia 口径。",
-    "publisher": "Wikimedia Foundation",
-    "url": "https://en.wikipedia.org/wiki/Franks",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-frankish-rulers",
@@ -598,16 +562,7 @@
     "citation": "Wikipedia contributors: List of Frankish kings；用于交叉核对墨洛温、加洛林与分治阶段的法兰克统治者序列。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_Frankish_kings",
-    "accessedAt": "2026-08-12"
-  },
-  {
-    "id": "source-england-history",
-    "title": "Kingdom of England",
-    "sourceType": "tertiary",
-    "citation": "Wikipedia contributors: Kingdom of England；用于交叉核对927年统一、1649—1660中断与1707并入大不列颠的王国口径。",
-    "publisher": "Wikimedia Foundation",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_England",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-england-rulers",
@@ -616,16 +571,7 @@
     "citation": "Wikipedia contributors: List of English monarchs；用于交叉核对英格兰君主序列、1066年继承转换与复位区间。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_English_monarchs",
-    "accessedAt": "2026-08-12"
-  },
-  {
-    "id": "source-fatimid-history",
-    "title": "Fatimid dynasty",
-    "sourceType": "institutional",
-    "citation": "The British Museum Collections Online: Fatimid dynasty.",
-    "publisher": "The British Museum",
-    "url": "https://www.britishmuseum.org/collection/term/x41025",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-fatimid-rulers",
@@ -634,7 +580,7 @@
     "citation": "Wikipedia contributors: List of Fatimid caliphs；用于交叉核对法蒂玛哈里发序列、迁都前后阶段与终末年份。",
     "publisher": "Wikimedia Foundation",
     "url": "https://en.wikipedia.org/wiki/List_of_Fatimid_caliphs",
-    "accessedAt": "2026-08-12"
+    "accessedAt": "2026-12-01"
   },
   {
     "id": "source-mali-history",

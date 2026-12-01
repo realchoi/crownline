@@ -10,7 +10,7 @@
 
 <!-- crownline-data-stats:start -->
 
-当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、808 项来源。
+当前数据快照：171 个实体（168 个政权、3 个历史分期）、1608 位人物、1647 条任期、190 条结构化关系、58 个事件、254 条地理快照、0 条疆域快照、812 项来源。
 <!-- crownline-data-stats:end -->
 
 截至 2026-08-22 的扩容批次和地图样本说明保留在历史记录中；当前可机器校验的数据摘要见上方标记区块。疆域试点与来源审查见 [`docs/boundary-pilot.md`](boundary-pilot.md)。新增点位仍只表示历史地点浏览定位；新增疆域也只是带年份的简化示意。
@@ -187,6 +187,8 @@
 阶段 6 · 数据证据治理收口（四）（2026-11-30）：彻底清零全库 101 条无定位实体（28 个世界政权 + 73 个中国实体）与 11 条部分定位世界政权实体（含 `alternativeChronologies` 替代口径，覆盖报告 `sourceReferenceQuality.entities` 同步纳入替代口径引用），将 `SOURCE_EVIDENCE_BUDGET.entities` 收紧至 **`0`** 并新增 `SOURCE_EVIDENCE_PARTIAL_BUDGET.entities: 0`，实现全库全部 **`171`** 个实体 **100% 全引用已定位**且生产数据零通用 `source-cn-chronology-table` 残留。新增 41 项经维基文库正史/先秦典籍与 Crossref DOI 在线实测核验的权威来源（零悬空、与既有来源表零重复 URL），并完成全库既有机构/博物馆 URL 专项审计：移除误链 Met `747584` 法国花卉版画的 `source-maratha-history`（5 条引用）、修复 404 的 `source-met-mapungubwe` 为规范地址 `mapungubwe-ca-1050-1270` 与 `source-korea-heritage-joseon-kings` 域名至 `royal.khs.go.kr`、清除失效的 `source-dpm-southern-ming`（12 条引用，同步为南明 5 位君主与 5 条任期补齐正史与 CHC 定位，推动 `persons` 无定位预算由 `1060 → 1055`、`reigns` 由 `1096 → 1091`）、PBS 403 故障页 `source-tokugawa-rulers`（31 条引用）、4 条 `zgbk.com` 软 404、1 条 INFLIBNET 401（改引《宋史·卷四百八十九·注辇》实测引文）、`source-dir-basil-ii`（改引 `source-holmes-basil-ii-2005`）、`source-cssn-song-xia-boundary`（改引《宋史·卷十一/四百八十五》实测引文）、`source-neac-tibetan-history`（1 条引用，吐蕃）及 1 条未使用失效链接（`source-moe-sixteen-kingdoms`），总来源调整为 **`803`** 项。详见[数据证据治理收口（四）审查记录](evidence-governance-entities-closure.md)。
 
 阶段 6 · 数据证据治理收口（五）（2026-12-01）：实现全库全部 **`71`** 个中国政权共 **`470`** 位人物与 **`470`** 条任期 **100% 全引用已定位**（清零余下 70 个中国政权的 465 位无定位人物与 465 条无定位任期，替换 15 项低阶/泛化无定位来源，依据维基文库 28 部典籍 465 卷/页在线实测正文与 Crossref DOI 逐条核验并纠正多处卷次、年号、世系与崩逝殿名错配），将 `SOURCE_EVIDENCE_BUDGET.persons` 收紧至 **`590`**、`reigns` 收紧至 **`626`**（余下缺口全部位于 37 个世界政权），并在 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 中新增 `persons: 0` 与 `reigns: 0`。新增 10 项在线核验权威来源（《北史》《南史》《南诏野史（胡蔚本）》《滇载记》及 6 项学术专著/论文 DOI，零悬空）并彻底合并/移除全库遗留的 5 对历史重复 URL（`source-thai-monarchs`、`source-chimu-history`、`source-ndebele-history`、`source-history-korea-nikh` 与唯一保留 `source-p1-geonames`），总来源调整为 **`808`** 项并锁定**全库零重复 URL**；同步完成 `source-imber-ottoman-empire-2009` 落地页 404 债务在线核查记录。详见[数据证据治理收口（五）审查记录](evidence-governance-china-rulers-closure.md)。
+
+阶段 6 · 数据证据治理收口（六）（2026-12-01）：完成欧洲、西亚、北非与帖木儿 **`15`** 个世界政权共 **`320`** 位人物与 **`345`** 条任期 **100% 全引用已定位**（欧洲 7 国 161 人物 / 186 任期 + 西亚/北非/中亚 8 国 159 人物 / 159 任期，人物与任期 `sourceRefs` 严格同步且不改变既有 `periods` 口径），将 `SOURCE_EVIDENCE_BUDGET.persons` 收紧至 **`270`**、`reigns` 收紧至 **`281`**，并维持 `SOURCE_EVIDENCE_PARTIAL_BUDGET` 全维度为 `0`。新增 13 项经 Crossref API 实测核验的权威王表与断代专著 DOI（零悬空），移除 9 项实测 404、漏录君主或仅作博物馆词汇表/镜像站的旧来源，将 `source-dhm-hre` 剥离出神圣罗马帝国人物/任期、收窄 `source-wikipedia-holy-roman-emperors` 至表中确载的 34 位皇帝与 `source-castile-rulers` 至表内确有独立行的 9 位君主，更正 `source-safavid-rulers` 为 `tertiary`；全库总来源调整为 **`812`** 项并维持零重复 URL，同步更新 `source-imber-ottoman-empire-2009` 复核记录。详见[数据证据治理收口（六）审查记录](evidence-governance-world-rulers-eu-mena-closure.md)。
 
 ## 8. 四层校验边界
 

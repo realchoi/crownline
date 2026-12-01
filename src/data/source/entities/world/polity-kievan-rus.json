@@ -66,10 +66,12 @@
       "description": "奥列格，基辅罗斯主要大公序列中的统治人物。约882年自诺夫哥罗德南征并定都基辅，被视为基辅罗斯统一中心的奠基者。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：奥列格（Oleg，在位882—912）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：奥列格（Oleg，在位882—912）"
         }
       ]
     },
@@ -85,10 +87,12 @@
       "description": "伊戈尔，基辅罗斯主要大公序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：伊戈尔（Igor of Kiev，在位912—945）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：伊戈尔（Igor of Kiev，在位912—945）"
         }
       ]
     },
@@ -105,10 +109,12 @@
       "description": "奥尔加，基辅罗斯主要大公序列中的摄政者。伊戈尔死后为其幼子斯维亚托斯拉夫摄政，后受洗并成为东正教圣人。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：奥尔加（Olga of Kiev，摄政945—964（编年史摄政口径亦常作945—962，本库采945—964））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：奥尔加（Olga of Kiev，摄政945—964）"
         }
       ]
     },
@@ -124,10 +130,12 @@
       "description": "斯维亚托斯拉夫，基辅罗斯主要大公序列中的统治人物。在位期间远征拜占庭、保加利亚与佩切涅格人，拓展罗斯军事影响力。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：斯维亚托斯拉夫（Sviatoslav I，在位964—972（亲政口径亦常作962—972，本库采964—972））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：斯维亚托斯拉夫（Sviatoslav I，在位964—972）"
         }
       ]
     },
@@ -144,10 +152,16 @@
       "description": "弗拉基米尔一世，基辅罗斯主要大公序列中的统治人物。988年受洗并确立东正教为国教，奠定罗斯基督教文明基础。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 1 (The era of Vladimir I, pp. 1–23)：弗拉基米尔一世（Vladimir I，在位980—1015）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗拉基米尔一世（Vladimir I，在位980—1015）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：弗拉基米尔一世（Vladimir I，在位980—1015）"
         }
       ]
     },
@@ -163,10 +177,16 @@
       "description": "雅罗斯拉夫一世，基辅罗斯主要大公序列中的统治人物。编纂《罗斯真理》、建设基辅圣索菲亚大教堂，被视为罗斯政治与文化鼎盛时期的代表。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
+        },
+        {
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
         }
       ]
     },
@@ -182,10 +202,16 @@
       "description": "伊贾斯拉夫一世，基辅罗斯主要大公序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：伊贾斯拉夫一世（Iziaslav I，在位1054—1073（1068—1069曾短促被逐、1077—1078再复立，本库取首次主段1054—1073））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：伊贾斯拉夫一世（Iziaslav I，在位1054—1073）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：伊贾斯拉夫一世（Iziaslav I，在位1054—1073）"
         }
       ]
     },
@@ -201,10 +227,16 @@
       "description": "弗谢沃洛德一世，基辅罗斯主要大公序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
         }
       ]
     },
@@ -220,10 +252,16 @@
       "description": "弗拉基米尔二世（莫诺马赫），基辅罗斯主要大公序列中的统治人物。以《莫诺马赫训诫》闻名，试图在诸王公分裂中重建基辅权威。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
         }
       ]
     },
@@ -239,10 +277,16 @@
       "description": "姆斯季斯拉夫一世，基辅罗斯主要大公序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
         }
       ]
     },
@@ -258,10 +302,8 @@
       "description": "雅罗斯拉夫二世，基辅罗斯主要大公序列中的统治人物。蒙古入侵前夕的最后几位基辅大公之一。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
-        },
-        {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：雅罗斯拉夫二世（Yaroslav II，在位1236—1238，1240年蒙古攻陷基辅前夕基辅大公序列）"
         }
       ]
     },
@@ -277,10 +319,8 @@
       "description": "米哈伊尔，基辅罗斯主要大公序列中的末代大公之一。1240年基辅陷落于蒙古军队，标志着本条目政治主线终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
-        },
-        {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：米哈伊尔（Michael of Chernigov，在位1238—1240，1240年蒙古攻陷基辅前夕基辅大公序列）"
         }
       ]
     }
@@ -310,10 +350,12 @@
       "note": "882年为定都基辅、开启本条目主线的通行起点；部分文献将留里克或更早年份作为罗斯政权发端，此处从奥列格据基辅起算。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：奥列格（Oleg，在位882—912）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：奥列格（Oleg，在位882—912）"
         }
       ],
       "confidence": "medium"
@@ -342,10 +384,12 @@
       "note": "945年交接年归入奥尔加摄政期。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：伊戈尔（Igor of Kiev，在位912—945）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：伊戈尔（Igor of Kiev，在位912—945）"
         }
       ],
       "confidence": "medium"
@@ -374,10 +418,12 @@
       "note": "为幼子斯维亚托斯拉夫摄政；964年交接年归入斯维亚托斯拉夫亲政。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：奥尔加（Olga of Kiev，摄政945—964（编年史摄政口径亦常作945—962，本库采945—964））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：奥尔加（Olga of Kiev，摄政945—964）"
         }
       ],
       "confidence": "medium"
@@ -406,10 +452,12 @@
       "note": "972年后诸弟争位，972—980年雅罗波尔克据基辅的过渡阶段未另列君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：斯维亚托斯拉夫（Sviatoslav I，在位964—972（亲政口径亦常作962—972，本库采964—972））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：斯维亚托斯拉夫（Sviatoslav I，在位964—972）"
         }
       ],
       "confidence": "medium"
@@ -438,10 +486,16 @@
       "note": "988年受洗并确立东正教；1015年交接年后至1019年斯维亚托波尔克据基辅的内战阶段未另列君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 1 (The era of Vladimir I, pp. 1–23)：弗拉基米尔一世（Vladimir I，在位980—1015）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗拉基米尔一世（Vladimir I，在位980—1015）"
+        },
+        {
+          "sourceId": "source-ncmh-v3-2000",
+          "locator": "Noonan: European Russia, c. 500–c. 1050 (pp. 485–513)：弗拉基米尔一世（Vladimir I，在位980—1015）"
         }
       ],
       "confidence": "medium"
@@ -470,10 +524,16 @@
       "note": "1019年击败斯维亚托波尔克后正式据基辅；部分文献将其诺夫哥罗德共治期（约1010年起）另计，此处以基辅大公主线为准。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
+        },
+        {
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：雅罗斯拉夫一世（Yaroslav I，在位1019—1054）"
         }
       ],
       "confidence": "medium"
@@ -502,10 +562,16 @@
       "note": "1054年雅罗斯拉夫死后依弟轮流原则即位；1068—1069年遭弗谢斯拉夫短暂取代，但按当前整年闭区间模型与校验规则，这一短暂中断在概览任期中合并记作1054—1073的连续单段；1073年被弟弗谢沃洛德与斯维亚托斯拉夫废黜。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：伊贾斯拉夫一世（Iziaslav I，在位1054—1073（1068—1069曾短促被逐、1077—1078再复立，本库取首次主段1054—1073））"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：伊贾斯拉夫一世（Iziaslav I，在位1054—1073）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：伊贾斯拉夫一世（Iziaslav I，在位1054—1073）"
         }
       ],
       "confidence": "medium"
@@ -534,10 +600,16 @@
       "note": "1078年在其兄伊贾斯拉夫死后据基辅；1093—1113年斯维亚托波尔克二世等据基辅阶段未另列君主。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗谢沃洛德一世（Vsevolod I，在位1078—1093）"
         }
       ],
       "confidence": "medium"
@@ -566,10 +638,16 @@
       "note": "1125年交接年归入姆斯季斯拉夫一世。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 2 (Princes and politics (1015–1125), pp. 24–63)：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：弗拉基米尔二世（莫诺马赫）（Vladimir II Monomakh，在位1113—1125）"
         }
       ],
       "confidence": "medium"
@@ -598,10 +676,16 @@
       "note": "1132年后基辅大公位在诸支间频繁轮换，1132—1236年间多位大公未逐一列入本序列。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
         },
         {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-ncmh-v4p2-2004",
+          "locator": "Dimnik: Kievan Rus’, the Bulgars and the southern Slavs, c. 1020–c. 1200 (pp. 254–276)：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
+        },
+        {
+          "sourceId": "source-franklin-shepard-rus-2014",
+          "locator": "The Emergence of Rus 750–1200：姆斯季斯拉夫一世（Mstislav I，在位1125—1132）"
         }
       ],
       "confidence": "medium"
@@ -630,10 +714,8 @@
       "note": "蒙古入侵前夕据基辅；1238年交接年归入米哈伊尔。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
-        },
-        {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：雅罗斯拉夫二世（Yaroslav II，在位1236—1238，1240年蒙古攻陷基辅前夕基辅大公序列）"
         }
       ],
       "confidence": "medium"
@@ -662,10 +744,8 @@
       "note": "1240年拔都汗攻陷基辅，本条目政治主线终结；1240年交接年仍归入末任大公以闭合政体存续区间。",
       "sourceRefs": [
         {
-          "sourceId": "source-kievan-rus-history"
-        },
-        {
-          "sourceId": "source-kievan-rus-rulers"
+          "sourceId": "source-martin-medieval-russia-2007",
+          "locator": "Ch. 4 (Kievan Rus': the final century, pp. 100–148)：米哈伊尔（Michael of Chernigov，在位1238—1240，1240年蒙古攻陷基辅前夕基辅大公序列）"
         }
       ],
       "confidence": "medium"

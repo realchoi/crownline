@@ -73,10 +73,16 @@
       "description": "穆阿维叶一世，倭马亚哈里发国主要君主序列中的统治人物。原任叙利亚总督，661年就任哈里发，迁都大马士革并确立世袭继承。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿维叶一世（Mu'awiya I，第1任倭马亚哈里发，在位661—680）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 2 (The Umayyad Family and its Rise to the Caliphate, pp. 21–33)；Ch. 3 (The Sufyanids)：穆阿维叶一世（Mu'awiya I，在位661—680）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：穆阿维叶一世（Mu'awiya I，在位661—680）"
         }
       ]
     },
@@ -92,10 +98,16 @@
       "description": "耶齐德一世，倭马亚哈里发国主要君主序列中的统治人物。在位期间发生卡尔巴拉事件，第二次内战随之爆发。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德一世（Yazid I，第2任倭马亚哈里发，在位680—683）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 3 (The Sufyanids)：耶齐德一世（Yazid I，在位680—683）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：耶齐德一世（Yazid I，在位680—683）"
         }
       ]
     },
@@ -111,10 +123,16 @@
       "description": "穆阿维叶二世，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿维叶二世（Mu'awiya II，第3任倭马亚哈里发，在位683—684）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 3 (The Sufyanids)；Ch. 4 (The Second Civil War)：穆阿维叶二世（Mu'awiya II，在位683—684）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：穆阿维叶二世（Mu'awiya II，在位683—684）"
         }
       ]
     },
@@ -130,10 +148,16 @@
       "description": "马尔万一世，倭马亚哈里发国主要君主序列中的统治人物。684年在第二次内战中被拥立，开创倭马亚王朝的马尔万支系。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马尔万一世（Marwan I，第4任倭马亚哈里发，在位684—685）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 4 (The Second Civil War)：马尔万一世（Marwan I，在位684—685）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：马尔万一世（Marwan I，在位684—685）"
         }
       ]
     },
@@ -149,10 +173,16 @@
       "description": "阿卜杜勒·马利克，倭马亚哈里发国主要君主序列中的统治人物。692年结束第二次内战、重新统一哈里发国，并推行行政语言与货币的阿拉伯化改革。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：阿卜杜勒·马利克（Abd al-Malik，第5任倭马亚哈里发，在位685—705）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 4 (The Second Civil War)；Ch. 5 (‘Abd al-Malik and al-Hajjaj)：阿卜杜勒·马利克（Abd al-Malik，在位685—705）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：阿卜杜勒·马利克（Abd al-Malik，在位685—705）"
         }
       ]
     },
@@ -168,10 +198,16 @@
       "description": "瓦利德一世，倭马亚哈里发国主要君主序列中的统治人物。在位期间征服河中、信德与伊比利亚大部，哈里发国疆域达到极盛。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦利德一世（al-Walid I，第6任倭马亚哈里发，在位705—715）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：瓦利德一世（al-Walid I，在位705—715）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：瓦利德一世（al-Walid I，在位705—715）"
         }
       ]
     },
@@ -187,10 +223,16 @@
       "description": "苏莱曼，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：苏莱曼（Sulayman，第7任倭马亚哈里发，在位715—717）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：苏莱曼（Sulayman，在位715—717）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：苏莱曼（Sulayman，在位715—717）"
         }
       ]
     },
@@ -206,10 +248,16 @@
       "description": "欧麦尔二世，倭马亚哈里发国主要君主序列中的统治人物。以财政与税制改革著称，在后世伊斯兰传统中被视为公正的哈里发。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：欧麦尔二世（Umar II，第8任倭马亚哈里发，在位717—720）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：欧麦尔二世（Umar II，在位717—720）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：欧麦尔二世（Umar II，在位717—720）"
         }
       ]
     },
@@ -225,10 +273,16 @@
       "description": "耶齐德二世，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德二世（Yazid II，第9任倭马亚哈里发，在位720—724）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：耶齐德二世（Yazid II，在位720—724）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：耶齐德二世（Yazid II，在位720—724）"
         }
       ]
     },
@@ -244,10 +298,16 @@
       "description": "希沙姆，倭马亚哈里发国主要君主序列中的统治人物。在位近二十年，哈里发国对外扩张在其任内基本停止。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：希沙姆（Hisham，第10任倭马亚哈里发，在位724—743）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：希沙姆（Hisham，在位724—743）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：希沙姆（Hisham，在位724—743）"
         }
       ]
     },
@@ -263,10 +323,16 @@
       "description": "瓦利德二世，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦利德二世（al-Walid II，第11任倭马亚哈里发，在位743—744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：瓦利德二世（al-Walid II，在位743—744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：瓦利德二世（al-Walid II，在位743—744）"
         }
       ]
     },
@@ -282,10 +348,16 @@
       "description": "耶齐德三世，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德三世（Yazid III，第12任倭马亚哈里发，在位744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：耶齐德三世（Yazid III，在位744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：耶齐德三世（Yazid III，在位744）"
         }
       ]
     },
@@ -301,10 +373,16 @@
       "description": "易卜拉欣，倭马亚哈里发国主要君主序列中的统治人物。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：易卜拉欣（Ibrahim，第13任倭马亚哈里发，在位744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：易卜拉欣（Ibrahim，在位744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：易卜拉欣（Ibrahim，在位744）"
         }
       ]
     },
@@ -320,10 +398,16 @@
       "description": "马尔万二世，倭马亚哈里发国主要君主序列中的统治人物。末代哈里发，750年在扎布河之战败于阿拔斯军，随后被杀，王朝终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马尔万二世（Marwan II，第14任倭马亚哈里发，在位744—750）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)；Ch. 8 (The Overthrow of the Umayyad Caliphate, pp. 104–119)：马尔万二世（Marwan II，在位744—750）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：马尔万二世（Marwan II，在位744—750）"
         }
       ]
     }
@@ -352,10 +436,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿维叶一世（Mu'awiya I，第1任倭马亚哈里发，在位661—680）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 2 (The Umayyad Family and its Rise to the Caliphate, pp. 21–33)；Ch. 3 (The Sufyanids)：穆阿维叶一世（Mu'awiya I，在位661—680）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：穆阿维叶一世（Mu'awiya I，在位661—680）"
         }
       ],
       "confidence": "medium"
@@ -383,10 +473,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德一世（Yazid I，第2任倭马亚哈里发，在位680—683）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 3 (The Sufyanids)：耶齐德一世（Yazid I，在位680—683）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：耶齐德一世（Yazid I，在位680—683）"
         }
       ],
       "confidence": "medium"
@@ -415,10 +511,16 @@
       "note": "穆阿维叶二世在位仅数月即去世，苏富扬支系告终；此间伊本·祖拜尔在麦加自立为哈里发并获多省承认，形成争位局面。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：穆阿维叶二世（Mu'awiya II，第3任倭马亚哈里发，在位683—684）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 3 (The Sufyanids)；Ch. 4 (The Second Civil War)：穆阿维叶二世（Mu'awiya II，在位683—684）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：穆阿维叶二世（Mu'awiya II，在位683—684）"
         }
       ],
       "confidence": "medium"
@@ -447,10 +549,16 @@
       "note": "马尔万一世在贾比亚部族会议上被拥立，其统治初期与伊本·祖拜尔政权并存，直至692年第二次内战才告结束。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马尔万一世（Marwan I，第4任倭马亚哈里发，在位684—685）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 4 (The Second Civil War)：马尔万一世（Marwan I，在位684—685）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：马尔万一世（Marwan I，在位684—685）"
         }
       ],
       "confidence": "medium"
@@ -478,10 +586,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：阿卜杜勒·马利克（Abd al-Malik，第5任倭马亚哈里发，在位685—705）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 4 (The Second Civil War)；Ch. 5 (‘Abd al-Malik and al-Hajjaj)：阿卜杜勒·马利克（Abd al-Malik，在位685—705）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 5 (Robinson): The rise of Islam, 600–705 (pp. 171–225)：阿卜杜勒·马利克（Abd al-Malik，在位685—705）"
         }
       ],
       "confidence": "medium"
@@ -509,10 +623,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦利德一世（al-Walid I，第6任倭马亚哈里发，在位705—715）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：瓦利德一世（al-Walid I，在位705—715）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：瓦利德一世（al-Walid I，在位705—715）"
         }
       ],
       "confidence": "medium"
@@ -540,10 +660,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：苏莱曼（Sulayman，第7任倭马亚哈里发，在位715—717）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：苏莱曼（Sulayman，在位715—717）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：苏莱曼（Sulayman，在位715—717）"
         }
       ],
       "confidence": "medium"
@@ -571,10 +697,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：欧麦尔二世（Umar II，第8任倭马亚哈里发，在位717—720）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：欧麦尔二世（Umar II，在位717—720）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：欧麦尔二世（Umar II，在位717—720）"
         }
       ],
       "confidence": "medium"
@@ -602,10 +734,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德二世（Yazid II，第9任倭马亚哈里发，在位720—724）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：耶齐德二世（Yazid II，在位720—724）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：耶齐德二世（Yazid II，在位720—724）"
         }
       ],
       "confidence": "medium"
@@ -633,10 +771,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：希沙姆（Hisham，第10任倭马亚哈里发，在位724—743）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 6 (The Development of Factionalism and the Problems of Islamisation)：希沙姆（Hisham，在位724—743）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：希沙姆（Hisham，在位724—743）"
         }
       ],
       "confidence": "medium"
@@ -664,10 +808,16 @@
       "chronologyStatus": "accepted",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：瓦利德二世（al-Walid II，第11任倭马亚哈里发，在位743—744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：瓦利德二世（al-Walid II，在位743—744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：瓦利德二世（al-Walid II，在位743—744）"
         }
       ],
       "confidence": "medium"
@@ -696,10 +846,16 @@
       "note": "744年第三次内战期间，耶齐德三世起兵推翻瓦利德二世后继位，在位约六个月即去世。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：耶齐德三世（Yazid III，第12任倭马亚哈里发，在位744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：耶齐德三世（Yazid III，在位744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：耶齐德三世（Yazid III，在位744）"
         }
       ],
       "confidence": "medium"
@@ -728,10 +884,16 @@
       "note": "易卜拉欣按耶齐德三世遗命继位，在位仅约两个月，即被迫让位于率军入主大马士革的马尔万二世。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：易卜拉欣（Ibrahim，第13任倭马亚哈里发，在位744）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)：易卜拉欣（Ibrahim，在位744）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：易卜拉欣（Ibrahim，在位744）"
         }
       ],
       "confidence": "medium"
@@ -760,10 +922,16 @@
       "note": "马尔万二世744年末进入大马士革后继位，并将驻跸中心北迁哈兰；750年扎布河之战败于阿拔斯军，随后在逃往埃及途中被杀，倭马亚王朝终结。",
       "sourceRefs": [
         {
-          "sourceId": "source-umayyad-history"
+          "sourceId": "source-bosworth-new-islamic-dynasties-2019",
+          "locator": "Ch. 1 (The Caliphs, pp. 1–10)：马尔万二世（Marwan II，第14任倭马亚哈里发，在位744—750）"
         },
         {
-          "sourceId": "source-umayyad-caliphs"
+          "sourceId": "source-hawting-umayyad-2002",
+          "locator": "Ch. 7 (The Third Civil War and the Caliphate of Marwan II, pp. 90–103)；Ch. 8 (The Overthrow of the Umayyad Caliphate, pp. 104–119)：马尔万二世（Marwan II，在位744—750）"
+        },
+        {
+          "sourceId": "source-robinson-new-cambridge-islam-2010",
+          "locator": "Ch. 6 (Cobb): The empire in Syria, 705–763 (pp. 226–268)：马尔万二世（Marwan II，在位744—750）"
         }
       ],
       "confidence": "medium"
