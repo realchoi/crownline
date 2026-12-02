@@ -452,4 +452,69 @@ describe("ComparisonPanel 探测同步、原地替换与关系文案", () => {
     expect(screen.getByText("史料校订 · 结构化关系")).toBeInTheDocument();
     expect(screen.queryByText(/阶段 4B/)).not.toBeInTheDocument();
   });
+
+  it("ComparisonDialog 临时直达模式区分提示文案与「加入对比栏」开关状态", async () => {
+    const user = setupUser();
+    const onTogglePin = vi.fn();
+    const { rerender } = render(
+      <ComparisonDialog
+        entities={[entity("polity-cn-tang"), entity("polity-cn-ming")]}
+        regions={regions}
+        loadDetail={loadGeneratedDetail}
+        onRemove={vi.fn()}
+        onClose={vi.fn()}
+        onClear={vi.fn()}
+        transientSession={{
+          pinned: false,
+          hasPreviousSelection: false,
+          onTogglePin
+        }}
+      />
+    );
+
+    expect(screen.getByText("临时查看关系对比，关闭后不保留对比栏。")).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "清空对比" })).not.toBeInTheDocument();
+    const pinBtn = screen.getByRole("button", { name: "加入对比栏" });
+    expect(pinBtn).toHaveAttribute("aria-pressed", "false");
+    await user.click(pinBtn);
+    expect(onTogglePin).toHaveBeenCalledTimes(1);
+
+    rerender(
+      <ComparisonDialog
+        entities={[entity("polity-cn-tang"), entity("polity-cn-ming")]}
+        regions={regions}
+        loadDetail={loadGeneratedDetail}
+        onRemove={vi.fn()}
+        onClose={vi.fn()}
+        onClear={vi.fn()}
+        transientSession={{
+          pinned: false,
+          hasPreviousSelection: true,
+          onTogglePin
+        }}
+      />
+    );
+    expect(screen.getByText("临时查看关系对比，关闭后恢复原有对比选择。")).toBeInTheDocument();
+
+    rerender(
+      <ComparisonDialog
+        entities={[entity("polity-cn-tang"), entity("polity-cn-ming")]}
+        regions={regions}
+        loadDetail={loadGeneratedDetail}
+        onRemove={vi.fn()}
+        onClose={vi.fn()}
+        onClear={vi.fn()}
+        transientSession={{
+          pinned: true,
+          hasPreviousSelection: false,
+          onTogglePin
+        }}
+      />
+    );
+    expect(screen.getByText("关闭后保留已选政权，继续浏览。")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "已加入对比栏" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+  });
 });

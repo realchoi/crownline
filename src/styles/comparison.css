@@ -1374,6 +1374,17 @@ dialog.comparison-dialog::backdrop {
   min-width: 44px;
 }
 
+.comparison-dialog .comparison-clear.is-selected {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface-strong);
+}
+
+.comparison-dialog .comparison-clear.is-selected:hover {
+  border-color: var(--accent);
+  color: var(--surface-strong);
+}
+
 .comparison-dialog-body {
   min-height: 0;
   overflow-y: auto;

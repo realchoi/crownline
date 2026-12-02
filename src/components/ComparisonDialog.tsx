@@ -7,13 +7,20 @@ export interface ComparisonDialogProps extends ComparisonPanelProps {
   onClose: () => void;
   onClear: () => void;
   onReturnToDetail?: () => void;
+  /** 临时直达对比会话控制（由图谱关系弧线或事件信标打开时传入）。 */
+  transientSession?: {
+    pinned: boolean;
+    hasPreviousSelection: boolean;
+    onTogglePin: () => void;
+  };
 }
 
-/** 固定标题和退出入口，只允许内容区滚动；关闭后仍保留当前选择。 */
+/** 固定标题和退出入口，只允许内容区滚动；常驻模式关闭后保留当前选择，临时直达模式默认关闭即清理。 */
 export function ComparisonDialog({
   onClose,
   onClear,
   onReturnToDetail,
+  transientSession,
   onReplaceEntity,
   ...panelProps
 }: ComparisonDialogProps) {
@@ -21,6 +28,13 @@ export function ComparisonDialog({
   const closeRef = useRef<HTMLButtonElement>(null);
 
   useModalDialog(dialogRef, { onClose, initialFocusRef: closeRef });
+
+  const dialogNote =
+    !transientSession || transientSession.pinned
+      ? "关闭后保留已选政权，继续浏览。"
+      : transientSession.hasPreviousSelection
+        ? "临时查看关系对比，关闭后恢复原有对比选择。"
+        : "临时查看关系对比，关闭后不保留对比栏。";
 
   return (
     <dialog
@@ -33,7 +47,7 @@ export function ComparisonDialog({
         <header className="comparison-dialog-head">
           <div>
             <h2 id="comparison-title">政权时间对比</h2>
-            <p id="comparison-dialog-note">关闭后保留已选政权，继续浏览。</p>
+            <p id="comparison-dialog-note">{dialogNote}</p>
           </div>
           <div className="comparison-dialog-actions">
             {onReturnToDetail && (
@@ -41,9 +55,20 @@ export function ComparisonDialog({
                 返回详情
               </button>
             )}
-            <button className="comparison-clear" type="button" onClick={onClear}>
-              清空对比
-            </button>
+            {transientSession ? (
+              <button
+                className={`comparison-clear${transientSession.pinned ? " is-selected" : ""}`}
+                type="button"
+                aria-pressed={transientSession.pinned}
+                onClick={transientSession.onTogglePin}
+              >
+                {transientSession.pinned ? "已加入对比栏" : "加入对比栏"}
+              </button>
+            ) : (
+              <button className="comparison-clear" type="button" onClick={onClear}>
+                清空对比
+              </button>
+            )}
             <button
               ref={closeRef}
               className="icon-button"

@@ -24,6 +24,7 @@ export interface AtlasLayoutOptions {
   selectedEntityId?: string | null;
   inspectedEntityId?: string | null;
   highlightedPointId?: string | null;
+  hoveredPointId?: string | null;
   comparisonEntityIds?: readonly string[];
   exclusionRects?: readonly ScreenRect[];
   /** 邻近点位折叠为聚合徽章的屏幕像素半径。 */
@@ -40,10 +41,12 @@ export interface AtlasPlacedPin {
   y: number;
   priority: number;
   emphasized: boolean;
+  relatedEntity: boolean;
   compared: boolean;
   labelVisible: boolean;
   labelPlacement: LabelPlacement;
   labelRect: ScreenRect | null;
+  showPlaceName: boolean;
   showLocalName: boolean;
 }
 
@@ -56,6 +59,7 @@ export interface AtlasScreenCluster {
   y: number;
   priority: number;
   emphasized: boolean;
+  relatedEntity: boolean;
   compared: boolean;
   labelVisible: boolean;
   labelPlacement: LabelPlacement;
@@ -99,12 +103,19 @@ export function computePointPriority(
   point: MapPoint,
   options: Pick<
     AtlasLayoutOptions,
-    "selectedEntityId" | "inspectedEntityId" | "highlightedPointId" | "comparisonEntityIds"
-  >
+    | "selectedEntityId"
+    | "inspectedEntityId"
+    | "highlightedPointId"
+    | "hoveredPointId"
+    | "comparisonEntityIds"
+  > & { hasScopedActivePoint?: boolean }
 ): number {
   const { entity, snapshot } = point;
-  if (entity.id === options.inspectedEntityId || entity.id === options.selectedEntityId) return 0;
-  if (snapshot.id === options.highlightedPointId) return 10;
+  if (snapshot.id === options.highlightedPointId) return 0;
+  if (snapshot.id === options.hoveredPointId) return 10;
+  if (entity.id === options.inspectedEntityId || entity.id === options.selectedEntityId) {
+    return (options.hasScopedActivePoint ? 15 : 5) + ROLE_PRIORITY[snapshot.role];
+  }
   if (options.comparisonEntityIds?.includes(entity.id)) return 20 + ROLE_PRIORITY[snapshot.role];
   return 100 + CATEGORY_PRIORITY[entity.displayCategory] * 10 + ROLE_PRIORITY[snapshot.role];
 }
@@ -136,11 +147,11 @@ function estimateLabelBox(
   subtitleText: string | undefined,
   emphasized: boolean
 ): { width: number; height: number } {
-  const titleWidth = estimateTextWidthPx(primaryText, emphasized ? 13.5 : 12.8);
-  const subWidth = subtitleText ? estimateTextWidthPx(subtitleText, 11) : 0;
-  const horizontalPadding = 20;
-  const width = Math.min(210, Math.max(48, Math.max(titleWidth, subWidth) + horizontalPadding));
-  const height = subtitleText ? 38 : 26;
+  const titleWidth = estimateTextWidthPx(primaryText, emphasized ? 13.5 : 13);
+  const subWidth = subtitleText ? estimateTextWidthPx(subtitleText, 12.6) : 0;
+  const horizontalPadding = 22;
+  const width = Math.min(208, Math.max(48, Math.max(titleWidth, subWidth) + horizontalPadding));
+  const height = subtitleText ? 42 : 26;
   return { width, height };
 }
 
@@ -225,6 +236,19 @@ export function layoutAtlasLabels(
   const showLocalSubtitles = options.showLocalSubtitles ?? true;
   const comparisonSet = new Set(options.comparisonEntityIds ?? []);
 
+  const pointCountByEntityId = new Map<string, number>();
+  const scopedActiveEntityIds = new Set<string>();
+  for (const candidate of candidates) {
+    const { entity, snapshot } = candidate.point;
+    pointCountByEntityId.set(entity.id, (pointCountByEntityId.get(entity.id) ?? 0) + 1);
+    if (
+      (entity.id === options.inspectedEntityId || entity.id === options.selectedEntityId) &&
+      snapshot.id === options.highlightedPointId
+    ) {
+      scopedActiveEntityIds.add(entity.id);
+    }
+  }
+
   const visibleCandidates = candidates
     .filter((candidate) => {
       return (
@@ -239,7 +263,10 @@ export function layoutAtlasLabels(
     })
     .map((candidate) => ({
       candidate,
-      priority: computePointPriority(candidate.point, options)
+      priority: computePointPriority(candidate.point, {
+        ...options,
+        hasScopedActivePoint: scopedActiveEntityIds.has(candidate.point.entity.id)
+      })
     }))
     .sort(compareCandidates);
 
@@ -248,12 +275,14 @@ export function layoutAtlasLabels(
     leadPriority: number;
     points: MapPoint[];
     emphasized: boolean;
+    relatedEntity: boolean;
     compared: boolean;
   }
 
   const groups: DraftGroup[] = [];
   for (const { candidate, priority } of visibleCandidates) {
-    const isEmphasized = priority < 20;
+    const isEmphasized = priority < 15;
+    const isRelatedEntity = priority >= 15 && priority < 20;
     const isCompared = comparisonSet.has(candidate.point.entity.id);
 
     // 已被聚焦或高亮的政权保持作为首个进入者锚定，不并入更低优先级的聚合。
@@ -269,6 +298,7 @@ export function layoutAtlasLabels(
     if (match) {
       match.points.push(candidate.point);
       if (isEmphasized) match.emphasized = true;
+      if (isRelatedEntity) match.relatedEntity = true;
       if (isCompared) match.compared = true;
     } else {
       groups.push({
@@ -276,6 +306,7 @@ export function layoutAtlasLabels(
         leadPriority: priority,
         points: [candidate.point],
         emphasized: isEmphasized,
+        relatedEntity: isRelatedEntity,
         compared: isCompared
       });
     }
@@ -301,17 +332,24 @@ export function layoutAtlasLabels(
   groups.forEach((group, groupIndex) => {
     const isCluster = group.points.length > 1;
     const leadPoint = group.lead.point;
+    const showPlaceName = !isCluster && (pointCountByEntityId.get(leadPoint.entity.id) ?? 0) > 1;
     const showLocalName =
       !isCluster &&
+      !showPlaceName &&
       showLocalSubtitles &&
       Boolean(leadPoint.entity.names.local && leadPoint.entity.names.localLanguageTag) &&
       (group.emphasized || group.compared || leadPoint.entity.displayCategory === "mainline");
     const primaryText = isCluster
       ? `${leadPoint.entity.names.primary} 等${group.points.length}处`
       : leadPoint.entity.names.primary;
-    const subtitleText = showLocalName ? leadPoint.entity.names.local : undefined;
+    const subtitleText = showPlaceName
+      ? leadPoint.snapshot.placeName
+      : showLocalName
+        ? leadPoint.entity.names.local
+        : undefined;
     const { width, height } = estimateLabelBox(primaryText, subtitleText, group.emphasized);
     const anchorRadius = isCluster ? CLUSTER_CORE_RADIUS_PX : PIN_CORE_RADIUS_PX;
+    const relatedEntity = !group.emphasized && group.relatedEntity;
 
     let chosenPlacement: LabelPlacement = "right";
     let chosenRect: ScreenRect | null = null;
@@ -352,6 +390,7 @@ export function layoutAtlasLabels(
         y: group.lead.y,
         priority: group.leadPriority,
         emphasized: group.emphasized,
+        relatedEntity,
         compared: group.compared,
         labelVisible: chosenRect !== null,
         labelPlacement: chosenPlacement,
@@ -366,10 +405,12 @@ export function layoutAtlasLabels(
         y: group.lead.y,
         priority: group.leadPriority,
         emphasized: group.emphasized,
+        relatedEntity,
         compared: group.compared,
         labelVisible: chosenRect !== null,
         labelPlacement: chosenPlacement,
         labelRect: chosenRect,
+        showPlaceName,
         showLocalName
       });
     }

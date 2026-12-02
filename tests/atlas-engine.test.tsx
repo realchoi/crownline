@@ -749,4 +749,125 @@ describe("文明图谱底图样式与 MapLibre 适配器", () => {
     );
     fetchSpy.mockRestore();
   });
+
+  it("多点政权仅将当前点击点位标为 is-emphasized 与 aria-pressed=true，同政权其余点位呈现 is-same-entity 并展示地名副标", async () => {
+    const hawaiiEntity: MapPoint["entity"] = {
+      ...samplePoint.entity,
+      id: "polity-hawaiian-kingdom",
+      displayCategory: "regional",
+      names: { primary: "夏威夷王国", aliases: [] }
+    };
+    const honoluluPoint: MapPoint = {
+      entity: hawaiiEntity,
+      snapshot: {
+        ...samplePoint.snapshot,
+        id: "geo-hawaii-honolulu",
+        polityId: hawaiiEntity.id,
+        placeName: "Honolulu",
+        coordinates: { latitude: 21.3069, longitude: -157.8583 }
+      },
+      xPercent: 6,
+      yPercent: 38
+    };
+    const lahainaPoint: MapPoint = {
+      entity: hawaiiEntity,
+      snapshot: {
+        ...samplePoint.snapshot,
+        id: "geo-hawaii-lahaina",
+        polityId: hawaiiEntity.id,
+        placeName: "Lahaina",
+        coordinates: { latitude: 20.8753, longitude: -156.6798 }
+      },
+      xPercent: 6.5,
+      yPercent: 38.4
+    };
+
+    const handle: AtlasEngineHandle = {
+      setProjection: vi.fn(),
+      setTheme: vi.fn(),
+      flyTo: vi.fn(),
+      stopAnimation: vi.fn(),
+      setBoundaries: vi.fn(),
+      projectPoints: vi.fn((pts: readonly MapPoint[]) =>
+        pts.map((point) => ({
+          point,
+          x: point.snapshot.id === "geo-hawaii-honolulu" ? 360 : 620,
+          y: 360,
+          visible: true
+        }))
+      ),
+      getCamera: vi.fn(() => getAtlasPresetCamera("global", "globe")),
+      resize: vi.fn(),
+      destroy: vi.fn()
+    };
+
+    const factory = vi.fn(async () => handle);
+    const { container, rerender } = render(
+      <AtlasStage
+        points={[honoluluPoint, lahainaPoint]}
+        boundaries={[]}
+        projection="globe"
+        theme="light"
+        initialCamera={getAtlasPresetCamera("global", "globe")}
+        cameraRequest={null}
+        selectedEntityId={null}
+        inspectedEntityId="polity-hawaiian-kingdom"
+        highlightedPointId="geo-hawaii-honolulu"
+        comparisonEntityIds={[]}
+        inspectorOpen={true}
+        listOpen={false}
+        isMobile={false}
+        webglSupported={true}
+        engineFactory={factory}
+        onInspectEntity={vi.fn()}
+      />
+    );
+
+    const honoluluBtn = await screen.findByRole("button", { name: /夏威夷王国，Honolulu/ });
+    const lahainaBtn = screen.getByRole("button", { name: /夏威夷王国，Lahaina/ });
+
+    expect(honoluluBtn).toHaveAttribute("aria-pressed", "true");
+    expect(lahainaBtn).toHaveAttribute("aria-pressed", "false");
+
+    const honoluluAnchor = honoluluBtn.closest(".atlas-marker-anchor")!;
+    const lahainaAnchor = lahainaBtn.closest(".atlas-marker-anchor")!;
+
+    expect(honoluluAnchor).toHaveClass("is-emphasized");
+    expect(honoluluAnchor).not.toHaveClass("is-same-entity");
+    expect(lahainaAnchor).toHaveClass("is-same-entity");
+    expect(lahainaAnchor).not.toHaveClass("is-emphasized");
+
+    expect(honoluluAnchor.querySelector(".atlas-pin-label")).toHaveClass("is-emphasized");
+    expect(honoluluAnchor.querySelector(".atlas-pin-place")).toHaveTextContent("Honolulu");
+    expect(lahainaAnchor.querySelector(".atlas-pin-label")).toHaveClass("is-same-entity");
+    expect(lahainaAnchor.querySelector(".atlas-pin-place")).toHaveTextContent("Lahaina");
+
+    // 叠加关系星图聚焦集合（emphasizedEntityIds）时，同政权其余点位仍保持次级关联，不被同步放大也不被误退隐。
+    rerender(
+      <AtlasStage
+        points={[honoluluPoint, lahainaPoint]}
+        boundaries={[]}
+        projection="globe"
+        theme="light"
+        initialCamera={getAtlasPresetCamera("global", "globe")}
+        cameraRequest={null}
+        selectedEntityId={null}
+        inspectedEntityId="polity-hawaiian-kingdom"
+        highlightedPointId="geo-hawaii-honolulu"
+        comparisonEntityIds={[]}
+        emphasizedEntityIds={new Set(["polity-hawaiian-kingdom"])}
+        inspectorOpen={true}
+        listOpen={false}
+        isMobile={false}
+        webglSupported={true}
+        engineFactory={factory}
+        onInspectEntity={vi.fn()}
+      />
+    );
+
+    expect(container.querySelectorAll(".atlas-marker-anchor.is-emphasized")).toHaveLength(1);
+    expect(lahainaBtn.closest(".atlas-marker-anchor")).toHaveClass("is-same-entity");
+    expect(lahainaBtn.closest(".atlas-marker-anchor")).not.toHaveClass("is-emphasized");
+    expect(lahainaBtn.closest(".atlas-marker-anchor")).not.toHaveClass("is-focus-dimmed");
+  });
 });

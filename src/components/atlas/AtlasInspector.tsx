@@ -32,6 +32,7 @@ export interface AtlasInspectorProps {
   snapshots: readonly GeographicSnapshot[];
   timeRange: TimeRange;
   year: number;
+  highlightedPointId?: string | null;
   isComparisonSelected: boolean;
   comparisonFull: boolean;
   loadDetail: CrownlineDetailLoader;
@@ -72,6 +73,7 @@ export function AtlasInspector({
   snapshots,
   timeRange,
   year,
+  highlightedPointId = null,
   isComparisonSelected,
   comparisonFull,
   loadDetail,
@@ -620,6 +622,7 @@ export function AtlasInspector({
               {sortedSnapshots.map((snapshot) => {
                 const isActiveInYear =
                   timeRange === "year" && isYearInPeriods(year, snapshot.periods);
+                const isSelectedPoint = highlightedPointId === snapshot.id;
                 const stopOrders =
                   migrationRouteVisible && migrationTrajectory
                     ? migrationTrajectory.stops
@@ -630,7 +633,8 @@ export function AtlasInspector({
                   <li key={snapshot.id}>
                     <button
                       type="button"
-                      className={`atlas-point-fly-button${isActiveInYear ? " is-current" : ""}`}
+                      className={`atlas-point-fly-button${isActiveInYear ? " is-current" : ""}${isSelectedPoint ? " is-selected" : ""}`}
+                      aria-pressed={isSelectedPoint}
                       onClick={() => onFlyToPoint(snapshot.coordinates, snapshot.id)}
                     >
                       <span className="atlas-point-fly-main">
@@ -643,7 +647,16 @@ export function AtlasInspector({
                         <span className="atlas-point-fly-role">
                           {GEOGRAPHIC_ROLE_NAMES[snapshot.role]}
                         </span>
-                        {isActiveInYear && <span className="atlas-point-year-tag">当年有效</span>}
+                        {(isSelectedPoint || isActiveInYear) && (
+                          <span className="atlas-point-tags">
+                            {isActiveInYear && (
+                              <span className="atlas-point-year-tag">当年有效</span>
+                            )}
+                            {isSelectedPoint && (
+                              <span className="atlas-point-selected-tag">当前选中</span>
+                            )}
+                          </span>
+                        )}
                       </span>
                       <span className="atlas-point-fly-periods">
                         {formatPeriods(snapshot.periods)}

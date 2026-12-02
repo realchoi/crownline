@@ -149,6 +149,8 @@ export interface AtlasViewProps {
   onOpenFullDetail: (entityId: string) => void;
   onToggleComparison: (entityId: string) => void;
   onComparePair?: (leftEntityId: string, rightEntityId: string) => void;
+  /** 当前应展示在底部对比快捷栏与图谱标记中的政权 ID；临时直达对比未保留时保持原值，避免背景图谱跳动。缺省回退 `browseState.compareEntityIds`。 */
+  trayCompareEntityIds?: readonly string[];
   /** 可选覆盖（用于测试）。 */
   webglSupported?: boolean;
   engineFactory?: AtlasEngineFactory;
@@ -258,11 +260,13 @@ export function AtlasView({
   onOpenFullDetail,
   onToggleComparison,
   onComparePair,
+  trayCompareEntityIds,
   webglSupported,
   engineFactory,
   rulerDebounceMs
 }: AtlasViewProps) {
   const projection = getEffectiveAtlasProjection(browseState);
+  const activeCompareEntityIds = trayCompareEntityIds ?? browseState.compareEntityIds;
   const [themeOverride, setThemeOverride] = useState<AtlasTheme | null>(null);
   const [systemDark, setSystemDark] = useState<boolean>(readSystemDark);
   const [isMobile, setIsMobile] = useState<boolean>(readIsMobile);
@@ -273,6 +277,7 @@ export function AtlasView({
   const [listOpen, setListOpen] = useState(false);
   const [inspectedEntityId, setInspectedEntityId] = useState<string | null>(null);
   const [highlightedPointId, setHighlightedPointId] = useState<string | null>(null);
+  const [hoveredListPointId, setHoveredListPointId] = useState<string | null>(null);
   const [selectedEventBeaconId, setSelectedEventBeaconId] = useState<string | null>(null);
   const [shareToast, setShareToast] = useState<{
     message: string;
@@ -861,12 +866,12 @@ export function AtlasView({
     };
     push(inspectedEntityId);
     push(browseState.detailEntityId);
-    for (const id of browseState.compareEntityIds) push(id);
+    for (const id of activeCompareEntityIds) push(id);
     if (activeVoyage) {
       for (const id of activeVoyage.waypoint.highlightEntityIds) push(id);
     }
     return ids;
-  }, [activeVoyage, browseState.compareEntityIds, browseState.detailEntityId, inspectedEntityId]);
+  }, [activeCompareEntityIds, activeVoyage, browseState.detailEntityId, inspectedEntityId]);
 
   const relationFocusIds = useMemo(() => {
     if (relationMode === "off" || points.length === 0) return [];
@@ -875,8 +880,8 @@ export function AtlasView({
       if (activeVoyage && activeVoyage.waypoint.highlightEntityIds.length > 0) {
         return [...activeVoyage.waypoint.highlightEntityIds];
       }
-      if (browseState.compareEntityIds.length > 0) {
-        return [...browseState.compareEntityIds];
+      if (activeCompareEntityIds.length > 0) {
+        return [...activeCompareEntityIds];
       }
       return [];
     }
@@ -888,8 +893,8 @@ export function AtlasView({
       maxCount: 16
     });
   }, [
+    activeCompareEntityIds,
     activeVoyage,
-    browseState.compareEntityIds,
     browseState.timeRange,
     data.regions,
     inspectedEntityId,
@@ -1461,6 +1466,7 @@ export function AtlasView({
     eventBeaconTriggerRef.current = null;
     shouldRestoreEventFocusRef.current = restoreFocus;
     setSelectedEventBeaconId(null);
+    setHighlightedPointId(null);
   }, []);
 
   useLayoutEffect(() => {
@@ -1540,6 +1546,7 @@ export function AtlasView({
         }
       } else if (listOpen) {
         setListOpen(false);
+        setHoveredListPointId(null);
         listTriggerRef.current?.focus({ preventScroll: true });
       } else if (voyageState) {
         handleExitVoyage();
@@ -1569,6 +1576,7 @@ export function AtlasView({
     (entityId: string, coordinates?: GeographicCoordinates, snapshotId?: string) => {
       interruptVoyageAutoPlay();
       setMigrationReplay((current) => (current.playing ? { ...current, playing: false } : current));
+      setHoveredListPointId(null);
       openInspectorForEntity(entityId);
       if (coordinates) {
         setActivePresetId(null);
@@ -1737,9 +1745,11 @@ export function AtlasView({
         onRegionScopeChange({ mode: "global" });
       }
       setListOpen(false);
+      setHoveredListPointId(null);
       inspectorTriggerRef.current = null;
       shouldRestoreInspectorFocusRef.current = false;
       setInspectedEntityId(null);
+      setHighlightedPointId(null);
       setSelectedEventBeaconId(null);
       setCoreSampleState(null);
       setFocusedCoreStratumId(null);
@@ -1856,6 +1866,7 @@ export function AtlasView({
       inspectorTriggerRef.current = null;
       shouldRestoreInspectorFocusRef.current = false;
       setInspectedEntityId(null);
+      setHighlightedPointId(null);
       setSelectedEventBeaconId(null);
       setCoverageLensState(false);
       setActiveCoverageRegionId(null);
@@ -2154,6 +2165,7 @@ export function AtlasView({
       interruptVoyageAutoPlay();
       setSelectedStrataColumnId(column.id);
       setInspectedEntityId(null);
+      setHighlightedPointId(null);
       setSelectedEventBeaconId(null);
       setCoverageLensState(false);
       setCoreSampleState(null);
@@ -2218,6 +2230,7 @@ export function AtlasView({
     inspectorTriggerRef.current = null;
     shouldRestoreInspectorFocusRef.current = false;
     setInspectedEntityId(null);
+    setHighlightedPointId(null);
     setSelectedEventBeaconId(null);
     setCoreSampleState(null);
     setFocusedCoreStratumId(null);
@@ -2527,7 +2540,7 @@ export function AtlasView({
     (browseState.category !== "all" ? 1 : 0) +
     (browseState.regionScope.mode === "custom" ? browseState.regionScope.regionIds.length : 0);
 
-  const hasComparisonTray = browseState.compareEntityIds.length > 0;
+  const hasComparisonTray = activeCompareEntityIds.length > 0;
   const hasRulerMarquee = browseState.timeRange === "year" && contemporaryRulers.length > 0;
   const voyageOpen = Boolean(activeVoyage);
   const showEventBeaconPanel = Boolean(!inspectedEntity && selectedEventBeacon);
@@ -2825,7 +2838,8 @@ export function AtlasView({
         selectedEntityId={browseState.detailEntityId}
         inspectedEntityId={inspectedEntityId}
         highlightedPointId={highlightedPointId}
-        comparisonEntityIds={browseState.compareEntityIds}
+        hoveredPointId={hoveredListPointId}
+        comparisonEntityIds={activeCompareEntityIds}
         inspectorOpen={inspectorOpen}
         listOpen={listOpen}
         isMobile={isMobile}
@@ -2869,6 +2883,7 @@ export function AtlasView({
         onClearStrataSlice={handleClearStrataSlice}
         onOpenStrataList={() => {
           setInspectedEntityId(null);
+          setHighlightedPointId(null);
           setSelectedEventBeaconId(null);
           setCoverageLensState(false);
           setCoreSampleState(null);
@@ -2910,7 +2925,12 @@ export function AtlasView({
         onSelectPreset={handleSelectPreset}
         onProjectionChange={handleProjectionChange}
         onThemeChange={setThemeOverride}
-        onToggleList={() => setListOpen((current) => !current)}
+        onToggleList={() =>
+          setListOpen((current) => {
+            if (current) setHoveredListPointId(null);
+            return !current;
+          })
+        }
         onCopyShareLink={() => {
           void handleCopyShareLink();
         }}
@@ -3125,20 +3145,21 @@ export function AtlasView({
         missingEntities={missingEntities}
         category={browseState.category}
         query={browseState.query}
-        comparisonEntityIds={browseState.compareEntityIds}
+        comparisonEntityIds={activeCompareEntityIds}
         inspectedEntityId={inspectedEntityId}
-        highlightedPointId={highlightedPointId}
+        highlightedPointId={hoveredListPointId ?? highlightedPointId}
         visibleEntityIds={visibleEntityIdsState}
         isOverview={browseState.timeRange === "all"}
         scrollContainerRef={listScrollRef}
         onCategoryChange={onCategoryChange}
         onClearAdditionalFilters={onClearAdditionalFilters}
-        onHighlightPoint={setHighlightedPointId}
+        onHighlightPoint={setHoveredListPointId}
         onFocusPolity={handleFocusPolityFromList}
         onOpenDetail={handleOpenFullDetailFromAtlas}
         onToggleComparison={onToggleComparison}
         onClose={() => {
           setListOpen(false);
+          setHoveredListPointId(null);
           listTriggerRef.current?.focus({ preventScroll: true });
         }}
       />
@@ -3149,8 +3170,9 @@ export function AtlasView({
           snapshots={inspectedSnapshots}
           timeRange={browseState.timeRange}
           year={browseState.year}
-          isComparisonSelected={browseState.compareEntityIds.includes(inspectedEntity.id)}
-          comparisonFull={browseState.compareEntityIds.length >= 2}
+          highlightedPointId={highlightedPointId}
+          isComparisonSelected={activeCompareEntityIds.includes(inspectedEntity.id)}
+          comparisonFull={activeCompareEntityIds.length >= 2}
           loadDetail={loadDetail}
           hasDetailPackage={detailEntityIdSet.has(inspectedEntity.id)}
           isMobile={isMobile}

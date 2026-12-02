@@ -1,13 +1,21 @@
 import { useLayoutEffect, useRef, type RefObject } from "react";
 
+type FocusableElement = HTMLElement | SVGElement;
+
+function isFocusableElement(node: Element | null): node is FocusableElement {
+  return (
+    (node instanceof HTMLElement || node instanceof SVGElement) && typeof node.focus === "function"
+  );
+}
+
 /** 详情与对比互相切换时保留同一个浏览起点，最后关闭时才恢复。 */
 export function useDialogReturnFocus(isOpen: boolean, mainRef: RefObject<HTMLElement | null>) {
-  const origin = useRef<{ element: HTMLElement | null; x: number; y: number } | null>(null);
+  const origin = useRef<{ element: FocusableElement | null; x: number; y: number } | null>(null);
 
   useLayoutEffect(() => {
     if (isOpen) {
       origin.current ??= {
-        element: document.activeElement instanceof HTMLElement ? document.activeElement : null,
+        element: isFocusableElement(document.activeElement) ? document.activeElement : null,
         x: window.scrollX,
         y: window.scrollY
       };

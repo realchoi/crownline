@@ -229,6 +229,7 @@ export function AtlasVectorOverlay({
   const isArcFocusedRef = useRef(false);
   const isTooltipKeyboardFocusedRef = useRef(false);
   const pointerDownInTooltipRef = useRef(false);
+  const suppressNextArcFocusTooltipRef = useRef<string | null>(null);
 
   useEffect(() => {
     hoveredArcIdRef.current = hoveredArcId;
@@ -533,6 +534,13 @@ export function AtlasVectorOverlay({
       dismissArcTooltip();
     }
   }, [dismissArcTooltip, hoveredArcId, hoveredEntry]);
+
+  useEffect(() => {
+    const suppressedArcId = suppressNextArcFocusTooltipRef.current;
+    if (suppressedArcId && !projectedArcs.some((item) => item.arc.id === suppressedArcId)) {
+      suppressNextArcFocusTooltipRef.current = null;
+    }
+  }, [projectedArcs]);
 
   useEffect(() => {
     if (hoveredArcId === null) return;
@@ -951,6 +959,7 @@ export function AtlasVectorOverlay({
                         tabIndex={onComparePair ? 0 : undefined}
                         aria-label={ariaLabel}
                         onMouseEnter={(event) => {
+                          suppressNextArcFocusTooltipRef.current = null;
                           cancelCloseTimer();
                           cancelDragRelease();
                           isArcHoveredRef.current = true;
@@ -989,6 +998,10 @@ export function AtlasVectorOverlay({
                           scheduleArcTooltipClose(arc.id);
                         }}
                         onFocus={() => {
+                          if (suppressNextArcFocusTooltipRef.current === arc.id) {
+                            suppressNextArcFocusTooltipRef.current = null;
+                            return;
+                          }
                           cancelCloseTimer();
                           cancelDragRelease();
                           isArcFocusedRef.current = true;
@@ -1012,6 +1025,7 @@ export function AtlasVectorOverlay({
                         onClick={(event) => {
                           if (!onComparePair) return;
                           event.stopPropagation();
+                          suppressNextArcFocusTooltipRef.current = arc.id;
                           dismissArcTooltip();
                           onComparePair(arc.leftEntityId, arc.rightEntityId);
                         }}
@@ -1029,6 +1043,7 @@ export function AtlasVectorOverlay({
                           }
                           event.preventDefault();
                           event.stopPropagation();
+                          suppressNextArcFocusTooltipRef.current = arc.id;
                           dismissArcTooltip();
                           onComparePair(arc.leftEntityId, arc.rightEntityId);
                         }}

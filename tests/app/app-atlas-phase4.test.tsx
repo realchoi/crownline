@@ -219,13 +219,23 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     ).not.toBeInTheDocument();
     expect(document.activeElement).toBe(container.querySelector(".atlas-event-beacon-btn"));
 
-    // 再度打开后可直接进入双政权对比弹窗
+    // 再度打开后可直接进入临时双政权对比弹窗，关闭后不留对比快捷栏且焦点归还按钮
     await user.click(container.querySelector<HTMLButtonElement>(".atlas-event-beacon-btn")!);
     const reopened = screen.getByRole("complementary", {
       name: "历史事件时空信标：君士坦丁堡陷落"
     });
-    await user.click(within(reopened).getByRole("button", { name: "对比参与政权" }));
-    expect(screen.getByRole("dialog", { name: /对比/ })).toBeInTheDocument();
+    const compareBtn = within(reopened).getByRole("button", { name: "对比参与政权" });
+    await user.click(compareBtn);
+    const dialog = screen.getByRole("dialog", { name: /对比/ });
+    expect(dialog).toBeInTheDocument();
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    await user.click(within(dialog).getByRole("button", { name: "关闭对比" }));
+    await waitFor(() => {
+      expect(screen.queryByRole("dialog", { name: /对比/ })).not.toBeInTheDocument();
+      expect(document.activeElement).toBe(compareBtn);
+    });
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).has("compare")).toBe(false);
   });
 
   it("关系弧线模式下按需展示跨年份关联事件信标，并支持一键定位至事件年份", async () => {

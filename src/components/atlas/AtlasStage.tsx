@@ -77,6 +77,7 @@ export interface AtlasStageProps {
   selectedEntityId: string | null;
   inspectedEntityId: string | null;
   highlightedPointId: string | null;
+  hoveredPointId?: string | null;
   comparisonEntityIds: readonly string[];
   inspectorOpen: boolean;
   listOpen: boolean;
@@ -302,6 +303,7 @@ export function AtlasStage({
   selectedEntityId,
   inspectedEntityId,
   highlightedPointId,
+  hoveredPointId = null,
   comparisonEntityIds,
   inspectorOpen,
   listOpen,
@@ -848,6 +850,7 @@ export function AtlasStage({
         selectedEntityId,
         inspectedEntityId,
         highlightedPointId,
+        hoveredPointId,
         comparisonEntityIds,
         exclusionRects,
         clusterRadiusPx: isMobile ? 28 : 22,
@@ -858,6 +861,7 @@ export function AtlasStage({
       comparisonEntityIds,
       exclusionRects,
       highlightedPointId,
+      hoveredPointId,
       inspectedEntityId,
       isMobile,
       projectedPoints,
@@ -967,13 +971,14 @@ export function AtlasStage({
         emphasizedEntityIds !== undefined &&
         emphasizedEntityIds.size > 0 &&
         !item.emphasized &&
+        !item.relatedEntity &&
         !item.compared &&
         !isExpanded &&
         !item.points.some((pt) => emphasizedEntityIds.has(pt.entity.id));
       return (
         <div
           key={item.id}
-          className={`atlas-marker-anchor is-cluster${item.emphasized ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isExpanded ? " is-expanded" : ""}${clusterDimmed ? " is-focus-dimmed" : ""}`}
+          className={`atlas-marker-anchor is-cluster${item.emphasized ? " is-emphasized" : ""}${item.relatedEntity ? " is-same-entity" : ""}${item.compared ? " is-compared" : ""}${isExpanded ? " is-expanded" : ""}${clusterDimmed ? " is-focus-dimmed" : ""}`}
           style={positionStyle}
         >
           <button
@@ -1013,8 +1018,16 @@ export function AtlasStage({
     const lifecycle = lifecycleByEntityId?.get(point.entity.id);
     const hasEmphasisFilter = emphasizedEntityIds !== undefined && emphasizedEntityIds.size > 0;
     const isFocusHighlighted = hasEmphasisFilter && emphasizedEntityIds.has(point.entity.id);
+    const isPrimaryEmphasized = item.emphasized || (isFocusHighlighted && !item.relatedEntity);
+    const isRelatedSibling = !isPrimaryEmphasized && item.relatedEntity;
     const isFocusDimmed =
-      hasEmphasisFilter && !isFocusHighlighted && !item.emphasized && !item.compared && !isHovered;
+      hasEmphasisFilter &&
+      !isFocusHighlighted &&
+      !item.emphasized &&
+      !item.relatedEntity &&
+      !item.compared &&
+      !isHovered;
+    const isPressedPin = inspectedEntityId === point.entity.id && !item.relatedEntity;
     const isWaning = lifecycle?.stage === "waning";
     const isNascent = lifecycle?.stage === "nascent";
     const justFounded = Boolean(lifecycle?.justFounded);
@@ -1022,7 +1035,7 @@ export function AtlasStage({
     return (
       <div
         key={item.id}
-        className={`atlas-marker-anchor is-cat-${point.entity.displayCategory} is-role-${point.snapshot.role}${item.emphasized || isFocusHighlighted ? " is-emphasized" : ""}${item.compared ? " is-compared" : ""}${isHovered ? " is-hovered" : ""}${isNascent ? " is-lifecycle-nascent" : ""}${isWaning ? " is-lifecycle-waning" : ""}${isFocusDimmed ? " is-focus-dimmed" : ""}`}
+        className={`atlas-marker-anchor is-cat-${point.entity.displayCategory} is-role-${point.snapshot.role}${isPrimaryEmphasized ? " is-emphasized" : ""}${isRelatedSibling ? " is-same-entity" : ""}${item.compared ? " is-compared" : ""}${isHovered ? " is-hovered" : ""}${isNascent ? " is-lifecycle-nascent" : ""}${isWaning ? " is-lifecycle-waning" : ""}${isFocusDimmed ? " is-focus-dimmed" : ""}`}
         data-lifecycle={lifecycle?.stage ?? "steady"}
         style={positionStyle}
       >
@@ -1037,7 +1050,7 @@ export function AtlasStage({
           type="button"
           className="atlas-pin-button"
           aria-label={pinAccessibleLabel(point)}
-          aria-pressed={inspectedEntityId === point.entity.id}
+          aria-pressed={isPressedPin}
           onMouseEnter={() => setHoveredId(item.id)}
           onMouseLeave={() => setHoveredId((current) => (current === item.id ? null : current))}
           onFocus={() => setHoveredId(item.id)}
@@ -1051,12 +1064,16 @@ export function AtlasStage({
         </button>
         {showLabel && (
           <span
-            className={`atlas-pin-label is-pos-${item.labelPlacement}${item.emphasized || isFocusHighlighted ? " is-emphasized" : ""}`}
+            className={`atlas-pin-label is-pos-${item.labelPlacement}${isPrimaryEmphasized ? " is-emphasized" : ""}${isRelatedSibling ? " is-same-entity" : ""}`}
             aria-hidden="true"
           >
             <strong className="atlas-pin-name">{point.entity.names.primary}</strong>
-            {item.showLocalName && (
-              <EntityLocalName names={point.entity.names} className="atlas-pin-local" />
+            {item.showPlaceName ? (
+              <span className="atlas-pin-place">{point.snapshot.placeName}</span>
+            ) : (
+              item.showLocalName && (
+                <EntityLocalName names={point.entity.names} className="atlas-pin-local" />
+              )
             )}
           </span>
         )}

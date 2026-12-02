@@ -209,4 +209,146 @@ describe("atlasLabels", () => {
     expect(result.hiddenLabelCount).toBeGreaterThan(0);
     expect(result.visibleLabelCount + result.hiddenLabelCount).toBe(12);
   });
+
+  it("多点政权仅高亮当前点击的点位，同政权其余点位保持次级关联态并显示地名副标", () => {
+    const hawaiiHonolulu: MapPoint = {
+      ...makePoint("hawaii", "夏威夷王国", "regional", "capital", {
+        text: "Ko Hawaiʻi Pae ʻĀina",
+        lang: "haw"
+      }),
+      snapshot: {
+        ...makePoint("hawaii", "夏威夷王国", "regional", "capital").snapshot,
+        id: "geo-hawaii-honolulu",
+        placeName: "Honolulu"
+      }
+    };
+    const hawaiiLahaina: MapPoint = {
+      ...hawaiiHonolulu,
+      snapshot: {
+        ...hawaiiHonolulu.snapshot,
+        id: "geo-hawaii-lahaina",
+        placeName: "Lahaina"
+      }
+    };
+    const singlePoint = makePoint("tang", "唐", "mainline", "capital", {
+      text: "大唐",
+      lang: "zh-Hant"
+    });
+    const clusteredSibling: MapPoint = {
+      ...hawaiiHonolulu,
+      snapshot: {
+        ...hawaiiHonolulu.snapshot,
+        id: "geo-hawaii-kailua",
+        placeName: "Kailua-Kona"
+      }
+    };
+
+    // 1. 仅选中 Honolulu 时，Honolulu 为主高亮，Lahaina 为同政权次级关联且不触发主高亮，并均展示地名副标。
+    const focused = layoutAtlasLabels(
+      [
+        { point: hawaiiHonolulu, x: 240, y: 260, visible: true },
+        { point: hawaiiLahaina, x: 420, y: 260, visible: true },
+        { point: singlePoint, x: 680, y: 260, visible: true }
+      ],
+      { width: 1000, height: 600 },
+      {
+        inspectedEntityId: "polity-hawaii",
+        highlightedPointId: "geo-hawaii-honolulu",
+        clusterRadiusPx: 22
+      }
+    );
+
+    const honoluluPin = focused.items.find(
+      (item) => item.kind === "pin" && item.id === "geo-hawaii-honolulu"
+    );
+    const lahainaPin = focused.items.find(
+      (item) => item.kind === "pin" && item.id === "geo-hawaii-lahaina"
+    );
+    const tangPin = focused.items.find((item) => item.kind === "pin" && item.id === "geo-tang");
+
+    expect(honoluluPin).toMatchObject({
+      kind: "pin",
+      priority: 0,
+      emphasized: true,
+      relatedEntity: false,
+      showPlaceName: true,
+      showLocalName: false
+    });
+    expect(lahainaPin).toMatchObject({
+      kind: "pin",
+      priority: 15,
+      emphasized: false,
+      relatedEntity: true,
+      showPlaceName: true,
+      showLocalName: false
+    });
+    expect(tangPin).toMatchObject({
+      kind: "pin",
+      showPlaceName: false,
+      showLocalName: true
+    });
+
+    // 2. 未指定具体点位（或当前年份不含该快照）时，回退到政权级高亮。
+    const fallback = layoutAtlasLabels(
+      [
+        { point: hawaiiHonolulu, x: 240, y: 260, visible: true },
+        { point: hawaiiLahaina, x: 420, y: 260, visible: true }
+      ],
+      { width: 1000, height: 600 },
+      {
+        inspectedEntityId: "polity-hawaii",
+        highlightedPointId: null
+      }
+    );
+    expect(fallback.items.every((item) => item.emphasized && !item.relatedEntity)).toBe(true);
+
+    // 3. 列表悬停预览另一个政权点位（hoveredPointId）时，不影响当前选中点位，也不会让同政权其余点误高亮。
+    const withHover = layoutAtlasLabels(
+      [
+        { point: hawaiiHonolulu, x: 240, y: 260, visible: true },
+        { point: hawaiiLahaina, x: 420, y: 260, visible: true },
+        { point: singlePoint, x: 680, y: 260, visible: true }
+      ],
+      { width: 1000, height: 600 },
+      {
+        inspectedEntityId: "polity-hawaii",
+        highlightedPointId: "geo-hawaii-honolulu",
+        hoveredPointId: "geo-tang"
+      }
+    );
+    expect(withHover.items.find((i) => i.id === "geo-tang")).toMatchObject({
+      priority: 10,
+      emphasized: true
+    });
+    expect(withHover.items.find((i) => i.id === "geo-hawaii-honolulu")).toMatchObject({
+      priority: 0,
+      emphasized: true
+    });
+    expect(withHover.items.find((i) => i.id === "geo-hawaii-lahaina")).toMatchObject({
+      priority: 15,
+      emphasized: false,
+      relatedEntity: true
+    });
+
+    // 4. 仅包含同政权次级点位的聚合簇保持 relatedEntity=true、emphasized=false。
+    const siblingCluster = layoutAtlasLabels(
+      [
+        { point: hawaiiHonolulu, x: 240, y: 260, visible: true },
+        { point: hawaiiLahaina, x: 520, y: 260, visible: true },
+        { point: clusteredSibling, x: 525, y: 262, visible: true }
+      ],
+      { width: 1000, height: 600 },
+      {
+        inspectedEntityId: "polity-hawaii",
+        highlightedPointId: "geo-hawaii-honolulu",
+        clusterRadiusPx: 22
+      }
+    );
+    const clusterItem = siblingCluster.items.find((item) => item.kind === "cluster");
+    expect(clusterItem).toMatchObject({
+      kind: "cluster",
+      emphasized: false,
+      relatedEntity: true
+    });
+  });
 });

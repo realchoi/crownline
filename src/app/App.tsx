@@ -118,6 +118,10 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     loadBoundaries
   );
   const [comparisonOrigin, setComparisonOrigin] = useState<string | null>(null);
+  const [transientComparison, setTransientComparison] = useState<{
+    restoreIds: string[];
+    pinned: boolean;
+  } | null>(null);
   const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
   const [detailHistory, setDetailHistory] = useState<string[]>([]);
   const [mapFocusEntityId, setMapFocusEntityId] = useState<string | null>(null);
@@ -234,6 +238,28 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
       return entity ? [entity] : [];
     });
   }, [browseState.compareEntityIds, entityById]);
+
+  useEffect(() => {
+    if (!browseState.comparisonOpen && transientComparison !== null) {
+      setTransientComparison(null);
+    }
+  }, [browseState.comparisonOpen, transientComparison]);
+
+  const isTransientUnpinned = Boolean(
+    transientComparison &&
+    !transientComparison.pinned &&
+    browseState.comparisonOpen &&
+    !selectedEntity
+  );
+  const trayCompareEntityIds = isTransientUnpinned
+    ? transientComparison!.restoreIds
+    : browseState.compareEntityIds;
+  const trayComparisonEntities = useMemo(() => {
+    return trayCompareEntityIds.flatMap((entityId) => {
+      const entity = entityById.get(entityId);
+      return entity ? [entity] : [];
+    });
+  }, [entityById, trayCompareEntityIds]);
 
   const toggleComparison = useCallback(
     (entityId: string) => {
@@ -417,13 +443,17 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
 
   const handleApplyMoment = useCallback(
     (moment: CuratedMoment) => {
+      const restoreIds =
+        transientComparison && !transientComparison.pinned ? transientComparison.restoreIds : null;
+      setTransientComparison(null);
       setDetailHistory([]);
       setMapFocusEntityId(null);
       setBrowseState((current) => {
         const applied = applyCuratedMoment(current, moment, yearBounds);
         // 在文明图谱内通过 ⌘K 选择经典切片时保持留在图谱视图，只同步年份与范围。
-        const next =
+        const nextBase =
           current.viewMode === "atlas" ? { ...applied, viewMode: "atlas" as const } : applied;
+        const next = restoreIds !== null ? { ...nextBase, compareEntityIds: restoreIds } : nextBase;
         if (next.viewMode === "atlas" && moment.voyage) {
           setPendingVoyageMomentId(moment.id);
         } else {
@@ -432,7 +462,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
         return next;
       });
     },
-    [setBrowseState, yearBounds]
+    [setBrowseState, transientComparison, yearBounds]
   );
 
   const openCommandPalette = useCallback(() => setCommandPaletteOpen(true), []);
@@ -442,14 +472,18 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
 
   const openDetail = useCallback(
     (entityId: string) => {
+      const restoreIds =
+        transientComparison && !transientComparison.pinned ? transientComparison.restoreIds : null;
+      setTransientComparison(null);
       setDetailHistory([]);
       setBrowseState((current) => ({
         ...current,
         detailEntityId: entityId,
-        comparisonOpen: false
+        comparisonOpen: false,
+        ...(restoreIds !== null ? { compareEntityIds: restoreIds } : {})
       }));
     },
-    [setBrowseState]
+    [setBrowseState, transientComparison]
   );
 
   const navigateDetailEntity = useCallback(
@@ -477,8 +511,15 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   }, [detailHistory, setBrowseState]);
 
   const closeComparison = useCallback(() => {
-    setBrowseState((current) => ({ ...current, comparisonOpen: false }));
-  }, [setBrowseState]);
+    const restoreIds =
+      transientComparison && !transientComparison.pinned ? transientComparison.restoreIds : null;
+    setTransientComparison(null);
+    setBrowseState((current) => ({
+      ...current,
+      comparisonOpen: false,
+      ...(restoreIds !== null ? { compareEntityIds: restoreIds } : {})
+    }));
+  }, [setBrowseState, transientComparison]);
 
   /** 关闭详情；焦点与浏览位置由 useDialogReturnFocus 统一恢复。 */
   const closeDetail = useCallback(() => {
@@ -489,6 +530,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const compareFromDetail = useCallback(
     (relatedEntityId: string) => {
       if (!selectedEntity) return;
+      setTransientComparison(null);
       setComparisonOrigin(selectedEntity.id);
       setDetailHistory([]);
       setBrowseState((current) => ({
@@ -504,6 +546,21 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const handleComparePair = useCallback(
     (leftId: string, rightId: string) => {
       if (leftId === rightId) return;
+      const alreadySelectedSamePair =
+        !transientComparison &&
+        browseState.compareEntityIds.length === 2 &&
+        browseState.compareEntityIds.includes(leftId) &&
+        browseState.compareEntityIds.includes(rightId);
+      if (alreadySelectedSamePair) {
+        setTransientComparison(null);
+      } else {
+        setTransientComparison({
+          restoreIds: transientComparison
+            ? [...transientComparison.restoreIds]
+            : [...browseState.compareEntityIds],
+          pinned: false
+        });
+      }
       setComparisonOrigin(null);
       setDetailHistory([]);
       setBrowseState((current) => ({
@@ -513,16 +570,22 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
         comparisonOpen: true
       }));
     },
-    [setBrowseState]
+    [browseState.compareEntityIds, setBrowseState, transientComparison]
   );
+
+  const togglePinTransientComparison = useCallback(() => {
+    setTransientComparison((current) => (current ? { ...current, pinned: !current.pinned } : null));
+  }, []);
 
   const handleReplaceCompareEntity = useCallback(
     (slotIndex: 0 | 1, entityId: string) => {
       const candidate = entityById.get(entityId);
       if (!candidate || candidate.entityKind !== "polity") return;
+      const otherIndex = slotIndex === 0 ? 1 : 0;
+      if (browseState.compareEntityIds[otherIndex] === entityId) return;
+      setTransientComparison(null);
       setBrowseState((current) => {
         const next = [...current.compareEntityIds];
-        const otherIndex = slotIndex === 0 ? 1 : 0;
         if (next[otherIndex] === entityId) return current;
         if (slotIndex === 0) {
           next[0] = entityId;
@@ -535,11 +598,20 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
         return { ...current, compareEntityIds: unique };
       });
     },
-    [entityById, setBrowseState]
+    [browseState.compareEntityIds, entityById, setBrowseState]
+  );
+
+  const handleRemoveFromComparison = useCallback(
+    (entityId: string) => {
+      setTransientComparison(null);
+      toggleComparison(entityId);
+    },
+    [toggleComparison]
   );
 
   const locateOnMap = useCallback(
     (entity: HistoricalEntity) => {
+      setTransientComparison(null);
       setDetailHistory([]);
       setMapFocusEntityId(entity.id);
       setBrowseState((current) => {
@@ -579,6 +651,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const focusTimelineWindow = useCallback(
     (entity: HistoricalEntity) => {
       const focusWindow = computeEntityFocusWindow(entity, yearBounds);
+      setTransientComparison(null);
       setDetailHistory([]);
       setMapFocusEntityId(null);
       setBrowseState((current) => {
@@ -637,7 +710,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           ref={mainRef}
           id="main-content"
           tabIndex={-1}
-          className={`atlas-main-shell${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
+          className={`atlas-main-shell${trayComparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
         >
           <Suspense
             fallback={
@@ -678,6 +751,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
               onOpenFullDetail={openDetail}
               onToggleComparison={toggleComparison}
               onComparePair={handleComparePair}
+              trayCompareEntityIds={trayCompareEntityIds}
             />
           </Suspense>
         </main>
@@ -686,7 +760,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           ref={mainRef}
           id="main-content"
           tabIndex={-1}
-          className={`site-shell${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
+          className={`site-shell${trayComparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
         >
           <BrowseControls
             browseState={browseState}
@@ -731,16 +805,18 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
         </main>
       )}
 
-      {comparisonEntities.length > 0 && (
+      {trayComparisonEntities.length > 0 && (
         <ComparisonTray
-          entities={comparisonEntities}
+          entities={trayComparisonEntities}
           onRemove={toggleComparison}
           onClear={() => {
+            setTransientComparison(null);
             setBrowseState((current) => ({ ...current, compareEntityIds: [] }));
             // 快捷栏随清空卸载，焦点交还主内容而不是落到 body。
             mainRef.current?.focus({ preventScroll: true });
           }}
           onView={() => {
+            setTransientComparison(null);
             setComparisonOrigin(null);
             setBrowseState((current) => ({ ...current, comparisonOpen: true }));
           }}
@@ -753,19 +829,29 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           regions={data.regions}
           {...(browseState.timeRange === "year" ? { currentYear: browseState.year } : {})}
           loadDetail={loadDetail}
-          onRemove={toggleComparison}
+          onRemove={handleRemoveFromComparison}
           allEntities={data.entities}
           onReplaceEntity={handleReplaceCompareEntity}
           onSyncYear={handleSelectYear}
-          onClear={() =>
+          onClear={() => {
+            setTransientComparison(null);
             setBrowseState((current) => ({
               ...current,
               compareEntityIds: [],
               comparisonOpen: false
-            }))
-          }
+            }));
+          }}
           onClose={closeComparison}
           {...(comparisonOrigin ? { onReturnToDetail: () => openDetail(comparisonOrigin) } : {})}
+          {...(transientComparison
+            ? {
+                transientSession: {
+                  pinned: transientComparison.pinned,
+                  hasPreviousSelection: transientComparison.restoreIds.length > 0,
+                  onTogglePin: togglePinTransientComparison
+                }
+              }
+            : {})}
         />
       )}
 

@@ -134,14 +134,25 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     expect(tooltip).toHaveTextContent("君士坦丁堡陷落");
     expect(tooltip).toHaveTextContent("点击弧线直接打开双政权对比");
 
-    // 点击弧线直接拉起 ComparisonDialog 对比奥斯曼帝国与拜占庭帝国。
+    // 点击弧线以临时会话拉起 ComparisonDialog 对比奥斯曼帝国与拜占庭帝国，关闭后不留对比快捷栏。
     await user.click(warArcBtn);
     const comparisonDialog = await screen.findByRole("dialog", { name: "政权时间对比" });
     expect(comparisonDialog).toBeInTheDocument();
+    expect(within(comparisonDialog).getByRole("button", { name: "加入对比栏" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
+    expect(
+      within(comparisonDialog).queryByRole("button", { name: "清空对比" })
+    ).not.toBeInTheDocument();
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
     expect(new URLSearchParams(window.location.search).getAll("compare")).toEqual(
       expect.arrayContaining(["polity-ottoman-empire", "polity-byzantine-empire"])
     );
     await user.click(within(comparisonDialog).getByRole("button", { name: "关闭对比" }));
+    expect(screen.queryByRole("dialog", { name: "政权时间对比" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).has("compare")).toBe(false);
 
     // 切换至「关系星图」并选中明朝，聚焦明朝关系星图，验证键盘 Enter 触发对比及情报卡内关系星图开关。
     const toolsAgain = await openToolsMenu(user, atlas);
@@ -155,10 +166,16 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
       expect(arcs.length).toBeGreaterThanOrEqual(2);
     });
     const mingArcBtn = container.querySelector<SVGElement>(".atlas-arc-hit")!;
-    fireEvent.focus(mingArcBtn);
+    mingArcBtn.focus();
     fireEvent.keyDown(mingArcBtn, { key: "Enter" });
     expect(await screen.findByRole("dialog", { name: "政权时间对比" })).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "关闭对比" }));
+    await waitFor(() => {
+      expect(screen.queryByRole("dialog", { name: "政权时间对比" })).not.toBeInTheDocument();
+      expect(document.activeElement).toBe(mingArcBtn);
+    });
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
 
     const mingInspector = screen.getByRole("complementary", { name: "时空情报卡：明" });
     await user.click(within(mingInspector).getByRole("button", { name: "已展开关系星图" }));
@@ -463,8 +480,9 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     await user.click(screen.getByRole("button", { name: "关闭对比" }));
     await waitFor(() => {
       expect(screen.queryByRole("dialog", { name: "政权时间对比" })).not.toBeInTheDocument();
-      expect(document.activeElement).toBe(container.querySelector(".comparison-tray-view"));
+      expect(document.activeElement).toBe(arcHit);
     });
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
 
     // 4. 校验桌面端 syncChromeMetrics 在水印可见与隐藏时分别按真实底界计算 --atlas-voyage-max-height。
     const topHud = container.querySelector<HTMLElement>(".atlas-top-hud")!;
@@ -624,5 +642,146 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it("关系弧线临时直达对比支持保留原有对比槽、主动加入对比栏与更换政权后转为常驻", async () => {
+    window.history.replaceState(
+      null,
+      "",
+      "/?view=atlas&mode=point&year=1453&rel=global&compare=polity-cn-tang"
+    );
+    const user = setupUser();
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const warArcBtn = await within(atlas).findByRole("button", {
+      name: /对比.*(?:奥斯曼帝国.*拜占庭帝国|拜占庭帝国.*奥斯曼帝国).*战争/
+    });
+
+    // 1. 已有 1 个手动选择时点击弧线：提示恢复原有选择，背景快捷栏保持原选政权，关闭后原样恢复。
+    await user.click(warArcBtn);
+    let dialog = await screen.findByRole("dialog", { name: "政权时间对比" });
+    expect(dialog).toHaveTextContent("临时查看关系对比，关闭后恢复原有对比选择。");
+    const backgroundTray = screen.getByRole("complementary", { name: "对比快捷栏" });
+    expect(backgroundTray).toHaveTextContent("已选 1/2");
+    expect(backgroundTray).toHaveTextContent("唐");
+
+    await user.click(within(dialog).getByRole("button", { name: "关闭对比" }));
+    expect(screen.queryByRole("dialog", { name: "政权时间对比" })).not.toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).getAll("compare")).toEqual([
+      "polity-cn-tang"
+    ]);
+    expect(screen.getByRole("complementary", { name: "对比快捷栏" })).toHaveTextContent("唐");
+
+    // 2. 清空原有对比槽后点击弧线，支持「加入对比栏」与再次点击取消保留。
+    await user.click(screen.getByRole("button", { name: "清空全部对比政权" }));
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+
+    await user.click(warArcBtn);
+    dialog = await screen.findByRole("dialog", { name: "政权时间对比" });
+    expect(dialog).toHaveTextContent("临时查看关系对比，关闭后不保留对比栏。");
+    await user.click(within(dialog).getByRole("button", { name: "加入对比栏" }));
+    const pinnedBtn = within(dialog).getByRole("button", { name: "已加入对比栏" });
+    expect(pinnedBtn).toHaveAttribute("aria-pressed", "true");
+    expect(dialog).toHaveTextContent("关闭后保留已选政权，继续浏览。");
+    expect(screen.getByRole("complementary", { name: "对比快捷栏" })).toHaveTextContent("已选 2/2");
+
+    await user.click(pinnedBtn);
+    expect(within(dialog).getByRole("button", { name: "加入对比栏" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    await user.click(within(dialog).getByRole("button", { name: "关闭对比" }));
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).has("compare")).toBe(false);
+
+    // 3. 再次点击弧线并主动「加入对比栏」，关闭后保留双政权到快捷栏。
+    await user.click(warArcBtn);
+    dialog = await screen.findByRole("dialog", { name: "政权时间对比" });
+    await user.click(within(dialog).getByRole("button", { name: "加入对比栏" }));
+    await user.click(within(dialog).getByRole("button", { name: "关闭对比" }));
+    const savedTray = screen.getByRole("complementary", { name: "对比快捷栏" });
+    expect(savedTray).toHaveTextContent("已选 2/2");
+    expect(new URLSearchParams(window.location.search).getAll("compare")).toEqual(
+      expect.arrayContaining(["polity-ottoman-empire", "polity-byzantine-empire"])
+    );
+
+    // 4. 在临时对比弹窗内主动更换政权，自动升级为常驻手动对比模式。
+    await user.click(within(savedTray).getByRole("button", { name: "清空全部对比政权" }));
+    await user.click(warArcBtn);
+    dialog = await screen.findByRole("dialog", { name: "政权时间对比" });
+    await user.click(within(dialog).getAllByRole("button", { name: /更换对比政权/ })[0]!);
+    await user.type(within(dialog).getByRole("searchbox", { name: "搜索政权" }), "明");
+    await user.click(within(dialog).getByRole("button", { name: /^明\s+1368—1644/ }));
+    expect(within(dialog).getByRole("button", { name: "清空对比" })).toBeInTheDocument();
+    expect(within(dialog).queryByRole("button", { name: /加入对比栏/ })).not.toBeInTheDocument();
+    await user.click(within(dialog).getByRole("button", { name: "关闭对比" }));
+    const upgradedTray = screen.getByRole("complementary", { name: "对比快捷栏" });
+    expect(upgradedTray).toHaveTextContent("明");
+    expect(new URLSearchParams(window.location.search).getAll("compare")).toContain(
+      "polity-cn-ming"
+    );
+  });
+
+  it("多点位政权点击其中一个标点后仅高亮当前点位、展示地名副标并同步情报卡选中态，名录悬停不冲掉激活点", async () => {
+    // 904 年唐同时拥有长安（705—904）与洛阳（904—907）两个相距约 325 km 的独立标点，且无同城聚合干扰。
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=904&scope=china");
+    const user = setupUser();
+    const { container } = renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const changanBtn = await screen.findByRole("button", { name: /唐，长安/ });
+    const luoyangBtn = await screen.findByRole("button", { name: /唐，洛阳/ });
+
+    // 多点同屏时两个标牌分别附带地名副标以便区分。
+    const changanAnchor = changanBtn.closest(".atlas-marker-anchor")!;
+    const luoyangAnchor = luoyangBtn.closest(".atlas-marker-anchor")!;
+    expect(changanAnchor.querySelector(".atlas-pin-place")).toHaveTextContent("长安");
+    expect(luoyangAnchor.querySelector(".atlas-pin-place")).toHaveTextContent("洛阳");
+
+    // 点击长安点位：仅长安获得主高亮与 aria-pressed="true"，洛阳保持次级关联态。
+    await user.click(changanBtn);
+    expect(changanBtn).toHaveAttribute("aria-pressed", "true");
+    expect(luoyangBtn).toHaveAttribute("aria-pressed", "false");
+    expect(changanAnchor).toHaveClass("is-emphasized");
+    expect(luoyangAnchor).toHaveClass("is-same-entity");
+    expect(luoyangAnchor).not.toHaveClass("is-emphasized");
+
+    // 情报卡点位列表同步高亮长安为「当前选中」。
+    const inspector = screen.getByRole("complementary", { name: "时空情报卡：唐" });
+    const changanFlyBtn = within(inspector).getByRole("button", { name: /^长安/ });
+    const luoyangFlyBtn = within(inspector).getByRole("button", { name: /^洛阳/ });
+    expect(changanFlyBtn).toHaveClass("is-selected");
+    expect(changanFlyBtn).toHaveAttribute("aria-pressed", "true");
+    expect(changanFlyBtn).toHaveTextContent("当前选中");
+    expect(luoyangFlyBtn).not.toHaveClass("is-selected");
+    expect(luoyangFlyBtn).toHaveAttribute("aria-pressed", "false");
+
+    // 在情报卡内点击洛阳点位：主高亮与「当前选中」平滑转移到洛阳。
+    await user.click(luoyangFlyBtn);
+    expect(luoyangFlyBtn).toHaveClass("is-selected");
+    expect(luoyangFlyBtn).toHaveTextContent("当前选中");
+    expect(changanFlyBtn).not.toHaveClass("is-selected");
+    expect(luoyangBtn).toHaveAttribute("aria-pressed", "true");
+    expect(changanBtn).toHaveAttribute("aria-pressed", "false");
+    expect(luoyangAnchor).toHaveClass("is-emphasized");
+    expect(changanAnchor).toHaveClass("is-same-entity");
+    expect(changanAnchor).not.toHaveClass("is-emphasized");
+
+    // 打开政权名录并悬停其他政权行再移出：不能清除情报卡当前选中点位洛阳的高亮态。
+    await user.click(within(atlas).getByRole("button", { name: /政权名录/ }));
+    const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
+    const bohaiRow = within(listPanel)
+      .getByRole("button", { name: /^渤海国/ })
+      .closest("li")!;
+    fireEvent.mouseEnter(bohaiRow);
+    fireEvent.mouseLeave(bohaiRow);
+
+    expect(container.querySelector(".atlas-point-fly-button.is-selected")).toHaveTextContent(
+      "洛阳"
+    );
+    expect(luoyangAnchor).toHaveClass("is-emphasized");
+    expect(changanAnchor).toHaveClass("is-same-entity");
   });
 });

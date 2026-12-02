@@ -1412,14 +1412,27 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await page.waitForTimeout(200);
     }
 
-    // 点击弧线打开双政权对比弹窗；关闭对比弹窗后，对比快捷栏与剧场同时存在，校验桌面零垂直碰撞与移动端安全退隐。
+    // 点击弧线默认以临时会话打开双政权对比弹窗：直接关闭后不留对比快捷栏；
+    // 再次点击弧线并主动点「加入对比栏」后关闭，对比快捷栏与剧场同时存在，校验桌面零垂直碰撞与移动端安全退隐。
     const firstArcHit = atlas.locator(".atlas-arc-hit").first();
     await expect(firstArcHit).toBeVisible({ timeout: 5000 });
     await firstArcHit.dispatchEvent("click");
     const comparisonDialog = page.getByRole("dialog", { name: "政权时间对比" });
     await expect(comparisonDialog).toBeVisible();
+    await expect(comparisonDialog.getByRole("button", { name: "加入对比栏" })).toBeVisible();
+    await expect(page.locator(".comparison-tray")).toHaveCount(0);
     await comparisonDialog.getByRole("button", { name: "关闭对比" }).click();
     await expect(comparisonDialog).toHaveCount(0);
+    await expect(page.locator(".comparison-tray")).toHaveCount(0);
+    expect(new URL(page.url()).searchParams.has("compare")).toBe(false);
+
+    await firstArcHit.dispatchEvent("click");
+    await expect(comparisonDialog).toBeVisible();
+    await comparisonDialog.getByRole("button", { name: "加入对比栏" }).click();
+    await expect(comparisonDialog.getByRole("button", { name: "已加入对比栏" })).toBeVisible();
+    await comparisonDialog.getByRole("button", { name: "关闭对比" }).click();
+    await expect(comparisonDialog).toHaveCount(0);
+    await expect(page.locator(".comparison-tray")).toHaveCount(1);
 
     if (!isMobile) {
       await page.waitForTimeout(200);
@@ -3365,5 +3378,81 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     );
     expect(overflow).toBe(false);
     expect(pageErrors).toEqual([]);
+  });
+
+  test("多点政权仅高亮当前点击的点位、展示地名副标并同步情报卡选中态", async ({
+    page,
+    isMobile
+  }) => {
+    test.skip(isMobile, "桌面端双点分离与右侧情报卡同步专项回归");
+    await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+    await page.goto("/?view=atlas&mode=point&year=904&scope=china");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    const changanPin = atlas.locator('.atlas-pin-button[aria-label^="唐，长安"]');
+    const luoyangPin = atlas.locator('.atlas-pin-button[aria-label^="唐，洛阳"]');
+    await expect(changanPin).toBeVisible();
+    await expect(luoyangPin).toBeVisible();
+    await page.waitForTimeout(300);
+
+    // 确认多点政权两个分离标点分别展示地名副标。
+    const labelsCheck = await page.evaluate(() => {
+      const caAnchor = document
+        .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="唐，长安"]')
+        ?.closest<HTMLElement>(".atlas-marker-anchor");
+      const lyAnchor = document
+        .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="唐，洛阳"]')
+        ?.closest<HTMLElement>(".atlas-marker-anchor");
+      return {
+        caPlace: caAnchor?.querySelector(".atlas-pin-place")?.textContent?.trim() ?? null,
+        lyPlace: lyAnchor?.querySelector(".atlas-pin-place")?.textContent?.trim() ?? null
+      };
+    });
+    expect(labelsCheck).toEqual({ caPlace: "长安", lyPlace: "洛阳" });
+
+    // 点击长安标点：仅长安获得主高亮与 aria-pressed="true"，洛阳呈现次级关联态 is-same-entity。
+    await changanPin.click();
+    const inspector = page.getByRole("complementary", { name: "时空情报卡：唐" });
+    await expect(inspector).toBeVisible();
+    await expect(changanPin).toHaveAttribute("aria-pressed", "true");
+    await expect(luoyangPin).toHaveAttribute("aria-pressed", "false");
+
+    const afterClickChangan = await page.evaluate(() => {
+      const ca = document
+        .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="唐，长安"]')
+        ?.closest<HTMLElement>(".atlas-marker-anchor");
+      const ly = document
+        .querySelector<HTMLElement>('.atlas-pin-button[aria-label^="唐，洛阳"]')
+        ?.closest<HTMLElement>(".atlas-marker-anchor");
+      return {
+        caEmphasized: ca?.classList.contains("is-emphasized") ?? false,
+        caSibling: ca?.classList.contains("is-same-entity") ?? false,
+        lyEmphasized: ly?.classList.contains("is-emphasized") ?? false,
+        lySibling: ly?.classList.contains("is-same-entity") ?? false
+      };
+    });
+    expect(afterClickChangan).toEqual({
+      caEmphasized: true,
+      caSibling: false,
+      lyEmphasized: false,
+      lySibling: true
+    });
+
+    const caFlyBtn = inspector.getByRole("button", { name: /^长安/ });
+    const lyFlyBtn = inspector.getByRole("button", { name: /^洛阳/ });
+    await expect(caFlyBtn).toHaveAttribute("aria-pressed", "true");
+    await expect(caFlyBtn).toContainText("当前选中");
+    await expect(lyFlyBtn).toHaveAttribute("aria-pressed", "false");
+
+    // 点击情报卡内「洛阳」点位，高亮与「当前选中」平滑转移至洛阳。
+    await lyFlyBtn.click();
+    await expect(lyFlyBtn).toHaveAttribute("aria-pressed", "true");
+    await expect(lyFlyBtn).toContainText("当前选中");
+    await expect(caFlyBtn).toHaveAttribute("aria-pressed", "false");
+    await expect(luoyangPin).toHaveAttribute("aria-pressed", "true");
+    await expect(changanPin).toHaveAttribute("aria-pressed", "false");
+
+    await expectNoSeriousA11yViolations(page);
   });
 });

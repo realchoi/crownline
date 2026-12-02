@@ -288,6 +288,8 @@ describe("世界历史图谱跨模块交互集成", () => {
       expect.arrayContaining(["polity-cn-yuan", "polity-sukhothai-kingdom"])
     );
     await user.click(within(comparisonDialog).getByRole("button", { name: "关闭对比" }));
+    expect(screen.queryByRole("complementary", { name: "对比快捷栏" })).not.toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).has("compare")).toBe(false);
 
     // 点击“返回总览”回到全时期总览图谱。
     await user.click(within(dock).getByRole("button", { name: "返回总览" }));
