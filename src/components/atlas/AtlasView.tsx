@@ -1498,6 +1498,7 @@ export function AtlasView({
   // 图谱内全局 Escape 快捷收起：按浮层层级依次关闭，不抢占原生模态 dialog 或已处理的弹层。
   useEffect(() => {
     if (
+      !hoveredArcTooltip &&
       !inspectedEntityId &&
       !selectedEventBeacon &&
       !coverageLensOpen &&
@@ -1520,7 +1521,9 @@ export function AtlasView({
         return;
       }
       event.preventDefault();
-      if (inspectedEntityId) {
+      if (hoveredArcTooltip) {
+        hoveredArcTooltip.handlers?.onDismiss();
+      } else if (inspectedEntityId) {
         closeInspector();
       } else if (selectedEventBeacon) {
         closeEventBeaconPanel(true);
@@ -1553,6 +1556,7 @@ export function AtlasView({
     coverageLensOpen,
     exitStrataMode,
     handleExitVoyage,
+    hoveredArcTooltip,
     inspectedEntityId,
     listOpen,
     selectedEventBeacon,

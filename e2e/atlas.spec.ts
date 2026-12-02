@@ -1575,6 +1575,113 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(pageErrors).toEqual([]);
   });
 
+  test("全局关系网：鼠标移入弧线浮卡不消失、滚轮滚动不缩放底图且无原生 title 遮挡", async ({
+    page,
+    isMobile
+  }) => {
+    test.skip(isMobile, "桌面端鼠标悬停与滚轮交互验证");
+
+    const pageErrors: string[] = [];
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.emulateMedia({ colorScheme: "dark", reducedMotion: "no-preference" });
+    await page.goto("/?view=atlas&mode=point&year=101");
+    await page.evaluate(() => document.fonts.ready);
+
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
+
+    await setAtlasRelationMode(atlas, "全局关系网");
+    const targetArc = atlas
+      .locator('.atlas-arc-hit[aria-label*="东汉"][aria-label*="安息帝国"]')
+      .first();
+    await expect(targetArc).toBeVisible({ timeout: 5000 });
+    expect(await targetArc.locator("title").count()).toBe(0);
+    await page.waitForTimeout(300);
+
+    const hitPoint = await targetArc.evaluate((node) => {
+      const path = node as SVGPathElement;
+      const svg = path.ownerSVGElement;
+      if (!svg) return null;
+      const ctm = path.getScreenCTM();
+      const svgRect = svg.getBoundingClientRect();
+      const total = path.getTotalLength();
+      for (const ratio of [0.5, 0.42, 0.58, 0.34, 0.66, 0.25, 0.75]) {
+        const pt = path.getPointAtLength(total * ratio);
+        const screenPt = ctm
+          ? new DOMPoint(pt.x, pt.y).matrixTransform(ctm)
+          : { x: svgRect.left + pt.x, y: svgRect.top + pt.y };
+        if (document.elementFromPoint(screenPt.x, screenPt.y) === path) {
+          return { x: screenPt.x, y: screenPt.y };
+        }
+      }
+      return null;
+    });
+    expect(hitPoint).not.toBeNull();
+
+    await page.mouse.move(hitPoint!.x, hitPoint!.y);
+    const arcTooltip = atlas.locator(".atlas-arc-tooltip");
+    await expect(arcTooltip).toBeVisible();
+    await expect(arcTooltip).toContainText("东汉");
+    await expect(arcTooltip).toContainText("安息帝国");
+    await expect(arcTooltip).toContainText("安息王满屈遣使献师子与大鸟于东汉");
+
+    const initialMetrics = await page.evaluate(() => {
+      const tip = document.querySelector<HTMLElement>(".atlas-arc-tooltip");
+      const hud = document.querySelector<HTMLElement>(".atlas-top-hud")?.getBoundingClientRect();
+      const dock = document
+        .querySelector<HTMLElement>(".atlas-chrono-dock")
+        ?.getBoundingClientRect();
+      const pin = document
+        .querySelector<HTMLElement>(".atlas-marker-anchor")
+        ?.getBoundingClientRect();
+      if (!tip || !hud || !dock || !pin) return null;
+      const tr = tip.getBoundingClientRect();
+      return {
+        pointerEvents: getComputedStyle(tip).pointerEvents,
+        scrollHeight: tip.scrollHeight,
+        clientHeight: tip.clientHeight,
+        overlapsHud: tr.top < hud.bottom - 1,
+        overlapsDock: tr.bottom > dock.top + 1,
+        rect: { left: tr.left, top: tr.top, width: tr.width, height: tr.height },
+        pinPos: { x: Math.round(pin.left), y: Math.round(pin.top) }
+      };
+    });
+    expect(initialMetrics).not.toBeNull();
+    expect(initialMetrics!.pointerEvents).toBe("auto");
+    expect(initialMetrics!.scrollHeight).toBeGreaterThan(initialMetrics!.clientHeight);
+    expect(initialMetrics!.overlapsHud).toBe(false);
+    expect(initialMetrics!.overlapsDock).toBe(false);
+
+    await expectNoSeriousA11yViolations(page);
+
+    const tipCenterX = initialMetrics!.rect.left + initialMetrics!.rect.width / 2;
+    const tipCenterY = initialMetrics!.rect.top + initialMetrics!.rect.height / 2;
+    await page.mouse.move(tipCenterX, tipCenterY, { steps: 6 });
+    await page.waitForTimeout(400);
+
+    await expect(arcTooltip).toBeVisible();
+    expect(
+      await targetArc.evaluate((el) => Boolean(el.closest(".atlas-arc-group.is-hovered")))
+    ).toBe(true);
+
+    await page.mouse.wheel(0, 240);
+    await expect.poll(async () => arcTooltip.evaluate((el) => el.scrollTop)).toBeGreaterThan(0);
+
+    const pinPosAfterWheel = await page.evaluate(() => {
+      const pin = document
+        .querySelector<HTMLElement>(".atlas-marker-anchor")
+        ?.getBoundingClientRect();
+      return pin ? { x: Math.round(pin.left), y: Math.round(pin.top) } : null;
+    });
+    expect(pinPosAfterWheel).toEqual(initialMetrics!.pinPos);
+
+    await page.mouse.move(12, 12);
+    await expect(arcTooltip).toHaveCount(0);
+
+    expect(pageErrors).toEqual([]);
+  });
+
   test("第三阶段：地理历史钻芯以空间反查时间、2.5D 时空地层年轮柱与玻璃切片、覆盖诚实度透镜及移动端/减少动态降级", async ({
     page,
     isMobile

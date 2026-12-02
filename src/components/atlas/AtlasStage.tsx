@@ -492,7 +492,7 @@ export function AtlasStage({
       if (
         !target ||
         target.closest(
-          ".atlas-maplibre-host, .atlas-fallback-canvas, .atlas-cluster-popover, .atlas-strata-gauge"
+          ".atlas-maplibre-host, .atlas-fallback-canvas, .atlas-cluster-popover, .atlas-strata-gauge, .atlas-arc-tooltip"
         )
       ) {
         return;
@@ -712,7 +712,7 @@ export function AtlasStage({
   const isStageBackgroundTarget = (target: EventTarget | null): boolean => {
     if (!(target instanceof Element)) return true;
     return !target.closest(
-      "button, a, input, [role='slider'], .atlas-zoom-stack, .atlas-cluster-popover, .atlas-core-handle-wrap, .atlas-strata-gauge, .atlas-coverage-overlay, .atlas-event-beacon-overlay"
+      "button, a, input, [role='slider'], .atlas-zoom-stack, .atlas-cluster-popover, .atlas-core-handle-wrap, .atlas-strata-gauge, .atlas-coverage-overlay, .atlas-event-beacon-overlay, .atlas-arc-tooltip"
     );
   };
 

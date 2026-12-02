@@ -1,6 +1,7 @@
 import { act, fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
+import { ARC_TOOLTIP_CLOSE_DELAY_MS } from "../../src/components/atlas/arcTooltipLayout";
 import { installAppTestLifecycle, renderApp } from "../helpers/renderApp";
 import { setupUser } from "../helpers/user";
 
@@ -514,5 +515,114 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
       screen.queryByRole("complementary", { name: "历史切片剧场：帝国转折" })
     ).not.toBeInTheDocument();
     expect(document.activeElement).toBe(within(atlas).getByRole("button", { name: "历史剧场" }));
+  });
+
+  it("关系弧线悬停摘要卡支持移入悬停、滚轮/滚动条拖拽不关闭、外部点击关闭及 Escape 优先收起", async () => {
+    window.history.replaceState(null, "", "/?view=atlas&mode=point&year=1453");
+    const user = setupUser();
+    const { container } = renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const toolsMenu = await openToolsMenu(user, atlas);
+    const relationGroup = within(toolsMenu).getByRole("group", { name: "政权关系弧线模式" });
+    await user.click(within(relationGroup).getByRole("button", { name: "全局关系网" }));
+    await user.keyboard("{Escape}");
+
+    const warArcBtn = await within(atlas).findByRole("button", {
+      name: /对比.*(?:奥斯曼帝国.*拜占庭帝国|拜占庭帝国.*奥斯曼帝国).*战争/
+    });
+    // SVG 弧线不应携带原生 <title>，避免浏览器原生 tooltip 压盖自定义浮卡头部。
+    expect(warArcBtn.querySelector("title")).toBeNull();
+
+    vi.useFakeTimers({ shouldAdvanceTime: true });
+    try {
+      // 1. 悬停弧线后离开弧线并在关闭宽限期内移入浮卡，浮卡与高亮态保持打开。
+      fireEvent.mouseEnter(warArcBtn);
+      const tooltip = container.querySelector<HTMLElement>(".atlas-arc-tooltip")!;
+      expect(tooltip).not.toBeNull();
+      const arcGroup = warArcBtn.closest(".atlas-arc-group")!;
+      expect(arcGroup).toHaveClass("is-hovered");
+
+      fireEvent.mouseLeave(warArcBtn);
+      act(() => {
+        vi.advanceTimersByTime(ARC_TOOLTIP_CLOSE_DELAY_MS / 2);
+      });
+      fireEvent.mouseEnter(tooltip);
+      act(() => {
+        vi.advanceTimersByTime(ARC_TOOLTIP_CLOSE_DELAY_MS * 2);
+      });
+      expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+      expect(arcGroup).toHaveClass("is-hovered");
+
+      // 2. 在浮卡内部触发 wheel 与 pointerDown 不会关闭浮卡，也不会冒泡至底图舞台。
+      const stageEl = container.querySelector<HTMLElement>(".atlas-stage")!;
+      const stageWheelSpy = vi.fn();
+      const stagePointerDownSpy = vi.fn();
+      stageEl.addEventListener("wheel", stageWheelSpy);
+      stageEl.addEventListener("pointerdown", stagePointerDownSpy);
+      try {
+        fireEvent.wheel(tooltip, { deltaY: 120 });
+        fireEvent.pointerDown(tooltip);
+        fireEvent.mouseDown(tooltip);
+        expect(stageWheelSpy).not.toHaveBeenCalled();
+        expect(stagePointerDownSpy).not.toHaveBeenCalled();
+        expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+      } finally {
+        stageEl.removeEventListener("wheel", stageWheelSpy);
+        stageEl.removeEventListener("pointerdown", stagePointerDownSpy);
+      }
+
+      // 3. 模拟按住滚动条拖动时鼠标滑出浮卡（buttons === 1），松开前保持打开，松开后过宽限期关闭。
+      fireEvent.mouseLeave(tooltip, { buttons: 1 });
+      act(() => {
+        vi.advanceTimersByTime(ARC_TOOLTIP_CLOSE_DELAY_MS * 2);
+      });
+      expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+
+      fireEvent.mouseUp(window);
+      act(() => {
+        vi.advanceTimersByTime(ARC_TOOLTIP_CLOSE_DELAY_MS + 20);
+      });
+      expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
+
+      // 4. 正常移出浮卡（buttons === 0）将在宽限期后关闭。
+      fireEvent.mouseEnter(warArcBtn);
+      const reopenedTooltip = container.querySelector<HTMLElement>(".atlas-arc-tooltip")!;
+      fireEvent.mouseLeave(warArcBtn);
+      fireEvent.mouseEnter(reopenedTooltip);
+      fireEvent.mouseLeave(reopenedTooltip, { buttons: 0 });
+      act(() => {
+        vi.advanceTimersByTime(ARC_TOOLTIP_CLOSE_DELAY_MS + 20);
+      });
+      expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
+
+      // 5. 外部 pointerDown 立即关闭浮卡。
+      fireEvent.mouseEnter(warArcBtn);
+      expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+      fireEvent.pointerDown(document.body);
+      expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
+
+      // 6. 键盘 focus -> blur（焦点移到浮卡时保留；移到外部时立即关闭）。
+      fireEvent.focus(warArcBtn);
+      const focusedTooltip = container.querySelector<HTMLElement>(".atlas-arc-tooltip")!;
+      expect(focusedTooltip).not.toBeNull();
+      fireEvent.blur(warArcBtn, { relatedTarget: focusedTooltip });
+      expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+      fireEvent.focus(focusedTooltip);
+      fireEvent.blur(focusedTooltip, { relatedTarget: document.body });
+      expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
+
+      // 7. 打开下方政权名录面板时按 Escape 优先关闭弧线浮卡，不关闭名录面板。
+      await user.click(within(atlas).getByRole("button", { name: /政权名录/ }));
+      const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
+      expect(listPanel).toBeInTheDocument();
+      fireEvent.mouseEnter(warArcBtn);
+      expect(container.querySelector(".atlas-arc-tooltip")).not.toBeNull();
+      fireEvent.keyDown(window, { key: "Escape" });
+      expect(container.querySelector(".atlas-arc-tooltip")).toBeNull();
+      expect(screen.getByRole("complementary", { name: "文明图谱政权名录" })).toBeInTheDocument();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

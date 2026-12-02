@@ -1,13 +1,21 @@
 import {
+  useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
-  type CSSProperties,
   type KeyboardEvent,
   type PointerEvent,
   type Ref
 } from "react";
+
+import {
+  ARC_TOOLTIP_CLOSE_DELAY_MS,
+  clampTooltipStyle,
+  type AtlasArcTooltipInteractionHandlers,
+  type HoveredArcTooltipData
+} from "./arcTooltipLayout";
 
 import {
   normalizeLongitude,
@@ -42,14 +50,11 @@ export interface CoreSampleVisualState {
   polityCount: number;
 }
 
-export interface HoveredArcTooltipData {
-  arc: AtlasRelationshipArc;
-  midpoint: { x: number; y: number };
-  viewport: AtlasViewportSize;
-}
+export type { AtlasArcTooltipInteractionHandlers, HoveredArcTooltipData } from "./arcTooltipLayout";
 
 export interface AtlasArcTooltipProps {
   data: HoveredArcTooltipData;
+  handlers?: AtlasArcTooltipInteractionHandlers;
   safeTop: number;
   safeBottom: number;
   canCompare: boolean;
@@ -91,52 +96,56 @@ interface ProjectedRelationshipArc {
   geometry: ProjectedArcGeometry;
 }
 
-function clampTooltipStyle(
-  data: HoveredArcTooltipData,
-  safeTop: number,
-  safeBottom: number
-): CSSProperties {
-  const { arc, midpoint, viewport } = data;
-  const topBound = Math.max(12, Math.round(safeTop));
-  const bottomBound = Math.max(12, Math.round(safeBottom));
-  const availableHeight = Math.max(110, viewport.height - topBound - bottomBound);
-  const maxHeight = Math.min(340, availableHeight);
-  const estHeight = Math.min(maxHeight, 152 + arc.events.length * 64);
-  const cardWidth = Math.min(316, Math.max(220, viewport.width - 24));
-  const left = Math.max(12, Math.min(viewport.width - cardWidth - 12, midpoint.x - cardWidth / 2));
-
-  let top: number;
-  if (midpoint.y - 16 - estHeight >= topBound) {
-    top = midpoint.y - 16 - estHeight;
-  } else if (midpoint.y + 18 + estHeight <= viewport.height - bottomBound) {
-    top = midpoint.y + 18;
-  } else {
-    top = Math.max(
-      topBound,
-      Math.min(viewport.height - bottomBound - estHeight, midpoint.y - estHeight / 2)
-    );
-  }
-
-  return {
-    left: `${Math.round(left)}px`,
-    top: `${Math.round(top)}px`,
-    width: `${Math.round(cardWidth)}px`,
-    maxHeight: `${Math.round(maxHeight)}px`
-  };
-}
-
 /**
  * 提升至 `.atlas-shell` 顶层渲染的关系弧线悬停摘要与关联历史事件卡，
  * 避免被 `.atlas-stage` 或 `.atlas-label-overlay` 层叠上下文压盖。
  */
-export function AtlasArcTooltip({ data, safeTop, safeBottom, canCompare }: AtlasArcTooltipProps) {
+export function AtlasArcTooltip({
+  data,
+  handlers: handlersProp,
+  safeTop,
+  safeBottom,
+  canCompare
+}: AtlasArcTooltipProps) {
   const { arc } = data;
+  const handlers = handlersProp ?? data.handlers;
+  const tooltipRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    if (tooltipRef.current) {
+      tooltipRef.current.scrollTop = 0;
+    }
+  }, [arc.id]);
+
   return (
     <div
+      ref={tooltipRef}
       className="atlas-arc-tooltip"
       role="status"
       aria-live="polite"
+      aria-label={`${arc.leftName} ↔ ${arc.rightName} · ${arc.typeLabel}`}
+      tabIndex={0}
       style={clampTooltipStyle(data, safeTop, safeBottom)}
+      onMouseEnter={handlers?.onMouseEnter}
+      onMouseLeave={handlers?.onMouseLeave}
+      onMouseDown={(event) => {
+        event.stopPropagation();
+        handlers?.onMouseDown();
+      }}
+      onPointerDown={(event) => {
+        event.stopPropagation();
+        handlers?.onMouseDown();
+      }}
+      onTouchStart={(event) => event.stopPropagation()}
+      onWheel={(event) => event.stopPropagation()}
+      onFocus={handlers?.onFocus}
+      onBlur={handlers?.onBlur}
+      onKeyDown={(event) => {
+        if (event.key !== "Escape") return;
+        event.preventDefault();
+        event.stopPropagation();
+        handlers?.onDismiss();
+      }}
     >
       <div className="atlas-arc-tooltip-head">
         <span className={`atlas-arc-type-pill is-group-${arc.visual.group}`}>{arc.typeLabel}</span>
@@ -207,6 +216,23 @@ export function AtlasVectorOverlay({
   onSelectEventBeacon
 }: AtlasVectorOverlayProps) {
   const [hoveredArcId, setHoveredArcId] = useState<string | null>(null);
+  const [hoverAnchor, setHoverAnchor] = useState<{
+    arcId: string;
+    x: number;
+    y: number;
+  } | null>(null);
+  const hoveredArcIdRef = useRef<string | null>(null);
+  const closeTimerRef = useRef<number | null>(null);
+  const dragReleaseCleanupRef = useRef<(() => void) | null>(null);
+  const isArcHoveredRef = useRef(false);
+  const isTooltipHoveredRef = useRef(false);
+  const isArcFocusedRef = useRef(false);
+  const isTooltipKeyboardFocusedRef = useRef(false);
+  const pointerDownInTooltipRef = useRef(false);
+
+  useEffect(() => {
+    hoveredArcIdRef.current = hoveredArcId;
+  }, [hoveredArcId]);
   const [isDraggingProbe, setIsDraggingProbe] = useState(false);
   const probeDragRef = useRef<{
     pointerId: number;
@@ -357,29 +383,208 @@ export function AtlasVectorOverlay({
     });
   }, [camera, migrationPulses, projectPolyline, projection, viewport]);
 
+  const cancelCloseTimer = useCallback(() => {
+    if (closeTimerRef.current !== null) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  }, []);
+
+  const cancelDragRelease = useCallback(() => {
+    if (dragReleaseCleanupRef.current) {
+      dragReleaseCleanupRef.current();
+      dragReleaseCleanupRef.current = null;
+    }
+  }, []);
+
+  const dismissArcTooltip = useCallback(() => {
+    cancelCloseTimer();
+    cancelDragRelease();
+    isArcHoveredRef.current = false;
+    isTooltipHoveredRef.current = false;
+    isArcFocusedRef.current = false;
+    isTooltipKeyboardFocusedRef.current = false;
+    pointerDownInTooltipRef.current = false;
+    hoveredArcIdRef.current = null;
+    setHoveredArcId(null);
+    setHoverAnchor(null);
+  }, [cancelCloseTimer, cancelDragRelease]);
+
+  const scheduleArcTooltipClose = useCallback(
+    (expectedArcId: string) => {
+      cancelCloseTimer();
+      if (
+        isArcHoveredRef.current ||
+        isTooltipHoveredRef.current ||
+        isArcFocusedRef.current ||
+        isTooltipKeyboardFocusedRef.current
+      ) {
+        return;
+      }
+      closeTimerRef.current = window.setTimeout(() => {
+        closeTimerRef.current = null;
+        if (
+          isArcHoveredRef.current ||
+          isTooltipHoveredRef.current ||
+          isArcFocusedRef.current ||
+          isTooltipKeyboardFocusedRef.current
+        ) {
+          return;
+        }
+        setHoveredArcId((current) => {
+          if (current !== expectedArcId) return current;
+          hoveredArcIdRef.current = null;
+          return null;
+        });
+        setHoverAnchor((current) => (current?.arcId === expectedArcId ? null : current));
+      }, ARC_TOOLTIP_CLOSE_DELAY_MS);
+    },
+    [cancelCloseTimer]
+  );
+
+  const waitForTooltipDragRelease = useCallback(
+    (expectedArcId: string) => {
+      cancelDragRelease();
+      const handleRelease = () => {
+        cancelDragRelease();
+        pointerDownInTooltipRef.current = false;
+        if (
+          !isArcHoveredRef.current &&
+          !isTooltipHoveredRef.current &&
+          !isArcFocusedRef.current &&
+          !isTooltipKeyboardFocusedRef.current
+        ) {
+          scheduleArcTooltipClose(expectedArcId);
+        }
+      };
+      window.addEventListener("mouseup", handleRelease);
+      window.addEventListener("pointerup", handleRelease);
+      window.addEventListener("blur", handleRelease);
+      dragReleaseCleanupRef.current = () => {
+        window.removeEventListener("mouseup", handleRelease);
+        window.removeEventListener("pointerup", handleRelease);
+        window.removeEventListener("blur", handleRelease);
+      };
+    },
+    [cancelDragRelease, scheduleArcTooltipClose]
+  );
+
+  const tooltipHandlers = useMemo<AtlasArcTooltipInteractionHandlers>(
+    () => ({
+      onMouseEnter: () => {
+        cancelCloseTimer();
+        cancelDragRelease();
+        isTooltipHoveredRef.current = true;
+      },
+      onMouseLeave: (event) => {
+        isTooltipHoveredRef.current = false;
+        const activeArcId = hoveredArcIdRef.current;
+        if (!activeArcId) return;
+        if (event.buttons !== 0) {
+          waitForTooltipDragRelease(activeArcId);
+          return;
+        }
+        scheduleArcTooltipClose(activeArcId);
+      },
+      onMouseDown: () => {
+        cancelCloseTimer();
+        pointerDownInTooltipRef.current = true;
+      },
+      onFocus: () => {
+        cancelCloseTimer();
+        if (pointerDownInTooltipRef.current) {
+          pointerDownInTooltipRef.current = false;
+          return;
+        }
+        isTooltipKeyboardFocusedRef.current = true;
+      },
+      onBlur: (event) => {
+        isTooltipKeyboardFocusedRef.current = false;
+        pointerDownInTooltipRef.current = false;
+        const related = event.relatedTarget;
+        if (
+          related instanceof Element &&
+          (related.closest(".atlas-arc-tooltip") || related.closest(".atlas-arc-hit"))
+        ) {
+          return;
+        }
+        if (!isArcHoveredRef.current && !isTooltipHoveredRef.current && !isArcFocusedRef.current) {
+          dismissArcTooltip();
+        }
+      },
+      onDismiss: dismissArcTooltip
+    }),
+    [
+      cancelCloseTimer,
+      cancelDragRelease,
+      dismissArcTooltip,
+      scheduleArcTooltipClose,
+      waitForTooltipDragRelease
+    ]
+  );
+
   const hoveredEntry = useMemo(() => {
     if (!hoveredArcId) return null;
     return projectedArcs.find((item) => item.arc.id === hoveredArcId) ?? null;
   }, [hoveredArcId, projectedArcs]);
 
+  useEffect(() => {
+    if (hoveredArcId !== null && hoveredEntry === null) {
+      dismissArcTooltip();
+    }
+  }, [dismissArcTooltip, hoveredArcId, hoveredEntry]);
+
+  useEffect(() => {
+    if (hoveredArcId === null) return;
+    const handleDocumentPointerDown = (event: globalThis.PointerEvent) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (target?.closest(".atlas-arc-tooltip") || target?.closest(".atlas-arc-hit")) {
+        return;
+      }
+      dismissArcTooltip();
+    };
+    const handleDocumentWheel = (event: WheelEvent) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (target?.closest(".atlas-arc-tooltip")) {
+        return;
+      }
+      dismissArcTooltip();
+    };
+    document.addEventListener("pointerdown", handleDocumentPointerDown, true);
+    document.addEventListener("wheel", handleDocumentWheel, { capture: true, passive: true });
+    return () => {
+      document.removeEventListener("pointerdown", handleDocumentPointerDown, true);
+      document.removeEventListener("wheel", handleDocumentWheel, true);
+    };
+  }, [dismissArcTooltip, hoveredArcId]);
+
   const hoveredTooltipData = useMemo<HoveredArcTooltipData | null>(() => {
     if (!hoveredEntry || !hoveredEntry.geometry.midpoint) return null;
+    const anchor =
+      hoverAnchor && hoverAnchor.arcId === hoveredEntry.arc.id
+        ? { x: hoverAnchor.x, y: hoverAnchor.y }
+        : undefined;
     return {
       arc: hoveredEntry.arc,
       midpoint: hoveredEntry.geometry.midpoint,
+      ...(anchor ? { anchor } : {}),
       viewport
     };
-  }, [hoveredEntry, viewport]);
+  }, [hoverAnchor, hoveredEntry, viewport]);
 
   useEffect(() => {
-    onHoveredArcChange?.(hoveredTooltipData);
-  }, [hoveredTooltipData, onHoveredArcChange]);
+    onHoveredArcChange?.(
+      hoveredTooltipData ? { ...hoveredTooltipData, handlers: tooltipHandlers } : null
+    );
+  }, [hoveredTooltipData, onHoveredArcChange, tooltipHandlers]);
 
   useEffect(() => {
     return () => {
+      cancelCloseTimer();
+      cancelDragRelease();
       onHoveredArcChange?.(null);
     };
-  }, [onHoveredArcChange]);
+  }, [cancelCloseTimer, cancelDragRelease, onHoveredArcChange]);
 
   const projectedCoreLens = useMemo(() => {
     if (!coreSample || viewport.width <= 0 || viewport.height <= 0) return null;
@@ -745,29 +950,89 @@ export function AtlasVectorOverlay({
                         role={onComparePair ? "button" : undefined}
                         tabIndex={onComparePair ? 0 : undefined}
                         aria-label={ariaLabel}
-                        onMouseEnter={() => setHoveredArcId(arc.id)}
-                        onMouseLeave={() =>
-                          setHoveredArcId((current) => (current === arc.id ? null : current))
-                        }
-                        onFocus={() => setHoveredArcId(arc.id)}
-                        onBlur={() =>
-                          setHoveredArcId((current) => (current === arc.id ? null : current))
-                        }
+                        onMouseEnter={(event) => {
+                          cancelCloseTimer();
+                          cancelDragRelease();
+                          isArcHoveredRef.current = true;
+                          isTooltipHoveredRef.current = false;
+                          if (hoveredArcIdRef.current !== arc.id) {
+                            isArcFocusedRef.current = false;
+                            isTooltipKeyboardFocusedRef.current = false;
+                            const svgRect =
+                              event.currentTarget.ownerSVGElement?.getBoundingClientRect();
+                            if (
+                              svgRect &&
+                              svgRect.width > 0 &&
+                              svgRect.height > 0 &&
+                              (event.clientX !== 0 || event.clientY !== 0)
+                            ) {
+                              setHoverAnchor({
+                                arcId: arc.id,
+                                x: Math.max(
+                                  0,
+                                  Math.min(viewport.width, event.clientX - svgRect.left)
+                                ),
+                                y: Math.max(
+                                  0,
+                                  Math.min(viewport.height, event.clientY - svgRect.top)
+                                )
+                              });
+                            } else {
+                              setHoverAnchor(null);
+                            }
+                            hoveredArcIdRef.current = arc.id;
+                            setHoveredArcId(arc.id);
+                          }
+                        }}
+                        onMouseLeave={() => {
+                          isArcHoveredRef.current = false;
+                          scheduleArcTooltipClose(arc.id);
+                        }}
+                        onFocus={() => {
+                          cancelCloseTimer();
+                          cancelDragRelease();
+                          isArcFocusedRef.current = true;
+                          setHoverAnchor(null);
+                          hoveredArcIdRef.current = arc.id;
+                          setHoveredArcId(arc.id);
+                        }}
+                        onBlur={(event) => {
+                          isArcFocusedRef.current = false;
+                          if (
+                            event.relatedTarget instanceof Element &&
+                            event.relatedTarget.closest(".atlas-arc-tooltip")
+                          ) {
+                            return;
+                          }
+                          if (isTooltipHoveredRef.current) return;
+                          if (hoveredArcIdRef.current === arc.id) {
+                            dismissArcTooltip();
+                          }
+                        }}
                         onClick={(event) => {
                           if (!onComparePair) return;
                           event.stopPropagation();
+                          dismissArcTooltip();
                           onComparePair(arc.leftEntityId, arc.rightEntityId);
                         }}
                         onKeyDown={(event) => {
-                          if (!onComparePair || (event.key !== "Enter" && event.key !== " "))
+                          if (event.key === "Escape") {
+                            if (hoveredArcIdRef.current === arc.id) {
+                              event.preventDefault();
+                              event.stopPropagation();
+                              dismissArcTooltip();
+                            }
                             return;
+                          }
+                          if (!onComparePair || (event.key !== "Enter" && event.key !== " ")) {
+                            return;
+                          }
                           event.preventDefault();
                           event.stopPropagation();
+                          dismissArcTooltip();
                           onComparePair(arc.leftEntityId, arc.rightEntityId);
                         }}
-                      >
-                        <title>{`${arc.leftName} ↔ ${arc.rightName} · ${arc.typeLabel}（${arc.periodLabel}）`}</title>
-                      </path>
+                      />
                     </g>
                   );
                 })}
@@ -1090,6 +1355,7 @@ export function AtlasVectorOverlay({
       {!onHoveredArcChange && hoveredTooltipData && (
         <AtlasArcTooltip
           data={hoveredTooltipData}
+          handlers={tooltipHandlers}
           safeTop={88}
           safeBottom={156}
           canCompare={Boolean(onComparePair)}

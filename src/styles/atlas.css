@@ -2699,10 +2699,18 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   box-shadow: var(--atlas-panel-shadow);
   backdrop-filter: blur(18px) saturate(160%);
   color: var(--atlas-ink);
-  pointer-events: none;
+  pointer-events: auto;
   display: grid;
+  align-content: start;
   gap: 5px;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.atlas-arc-tooltip:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--atlas-accent) 60%, transparent);
+  outline-offset: 2px;
 }
 
 .atlas-arc-tooltip-head {

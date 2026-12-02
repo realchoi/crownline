@@ -1,6 +1,10 @@
 import { describe, expect, it, vi } from "vitest";
 
 import {
+  clampTooltipStyle,
+  type HoveredArcTooltipData
+} from "../src/components/atlas/arcTooltipLayout";
+import {
   createMapLibreAtlasEngine,
   type MinimalMapLibreMap,
   type MinimalMapLibreModule
@@ -755,5 +759,71 @@ describe("atlasArcs 3D/2D 大圆政权关系弧线", () => {
     );
     expect(tondibiArc?.type).toBe("war");
     expect(tondibiArc?.events.map((e) => e.id)).toContain("event-saadi-tondibi-gao-1591");
+  });
+
+  it("clampTooltipStyle 优先贴近指针锚点、上方使用 bottom 贴合且在极窄视口仍不越出安全区", () => {
+    const mockArc = { id: "arc-test", events: [] } as unknown as HoveredArcTooltipData["arc"];
+    const standardViewport: AtlasViewportSize = { width: 1280, height: 800 };
+
+    // 1. 优先以 pointer anchor 定位并优先在上方以 bottom 贴合（留出 10px 间距）。
+    const aboveStyle = clampTooltipStyle(
+      {
+        arc: mockArc,
+        midpoint: { x: 200, y: 200 },
+        anchor: { x: 640, y: 500 },
+        viewport: standardViewport
+      },
+      70,
+      132
+    );
+    expect(aboveStyle.bottom).toBe("310px");
+    expect(aboveStyle.top).toBeUndefined();
+    expect(aboveStyle.maxHeight).toBe("340px");
+    expect(aboveStyle.left).toBe("482px");
+
+    // 2. 缺省 anchor 时回退到 midpoint；锚点靠近顶部安全区时切换至下方。
+    const belowStyle = clampTooltipStyle(
+      {
+        arc: mockArc,
+        midpoint: { x: 300, y: 120 },
+        viewport: standardViewport
+      },
+      70,
+      132
+    );
+    expect(belowStyle.top).toBe("130px");
+    expect(belowStyle.bottom).toBeUndefined();
+    expect(belowStyle.maxHeight).toBe("340px");
+
+    // 3. 锚点靠近底部安全区时回落到上方可用空间，且不压盖顶部安全线。
+    const crampedAboveStyle = clampTooltipStyle(
+      {
+        arc: mockArc,
+        midpoint: { x: 600, y: 500 },
+        anchor: { x: 600, y: 310 },
+        viewport: { width: 1280, height: 500 }
+      },
+      70,
+      132
+    );
+    expect(crampedAboveStyle.bottom).toBe("200px");
+    expect(Number.parseInt(String(crampedAboveStyle.maxHeight), 10)).toBeLessThanOrEqual(230);
+
+    // 4. 极矮视口（availableHeight < comfortHeight * 2 且上下空间均不足）兜底钳制在 [safeTop, height - safeBottom]。
+    const shortViewport: AtlasViewportSize = { width: 900, height: 340 };
+    const fallbackStyle = clampTooltipStyle(
+      {
+        arc: mockArc,
+        midpoint: { x: 450, y: 170 },
+        anchor: { x: 450, y: 165 },
+        viewport: shortViewport
+      },
+      70,
+      132
+    );
+    const topPx = Number.parseInt(String(fallbackStyle.top), 10);
+    const maxH = Number.parseInt(String(fallbackStyle.maxHeight), 10);
+    expect(topPx).toBeGreaterThanOrEqual(70);
+    expect(topPx + maxH).toBeLessThanOrEqual(340 - 132);
   });
 });
