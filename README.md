@@ -185,6 +185,19 @@ npm run check:fonts
 
 推荐使用 GitHub Actions 执行 `npm ci && npm run build`，并上传 `dist/` 作为 Pages artifact；不要再把仓库根目录当作可直接发布的静态站点。
 
+## 部署到 Cloudflare Pages
+
+项目已通过 Cloudflare Pages **Git 集成**直接连接 GitHub 仓库（`realchoi/crownline`），与 GitHub Pages 并行发布：每次推送到 `main` 分支都会自动触发 Cloudflare 云端构建与上线，无需配置 GitHub Actions 或任何 GitHub Secrets。
+
+Cloudflare Pages 构建设置如下：
+
+- **Production branch**：`main`
+- **Build command**：`npm run build`
+- **Build output directory**：`dist`
+- **环境变量**：`NODE_VERSION=24`
+
+`public/_headers` 会随构建复制到 `dist/_headers`，用于统一配置安全响应头（`X-Content-Type-Options`、`Referrer-Policy`、`X-Frame-Options`），为带内容哈希的 `/assets/*` 启用长期 `immutable` 缓存，同时对 `/`、`/index.html` 与无哈希的 `/data/generated/*` 运行时历史数据保留 `must-revalidate` 重新校验策略。
+
 ## 发展路线
 
 长远规划见 [ROADMAP.md](ROADMAP.md)。阶段 5 已完成点位式离线历史地图 MVP，并在此基础上演进出全屏沉浸式「文明图谱（`view=atlas`）」四阶段能力：完整覆盖 3D/2D 自然地球仪、迁都轨迹与大圆关系弧线、共时君主字幕条与可打断镜头剧场、地理历史钻芯、2.5D 时间海拔地层玻璃切片、数据覆盖诚实度透镜、零虚构历史事件时空信标、探索快照 URL 深链分享与双层异步分包按需加载，时间轴、地图与文明图谱共享年份、地区、搜索、详情和双政权对比状态；带时间的疆域图层已实现，原试点快照现因证据不足退出生产，后续数据必须通过独立证据审查。阶段 4A 已支持双政权时间对比、多段区间求交、共同期统治者与 URL 恢复；阶段 4B 已接入按类型分组、可追溯且逐条容错的结构化历史关系。阶段 3 与后续扩容已覆盖数据集内全部 71 个中国政权和 89 个世界政权，共接入 1608 位人物与 1647 条任期；其余 8 个无连续具名王表的世界政权保留明确的数据缺口提示。阶段 2B 的中国、自选地区与全球已收录三种范围继续共享全览和时间点状态，多地区全览按地区及跨地区政权分组，并在当前可见结果间使用统一时间比例。

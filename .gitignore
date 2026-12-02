@@ -50,6 +50,7 @@ pnpm-debug.log*
 .astro/
 .vercel/
 .netlify/
+.wrangler/
 
 # Test and analysis output
 .pytest_cache/
