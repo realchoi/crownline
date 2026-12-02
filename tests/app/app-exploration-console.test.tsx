@@ -43,13 +43,11 @@ describe("探索控制台", () => {
     const user = setupUser();
     renderApp();
 
-    const map = screen.getByRole("button", { name: "地图" });
-    await user.click(map);
-    expect(map).toHaveAttribute("aria-pressed", "true");
+    const atlas = screen.getByRole("button", { name: "文明图谱" });
+    await user.click(atlas);
     expect(screen.queryByRole("dialog", { name: "筛选条件" })).not.toBeInTheDocument();
-    expect(
-      await screen.findByRole("region", { name: "当前年份历史政权示意地图" })
-    ).toBeInTheDocument();
+    expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
 
     await user.click(screen.getByRole("button", { name: "时间轴" }));
     expect(screen.getByRole("region", { name: "800 年时间点结果" })).toBeInTheDocument();
@@ -66,13 +64,14 @@ describe("探索控制台", () => {
     expect(within(summary).getByRole("status")).toHaveTextContent("中国 · 800");
   });
 
-  it("移动端首屏提供视图页签与年份框，筛选抽屉不再重复呈现方式", async () => {
+  it("移动端首屏提供双模式页签与年份框，筛选抽屉不再重复呈现方式", async () => {
     mockMobileViewport(true);
     const user = setupUser();
     renderApp();
 
-    await user.click(screen.getByRole("button", { name: "地图" }));
     const bar = within(screen.getByRole("region", { name: "探索控制区" }));
+    expect(bar.getByRole("button", { name: "时间轴" })).toHaveAttribute("aria-pressed", "true");
+    expect(bar.getByRole("button", { name: "文明图谱" })).toHaveAttribute("aria-pressed", "false");
     const input = bar.getByRole("textbox", { name: "年份" });
     await user.type(input, "800{Enter}");
     expect(new URLSearchParams(window.location.search).get("year")).toBe("800");
@@ -80,12 +79,12 @@ describe("探索控制台", () => {
 
     await user.click(screen.getByRole("button", { name: /^筛选/ }));
     const dialog = screen.getByRole("dialog", { name: "筛选条件" });
-    expect(within(dialog).queryByRole("button", { name: "地图" })).not.toBeInTheDocument();
+    expect(within(dialog).queryByRole("button", { name: "文明图谱" })).not.toBeInTheDocument();
     expect(within(dialog).getByRole("textbox", { name: "年份" })).toHaveValue("800");
     await user.click(within(dialog).getByRole("button", { name: "全时期" }));
     await user.click(within(dialog).getByRole("button", { name: "关闭筛选" }));
 
-    expect(screen.getByRole("button", { name: "地图" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: "时间轴" })).toHaveAttribute("aria-pressed", "true");
     const summary = screen.getByRole("region", { name: "当前范围和结果摘要" });
     expect(within(summary).getByRole("status")).toHaveTextContent("全球已收录 · 全时期");
     expect(screen.queryByLabelText("当前探索状态")).not.toBeInTheDocument();
@@ -188,17 +187,25 @@ describe("探索控制台", () => {
     expect(screen.queryByLabelText("活跃筛选")).not.toBeInTheDocument();
   });
 
-  it("桌面控制台分三层：页签、时间与类别常驻，不再有“更多筛选”", () => {
+  it("桌面融合顶栏承担模式切换、范围与搜索，控制台聚焦时间、类别与切片导览", () => {
     renderApp();
 
-    const toolbar = screen.getByRole("region", { name: "浏览与筛选工具" });
-    expect(within(toolbar).getByRole("button", { name: "时间轴" })).toHaveAttribute(
+    const header = screen.getByRole("banner");
+    expect(within(header).getByRole("button", { name: "时间轴" })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
-    expect(within(toolbar).getByRole("searchbox")).toBeVisible();
+    expect(within(header).getByRole("button", { name: "文明图谱" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
+    expect(within(header).getByRole("searchbox")).toBeVisible();
+    expect(within(header).getByRole("button", { name: /^观测范围/ })).toBeVisible();
+
+    const toolbar = screen.getByRole("region", { name: "浏览与筛选工具" });
     expect(within(toolbar).getByRole("textbox", { name: "年份" })).toBeVisible();
     expect(within(toolbar).getByRole("group", { name: "显示类别" })).toBeVisible();
+    expect(within(toolbar).getByRole("button", { name: /历史切片/ })).toBeVisible();
     expect(screen.queryByRole("button", { name: /更多筛选/ })).not.toBeInTheDocument();
     expect(screen.queryByRole("group", { name: "地图图层" })).not.toBeInTheDocument();
   });

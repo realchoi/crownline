@@ -506,4 +506,47 @@ describe("useAtlasDetails 按需并发控制、防抖取消与请求乱序隔离
     });
     expect(result.current.errors.size).toBe(0);
   });
+
+  it("防抖批次中途取消时，已写入缓存的条目立即同步到状态且后续迟到响应不污染状态", async () => {
+    const tangDetail = (await loadGeneratedDetail("polity-cn-tang"))!;
+    const byzDetail = (await loadGeneratedDetail("polity-byzantine-empire"))!;
+    const deferredTang = createDeferred<CrownlineDetail | null>();
+    const deferredByz = createDeferred<CrownlineDetail | null>();
+
+    const loader = vi.fn((entityId: string) => {
+      if (entityId === "polity-cn-tang") return deferredTang.promise;
+      if (entityId === "polity-byzantine-empire") return deferredByz.promise;
+      return Promise.resolve(null);
+    });
+    const detailIds = new Set(["polity-cn-tang", "polity-byzantine-empire"]);
+
+    vi.useFakeTimers();
+    const { result, rerender } = renderHook(
+      ({ deferred }: { deferred: string[] }) =>
+        useAtlasDetails(loader, detailIds, [], deferred, { debounceMs: 20, maxConcurrency: 2 }),
+      { initialProps: { deferred: ["polity-cn-tang", "polity-byzantine-empire"] } }
+    );
+
+    vi.advanceTimersByTime(30);
+    vi.useRealTimers();
+    expect(loader).toHaveBeenCalledTimes(2);
+
+    // 先完成唐，再取消整批并收缩为仅需要唐；唐已合法进入 cacheRef，不得被卡住对 React 不可见。
+    await act(async () => {
+      deferredTang.resolve(tangDetail);
+      await Promise.resolve();
+    });
+
+    rerender({ deferred: ["polity-cn-tang"] });
+    await waitFor(() => {
+      expect(result.current.details.has("polity-cn-tang")).toBe(true);
+    });
+
+    // 之后迟到的拜占庭响应属于已取消批次，不得污染当前状态。
+    await act(async () => {
+      deferredByz.resolve(byzDetail);
+      await Promise.resolve();
+    });
+    expect(result.current.details.has("polity-byzantine-empire")).toBe(false);
+  });
 });

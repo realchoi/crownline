@@ -7,7 +7,6 @@ import { useDialogReturnFocus } from "./useDialogReturnFocus";
 import { ComparisonTray } from "../components/ComparisonTray";
 import {
   clearAdditionalFilters,
-  formatHistoricalBoundsLabel,
   getEffectiveTimeWindow,
   getHistoricalYearBounds,
   selectBrowseYear,
@@ -16,8 +15,8 @@ import {
   type AtlasProjection,
   type AtlasRelationMode,
   type HistoricalYearBounds,
-  type MapLayer,
-  type TimeRange
+  type TimeRange,
+  type ViewMode
 } from "../domain/browseState";
 import { selectBoundarySnapshots, type BoundarySelection } from "../domain/boundarySnapshots";
 import { fromOrdinal, isYearInPeriods, toOrdinal } from "../domain/chronology";
@@ -86,10 +85,18 @@ function computeEntityFocusWindow(
   );
 }
 
-/** 组合筛选状态、时间轴、详情弹窗和 URL 同步的应用根组件。 */
+const MOBILE_VIEWPORT_QUERY = "(max-width: 800px)";
+
+function readIsMobileViewport(): boolean {
+  return typeof window !== "undefined" && typeof window.matchMedia === "function"
+    ? window.matchMedia(MOBILE_VIEWPORT_QUERY).matches
+    : false;
+}
+
+/** 组合筛选状态、时间轴、文明图谱、详情弹窗和 URL 同步的应用根组件。 */
 export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProps) {
   const yearBounds = useMemo(() => getHistoricalYearBounds(data), [data]);
-  const headerDateRangeLabel = useMemo(() => formatHistoricalBoundsLabel(data), [data]);
+  const [isMobile, setIsMobile] = useState<boolean>(readIsMobileViewport);
   const { browseState, setBrowseState } = useBrowseUrlState({
     yearBounds,
     regions: data.regions,
@@ -103,7 +110,6 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   );
   const { geographyState, retry: retryGeography } = useGeographyData(
     browseState.viewMode,
-    browseState.mapLayer,
     loadGeography
   );
   const { boundaryState, retry: retryBoundaries } = useBoundaryData(
@@ -115,8 +121,18 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
   const [detailHistory, setDetailHistory] = useState<string[]>([]);
   const [mapFocusEntityId, setMapFocusEntityId] = useState<string | null>(null);
+  const [pendingVoyageMomentId, setPendingVoyageMomentId] = useState<string | null>(null);
   const mainRef = useRef<HTMLElement>(null);
   useDialogReturnFocus(Boolean(browseState.detailEntityId || browseState.comparisonOpen), mainRef);
+
+  useEffect(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return;
+    const media = window.matchMedia(MOBILE_VIEWPORT_QUERY);
+    const sync = () => setIsMobile(media.matches);
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -242,9 +258,17 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
     },
     [setBrowseState]
   );
-  const setMapLayer = useCallback(
-    (mapLayer: MapLayer) => {
-      setBrowseState((current) => ({ ...current, mapLayer }));
+
+  const handleViewModeChange = useCallback(
+    (viewMode: ViewMode) => {
+      setBrowseState((current) => ({ ...current, viewMode }));
+    },
+    [setBrowseState]
+  );
+
+  const handleQueryChange = useCallback(
+    (query: string) => {
+      setBrowseState((current) => ({ ...current, query }));
     },
     [setBrowseState]
   );
@@ -398,7 +422,14 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
       setBrowseState((current) => {
         const applied = applyCuratedMoment(current, moment, yearBounds);
         // 在文明图谱内通过 ⌘K 选择经典切片时保持留在图谱视图，只同步年份与范围。
-        return current.viewMode === "atlas" ? { ...applied, viewMode: "atlas" } : applied;
+        const next =
+          current.viewMode === "atlas" ? { ...applied, viewMode: "atlas" as const } : applied;
+        if (next.viewMode === "atlas" && moment.voyage) {
+          setPendingVoyageMomentId(moment.id);
+        } else {
+          setPendingVoyageMomentId(null);
+        }
+        return next;
       });
     },
     [setBrowseState, yearBounds]
@@ -407,6 +438,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
   const openCommandPalette = useCallback(() => setCommandPaletteOpen(true), []);
   const closeCommandPalette = useCallback(() => setCommandPaletteOpen(false), []);
   const handleFocusEntityHandled = useCallback(() => setMapFocusEntityId(null), []);
+  const handlePendingVoyageHandled = useCallback(() => setPendingVoyageMomentId(null), []);
 
   const openDetail = useCallback(
     (entityId: string) => {
@@ -532,7 +564,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           ...current,
           detailEntityId: null,
           comparisonOpen: false,
-          viewMode: current.viewMode === "atlas" ? "atlas" : "map",
+          viewMode: "atlas",
           mapLayer: current.mapLayer === "boundaries" ? "points" : current.mapLayer,
           timeRange: nextTimeRange,
           regionScope: nextRegionScope,
@@ -588,11 +620,14 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
       </a>
       {!isAtlasView && (
         <AppHeader
-          polityCount={data.entities.filter(({ entityKind }) => entityKind === "polity").length}
-          historicalPeriodCount={
-            data.entities.filter(({ entityKind }) => entityKind === "historical-period").length
-          }
-          {...(headerDateRangeLabel ? { dateRangeLabel: headerDateRangeLabel } : {})}
+          viewMode={browseState.viewMode}
+          onViewModeChange={handleViewModeChange}
+          regions={data.regions}
+          regionScope={browseState.regionScope}
+          onRegionScopeChange={handleRegionScopeChange}
+          query={browseState.query}
+          onQueryChange={handleQueryChange}
+          isMobile={isMobile}
           onOpenCommandPalette={openCommandPalette}
         />
       )}
@@ -624,6 +659,8 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
               loadDetail={loadDetail}
               focusEntityId={mapFocusEntityId}
               onFocusEntityHandled={handleFocusEntityHandled}
+              pendingVoyageMomentId={pendingVoyageMomentId}
+              onPendingVoyageHandled={handlePendingVoyageHandled}
               onRetryGeography={retryGeography}
               onRetryBoundaries={retryBoundaries}
               onExitToTimeline={handleExitAtlasToTimeline}
@@ -649,7 +686,7 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
           ref={mainRef}
           id="main-content"
           tabIndex={-1}
-          className={`site-shell${browseState.viewMode === "map" ? " map-view-active" : ""}${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
+          className={`site-shell${comparisonEntities.length > 0 ? " has-comparison-tray" : ""}`}
         >
           <BrowseControls
             browseState={browseState}
@@ -657,6 +694,8 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
             yearBounds={yearBounds}
             regions={data.regions}
             resultCount={results.all.length}
+            isMobile={isMobile}
+            onApplyMoment={handleApplyMoment}
           />
 
           <section className="exploration-summary" aria-label="当前范围和结果摘要">
@@ -679,21 +718,9 @@ export function App({ data, loadDetail, loadGeography, loadBoundaries }: AppProp
               browseState={browseState}
               results={results}
               overviewGroups={overviewGroups}
-              geographyState={geographyState}
-              mapSelection={mapSelection}
-              boundarySelection={boundarySelection}
-              boundaryState={boundaryState}
-              onRetryGeography={retryGeography}
-              onRetryBoundaries={retryBoundaries}
-              onMapLayerChange={setMapLayer}
               yearBounds={yearBounds}
               onTimeWindowChange={setTimeWindow}
               onSelectYear={handleSelectYear}
-              onTimeRangeChange={handleTimeRangeChange}
-              loadDetail={loadDetail}
-              focusEntityId={mapFocusEntityId}
-              onFocusEntityHandled={handleFocusEntityHandled}
-              onComparePair={handleComparePair}
               onEnterAtlas={handleEnterAtlas}
               onSelect={openDetail}
               onToggleComparison={toggleComparison}

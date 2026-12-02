@@ -86,20 +86,15 @@ export function AtlasStrataPanel({
     >
       <header className="atlas-inspector-header atlas-core-header">
         <div className="atlas-inspector-title-group">
-          <div className="atlas-inspector-badges">
-            <span className="atlas-strata-kicker-pill">
-              {renderMode === "compact-2d" ? "2D 紧凑地层" : "2.5D 时空地层"}
-            </span>
-            {model.sliceYear !== null && (
-              <button type="button" className="atlas-strata-reset-chip" onClick={onClearSlice}>
-                切回全时期
-              </button>
-            )}
-          </div>
           <h2>古都时空地层叠览</h2>
           <p className="atlas-inspector-periods" role="status" aria-live="polite">
-            {sliceLabel}
+            {renderMode === "compact-2d" ? "2D 紧凑地层" : "2.5D 时空地层"} · {sliceLabel}
           </p>
+          {model.sliceYear !== null && (
+            <button type="button" className="atlas-strata-reset-chip" onClick={onClearSlice}>
+              切回全时期
+            </button>
+          )}
         </div>
         <div className="atlas-core-header-actions">
           {isMobile && (

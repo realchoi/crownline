@@ -12,15 +12,15 @@ describe("useBoundaryData", () => {
     const { result, rerender } = renderHook(
       ({ viewMode, mapLayer }: { viewMode: ViewMode; mapLayer: MapLayer }) =>
         useBoundaryData(viewMode, mapLayer, loadBoundaries),
-      { initialProps: { viewMode: "map" as ViewMode, mapLayer: "points" as MapLayer } }
+      { initialProps: { viewMode: "atlas" as ViewMode, mapLayer: "points" as MapLayer } }
     );
 
     expect(result.current.boundaryState.status).toBe("idle");
     expect(loadBoundaries).not.toHaveBeenCalled();
-    rerender({ viewMode: "map", mapLayer: "boundaries" });
+    rerender({ viewMode: "atlas", mapLayer: "boundaries" });
     await waitFor(() => expect(result.current.boundaryState.status).toBe("ready"));
     rerender({ viewMode: "timeline", mapLayer: "points" });
-    rerender({ viewMode: "map", mapLayer: "combined" });
+    rerender({ viewMode: "atlas", mapLayer: "combined" });
     expect(result.current.boundaryState.status).toBe("ready");
     expect(loadBoundaries).toHaveBeenCalledTimes(1);
   });
@@ -30,7 +30,7 @@ describe("useBoundaryData", () => {
       .fn<() => Promise<BoundaryLoadResult>>()
       .mockRejectedValueOnce(new Error("疆域网络错误"))
       .mockImplementation(loadGeneratedBoundaries);
-    const { result } = renderHook(() => useBoundaryData("map", "boundaries", loadBoundaries));
+    const { result } = renderHook(() => useBoundaryData("atlas", "boundaries", loadBoundaries));
 
     await waitFor(() => expect(result.current.boundaryState.status).toBe("error"));
     act(() => result.current.retry());
@@ -46,7 +46,7 @@ describe("useBoundaryData", () => {
       .mockReturnValueOnce(first.promise)
       .mockReturnValueOnce(second.promise);
     const { result, rerender } = renderHook(
-      ({ mapLayer }: { mapLayer: MapLayer }) => useBoundaryData("map", mapLayer, loadBoundaries),
+      ({ mapLayer }: { mapLayer: MapLayer }) => useBoundaryData("atlas", mapLayer, loadBoundaries),
       { initialProps: { mapLayer: "boundaries" as MapLayer } }
     );
 

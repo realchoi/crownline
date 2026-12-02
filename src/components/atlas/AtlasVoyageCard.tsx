@@ -60,9 +60,11 @@ export function AtlasVoyageCard({
       className={`atlas-voyage-card${interrupted ? " is-interrupted" : ""}`}
       aria-label={`历史切片剧场：${moment.title}`}
     >
+      <h2 className="atlas-voyage-title">{waypoint.title}</h2>
+
       <div className="atlas-voyage-top">
         <div className="atlas-voyage-meta">
-          <span className="atlas-voyage-kicker">
+          <span className="atlas-voyage-slice">
             {yearLabel} · {moment.title}
           </span>
           <span className="atlas-voyage-step">
@@ -78,7 +80,6 @@ export function AtlasVoyageCard({
         </span>
       </div>
 
-      <h2 className="atlas-voyage-title">{waypoint.title}</h2>
       <p className="atlas-voyage-caption">{waypoint.caption}</p>
 
       {highlightedEntities.length > 0 && (

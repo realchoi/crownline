@@ -61,13 +61,9 @@ export function AtlasCoveragePanel({
     >
       <header className="atlas-inspector-header atlas-core-header">
         <div className="atlas-inspector-title-group">
-          <div className="atlas-inspector-badges">
-            <span className="atlas-coverage-kicker-pill">制图口径透镜</span>
-            <span className="atlas-core-coord-pill">{summary.regions.length} 个顶层大区</span>
-          </div>
           <h2>数据覆盖诚实度</h2>
           <p className="atlas-inspector-periods">
-            {summary.totalPolities} 个已收录政权
+            {summary.regions.length} 个顶层大区 · {summary.totalPolities} 个已收录政权
             {geographyReady
               ? ` · ${summary.totalMappedPolities} 个已定位 · ${summary.totalSnapshots} 条点位`
               : " · 正在读取地理点位口径…"}

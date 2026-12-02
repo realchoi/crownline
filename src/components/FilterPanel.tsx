@@ -1,21 +1,18 @@
-import type { Ref } from "react";
+import type { ReactNode, Ref } from "react";
 
-import type { HistoricalYearBounds, TimeRange, ViewMode } from "../domain/browseState";
+import type { HistoricalYearBounds, TimeRange } from "../domain/browseState";
 import type { RegionScope } from "../domain/regionScope";
 import type { CategoryFilter } from "../domain/selectors";
 import type { Region } from "../domain/types";
 import { CategoryFilterControl } from "./CategoryFilterControl";
 import { RegionScopeControl } from "./RegionScopeControl";
-import { RegionScopePopover } from "./RegionScopePopover";
 import { TimeRangeControl } from "./TimeRangeControl";
-import { ViewModeControl } from "./ViewModeControl";
 
 /** 筛选面板的受控状态与事件。 */
 export interface FilterPanelProps {
   panelRef?: Ref<HTMLElement>;
-  /** `toolbar` 为桌面首屏的三层控制台；`full` 为筛选抽屉中的纵向控件（不含呈现方式）。 */
+  /** `toolbar` 为桌面首屏精简控制带（时间操控 + 类别滤条 + 可选右侧槽位）；`full` 为筛选抽屉中的完整纵向控件。 */
   layout?: "full" | "toolbar";
-  viewMode: ViewMode;
   timeRange: TimeRange;
   year: number;
   yearBounds: HistoricalYearBounds;
@@ -23,22 +20,22 @@ export interface FilterPanelProps {
   category: CategoryFilter;
   regions: Region[];
   regionScope: RegionScope;
-  onViewModeChange: (viewMode: ViewMode) => void;
   onTimeRangeChange: (timeRange: TimeRange) => void;
   onYearChange: (year: number) => void;
   onQueryChange: (query: string) => void;
   onCategoryChange: (category: CategoryFilter) => void;
   onRegionScopeChange: (scope: RegionScope) => void;
+  /** 桌面控制带类别行右侧的轻量导览槽位（如历史切片下拉）。 */
+  toolbarAccessory?: ReactNode;
 }
 
 /**
- * 控制台按“怎么看 → 何时 → 看什么”分层：呈现方式页签与观测范围、搜索同排，
- * 时间独占一行全宽刻度尺，类别筛选兼作图例。
+ * 桌面首屏仅承载时间操控带与轻量类别滤条（呈现方式、观测范围与搜索已上移至统一顶栏）；
+ * 抽屉内保持完整的纵向时间、地区、搜索与类别控件。
  */
 export function FilterPanel({
   panelRef,
   layout = "full",
-  viewMode,
   timeRange,
   year,
   yearBounds,
@@ -46,15 +43,13 @@ export function FilterPanel({
   category,
   regions,
   regionScope,
-  onViewModeChange,
   onTimeRangeChange,
   onYearChange,
   onQueryChange,
   onCategoryChange,
-  onRegionScopeChange
+  onRegionScopeChange,
+  toolbarAccessory
 }: FilterPanelProps) {
-  const isMap = viewMode === "map";
-
   const searchField = (labelClassName: string) => (
     <label className="search-field">
       <span className={labelClassName}>搜索名称、别名、年份或说明</span>
@@ -78,31 +73,23 @@ export function FilterPanel({
     />
   );
   const categoryControl = (
-    <CategoryFilterControl value={category} showSwatches={!isMap} onChange={onCategoryChange} />
+    <CategoryFilterControl value={category} showSwatches onChange={onCategoryChange} />
   );
 
   if (layout === "toolbar") {
     return (
       <section
         ref={panelRef}
-        className={`controls-panel console-toolbar controls-${timeRange}${isMap ? " controls-map" : ""}`}
+        className={`controls-panel console-toolbar controls-${timeRange}`}
         aria-label="浏览与筛选工具"
         tabIndex={-1}
       >
         <h2 className="visually-hidden">探索控制台</h2>
-        <div className="console-toolbar-row">
-          <ViewModeControl value={viewMode} onChange={onViewModeChange} appearance="tabs" />
-          <div className="console-toolbar-filters">
-            <RegionScopePopover
-              regions={regions}
-              scope={regionScope}
-              onChange={onRegionScopeChange}
-            />
-            {searchField("visually-hidden")}
-          </div>
-        </div>
         {timeControl}
-        {categoryControl}
+        <div className="console-filter-strip">
+          {categoryControl}
+          {toolbarAccessory}
+        </div>
       </section>
     );
   }
@@ -110,11 +97,11 @@ export function FilterPanel({
   return (
     <section
       ref={panelRef}
-      className={`controls-panel controls-${timeRange}${isMap ? " controls-map" : ""}`}
+      className={`controls-panel controls-${timeRange}`}
       aria-label="浏览与筛选工具"
       tabIndex={-1}
     >
-      {/* 抽屉只放筛选条件；呈现方式留在移动端首屏与滚动后工具条，不重复出现。 */}
+      {/* 抽屉只放筛选条件；呈现方式留在顶栏、移动端首屏与滚动后工具条，不重复出现。 */}
       <h2 className="visually-hidden">探索控制台</h2>
       {timeControl}
       <RegionScopeControl regions={regions} scope={regionScope} onChange={onRegionScopeChange} />

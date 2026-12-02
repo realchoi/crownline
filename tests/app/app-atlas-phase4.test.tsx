@@ -42,6 +42,39 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+async function openToolsMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /^图册工具/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: within(atlas).getByRole("region", { name: "图册工具与空间透镜" })
+  };
+}
+
+async function openSpatialMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /^范围与视角/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: within(atlas).getByRole("region", { name: "范围与视角设置" })
+  };
+}
+
+async function openDockSettings(user: ReturnType<typeof setupUser>, dock: HTMLElement) {
+  const trigger = within(dock).getByRole("button", { name: /^(步长 \d+年|逐年微调)$/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: within(dock).getByRole("region", { name: "漫游步长与微调设置" })
+  };
+}
+
 describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历史事件时空信标", () => {
   it("支持「公元 751 年关中钻芯」深链直达、2.5D 时空地层与 popstate 恢复及「复制探索链接」", async () => {
     window.history.replaceState(
@@ -70,13 +103,14 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       "aria-pressed",
       "true"
     );
-    expect(within(atlas).getByRole("button", { name: "全局关系网" })).toHaveAttribute(
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    expect(within(toolsMenu).getByRole("button", { name: "全局关系网" })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
 
-    // 2. 点击顶部「复制探索链接」，校验 clipboard 调用与 role="status" 播报
-    const shareBtn = within(atlas).getByRole("button", { name: "复制探索链接" });
+    // 2. 点击「图册工具」内的「复制探索链接」，校验 clipboard 调用与 role="status" 播报
+    const shareBtn = within(toolsMenu).getByRole("button", { name: "复制探索链接" });
     await user.click(shareBtn);
     await waitFor(() => expect(writeText).toHaveBeenCalledTimes(1));
     expect(writeText.mock.calls[0]![0]).toContain("view=atlas");
@@ -92,11 +126,13 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       expect(new URLSearchParams(window.location.search).has("core")).toBe(false)
     );
 
-    await user.click(within(atlas).getByRole("button", { name: "覆盖口径" }));
+    const { menu: covToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(covToolsMenu).getByRole("button", { name: /^覆盖口径/ }));
     expect(screen.getByRole("complementary", { name: "数据覆盖诚实度透镜" })).toBeInTheDocument();
     expect(new URLSearchParams(window.location.search).get("cov")).toBe("1");
 
-    await user.click(within(atlas).getByRole("button", { name: "时空地层" }));
+    const { menu: strataToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(strataToolsMenu).getByRole("button", { name: /^时空地层/ }));
     expect(new URLSearchParams(window.location.search).get("strata")).toBe("1");
     expect(new URLSearchParams(window.location.search).has("cov")).toBe(false);
 
@@ -134,18 +170,19 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
 
     // 1. execCommand 返回 false 时播报降级提示
-    await user.click(within(atlas).getByRole("button", { name: "复制探索链接" }));
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: "复制探索链接" }));
     const toastWrap = container.querySelector<HTMLElement>(".atlas-share-toast-wrap")!;
     expect(toastWrap).toHaveTextContent("无法自动复制，请直接复制浏览器地址栏链接");
 
     // 2. execCommand 返回 true 时回退复制成功，并在切换关闭关系网与地层后清理 URL 参数
     execMock.mockReturnValue(true);
-    await user.click(within(atlas).getByRole("button", { name: "关闭关系弧线" }));
+    await user.click(within(toolsMenu).getByRole("button", { name: "关闭关系弧线" }));
     expect(new URLSearchParams(window.location.search).has("rel")).toBe(false);
-    await user.click(within(atlas).getByRole("button", { name: "复制探索链接" }));
+    await user.click(within(toolsMenu).getByRole("button", { name: "复制探索链接" }));
     expect(toastWrap).toHaveTextContent("已复制探索链接（全时期总览 · 时空地层）");
 
-    await user.click(within(atlas).getByRole("button", { name: "时空地层" }));
+    await user.click(within(atlas).getByRole("button", { name: "退出时空地层" }));
     expect(new URLSearchParams(window.location.search).has("strata")).toBe(false);
   });
 
@@ -300,7 +337,8 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     expect(corePanel).toHaveTextContent("阿拔斯哈里发");
 
     const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
-    await user.click(within(dock).getByRole("button", { name: "逐年微调" }));
+    const { menu: dockMenu } = await openDockSettings(user, dock);
+    await user.click(within(dockMenu).getByRole("button", { name: "开启逐年微调" }));
     await user.click(within(dock).getByRole("button", { name: "下一年" }));
     await waitFor(() => {
       expect(atlas).toHaveTextContent("公元 1 年");
@@ -438,10 +476,14 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
 
     // 回到全球视角并滑至 1507 年，验证昔班尼汗攻陷赫拉特事件信标按需加载、复用 geo-timurid-herat 且可切入对比。
     await user.keyboard("{Escape}");
+    const { menu: globalSpatialMenu } = await openSpatialMenu(user, atlas);
     await user.click(
-      within(within(atlas).getByRole("navigation", { name: "大区飞镜预设" })).getByRole("button", {
-        name: "全球"
-      })
+      within(within(globalSpatialMenu).getByRole("group", { name: "快捷区域视角" })).getByRole(
+        "button",
+        {
+          name: "全球"
+        }
+      )
     );
     const slider = within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" });
     fireEvent.change(slider, { target: { value: "1507" } });
@@ -471,8 +513,13 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     expect(atlas).toHaveTextContent("公元 1591 年");
 
     // 切入非洲飞镜预设，验证萨阿德远征通迪比攻占加奥事件信标按需加载并展示参与方与精确出处。
-    const presetNav = within(atlas).getByRole("navigation", { name: "大区飞镜预设" });
-    await user.click(within(presetNav).getByRole("button", { name: "非洲" }));
+    const { menu: africaSpatialMenu } = await openSpatialMenu(user, atlas);
+    await user.click(
+      within(within(africaSpatialMenu).getByRole("group", { name: "快捷区域视角" })).getByRole(
+        "button",
+        { name: "非洲" }
+      )
+    );
 
     const tondibiBeacon = await within(atlas).findByRole("button", {
       name: /历史事件信标：通迪比之战与萨阿德远征军攻占桑海都城加奥/
@@ -489,7 +536,13 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     await user.keyboard("{Escape}");
 
     // 切入「大洋洲」飞镜预设并滑至 1820 年，验证拉帕哈与拉海纳标点落屏、且跨 ±180° 夏威夷—清朝贸易弧线可见。
-    await user.click(within(presetNav).getByRole("button", { name: /大洋洲/ }));
+    const { menu: oceaniaSpatialMenu } = await openSpatialMenu(user, atlas);
+    await user.click(
+      within(within(oceaniaSpatialMenu).getByRole("group", { name: "快捷区域视角" })).getByRole(
+        "button",
+        { name: /大洋洲/ }
+      )
+    );
     const slider = within(atlas).getByRole("slider", { name: "文明图谱年份滑杆" });
     fireEvent.change(slider, { target: { value: "1820" } });
     await waitFor(() => expect(atlas).toHaveTextContent("公元 1820 年"));
@@ -502,7 +555,8 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
     ).toBeInTheDocument();
 
     // 开启全局关系弧线，验证跨太平洋贸易弧线渲染。
-    await user.click(within(atlas).getByRole("button", { name: "全局关系网" }));
+    const { menu: relToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(relToolsMenu).getByRole("button", { name: "全局关系网" }));
     expect(
       await within(atlas).findByRole("button", {
         name: /对比夏威夷王国与清：贸易|对比清与夏威夷王国：贸易/
@@ -521,8 +575,9 @@ describe("文明图谱第四阶段：探索快照分享、URL 深链恢复与历
       const covPanel = await screen.findByRole("complementary", { name: "数据覆盖诚实度透镜" });
       await user.click(within(covPanel).getByRole("button", { name: /^大洋洲/ }));
 
+      const { menu: spatialMenu } = await openSpatialMenu(user, atlas);
       const oceaniaPresetBtn = within(
-        within(atlas).getByRole("navigation", { name: "大区飞镜预设" })
+        within(spatialMenu).getByRole("group", { name: "快捷区域视角" })
       ).getByRole("button", { name: /大洋洲/ });
       expect(oceaniaPresetBtn).toHaveAttribute("aria-pressed", "true");
 

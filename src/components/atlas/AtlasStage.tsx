@@ -93,7 +93,7 @@ export interface AtlasStageProps {
   voyageCardVisible?: boolean;
   hudBottomOffset?: number | null;
   voyageCardHeight?: number | null;
-  watermarkTop?: number | null;
+  watermarkRect?: ScreenRect | null;
   mobileDrawerTop?: number | null;
   coreSample?: CoreSampleVisualState | null;
   strataRenderMode?: StrataRenderMode;
@@ -144,7 +144,7 @@ function computeHudExclusions(
   voyageCardVisible: boolean,
   hudBottomOffset: number | null,
   voyageCardHeight: number | null,
-  watermarkTop: number | null,
+  watermarkRect: ScreenRect | null,
   mobileDrawerTop: number | null,
   strataGaugeVisible: boolean
 ): ScreenRect[] {
@@ -153,27 +153,27 @@ function computeHudExclusions(
     hudBottomOffset !== null && hudBottomOffset > 0
       ? hudBottomOffset
       : mobileVoyageActive
-        ? 124
+        ? 64
         : isMobile
-          ? 196
-          : 108;
+          ? 70
+          : 68;
   const bottomReserved = mobileVoyageActive
-    ? Math.max(180, (voyageCardHeight ?? 258) + 16)
+    ? Math.max(180, (voyageCardHeight ?? 250) + 16)
     : isMobile
       ? comparisonTrayVisible
-        ? 330
+        ? 304
         : hasRulerMarquee
-          ? 258
-          : 210
+          ? 236
+          : 184
       : comparisonTrayVisible
         ? hasRulerMarquee
           ? voyageCardVisible
-            ? 304
-            : 268
-          : 224
+            ? 286
+            : 248
+          : 204
         : hasRulerMarquee
-          ? 206
-          : 152;
+          ? 186
+          : 132;
   const rects: ScreenRect[] = [
     // 顶部退隐导航条 + 探索工具条/大区飞镜预设条（移动端剧场态自动收束为仅主导航条）
     { left: 0, top: 0, right: viewport.width, bottom: topBottom }
@@ -201,12 +201,38 @@ function computeHudExclusions(
       bottom: viewport.height
     });
   }
-  if (!isMobile && watermarkTop !== null && watermarkTop > topBottom) {
-    // 精确避让左下年代水印及双行共时在位君主字幕条，防止倾斜 3D 地层浮标或覆盖度标记被压盖。
+  if (watermarkRect !== null && watermarkRect.top > topBottom) {
+    // 桌面与移动端统一避让左下年代水印、说明框及共时在位君主字幕条（含移动端多行高度），
+    // 防止政权标牌、3D 地层浮标或覆盖度标记被压盖。
+    rects.push({
+      left: Math.max(0, watermarkRect.left - 8),
+      top: Math.max(topBottom, watermarkRect.top - (isMobile ? 6 : 10)),
+      right: Math.min(viewport.width, watermarkRect.right + 10),
+      bottom: viewport.height
+    });
+  } else if (isMobile && !inspectorOpen && !listOpen && !voyageCardVisible) {
+    // 首帧或测试环境尚未测得水印 DOM 高度时的移动端兜底避让区。
+    const fallbackWatermarkReserved = comparisonTrayVisible
+      ? hasRulerMarquee
+        ? 490
+        : 440
+      : hasRulerMarquee
+        ? 368
+        : 318;
     rects.push({
       left: 0,
-      top: Math.max(topBottom, watermarkTop - 10),
-      right: Math.min(620, Math.round(viewport.width * 0.56)),
+      top: Math.max(topBottom, viewport.height - fallbackWatermarkReserved),
+      right: viewport.width,
+      bottom: viewport.height
+    });
+  }
+  if (isMobile && !inspectorOpen && !listOpen && !voyageCardVisible) {
+    // 移动端右下缩放按钮组（52×98px，位于 bottom: 208px / 对比栏态 334px）避让区。
+    const zoomBottomOffset = comparisonTrayVisible ? 334 : 208;
+    rects.push({
+      left: Math.max(0, viewport.width - 68),
+      top: Math.max(topBottom, viewport.height - zoomBottomOffset - 106),
+      right: viewport.width,
       bottom: viewport.height
     });
   }
@@ -292,7 +318,7 @@ export function AtlasStage({
   voyageCardVisible = false,
   hudBottomOffset = null,
   voyageCardHeight = null,
-  watermarkTop = null,
+  watermarkRect = null,
   mobileDrawerTop = null,
   coreSample = null,
   strataRenderMode = "off",
@@ -796,7 +822,7 @@ export function AtlasStage({
         voyageCardVisible,
         hudBottomOffset,
         voyageCardHeight,
-        watermarkTop,
+        watermarkRect,
         mobileDrawerTop,
         strataGaugeVisible
       ),
@@ -812,7 +838,7 @@ export function AtlasStage({
       viewport,
       voyageCardHeight,
       voyageCardVisible,
-      watermarkTop
+      watermarkRect
     ]
   );
 

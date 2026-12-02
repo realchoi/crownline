@@ -124,38 +124,52 @@ describe("浏览状态", () => {
     expect(readBrowseState("?mode=point&year=9999", bounds).year).toBe(1922);
   });
 
-  it("地图默认进入全览，显式年份链接进入时间点", () => {
-    expect(readBrowseState("?view=map", bounds)).toMatchObject({
-      viewMode: "map",
+  it("旧链接 view=map 平滑映射为文明图谱，保留参数并在序列化时规范写入 view=atlas", () => {
+    const legacyOverview = readBrowseState("?view=map&keep=1", bounds);
+    expect(legacyOverview).toMatchObject({
+      viewMode: "atlas",
       timeRange: "all",
       year: 1922
     });
-    expect(readBrowseState("?view=map&year=1400", bounds)).toMatchObject({
-      viewMode: "map",
+    expect(legacyOverview.atlasProjection).toBeUndefined();
+    expect(writeBrowseState(legacyOverview, bounds, "?keep=1").toString()).toBe(
+      "keep=1&view=atlas"
+    );
+
+    const legacyYear = readBrowseState("?view=map&year=1400", bounds);
+    expect(legacyYear).toMatchObject({
+      viewMode: "atlas",
       timeRange: "year",
       year: 1400
     });
+    expect(writeBrowseState(legacyYear, bounds).toString()).toBe("view=atlas&mode=point&year=1400");
+
+    const legacyMercator = readBrowseState("?view=map&proj=mercator&year=751", bounds);
+    expect(legacyMercator).toMatchObject({
+      viewMode: "atlas",
+      atlasProjection: "mercator",
+      timeRange: "year",
+      year: 751
+    });
+    expect(writeBrowseState(legacyMercator, bounds).toString()).toBe(
+      "view=atlas&proj=mercator&mode=point&year=751"
+    );
+
     expect(readBrowseState("?view=unknown", bounds).viewMode).toBe("timeline");
     expect(readBrowseState("?view=map&layer=invalid", bounds).mapLayer).toBe("points");
   });
 
-  it("兼容旧地图年份链接，并让显式全览优先于遗留 year 参数", () => {
-    const legacyMapYear = readBrowseState("?view=map&year=1400", bounds);
-    expect(legacyMapYear).toMatchObject({
-      viewMode: "map",
-      timeRange: "year",
+  it("显式全览优先于遗留 year 参数", () => {
+    const explicitOverview = readBrowseState("?view=map&mode=overview&year=1400", bounds);
+    expect(explicitOverview).toMatchObject({
+      viewMode: "atlas",
+      timeRange: "all",
       year: 1400
     });
-    expect(writeBrowseState(legacyMapYear, bounds).toString()).toBe(
-      "view=map&mode=point&year=1400"
-    );
-
-    const explicitOverview = readBrowseState("?view=map&mode=overview&year=1400", bounds);
-    expect(explicitOverview).toMatchObject({ timeRange: "all", year: 1400 });
-    expect(writeBrowseState(explicitOverview, bounds).toString()).toBe("view=map");
+    expect(writeBrowseState(explicitOverview, bounds).toString()).toBe("view=atlas");
   });
 
-  it("完整恢复旧 URL 参数组合", () => {
+  it("完整恢复旧 URL 参数组合并映射到文明图谱", () => {
     const state = readBrowseState(
       [
         "?view=map",
@@ -175,7 +189,7 @@ describe("浏览状态", () => {
     );
 
     expect(state).toMatchObject({
-      viewMode: "map",
+      viewMode: "atlas",
       timeRange: "year",
       year: -221,
       mapLayer: "combined",
@@ -190,7 +204,7 @@ describe("浏览状态", () => {
 
   it("状态转换只改变各自负责的维度", () => {
     const initial = readBrowseState(
-      "?view=map&mode=point&year=800&scope=china&q=%E5%94%90&type=mainline&compare=polity-cn-tang&detail=polity-cn-tang&layer=combined",
+      "?view=atlas&mode=point&year=800&scope=china&q=%E5%94%90&type=mainline&compare=polity-cn-tang&detail=polity-cn-tang&layer=combined",
       bounds,
       data.regions,
       data.entities
@@ -210,10 +224,12 @@ describe("浏览状态", () => {
     });
   });
 
-  it("只为地图视图写入 view 参数", () => {
+  it("只为文明图谱视图写入 view 参数", () => {
     const defaultState = readBrowseState("", bounds);
 
-    expect(writeBrowseState({ ...defaultState, viewMode: "map" }, bounds).get("view")).toBe("map");
+    expect(writeBrowseState({ ...defaultState, viewMode: "atlas" }, bounds).get("view")).toBe(
+      "atlas"
+    );
     expect(writeBrowseState(defaultState, bounds).has("view")).toBe(false);
   });
 
@@ -221,10 +237,10 @@ describe("浏览状态", () => {
     const defaultState = readBrowseState("", bounds);
     expect(
       writeBrowseState(
-        { ...defaultState, viewMode: "map", mapLayer: "boundaries" },
+        { ...defaultState, viewMode: "atlas", mapLayer: "boundaries" },
         bounds
       ).toString()
-    ).toBe("view=map&layer=boundaries");
+    ).toBe("view=atlas&layer=boundaries");
     expect(writeBrowseState({ ...defaultState, mapLayer: "combined" }, bounds).has("layer")).toBe(
       false
     );
@@ -275,15 +291,15 @@ describe("浏览状态", () => {
     expect(params.toString()).toBe("");
   });
 
-  it("全览不写入隐藏年份，地图时间点在最大年份保留模式", () => {
+  it("全览不写入隐藏年份，文明图谱时间点在最大年份保留模式", () => {
     const defaultState = readBrowseState("", bounds);
     expect(writeBrowseState({ ...defaultState, year: 1400 }, bounds).has("year")).toBe(false);
     expect(
       writeBrowseState(
-        { ...defaultState, viewMode: "map", timeRange: "year", year: bounds.max },
+        { ...defaultState, viewMode: "atlas", timeRange: "year", year: bounds.max },
         bounds
       ).toString()
-    ).toBe("view=map&mode=point");
+    ).toBe("view=atlas&mode=point");
   });
 
   it("恢复并清洗自选地区参数", () => {
@@ -453,7 +469,7 @@ describe("浏览状态", () => {
       "ref=shared&from=500&to=1000"
     );
     expect(writeBrowseState({ ...zoomed, timeWindow: null }, bounds).toString()).toBe("");
-    expect(writeBrowseState({ ...zoomed, viewMode: "map" }, bounds).has("from")).toBe(false);
+    expect(writeBrowseState({ ...zoomed, viewMode: "atlas" }, bounds).has("from")).toBe(false);
     expect(writeBrowseState(selectBrowseYear(zoomed, 800), bounds).has("from")).toBe(false);
   });
 

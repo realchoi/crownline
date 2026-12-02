@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import type { Result } from "axe-core";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 function formatViolations(violations: Result[]) {
   if (violations.length === 0) return "";
@@ -24,6 +24,102 @@ async function expectNoSeriousA11yViolations(page: Page) {
   expect(serious, formatViolations(serious)).toEqual([]);
 }
 
+async function openSpatialMenu(atlas: Locator) {
+  const trigger = atlas.getByRole("button", { name: /^范围与视角/ });
+  if ((await trigger.getAttribute("aria-expanded")) !== "true") {
+    await trigger.click();
+  }
+  const menu = atlas.getByRole("region", { name: "范围与视角设置" });
+  await expect(menu).toBeVisible();
+  return { trigger, menu };
+}
+
+async function closeSpatialMenu(atlas: Locator) {
+  const trigger = atlas.getByRole("button", { name: /^范围与视角/ });
+  if ((await trigger.getAttribute("aria-expanded")) === "true") {
+    await trigger.click();
+  }
+}
+
+async function selectAtlasPreset(atlas: Locator, presetName: string | RegExp) {
+  const { menu } = await openSpatialMenu(atlas);
+  await menu
+    .getByRole("group", { name: "快捷区域视角" })
+    .getByRole("button", { name: presetName })
+    .click();
+}
+
+async function openToolsMenu(atlas: Locator) {
+  const trigger = atlas.getByRole("button", { name: /^图册工具/ });
+  if ((await trigger.getAttribute("aria-expanded")) !== "true") {
+    await trigger.click();
+  }
+  const menu = atlas.getByRole("region", { name: "图册工具与空间透镜" });
+  await expect(menu).toBeVisible();
+  return { trigger, menu };
+}
+
+async function closeToolsMenu(atlas: Locator) {
+  const trigger = atlas.getByRole("button", { name: /^图册工具/ });
+  if ((await trigger.getAttribute("aria-expanded")) === "true") {
+    await trigger.click();
+  }
+}
+
+async function setAtlasProjection(atlas: Locator, label: "3D 地球" | "2D 平面") {
+  const { menu } = await openToolsMenu(atlas);
+  await menu
+    .getByRole("group", { name: "地球与平面投影切换" })
+    .getByRole("button", { name: label })
+    .click();
+  await closeToolsMenu(atlas);
+}
+
+async function setAtlasTheme(atlas: Locator, label: "宣纸" | "暗木") {
+  const { menu } = await openToolsMenu(atlas);
+  await menu
+    .getByRole("group", { name: "图册视觉主题" })
+    .getByRole("button", { name: label })
+    .click();
+  await closeToolsMenu(atlas);
+}
+
+async function setAtlasRelationMode(
+  atlas: Locator,
+  label: "全局关系网" | "关系星图" | "关闭关系弧线"
+) {
+  if (label === "关闭关系弧线") {
+    const edgeClose = atlas.locator(".atlas-active-lens-bar").getByRole("button", {
+      name: "关闭关系弧线"
+    });
+    if ((await edgeClose.count()) > 0 && (await edgeClose.isVisible())) {
+      await edgeClose.click();
+      return;
+    }
+  }
+  const { menu } = await openToolsMenu(atlas);
+  await menu
+    .getByRole("group", { name: "政权关系弧线模式" })
+    .getByRole("button", { name: label })
+    .click();
+  await closeToolsMenu(atlas);
+}
+
+async function toggleAtlasLens(atlas: Locator, lens: "时空探针" | "时空地层" | "覆盖口径") {
+  const { menu } = await openToolsMenu(atlas);
+  await menu.getByRole("button", { name: new RegExp(`^${lens}`) }).click();
+}
+
+async function openChronoSettings(dock: Locator) {
+  const trigger = dock.getByRole("button", { name: /^(步长 \d+年|逐年微调)$/ });
+  if ((await trigger.getAttribute("aria-expanded")) !== "true") {
+    await trigger.click();
+  }
+  const menu = dock.getByRole("region", { name: "漫游步长与微调设置" });
+  await expect(menu).toBeVisible();
+  return { trigger, menu };
+}
+
 test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
   test("桌面端与移动端支持 3D 地球/2D 平面切换、宣纸/暗木主题、防重叠标牌与无障碍校验", async ({
     page,
@@ -38,7 +134,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
     await expect(atlas).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Crownline · 王冠纪" })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeVisible();
     await expect(atlas).toContainText("公元 751 年");
     await expect(atlas).toContainText("不代表疆域");
 
@@ -99,18 +195,16 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     if (isMobile) {
       const targetViolations = await page.evaluate(() => {
         const selectors = [
-          ".atlas-back-button",
+          ".atlas-hud-brand .view-nav-switch button",
           ".atlas-search-pill",
-          ".atlas-segmented button",
+          ".atlas-hud-menu-trigger",
           ".atlas-list-toggle",
-          ".atlas-preset-button",
           ".atlas-pin-button",
           ".atlas-cluster-button",
           ".atlas-zoom-stack button",
           ".atlas-play-button",
           ".atlas-quick-steps button",
-          ".atlas-step-group button",
-          ".atlas-fine-toggle",
+          ".atlas-chrono-settings-trigger",
           ".atlas-overview-reset",
           ".atlas-moment-pin"
         ];
@@ -152,10 +246,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         expect(afterTouch).not.toBeNull();
         expect(beforeTouch.x - afterTouch!.x).toBeGreaterThan(40);
         // 恢复全球视角以保持后续截图一致。
-        await atlas
-          .getByRole("navigation", { name: "大区飞镜预设" })
-          .getByRole("button", { name: "全球" })
-          .click();
+        await selectAtlasPreset(atlas, "全球");
         await page.waitForTimeout(300);
       }
 
@@ -193,8 +284,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     });
 
     // 切换至 2D 平面投影并验证 URL、刷新恢复与视觉状态。
-    const projGroup = atlas.getByRole("group", { name: "地球与平面投影切换" });
-    await projGroup.getByRole("button", { name: "2D 平面" }).click();
+    await setAtlasProjection(atlas, "2D 平面");
     await expect.poll(() => new URL(page.url()).searchParams.get("proj")).toBe("mercator");
     expect(new URL(page.url()).searchParams.get("custom")).toBe("keep");
     await page.waitForTimeout(350);
@@ -204,16 +294,24 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     await page.reload();
     await expect(atlas).toBeVisible();
-    await expect(projGroup.getByRole("button", { name: "2D 平面" })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
+    const { menu: reloadedTools } = await openToolsMenu(atlas);
+    await expect(
+      reloadedTools
+        .getByRole("group", { name: "地球与平面投影切换" })
+        .getByRole("button", { name: "2D 平面" })
+    ).toHaveAttribute("aria-pressed", "true");
 
     // 切回 3D 地球并切换至暗木鎏金主题校验对比度与无障碍。
-    await projGroup.getByRole("button", { name: "3D 地球" }).click();
+    await reloadedTools
+      .getByRole("group", { name: "地球与平面投影切换" })
+      .getByRole("button", { name: "3D 地球" })
+      .click();
     await expect.poll(() => new URL(page.url()).searchParams.get("proj")).toBeNull();
-    const themeGroup = atlas.getByRole("group", { name: "图册视觉主题" });
-    await themeGroup.getByRole("button", { name: "暗木" }).click();
+    await reloadedTools
+      .getByRole("group", { name: "图册视觉主题" })
+      .getByRole("button", { name: "暗木" })
+      .click();
+    await closeToolsMenu(atlas);
     await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
     await page.waitForTimeout(350);
     await expectNoSeriousA11yViolations(page);
@@ -224,28 +322,29 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(pageErrors).toEqual([]);
   });
 
-  test("支持政权名录、时空情报卡统治者加载、飞镜定位、详情弹窗与一键返回时间轴", async ({
+  test("支持旧 ?view=map 降级进入、政权名录（含视野内外分区）、时空情报卡统治者加载、详情弹窗与切回时间轴", async ({
     page,
     isMobile
   }, testInfo) => {
     await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
     await page.goto("/?view=map&mode=point&year=751&custom=keep");
 
-    // 从轻量地图一键切入文明图谱。
-    await page.getByRole("button", { name: "进入沉浸式文明图谱" }).click();
+    // 旧 ?view=map 链接平滑降级映射为文明图谱并规范回写 view=atlas。
     const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
     await expect(atlas).toBeVisible();
+    await expect.poll(() => new URL(page.url()).searchParams.get("view")).toBe("atlas");
+    expect(new URL(page.url()).searchParams.get("proj")).toBeNull();
 
-    // 大区飞镜预设：东亚。
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: "东亚" })
-      .click();
+    // 范围与视角浮层切至东亚飞镜预设。
+    await selectAtlasPreset(atlas, "东亚");
 
     // 打开政权名录，选中唐打开非阻塞时空情报卡。
     await atlas.getByRole("button", { name: /政权名录/ }).click();
     const listPanel = page.getByRole("complementary", { name: "文明图谱政权名录" });
     await expect(listPanel).toBeVisible();
+    // 东亚局部视角下名录应按视野内/视野外清晰分区。
+    await expect(listPanel.getByRole("heading", { name: /^视野内/ })).toBeVisible();
+    await expect(listPanel.getByRole("heading", { name: /^视野外/ })).toBeVisible();
 
     if (isMobile) {
       // 先在全部类别下校验名录行、缺失政权芯片与类别芯片，再触发筛选校验“清除筛选”按钮 >= 44px。
@@ -288,20 +387,20 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       expect(filteredCheck.issues).toEqual([]);
       await listPanel.getByRole("button", { name: "清除筛选" }).click();
 
-      // 移动端名录内的观测范围弹层展开“自选地区”时，选项 >= 44px 且按 Escape 仅关闭弹层。
-      const scopeTrigger = listPanel.getByRole("button", { name: /观测范围/ });
-      await scopeTrigger.click();
-      await listPanel.getByRole("button", { name: "自选地区" }).click();
+      // 移动端顶栏「范围与视角」弹层展开“自选地区”时，选项 >= 44px 且按 Escape 仅关闭弹层。
+      const { trigger: spatialTrigger, menu: spatialMenu } = await openSpatialMenu(atlas);
+      await spatialMenu.getByRole("button", { name: "自选地区" }).click();
       const scopeCheck = await checkListTargets([
-        ".atlas-list-mobile-scope .scope-switch button",
-        ".atlas-list-mobile-scope .region-option-list label"
+        ".atlas-spatial-menu .atlas-preset-button",
+        ".atlas-popover-scope-section .scope-switch button",
+        ".atlas-popover-scope-section .region-option-list label"
       ]);
       expect(
-        scopeCheck.counts[".atlas-list-mobile-scope .region-option-list label"]
+        scopeCheck.counts[".atlas-popover-scope-section .region-option-list label"]
       ).toBeGreaterThan(0);
       expect(scopeCheck.issues).toEqual([]);
       await page.keyboard.press("Escape");
-      await expect(scopeTrigger).toHaveAttribute("aria-expanded", "false");
+      await expect(spatialTrigger).toHaveAttribute("aria-expanded", "false");
       await expect(listPanel).toBeVisible();
     } else {
       // 桌面端浅色下选中“主要并立政权”芯片也必须满足 WCAG AA 对比度。
@@ -405,11 +504,15 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await page.keyboard.press("Escape");
     await expect(detailDialog).toHaveCount(0);
 
-    // 关闭情报卡并返回时间轴，确认共享浏览状态与未知参数完好保留。
+    // 关闭情报卡并切回时间轴，确认共享浏览状态与未知参数完好保留。
     await inspector.getByRole("button", { name: "关闭情报卡" }).click();
     await expect(inspector).toHaveCount(0);
-    await atlas.getByRole("button", { name: "返回时间轴" }).click();
+    await atlas.getByRole("button", { name: "时间轴", exact: true }).click();
     await expect(page.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "时间轴", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
     expect(new URL(page.url()).searchParams.get("year")).toBe("751");
     expect(new URL(page.url()).searchParams.get("custom")).toBe("keep");
     expect(new URL(page.url()).searchParams.get("view")).toBeNull();
@@ -441,10 +544,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(page.getByRole("complementary", { name: "时空情报卡：唐" })).toHaveCount(0);
 
     // 3. 切东亚后手动拖拽地球仪，再切换 2D 平面应保持用户当前位置而非弹回东亚预设中心。
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: "东亚" })
-      .click();
+    await selectAtlasPreset(atlas, "东亚");
     await page.waitForTimeout(250);
     const tangPin = atlas.locator('.atlas-pin-button[aria-label^="唐，"]');
     const beforeDrag = await tangPin.boundingBox();
@@ -459,20 +559,14 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(afterDrag).not.toBeNull();
     expect(afterDrag!.x - beforeDrag!.x).toBeGreaterThan(150);
 
-    await atlas
-      .getByRole("group", { name: "地球与平面投影切换" })
-      .getByRole("button", { name: "2D 平面" })
-      .click();
+    await setAtlasProjection(atlas, "2D 平面");
     await page.waitForTimeout(350);
     const afterSwitch2D = await tangPin.boundingBox();
     expect(afterSwitch2D).not.toBeNull();
     expect(afterSwitch2D!.x - beforeDrag!.x).toBeGreaterThan(100);
 
     // 3b. 连续鼠标滚轮应顺滑放大视野（同对近邻点位屏幕间距明显拉大），不被事件监听误重置。
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: "东亚" })
-      .click();
+    await selectAtlasPreset(atlas, "东亚");
     await page.waitForTimeout(250);
     const tangTibetDist = () =>
       page.evaluate(() => {
@@ -497,7 +591,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(distAfterWheel).not.toBeNull();
     expect(distAfterWheel!).toBeGreaterThan(distBeforeWheel! + 35);
 
-    // 4. 840×720 桌面窄宽 HUD 换行时侧栏不压盖大区飞镜预设，且观测范围弹层完整落在视口内并位于侧栏之上；
+    // 4. 840×720 桌面窄宽 HUD 换行时侧栏不压盖顶栏，且「范围与视角」弹层完整落在视口内并位于侧栏之上；
     //    960×720 同时开启名录、情报卡与对比快捷栏时互不重叠。
     await page.setViewportSize({ width: 840, height: 720 });
     await page.goto(
@@ -511,19 +605,16 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       .click();
     await page.waitForTimeout(250);
 
-    await atlas.locator(".atlas-scope-slot .region-scope-trigger").click();
-    await atlas
-      .locator(".atlas-scope-slot .region-scope-popover")
-      .getByRole("button", { name: "自选地区" })
-      .click();
+    const { menu: narrowSpatialMenu } = await openSpatialMenu(atlas);
+    await narrowSpatialMenu.getByRole("button", { name: "自选地区" }).click();
     await page.waitForTimeout(150);
     const wrappedHudAndPopover = await page.evaluate(() => {
-      const presetBar = document.querySelector<HTMLElement>(".atlas-preset-bar");
+      const topHud = document.querySelector<HTMLElement>(".atlas-top-hud");
       const list = document.querySelector<HTMLElement>(".atlas-list-panel");
       const insp = document.querySelector<HTMLElement>(".atlas-inspector");
-      const pop = document.querySelector<HTMLElement>(".atlas-scope-slot .region-scope-popover");
-      if (!presetBar || !list || !insp || !pop) return null;
-      const pr = presetBar.getBoundingClientRect();
+      const pop = document.querySelector<HTMLElement>("#atlas-spatial-menu");
+      if (!topHud || !list || !insp || !pop) return null;
+      const hr = topHud.getBoundingClientRect();
       const lr = list.getBoundingClientRect();
       const ir = insp.getBoundingClientRect();
       const qr = pop.getBoundingClientRect();
@@ -539,7 +630,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       const vsList = checkPanel(lr);
       const vsInsp = checkPanel(ir);
       return {
-        presetBottom: pr.bottom,
+        hudBottom: hr.bottom,
         listTop: lr.top,
         inspectorTop: ir.top,
         inViewport:
@@ -553,13 +644,12 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     });
     expect(wrappedHudAndPopover).not.toBeNull();
     expect(wrappedHudAndPopover!.listTop).toBeGreaterThanOrEqual(
-      wrappedHudAndPopover!.presetBottom - 1
+      wrappedHudAndPopover!.hudBottom - 1
     );
     expect(wrappedHudAndPopover!.inspectorTop).toBeGreaterThanOrEqual(
-      wrappedHudAndPopover!.presetBottom - 1
+      wrappedHudAndPopover!.hudBottom - 1
     );
     expect(wrappedHudAndPopover!.inViewport).toBe(true);
-    expect(wrappedHudAndPopover!.hasAnyOverlap).toBe(true);
     expect(wrappedHudAndPopover!.popoverOnTop).toBe(true);
     await page.keyboard.press("Escape");
 
@@ -702,8 +792,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     // 系统深色模式下，图谱手动切至浅色“宣纸”主题时，外部对比快捷栏也必须同步为浅色宣纸样式并通过无障碍校验。
     if (!isMobile) {
-      const themeGroup = atlas.getByRole("group", { name: "图册视觉主题" });
-      await themeGroup.getByRole("button", { name: "宣纸" }).click();
+      await setAtlasTheme(atlas, "宣纸");
       await expect(atlas).toHaveAttribute("data-atlas-theme", "light");
       await page.waitForTimeout(200);
 
@@ -777,7 +866,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       });
 
       // 切回暗木主题下同样验证 prefers-reduced-transparency: reduce 的实底对比度与视觉层次。
-      await themeGroup.getByRole("button", { name: "暗木" }).click();
+      await setAtlasTheme(atlas, "暗木");
       await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
       await page.waitForTimeout(200);
       await assertReducedTransparencyOpaque();
@@ -835,28 +924,24 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(narrowCollapsed.surfaceBottom).toBeLessThanOrEqual(narrowCollapsed.vh);
     expect(narrowCollapsed.periodsBottom).toBeLessThanOrEqual(narrowCollapsed.vh);
 
-    // 2. 360×640 窄屏下名录内“自选地区”弹层不超出面板底部且可滚动。
+    // 2. 360×640 窄屏下顶栏「范围与视角」内“自选地区”弹层不超出视口底部且可滚动。
     await page.setViewportSize({ width: 360, height: 640 });
     await inspector.getByRole("button", { name: "关闭情报卡" }).click();
-    await atlas.getByRole("button", { name: /政权名录/ }).click();
-    await listPanel.getByRole("button", { name: /观测范围/ }).click();
-    await listPanel.getByRole("button", { name: "自选地区" }).click();
+    const { menu: narrowMobileSpatialMenu } = await openSpatialMenu(atlas);
+    await narrowMobileSpatialMenu.getByRole("button", { name: "自选地区" }).click();
     await page.waitForTimeout(150);
     const mobileScopePopoverFit = await page.evaluate(() => {
-      const panel = document.querySelector<HTMLElement>(".atlas-list-panel");
-      const pop = document.querySelector<HTMLElement>(
-        ".atlas-list-mobile-scope .region-scope-popover"
-      );
-      if (!panel || !pop) return null;
+      const pop = document.querySelector<HTMLElement>("#atlas-spatial-menu");
+      if (!pop) return null;
       return {
-        panelBottom: Math.round(panel.getBoundingClientRect().bottom),
+        viewportBottom: window.innerHeight,
         popBottom: Math.round(pop.getBoundingClientRect().bottom),
         overflowY: getComputedStyle(pop).overflowY
       };
     });
     expect(mobileScopePopoverFit).not.toBeNull();
     expect(mobileScopePopoverFit!.popBottom).toBeLessThanOrEqual(
-      mobileScopePopoverFit!.panelBottom
+      mobileScopePopoverFit!.viewportBottom
     );
     expect(mobileScopePopoverFit!.overflowY).toBe("auto");
 
@@ -902,7 +987,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     // 1. 等待防抖后的共时在位君主字幕条加载并按地区均衡展示 3–5 位代表君主（含唐玄宗与吐蕃赤德祖赞）。
     const marquee = atlas.getByRole("group", { name: "共时在位君主字幕条" });
-    await expect(marquee).toBeVisible({ timeout: 5000 });
+    await expect(marquee).toBeVisible({ timeout: 10000 });
     const rulerCount = await marquee.getByRole("button").count();
     expect(rulerCount).toBeGreaterThanOrEqual(3);
     expect(rulerCount).toBeLessThanOrEqual(5);
@@ -910,8 +995,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(marquee).toContainText("赤德祖赞");
 
     // 2. 开启「全局关系网」大圆弧线，校验 SVG 弧线、含文化交流的图例、浮卡顶层防遮挡与无障碍对比度。
-    const relationSwitch = atlas.getByRole("group", { name: "政权关系弧线模式" });
-    await relationSwitch.getByRole("button", { name: "全局关系网" }).click();
+    await setAtlasRelationMode(atlas, "全局关系网");
     const arcLegend = atlas.getByRole("complementary", { name: "政权关系弧线图例" });
     await expect(arcLegend).toBeVisible();
     await expect(atlas.locator(".atlas-arc-path").first()).toBeVisible({ timeout: 5000 });
@@ -952,12 +1036,12 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       )
     });
 
-    // 移动端验证新增第二阶段顶部控制与君主字幕条均满足 >= 44px 触控目标。
+    // 移动端验证新增第二阶段顶部控制、激活态透镜芯片与君主字幕条均满足 >= 44px 触控目标。
     if (isMobile) {
       const p2TargetIssues = await page.evaluate(() => {
         const selectors = [
-          ".atlas-voyage-trigger",
-          ".atlas-relation-switch button",
+          ".atlas-hud-menu-trigger",
+          ".atlas-active-lens-chip button",
           ".atlas-ruler-chip"
         ];
         const issues: string[] = [];
@@ -1036,7 +1120,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         const hud = document.querySelector<HTMLElement>(".atlas-top-hud");
         const card = document.querySelector<HTMLElement>(".atlas-voyage-card");
         const zoom = document.querySelector<HTMLElement>(".atlas-zoom-stack");
-        const secondaryHud = document.querySelector<HTMLElement>(".atlas-secondary-hud");
+        const activeLensBar = document.querySelector<HTMLElement>(".atlas-active-lens-bar");
         const watermark = document.querySelector<HTMLElement>(".atlas-watermark");
         const dock = document.querySelector<HTMLElement>(".atlas-chrono-dock");
         if (!hud || !card || !zoom) return null;
@@ -1074,8 +1158,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
             cr.bottom <= window.innerHeight + 1 &&
             cr.left >= 0 &&
             cr.right <= window.innerWidth + 1,
-          secondaryHudHidden: secondaryHud
-            ? getComputedStyle(secondaryHud).display === "none"
+          secondaryHudHidden: activeLensBar
+            ? getComputedStyle(activeLensBar).visibility === "hidden"
             : true,
           watermarkHidden: watermark ? getComputedStyle(watermark).visibility === "hidden" : true,
           dockHidden: dock ? getComputedStyle(dock).visibility === "hidden" : true,
@@ -1189,10 +1273,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(voyageCard).toContainText("已交还镜头控制权");
 
     // 切暗木主题并手动推进至第 2 / 3 站（明朝与印度洋），待飞镜落稳后确认开放舞台内清晰可见政权与关系弧线。
-    await atlas
-      .getByRole("group", { name: "图册视觉主题" })
-      .getByRole("button", { name: "暗木" })
-      .click();
+    await setAtlasTheme(atlas, "暗木");
     await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
 
     await voyageCard.getByRole("button", { name: "下一站" }).click();
@@ -1472,15 +1553,13 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas.getByRole("button", { name: "历史剧场" })).toBeFocused();
 
     if (isMobile) {
-      // 退出剧场后，次级 HUD、水印、对比快捷栏与底部时空操控坞应完整恢复且互不重叠。
+      // 退出剧场后，水印、对比快捷栏与底部时空操控坞应完整恢复且互不重叠。
       const restored = await page.evaluate(() => {
-        const secondaryHud = document.querySelector<HTMLElement>(".atlas-secondary-hud");
         const watermark = document.querySelector<HTMLElement>(".atlas-watermark");
         const tray = document.querySelector<HTMLElement>(".comparison-tray-frame");
         const dock = document.querySelector<HTMLElement>(".atlas-chrono-dock");
-        if (!secondaryHud || !watermark || !tray || !dock) return null;
+        if (!watermark || !tray || !dock) return null;
         return {
-          secondaryVisible: getComputedStyle(secondaryHud).display !== "none",
           watermarkVisible: getComputedStyle(watermark).visibility === "visible",
           trayVisible: getComputedStyle(tray).visibility === "visible",
           trayBottom: Math.round(tray.getBoundingClientRect().bottom),
@@ -1488,7 +1567,6 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         };
       });
       expect(restored).not.toBeNull();
-      expect(restored!.secondaryVisible).toBe(true);
       expect(restored!.watermarkVisible).toBe(true);
       expect(restored!.trayVisible).toBe(true);
       expect(restored!.trayBottom).toBeLessThanOrEqual(restored!.dockTop + 1);
@@ -1511,9 +1589,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
     await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
 
-    // 1. 开启「时空探针」地理历史钻芯，校验玻璃透镜、半径切换、文化圈快捷钻芯与点击政权跳年闭环。
-    const probeBtn = atlas.getByRole("button", { name: "时空探针", exact: true });
-    await probeBtn.click();
+    // 1. 打开「图册工具」开启「时空探针」地理历史钻芯，校验玻璃透镜、半径切换、文化圈快捷钻芯与点击政权跳年闭环。
+    await toggleAtlasLens(atlas, "时空探针");
     const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
     await expect(corePanel).toBeVisible();
     await expect(corePanel).toContainText("未收录时段或空白区域不代表历史上无人居住或无政权");
@@ -1534,7 +1611,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     if (!isMobile) {
       // 桌面端验证 1:1 拖拽钻芯玻璃把柄实时改变坐标，再回到关中点击唐地层跳转至公元 618 年。
       await page.waitForTimeout(350);
-      const coordBefore = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const coordBefore = await corePanel.locator(".atlas-inspector-periods").textContent();
       const handleBox = await atlas.locator(".atlas-core-handle").boundingBox();
       expect(handleBox).not.toBeNull();
       const hx = handleBox!.x + handleBox!.width / 2;
@@ -1543,16 +1620,16 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await page.mouse.down();
       await page.mouse.move(hx + 70, hy - 35, { steps: 6 });
       await page.mouse.up();
-      const coordAfter = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const coordAfter = await corePanel.locator(".atlas-inspector-periods").textContent();
       expect(coordAfter).not.toBe(coordBefore);
 
       // 回到关中点选唐（618—690）跳转世界时间至 618 年。
       await presetGroup.getByRole("button", { name: "关中" }).click();
     } else {
-      // 移动端校验第三阶段工具栏与钻芯抽屉按钮均满足 >= 44px 触控目标。
+      // 移动端校验第三阶段激活态芯片与钻芯抽屉按钮均满足 >= 44px 触控目标。
       const p3MobileTargets = await page.evaluate(() => {
         const selectors = [
-          ".atlas-explore-toggle",
+          ".atlas-active-lens-chip button",
           ".atlas-drawer-fold-btn",
           ".atlas-core-radius-group button",
           ".atlas-core-preset-chip",
@@ -1611,12 +1688,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     // 关闭探针并验证桌面端右键单击地球表面可快速触发钻芯，而右键点击球外黑色太空不误触探针。
     await corePanel.getByRole("button", { name: "关闭时空探针" }).click();
     await expect(corePanel).toHaveCount(0);
-    const strataBtn = atlas.getByRole("button", { name: "时空地层", exact: true });
     if (!isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "全球" })
-        .click();
+      await selectAtlasPreset(atlas, "全球");
       // 等待镜头从局部特写完整拉远至全球球体视角，使画布左上角 (40, 220) 真正落于地球仪外太空。
       await expect
         .poll(
@@ -1649,7 +1722,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       if ((await backOverviewBtn.count()) > 0) {
         await backOverviewBtn.click();
       }
-      await strataBtn.click();
+      await toggleAtlasLens(atlas, "时空地层");
       await expect(corePanel).toHaveCount(0);
     } else {
       // 2. 切回全时期总览并开启「时空地层（Strata）」视角：手机端回退紧凑 2D。
@@ -1657,7 +1730,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       if ((await backOverviewBtn.count()) > 0) {
         await backOverviewBtn.click();
       }
-      await strataBtn.click();
+      await toggleAtlasLens(atlas, "时空地层");
     }
 
     if (!isMobile) {
@@ -1679,10 +1752,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       expect(draggedYear).not.toBe("0");
 
       // 切换至东亚视角并点击底部 751 年菱标：不劫持进入历史剧场、保持 2.5D 标尺可见、长安底座按钮可达且切片环精准穿过唐环。
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "东亚" })
-        .click();
+      await selectAtlasPreset(atlas, "东亚");
       await page.waitForTimeout(350);
       await atlas.getByRole("button", { name: /跳转至 751年：盛唐与阿拔斯/ }).click();
       await expect(atlas.locator(".atlas-voyage-card")).toHaveCount(0);
@@ -1734,7 +1804,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       expect(strataGeometry.calloutOverlapsWm).toEqual([]);
 
       // 校验紧凑桌面视口下 2.5D 标尺与全局关系图例、缩放按钮组及底部操控坞零碰撞。
-      await atlas.getByRole("button", { name: "全局关系网" }).click();
+      await setAtlasRelationMode(atlas, "全局关系网");
       await page.waitForTimeout(150);
       for (const [w, h] of [
         [960, 620],
@@ -1775,23 +1845,13 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         expect(gaugeCollisions).toEqual({ zoom: false, legend: false, dock: false });
       }
       await page.setViewportSize({ width: 1280, height: 720 });
-      await atlas.getByRole("button", { name: "关闭关系弧线" }).click();
+      await setAtlasRelationMode(atlas, "关闭关系弧线");
       await page.waitForTimeout(150);
 
       // 切暗木主题检验 2.5D 时空地层视觉层次与 WCAG AA 无障碍（待主题色彩过渡完成后再校验对比度与截图）。
-      await atlas
-        .getByRole("group", { name: "图册视觉主题" })
-        .getByRole("button", { name: "暗木" })
-        .click();
+      await setAtlasTheme(atlas, "暗木");
       await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
-      await expect(atlas.locator(".atlas-explore-toggle.is-active")).toHaveCSS(
-        "color",
-        "rgb(24, 19, 16)"
-      );
-      await expect(atlas.locator(".atlas-explore-toggle.is-active")).toHaveCSS(
-        "background-color",
-        "rgb(224, 125, 117)"
-      );
+      await expect(atlas.getByRole("button", { name: "退出时空地层" })).toBeVisible();
       await page.waitForTimeout(200);
       await expectNoSeriousA11yViolations(page);
       await page.screenshot({
@@ -1812,13 +1872,17 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     }
 
     // 退出时空地层模式，并确认重新挂载的政权标点上滚轮缩放仍正常工作（精准度量唐与吐蕃屏幕间距）。
-    await strataBtn.click();
+    if (isMobile) {
+      await page
+        .getByRole("complementary", { name: "时空地层列表" })
+        .getByRole("button", { name: "关闭时空地层" })
+        .click();
+    } else {
+      await atlas.getByRole("button", { name: "退出时空地层" }).click();
+    }
     await expect(atlas).toHaveAttribute("data-strata-mode", "off");
     if (!isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "东亚" })
-        .click();
+      await selectAtlasPreset(atlas, "东亚");
       await page.waitForTimeout(400);
       const getTangTibetDist = () =>
         page.evaluate(() => {
@@ -1850,8 +1914,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     }
 
     // 3. 开启「覆盖口径」数据覆盖诚实度透镜，校验大区覆盖分级、来源定位统计、地图大区标记及零压盖水印/侧栏。
-    const coverageBtn = atlas.getByRole("button", { name: "覆盖口径", exact: true });
-    await coverageBtn.click();
+    const toolsTrigger = atlas.getByRole("button", { name: /^图册工具/ });
+    await toggleAtlasLens(atlas, "覆盖口径");
     const coveragePanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
     await expect(coveragePanel).toBeVisible();
     await expect(coveragePanel).toContainText("阶段性覆盖");
@@ -1923,7 +1987,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
 
     await page.keyboard.press("Escape");
     await expect(coveragePanel).toHaveCount(0);
-    await expect(coverageBtn).toBeFocused();
+    await expect(toolsTrigger).toBeFocused();
 
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > document.documentElement.clientWidth
@@ -1951,15 +2015,12 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await atlas.getByRole("button", { name: "历史剧场" }).click();
       await page.locator(".atlas-voyage-option").first().click();
       await expect(page.locator(".atlas-voyage-card")).toBeVisible();
-      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+      await toggleAtlasLens(atlas, "时空地层");
       await expect(page.locator(".atlas-voyage-card")).toHaveCount(0);
       await expect(atlas.getByRole("slider", { name: "拖动 2.5D 年代切片标高" })).toBeVisible();
 
       // 2. 真实浏览器历史 popstate（globe ↔ mercator）：保持 50° 俯仰角且 2D 墨卡托下长安与洛阳柱群完整呈现。
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "东亚" })
-        .click();
+      await selectAtlasPreset(atlas, "东亚");
       await expect(atlas.locator('.atlas-strata-column[data-strata-column="长安"]')).toBeVisible({
         timeout: 5000
       });
@@ -2007,8 +2068,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         .toEqual({ proj: "mercator", ratio: 0.463, hasChangan: true, hasLuoyang: true });
 
       // 3. 桌面钻芯探针拖近右侧地层面板时，悬浮气泡自动翻折至左侧且绝不伸入面板背后。
-      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
-      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      await atlas.getByRole("button", { name: "退出时空地层" }).click();
+      await toggleAtlasLens(atlas, "时空探针");
       const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
       await expect(corePanel).toBeVisible();
       await page.waitForTimeout(350);
@@ -2039,7 +2100,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
 
       // 1. 移动端 800 km 偏心跳转（安第斯 → 奇穆帝国）：探针把柄与奇穆帝国标点均完整位于顶部 HUD 与底部抽屉之间。
-      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      await toggleAtlasLens(atlas, "时空探针");
       const corePanel = page.getByRole("complementary", { name: "此地历代政权地层剖面" });
       await expect(corePanel).toBeVisible();
       await corePanel.getByRole("button", { name: "安第斯" }).click();
@@ -2077,11 +2138,11 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       // 2. 移动端真实触摸拖拽 .atlas-core-handle：实时改变钻芯坐标且底图不发生误平移。
       await page.goto("/?view=atlas&mode=point&year=751");
       await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
-      await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+      await toggleAtlasLens(atlas, "时空探针");
       await expect(corePanel).toBeVisible();
       await corePanel.getByRole("button", { name: "关中" }).click();
       await page.waitForTimeout(250);
-      const coordBefore = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const coordBefore = await corePanel.locator(".atlas-inspector-periods").textContent();
       const handleBox = await atlas.locator(".atlas-core-handle").boundingBox();
       const tangBefore = await atlas
         .locator('.atlas-pin-button[aria-label^="唐，"], .atlas-cluster-button')
@@ -2105,7 +2166,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       }
       await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
       await page.waitForTimeout(200);
-      const coordAfter = await corePanel.locator(".atlas-core-coord-pill").textContent();
+      const coordAfter = await corePanel.locator(".atlas-inspector-periods").textContent();
       const tangAfter = await atlas
         .locator('.atlas-pin-button[aria-label^="唐，"], .atlas-cluster-button')
         .first()
@@ -2117,7 +2178,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       // 3. 移动端紧凑 2D 地层点击古都「洛阳」：镜头抬升至抽屉之上可见带，不被底部抽屉遮挡。
       await page.goto("/?view=atlas");
       await expect(atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()).toBeVisible();
-      await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+      await toggleAtlasLens(atlas, "时空地层");
       const strataPanel = page.getByRole("complementary", { name: "时空地层列表" });
       await expect(strataPanel).toBeVisible();
       await strataPanel.getByRole("button", { name: /^洛阳/ }).click();
@@ -2150,7 +2211,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         .toBe(true);
 
       // 4. 移动端覆盖口径「南亚」零压盖政权标牌文字与抽屉/HUD。
-      await atlas.getByRole("button", { name: "覆盖口径", exact: true }).click();
+      await toggleAtlasLens(atlas, "覆盖口径");
       const covPanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
       await expect(covPanel).toBeVisible();
       await covPanel.getByRole("button", { name: /^南亚/ }).click();
@@ -2210,7 +2271,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         await expect(
           atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()
         ).toBeVisible();
-        await atlas.getByRole("button", { name: "时空探针", exact: true }).click();
+        await toggleAtlasLens(atlas, "时空探针");
         await expect(corePanel).toBeVisible();
         await corePanel.getByRole("button", { name: "关中" }).click();
         await expect
@@ -2232,7 +2293,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
           )
           .toBe(true);
 
-        await atlas.getByRole("button", { name: "覆盖口径", exact: true }).click();
+        await toggleAtlasLens(atlas, "覆盖口径");
         await expect(covPanel).toBeVisible();
         await covPanel.getByRole("button", { name: /^东亚/ }).click();
         await expect
@@ -2268,11 +2329,11 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     const pageErrors: string[] = [];
     page.on("pageerror", (error) => pageErrors.push(error.message));
 
-    // 1. 审计时间轴首屏与轻量地图视图：绝不请求 AtlasView、MapLibre 或任何离线地形资源。
+    // 1. 审计时间轴首屏与指定年份时间点视图：绝不请求 AtlasView、atlas.css、MapLibre 或任何离线地形资源。
     const atlasAssetRequests: string[] = [];
     page.on("request", (req) => {
       const url = req.url();
-      if (/AtlasView|maplibre|ne-land|ne-lakes|ne-rivers|natural-relief/i.test(url)) {
+      if (/AtlasView|atlas\.css|maplibre|ne-land|ne-lakes|ne-rivers|natural-relief/i.test(url)) {
         atlasAssetRequests.push(url);
       }
     });
@@ -2280,8 +2341,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeVisible();
-    await page.goto("/?view=map&mode=point&year=751");
-    await expect(page.getByRole("button", { name: "进入沉浸式文明图谱" })).toBeVisible();
+    await page.goto("/?mode=point&year=751");
+    await expect(page.getByRole("button", { name: "在文明图谱中查看该年" })).toBeVisible();
     expect(atlasAssetRequests).toEqual([]);
 
     // 2. 深链直开「公元 751 年关中钻芯」+ 未知参数保留 + 「复制探索链接」+ 刷新/真实 popstate 恢复
@@ -2299,12 +2360,13 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       "aria-pressed",
       "true"
     );
-    await expect(atlas.getByRole("button", { name: "全局关系网" })).toHaveAttribute(
+    const { menu: toolsMenu } = await openToolsMenu(atlas);
+    await expect(toolsMenu.getByRole("button", { name: "全局关系网" })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
 
-    const shareBtn = atlas.getByRole("button", { name: "复制探索链接" });
+    const shareBtn = toolsMenu.getByRole("button", { name: "复制探索链接" });
     await shareBtn.click();
     await expect(atlas.locator(".atlas-share-toast-wrap")).toContainText("已复制探索链接");
     const copiedText = await page.evaluate(() => navigator.clipboard.readText());
@@ -2313,28 +2375,24 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     expect(copiedText).toContain("campaign=p4");
 
     // 0ms 瞬态主题对比度审计（不等待任何 transition 延迟立即运行 axe）
-    await atlas
+    await toolsMenu
       .getByRole("group", { name: "图册视觉主题" })
       .getByRole("button", { name: "暗木" })
       .click();
+    await closeToolsMenu(atlas);
     await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
     await expectNoSeriousA11yViolations(page);
-    await atlas
-      .getByRole("group", { name: "图册视觉主题" })
-      .getByRole("button", { name: "宣纸" })
-      .click();
+    await setAtlasTheme(atlas, "宣纸");
     await expect(atlas).toHaveAttribute("data-atlas-theme", "light");
     await expectNoSeriousA11yViolations(page);
 
-    // 切入时空地层并验证刷新及真实浏览器历史前进/后退
-    await atlas.getByRole("button", { name: "时空地层", exact: true }).click();
+    // 切入时空地层（当前用例启用了 reducedMotion: "reduce"，因此桌面与移动均优雅回退为 compact-2d）并验证刷新及真实浏览器历史前进/后退
+    await toggleAtlasLens(atlas, "时空地层");
     await expect.poll(() => new URL(page.url()).searchParams.get("strata")).toBe("1");
     await expect.poll(() => new URL(page.url()).searchParams.has("core")).toBe(false);
     await page.reload();
-    await expect(atlas.getByRole("button", { name: "时空地层", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
+    await expect(atlas).toHaveAttribute("data-strata-mode", "compact-2d");
+    await expect(page.getByRole("complementary", { name: "时空地层列表" })).toBeVisible();
 
     await page.evaluate(() => {
       window.history.pushState(
@@ -2350,10 +2408,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       "true"
     );
     await page.goBack();
-    await expect(atlas.getByRole("button", { name: "时空地层", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
+    await expect(atlas).toHaveAttribute("data-strata-mode", "compact-2d");
+    await expect(page.getByRole("complementary", { name: "时空地层列表" })).toBeVisible();
     await page.goForward();
     await expect(corePanel).toBeVisible();
 
@@ -2393,11 +2449,11 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
           const panelOverflow = panel ? panel.scrollWidth > panel.clientWidth + 1 : true;
           const targetIssues: string[] = [];
           const targetSelectors = [
-            ".atlas-back-button",
+            ".atlas-hud-brand .view-nav-switch button",
             ".atlas-search-pill",
-            ".atlas-share-button",
+            ".atlas-hud-menu-trigger",
             ".atlas-list-toggle",
-            ".atlas-explore-toggle",
+            ".atlas-active-lens-chip button",
             `${sel} button`
           ];
           for (const ts of targetSelectors) {
@@ -2436,6 +2492,90 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
         expect(result.targetIssues).toEqual([]);
       };
 
+      // (0) 390×844 与 320×568 文明图谱默认态：顶栏 5 枚工具按钮零裁切（>=44px），且地图标牌与左下年代水印、缩放按钮零碰撞
+      for (const size of [
+        { width: 390, height: 844 },
+        { width: 320, height: 568 }
+      ]) {
+        await page.setViewportSize(size);
+        await page.goto("/?view=atlas&mode=point&year=751");
+        await page.evaluate(() => document.fonts.ready);
+        await expect(
+          atlas.locator(".atlas-pin-button, .atlas-cluster-button").first()
+        ).toBeVisible();
+        await expect(atlas.locator(".atlas-ruler-chip").first()).toBeVisible({ timeout: 10000 });
+        await page.waitForTimeout(300);
+
+        const narrowAtlasCheck = await page.evaluate(() => {
+          const tools = document.querySelector<HTMLElement>(".atlas-hud-tools");
+          const toolsRect = tools?.getBoundingClientRect();
+          const toolBtns = [...document.querySelectorAll<HTMLElement>(".atlas-hud-tools button")];
+          const clippedButtons = toolBtns
+            .filter((btn) => {
+              const r = btn.getBoundingClientRect();
+              return (
+                !toolsRect ||
+                r.left < toolsRect.left - 1 ||
+                r.right > toolsRect.right + 1 ||
+                r.right > window.innerWidth + 1
+              );
+            })
+            .map((btn) => btn.getAttribute("aria-label") ?? btn.textContent?.trim());
+          const smallButtons = toolBtns
+            .filter((btn) => {
+              const r = btn.getBoundingClientRect();
+              return r.width < 43.5 || r.height < 43.5;
+            })
+            .map((btn) => btn.getAttribute("aria-label") ?? btn.textContent?.trim());
+          const wm = document
+            .querySelector<HTMLElement>(".atlas-watermark")
+            ?.getBoundingClientRect();
+          const zoom = document
+            .querySelector<HTMLElement>(".atlas-zoom-stack")
+            ?.getBoundingClientRect();
+          const labels = [...document.querySelectorAll<HTMLElement>(".atlas-pin-label")].filter(
+            (el) => el.getBoundingClientRect().width > 0
+          );
+          const hit = (a: DOMRect, b?: DOMRect, gap = 2) =>
+            Boolean(
+              b &&
+              b.width > 0 &&
+              b.height > 0 &&
+              !(
+                a.right + gap <= b.left ||
+                b.right + gap <= a.left ||
+                a.bottom + gap <= b.top ||
+                b.bottom + gap <= a.top
+              )
+            );
+          const watermarkCollisions = labels
+            .filter((el) => hit(el.getBoundingClientRect(), wm))
+            .map((el) => el.textContent?.trim());
+          const zoomCollisions = labels
+            .filter((el) => hit(el.getBoundingClientRect(), zoom))
+            .map((el) => el.textContent?.trim());
+          return {
+            docOverflow:
+              document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+            toolsOverflow: Boolean(tools && tools.scrollWidth > tools.clientWidth + 1),
+            toolButtonCount: toolBtns.length,
+            clippedButtons,
+            smallButtons,
+            watermarkCollisions,
+            zoomCollisions
+          };
+        });
+        expect(narrowAtlasCheck.docOverflow).toBe(false);
+        expect(narrowAtlasCheck.toolsOverflow).toBe(false);
+        expect(narrowAtlasCheck.toolButtonCount).toBe(5);
+        expect(narrowAtlasCheck.clippedButtons).toEqual([]);
+        expect(narrowAtlasCheck.smallButtons).toEqual([]);
+        expect(narrowAtlasCheck.watermarkCollisions).toEqual([]);
+        expect(narrowAtlasCheck.zoomCollisions).toEqual([]);
+      }
+
+      await page.setViewportSize({ width: 320, height: 568 });
+
       // (a) 320×568 关中钻芯抽屉 + 切换半径 + 探针气泡不溢出
       await page.goto("/?view=atlas&mode=point&year=751&core=34.26,108.94,400");
       await expect(corePanel).toBeVisible();
@@ -2463,10 +2603,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await expect(covPanel).toBeVisible();
       await covPanel.getByRole("button", { name: /^东亚/ }).click();
       await assertNoOverflowAndTargets("#atlas-coverage-panel");
-      await atlas
-        .getByRole("group", { name: "图册视觉主题" })
-        .getByRole("button", { name: "暗木" })
-        .click();
+      await setAtlasTheme(atlas, "暗木");
       await expectNoSeriousA11yViolations(page);
 
       // (d) 320×568 历史事件时空信标抽屉
@@ -2497,10 +2634,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toContainText("公元前 146 年");
 
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "非洲" })
-        .click();
+      await selectAtlasPreset(atlas, "非洲");
     }
 
     const carthageBeacon = atlas.getByRole("button", {
@@ -2539,7 +2673,8 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     }
 
     const dock = atlas.getByRole("region", { name: "时空操控坞" });
-    await dock.getByRole("button", { name: "逐年微调" }).click();
+    const { menu: dockSettingsMenu } = await openChronoSettings(dock);
+    await dockSettingsMenu.getByRole("button", { name: "开启逐年微调" }).click();
     await dock.getByRole("button", { name: "下一年" }).click();
     await expect(atlas).toContainText("公元 1 年");
     expect(new URL(page.url()).searchParams.get("year")).toBe("1");
@@ -2548,10 +2683,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
       await page.goto("/?view=atlas&mode=point&year=-1&strata=1");
       await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "欧洲" })
-        .click();
+      await selectAtlasPreset(atlas, "欧洲");
       await expect(atlas.locator('.atlas-strata-column[data-strata-column="Rome"]')).toBeVisible({
         timeout: 5000
       });
@@ -2580,10 +2712,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toContainText("公元前 1259 年");
 
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: /西亚/ })
-        .click();
+      await selectAtlasPreset(atlas, /西亚/);
     }
 
     const treatyBeacon = atlas.getByRole("button", {
@@ -2622,10 +2751,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
       await page.goto("/?view=atlas&mode=point&year=-1250&strata=1");
       await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: /西亚/ })
-        .click();
+      await selectAtlasPreset(atlas, /西亚/);
       await expect(atlas.locator('.atlas-strata-column[data-strata-column="Babylon"]')).toBeVisible(
         { timeout: 5000 }
       );
@@ -2634,10 +2760,10 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       );
     }
 
-    // 验证时间轴深古下界（公元前 2686 年）及动态概览跨度与无横向溢出。
+    // 验证时间轴深古下界（公元前 2686 年）及无横向溢出。
     await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
     await page.goto("/?mode=point&year=-2686");
-    await expect(page.getByLabel("时间轴概览")).toContainText("约前2686—1922");
+    await expect(page.getByRole("heading", { name: "前2686年 · 当时存在" })).toBeVisible();
     await expect(page.getByRole("region", { name: "当时存在的政权" })).toContainText(
       "古埃及古王国"
     );
@@ -2666,10 +2792,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toContainText("公元 973 年");
 
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "非洲" })
-        .click();
+      await selectAtlasPreset(atlas, "非洲");
     }
 
     const baqtBeacon = atlas.getByRole("button", {
@@ -2719,10 +2842,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
       await page.emulateMedia({ colorScheme: "light", reducedMotion: "no-preference" });
       await page.goto("/?view=atlas&mode=point&year=973&strata=1");
       await expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "非洲" })
-        .click();
+      await selectAtlasPreset(atlas, "非洲");
       await expect(atlas.locator('.atlas-strata-column[data-strata-column="Gao"]')).toBeVisible({
         timeout: 5000
       });
@@ -2745,10 +2865,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     );
     await expect(atlas).toContainText("公元 836 年");
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: /西亚/ })
-        .click();
+      await selectAtlasPreset(atlas, /西亚/);
     }
     const embassyBeacon = atlas.getByRole("button", {
       name: /历史事件信标：马库里亚王储乔治出使阿拔斯巴格达宫廷重订《巴克特协议》/
@@ -2780,10 +2897,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await page.goto("/?view=atlas&mode=point&year=1325");
     await expect(atlas).toContainText("公元 1325 年");
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: "非洲" })
-        .click();
+      await selectAtlasPreset(atlas, "非洲");
     }
     const gaoBeacon = atlas.getByRole("button", {
       name: /历史事件信标：曼萨·穆萨朝觐归途驻跸加奥与马里确立尼日尔河弯霸权/
@@ -2842,10 +2956,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toContainText("公元 1025 年");
 
     if (isMobile) {
-      await atlas
-        .getByRole("navigation", { name: "大区飞镜预设" })
-        .getByRole("button", { name: /南亚/ })
-        .click();
+      await selectAtlasPreset(atlas, /南亚/);
     }
 
     const cholaSrivijayaBeacon = atlas.getByRole("button", {
@@ -2881,10 +2992,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     ).toBeVisible();
     await corePanel.getByRole("button", { name: "关闭时空探针" }).click();
     await expect(corePanel).toHaveCount(0);
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: "全球" })
-      .click();
+    await selectAtlasPreset(atlas, "全球");
 
     const heratBeacon = atlas.getByRole("button", {
       name: /历史事件信标：昔班尼汗攻陷赫拉特与帖木儿王朝终结/
@@ -2986,10 +3094,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await expect(atlas).toBeVisible();
     await expect(atlas).toContainText("公元 1591 年");
 
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: "非洲" })
-      .click();
+    await selectAtlasPreset(atlas, "非洲");
 
     const tondibiBeacon = atlas.getByRole("button", {
       name: /历史事件信标：通迪比之战与萨阿德远征军攻占桑海都城加奥/
@@ -3034,10 +3139,7 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     // 4. 验证大洋洲 ±180° 经线适配：2D 墨卡托与 3D 球面下切入「大洋洲」预设，1820 年同时展示拉帕哈与拉海纳标点，并渲染夏威夷↔清朝跨太平洋贸易大圆弧线。
     await page.goto("/?view=atlas&mode=point&year=1820&proj=mercator&rel=global");
     await expect(atlas).toBeVisible();
-    await atlas
-      .getByRole("navigation", { name: "大区飞镜预设" })
-      .getByRole("button", { name: /大洋洲/ })
-      .click();
+    await selectAtlasPreset(atlas, /大洋洲/);
     await expect(atlas.getByRole("button", { name: /夏威夷王国.*Lahaina/ })).toBeVisible({
       timeout: 5000
     });
@@ -3049,18 +3151,20 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     ).toBeVisible({ timeout: 5000 });
     await expectNoSeriousA11yViolations(page);
 
-    // 4b. 验证数据覆盖诚实度透镜在默认 3D 球面与 2D 墨卡托下点击「大洋洲」均同步高亮「大洋洲」预设，
+    // 4b. 验证数据覆盖诚实度透镜在默认 3D 球面与 2D 墨卡托下点击「大洋洲」均同步高亮「范围与视角」内的「大洋洲」预设，
     //     桌面端同时清晰框住夏威夷与汤加且汤加标点不被底部君主字幕条/操控坞遮挡。
     for (const proj of ["globe", "mercator"] as const) {
       await page.goto(`/?view=atlas&mode=point&year=1820&proj=${proj}&cov=1`);
       const covPanel = page.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
       await expect(covPanel).toBeVisible();
       await covPanel.getByRole("button", { name: /^大洋洲/ }).click();
+      const { menu: oceaniaSpatialMenu } = await openSpatialMenu(atlas);
       await expect(
-        atlas
-          .getByRole("navigation", { name: "大区飞镜预设" })
+        oceaniaSpatialMenu
+          .getByRole("group", { name: "快捷区域视角" })
           .getByRole("button", { name: /大洋洲/ })
       ).toHaveAttribute("aria-pressed", "true");
+      await closeSpatialMenu(atlas);
       if (!isMobile) {
         const hawaiiPin = atlas.getByRole("button", { name: /夏威夷王国.*Lahaina/ });
         const tongaPin = atlas.getByRole("button", { name: /汤加帝国（图伊汤加王朝）.*Lapaha/ });

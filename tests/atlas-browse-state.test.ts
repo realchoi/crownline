@@ -93,7 +93,7 @@ describe("文明图谱浏览状态与按需加载", () => {
     const loadGeo = vi.fn(loadGeneratedGeography);
     const loadBnd = vi.fn(loadGeneratedBoundaries);
 
-    const geoHook = renderHook(() => useGeographyData("atlas", "boundaries", loadGeo));
+    const geoHook = renderHook(() => useGeographyData("atlas", loadGeo));
     await waitFor(() => expect(geoHook.result.current.geographyState.status).toBe("ready"));
     expect(loadGeo).toHaveBeenCalledTimes(1);
 

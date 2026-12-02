@@ -152,7 +152,7 @@ describe("commandSearch", () => {
     expect(moments).toHaveLength(CURATED_MOMENTS.length);
     expect(actions).toHaveLength(6);
     expect(actions.map((item) => item.title)).toEqual([
-      "切换到地图视图",
+      "切换到文明图谱",
       "切换到时间轴视图",
       "切换全球已收录",
       "切换中国范围",
@@ -276,10 +276,12 @@ describe("commandSearch", () => {
       true
     );
 
-    const mapActions = searchCommandItems("地图", baseContext).filter(
-      (item) => item.kind === "action"
-    );
-    expect(mapActions.map((item) => item.actionId)).toContain("view-map");
+    for (const keyword of ["地图", "map", "图谱", "atlas", "地球"]) {
+      const atlasActions = searchCommandItems(keyword, baseContext).filter(
+        (item) => item.kind === "action"
+      );
+      expect(atlasActions.map((item) => item.actionId)).toContain("view-atlas");
+    }
 
     const clearActions = searchCommandItems("clear", baseContext).filter(
       (item) => item.kind === "action"
@@ -303,8 +305,8 @@ describe("commandSearch", () => {
     };
 
     expect(COMMAND_QUICK_ACTIONS).toHaveLength(6);
-    expect(applyCommandAction(baseState, "view-map").viewMode).toBe("map");
-    expect(applyCommandAction({ ...baseState, viewMode: "map" }, "view-timeline").viewMode).toBe(
+    expect(applyCommandAction(baseState, "view-atlas").viewMode).toBe("atlas");
+    expect(applyCommandAction({ ...baseState, viewMode: "atlas" }, "view-timeline").viewMode).toBe(
       "timeline"
     );
     expect(applyCommandAction(baseState, "scope-global").regionScope).toEqual({ mode: "global" });

@@ -37,27 +37,27 @@ export interface AtlasPalette {
 
 const MAX_MERCATOR_LAT = 85.05112878;
 
-/** 严格延续 Crownline 宣纸朱砂 / 暗木鎏金设计系统的自然图册色板。 */
+/** 严格延续 Crownline 馆藏素纸朱砂 / 暗木鎏金设计系统的自然图册色板。 */
 export const ATLAS_PALETTES: Record<AtlasTheme, AtlasPalette> = {
   light: {
-    ocean: "#d5e0dd",
-    land: "#efe6d6",
-    coastline: "#8f7e6a",
-    coastlineOpacity: 0.65,
-    lakeFill: "#c8d7d3",
-    lakeLine: "#8ba29e",
-    riverColor: "#668988",
-    riverOpacity: 0.72,
-    graticuleColor: "#74645b",
+    ocean: "#cddce2",
+    land: "#f2ede3",
+    coastline: "#7e7365",
+    coastlineOpacity: 0.72,
+    lakeFill: "#c2d4db",
+    lakeLine: "#7c969f",
+    riverColor: "#557a82",
+    riverOpacity: 0.74,
+    graticuleColor: "#6d6056",
     graticuleOpacity: 0.16,
-    reliefOpacity: 0.9,
-    reliefBrightnessMin: 0.04,
+    reliefOpacity: 0.88,
+    reliefBrightnessMin: 0.06,
     reliefBrightnessMax: 0.99,
-    reliefContrast: 0.07,
-    reliefSaturation: -0.06,
-    skyColor: "#e6e2d7",
-    horizonColor: "#dce4e1",
-    fogColor: "#d5e0dd",
+    reliefContrast: 0.08,
+    reliefSaturation: -0.08,
+    skyColor: "#e8edf0",
+    horizonColor: "#dce5e9",
+    fogColor: "#cddce2",
     boundaryFill: "#8b2f2f",
     boundaryLine: "#6f2020"
   },

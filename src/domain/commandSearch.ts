@@ -12,7 +12,7 @@ import type { HistoricalEntity, Region } from "./types";
 
 /** 快捷面板内置的页面级操作标识。 */
 export type CommandActionId =
-  "view-map" | "view-timeline" | "scope-global" | "scope-china" | "time-all" | "clear-filters";
+  "view-atlas" | "view-timeline" | "scope-global" | "scope-china" | "time-all" | "clear-filters";
 
 export interface CommandQuickAction {
   actionId: CommandActionId;
@@ -23,10 +23,10 @@ export interface CommandQuickAction {
 
 export const COMMAND_QUICK_ACTIONS: readonly CommandQuickAction[] = [
   {
-    actionId: "view-map",
-    title: "切换到地图视图",
-    subtitle: "在世界示意地图上查看政权点位",
-    keywords: ["地图", "map", "视图", "点位", "切换"]
+    actionId: "view-atlas",
+    title: "切换到文明图谱",
+    subtitle: "在沉浸式自然地形地球仪与平面图册上探索政权空间分布",
+    keywords: ["地图", "map", "图谱", "atlas", "地球", "视图", "点位", "切换"]
   },
   {
     actionId: "view-timeline",
@@ -157,7 +157,7 @@ function toMomentItem(moment: CuratedMoment): CommandItem {
     moment,
     title: `${yearLabel} · ${moment.title}`,
     subtitle: moment.subtitle,
-    badge: moment.viewMode === "map" ? "地图切片" : "时间轴切片"
+    badge: moment.viewMode === "atlas" ? "图谱切片" : "时间轴切片"
   };
 }
 
@@ -197,8 +197,8 @@ function toEntityItem(entity: HistoricalEntity, regions: readonly Region[]): Com
 /** 将一条快捷操作应用到浏览状态；保持“清空筛选”不重置探索上下文的约定。 */
 export function applyCommandAction(state: BrowseState, actionId: CommandActionId): BrowseState {
   switch (actionId) {
-    case "view-map":
-      return { ...state, viewMode: "map" };
+    case "view-atlas":
+      return { ...state, viewMode: "atlas" };
     case "view-timeline":
       return { ...state, viewMode: "timeline" };
     case "scope-global":

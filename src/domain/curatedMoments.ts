@@ -50,7 +50,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "青铜晚期三邦",
     subtitle: "商王武丁殷墟鼎盛，同期并立新王国埃及与赫梯帝国（埃赫和约时代）",
     regionScope: { mode: "global" },
-    viewMode: "map",
+    viewMode: "atlas",
     voyage: {
       kicker: "公元前 1250 年 · 青铜时代晚期跨洲共时切片",
       summary:
@@ -151,7 +151,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "汉与贵霜丝路",
     subtitle: "东汉、贵霜、安息与罗马连通陆海丝路，同期并立扶南、阿克苏姆、萨波特克与蒂卡尔",
     regionScope: { mode: "global" },
-    viewMode: "map",
+    viewMode: "atlas",
     voyage: {
       kicker: "公元 100 年 · 欧亚丝路与跨洋并立",
       summary:
@@ -209,7 +209,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "盛唐与阿拔斯",
     subtitle: "唐、吐蕃、阿拔斯哈里发与拜占庭东西并峙",
     regionScope: { mode: "global" },
-    viewMode: "map",
+    viewMode: "atlas",
     voyage: {
       kicker: "公元 751 年 · 欧亚盛世与交锋",
       summary: "从天宝十年的长安启程，依次巡览东亚朝贡交流、西南吐蕃南诏格局及欧亚西端帝国。",
@@ -278,7 +278,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "撒哈拉与尼罗河",
     subtitle: "加纳、加奥连通跨撒哈拉金道，法蒂玛开罗与马库里亚续行《巴克特协议》",
     regionScope: { mode: "global" },
-    viewMode: "map",
+    viewMode: "atlas",
     voyage: {
       kicker: "公元 973 年 · 跨撒哈拉—尼罗河走廊共时切片",
       summary:
@@ -331,7 +331,7 @@ export const CURATED_MOMENTS: readonly CuratedMoment[] = [
     title: "欧亚大变局",
     subtitle: "元朝建号，南宋、德里苏丹国、马蓬古布韦与欧洲诸国同现",
     regionScope: { mode: "global" },
-    viewMode: "map",
+    viewMode: "atlas",
     voyage: {
       kicker: "公元 1271 年 · 陆海格局重构",
       summary: "自草原上都与临安对峙出发，经德里、吴哥与苏门答腊，远眺印度洋黄金贸易与欧洲诸国。",

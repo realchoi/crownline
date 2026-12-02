@@ -1,37 +1,31 @@
-import { useEffect, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, type Ref } from "react";
 
 import { formatPeriods } from "../../domain/chronology";
 import { DISPLAY_CATEGORY_NAMES, GEOGRAPHIC_ROLE_NAMES } from "../../domain/displayLabels";
 import { formatEntityNameWithLocal } from "../../domain/entityNames";
 import type { MapPoint } from "../../domain/mapSnapshots";
-import type { RegionScope } from "../../domain/regionScope";
 import type { CategoryFilter } from "../../domain/selectors";
-import type {
-  DisplayCategory,
-  GeographicCoordinates,
-  HistoricalEntity,
-  Region
-} from "../../domain/types";
+import type { DisplayCategory, GeographicCoordinates, HistoricalEntity } from "../../domain/types";
 import { CategoryFilterControl } from "../CategoryFilterControl";
 import { ComparisonToggle } from "../ComparisonToggle";
 import { EntityLocalName } from "../EntityLocalName";
-import { RegionScopePopover } from "../RegionScopePopover";
 
 export interface AtlasListPanelProps {
   open: boolean;
   points: readonly MapPoint[];
   missingEntities: readonly HistoricalEntity[];
-  regions: Region[];
-  regionScope: RegionScope;
-  isMobile: boolean;
   category: CategoryFilter;
   query: string;
   comparisonEntityIds: readonly string[];
   inspectedEntityId: string | null;
+  highlightedPointId?: string | null;
+  /** 当前画布视野内可见政权 ID 集合；存在视野外政权时自动按视野内外清晰分区。 */
+  visibleEntityIds?: ReadonlySet<string> | null;
   isOverview: boolean;
-  onRegionScopeChange: (scope: RegionScope) => void;
+  scrollContainerRef?: Ref<HTMLDivElement>;
   onCategoryChange: (category: CategoryFilter) => void;
   onClearAdditionalFilters: () => void;
+  onHighlightPoint?: (pointId: string | null) => void;
   onFocusPolity: (
     entityId: string,
     coordinates?: GeographicCoordinates,
@@ -62,24 +56,24 @@ const ROLE_ORDER = {
 } as const;
 
 /**
- * 与图谱画布等价的键盘与辅助技术政权名录面板：
- * 支持筛选类别、定位飞镜、打开时空情报卡、加入对比和进入完整考据档案。
+ * 与文明图谱画布等价的键盘与辅助技术政权名录面板：
+ * 支持视野内外分组、筛选类别、定位飞镜、打开时空情报卡、加入对比和进入完整考据档案。
  */
 export function AtlasListPanel({
   open,
   points,
   missingEntities,
-  regions,
-  regionScope,
-  isMobile,
   category,
   query,
   comparisonEntityIds,
   inspectedEntityId,
+  highlightedPointId = null,
+  visibleEntityIds = null,
   isOverview,
-  onRegionScopeChange,
+  scrollContainerRef,
   onCategoryChange,
   onClearAdditionalFilters,
+  onHighlightPoint,
   onFocusPolity,
   onOpenDetail,
   onToggleComparison,
@@ -127,9 +121,92 @@ export function AtlasListPanel({
       });
   }, [points]);
 
+  const viewportGroups = useMemo(() => {
+    if (!visibleEntityIds) return null;
+    const inView: PolityListEntry[] = [];
+    const outOfView: PolityListEntry[] = [];
+    for (const entry of entries) {
+      if (visibleEntityIds.has(entry.entity.id)) {
+        inView.push(entry);
+      } else {
+        outOfView.push(entry);
+      }
+    }
+    return { inView, outOfView };
+  }, [entries, visibleEntityIds]);
+
   if (!open) return null;
 
   const hasAdditionalFilters = Boolean(query.trim()) || category !== "all";
+  const showViewportSplit = Boolean(viewportGroups && viewportGroups.outOfView.length > 0);
+
+  const renderPolityRows = (groupEntries: PolityListEntry[], outOfView = false) => (
+    <ul className={`atlas-polity-list${outOfView ? " is-out-of-view" : ""}`}>
+      {groupEntries.map(({ entity, primaryPoint, pointCount }) => {
+        const selected = comparisonEntityIds.includes(entity.id);
+        const inspected = inspectedEntityId === entity.id;
+        const highlighted = highlightedPointId === primaryPoint.snapshot.id;
+        return (
+          <li
+            key={entity.id}
+            className={`atlas-polity-row${inspected ? " is-inspected" : ""}${selected ? " is-compared" : ""}${highlighted ? " is-highlighted" : ""}`}
+            onMouseEnter={() => onHighlightPoint?.(primaryPoint.snapshot.id)}
+            onMouseLeave={() => onHighlightPoint?.(null)}
+            onFocus={() => onHighlightPoint?.(primaryPoint.snapshot.id)}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) onHighlightPoint?.(null);
+            }}
+          >
+            <button
+              type="button"
+              className="atlas-polity-locate"
+              onClick={() =>
+                onFocusPolity(
+                  entity.id,
+                  primaryPoint.snapshot.coordinates,
+                  primaryPoint.snapshot.id
+                )
+              }
+            >
+              <span
+                className={`atlas-polity-dot is-${entity.displayCategory}`}
+                aria-hidden="true"
+              />
+              <span className="atlas-polity-copy">
+                <strong>{entity.names.primary}</strong>
+                <EntityLocalName names={entity.names} className="atlas-polity-local" />
+                <span className="atlas-polity-meta">
+                  {primaryPoint.snapshot.placeName} ·{" "}
+                  {GEOGRAPHIC_ROLE_NAMES[primaryPoint.snapshot.role]}
+                  {pointCount > 1 ? `（共 ${pointCount} 处）` : ""}
+                </span>
+                <span className="atlas-polity-years">
+                  {formatPeriods(entity.existencePeriods, entity.displayRangeOverride)} ·{" "}
+                  {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
+                </span>
+              </span>
+            </button>
+            <div className="atlas-polity-actions">
+              <button
+                type="button"
+                className="atlas-polity-detail-btn"
+                aria-label={`查看${entity.names.primary}完整详情`}
+                onClick={() => onOpenDetail(entity.id)}
+              >
+                档案
+              </button>
+              <ComparisonToggle
+                entityName={formatEntityNameWithLocal(entity.names)}
+                selected={selected}
+                disabled={comparisonEntityIds.length >= 2 && !selected}
+                onToggle={() => onToggleComparison(entity.id)}
+              />
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
 
   return (
     <aside
@@ -144,12 +221,9 @@ export function AtlasListPanel({
       }}
     >
       <header className="atlas-list-header">
-        <div>
-          <span className="atlas-list-kicker">等价列表视图</span>
-          <h2>
-            政权名录<span>{entries.length} 个已定位</span>
-          </h2>
-        </div>
+        <h2>
+          政权名录<span>{entries.length} 个已定位</span>
+        </h2>
         <button
           ref={closeButtonRef}
           type="button"
@@ -162,15 +236,6 @@ export function AtlasListPanel({
       </header>
 
       <div className="atlas-list-filters">
-        {isMobile && (
-          <div className="atlas-list-mobile-scope">
-            <RegionScopePopover
-              regions={regions}
-              scope={regionScope}
-              onChange={onRegionScopeChange}
-            />
-          </div>
-        )}
         <CategoryFilterControl value={category} showSwatches onChange={onCategoryChange} />
         {hasAdditionalFilters && (
           <div className="atlas-list-filter-bar">
@@ -182,66 +247,27 @@ export function AtlasListPanel({
         )}
       </div>
 
-      <div className="atlas-list-scroll">
+      <div ref={scrollContainerRef} className="atlas-list-scroll">
         {entries.length > 0 ? (
-          <ul className="atlas-polity-list">
-            {entries.map(({ entity, primaryPoint, pointCount }) => {
-              const selected = comparisonEntityIds.includes(entity.id);
-              const inspected = inspectedEntityId === entity.id;
-              return (
-                <li
-                  key={entity.id}
-                  className={`atlas-polity-row${inspected ? " is-inspected" : ""}${selected ? " is-compared" : ""}`}
-                >
-                  <button
-                    type="button"
-                    className="atlas-polity-locate"
-                    onClick={() =>
-                      onFocusPolity(
-                        entity.id,
-                        primaryPoint.snapshot.coordinates,
-                        primaryPoint.snapshot.id
-                      )
-                    }
-                  >
-                    <span
-                      className={`atlas-polity-dot is-${entity.displayCategory}`}
-                      aria-hidden="true"
-                    />
-                    <span className="atlas-polity-copy">
-                      <strong>{entity.names.primary}</strong>
-                      <EntityLocalName names={entity.names} className="atlas-polity-local" />
-                      <span className="atlas-polity-meta">
-                        {primaryPoint.snapshot.placeName} ·{" "}
-                        {GEOGRAPHIC_ROLE_NAMES[primaryPoint.snapshot.role]}
-                        {pointCount > 1 ? `（共 ${pointCount} 处）` : ""}
-                      </span>
-                      <span className="atlas-polity-years">
-                        {formatPeriods(entity.existencePeriods, entity.displayRangeOverride)} ·{" "}
-                        {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
-                      </span>
-                    </span>
-                  </button>
-                  <div className="atlas-polity-actions">
-                    <button
-                      type="button"
-                      className="atlas-polity-detail-btn"
-                      aria-label={`查看${entity.names.primary}完整详情`}
-                      onClick={() => onOpenDetail(entity.id)}
-                    >
-                      档案
-                    </button>
-                    <ComparisonToggle
-                      entityName={formatEntityNameWithLocal(entity.names)}
-                      selected={selected}
-                      disabled={comparisonEntityIds.length >= 2 && !selected}
-                      onToggle={() => onToggleComparison(entity.id)}
-                    />
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+          showViewportSplit && viewportGroups ? (
+            <>
+              <h3 className="atlas-list-group-heading">
+                视野内<span>{viewportGroups.inView.length} 个</span>
+              </h3>
+              {viewportGroups.inView.length > 0 ? (
+                renderPolityRows(viewportGroups.inView)
+              ) : (
+                <p className="atlas-list-group-note">当前视野内没有政权点位。</p>
+              )}
+              <h3 className="atlas-list-group-heading">
+                视野外<span>{viewportGroups.outOfView.length} 个</span>
+              </h3>
+              <p className="atlas-list-group-note">当前视野未显示；点击任一条目可飞镜定位。</p>
+              {renderPolityRows(viewportGroups.outOfView, true)}
+            </>
+          ) : (
+            renderPolityRows(entries)
+          )
         ) : (
           <p className="atlas-list-empty">
             {category === "context"

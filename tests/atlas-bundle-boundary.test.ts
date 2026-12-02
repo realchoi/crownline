@@ -33,4 +33,16 @@ describe("文明图谱分包与懒加载边界", () => {
       [...nonTypeImports, ...dynamicImports].some((spec) => /maplibre|atlas/i.test(spec))
     ).toBe(false);
   });
+
+  it("styles.css 不得静态引入 atlas.css 或 map.css，atlas.css 由懒加载的 AtlasView 按需加载", () => {
+    const stylesSource = readFileSync(resolve(REPO_ROOT, "src/styles/styles.css"), "utf8");
+    expect(stylesSource).not.toMatch(/@import\s+["']\.\/atlas\.css["']/);
+    expect(stylesSource).not.toMatch(/@import\s+["']\.\/map\.css["']/);
+
+    const atlasViewSource = readFileSync(
+      resolve(REPO_ROOT, "src/components/atlas/AtlasView.tsx"),
+      "utf8"
+    );
+    expect(atlasViewSource).toMatch(/import\s+["']\.\.\/\.\.\/styles\/atlas\.css["']/);
+  });
 });

@@ -21,7 +21,7 @@ export interface UseAtlasDetailsResult {
 }
 
 const DEFAULT_DEBOUNCE_MS = 420;
-const DEFAULT_MAX_CONCURRENCY = 2;
+const DEFAULT_MAX_CONCURRENCY = 4;
 
 /**
  * 并发受控且支持随时取消的批量任务执行器：
@@ -70,6 +70,7 @@ export function useAtlasDetails(
   const [isLoadingImmediate, setIsLoadingImmediate] = useState(false);
 
   const cacheRef = useRef<Map<string, CrownlineDetail>>(new Map());
+  const dirtyCacheRef = useRef(false);
   const absentRef = useRef<Set<string>>(new Set());
   const errorsRef = useRef<Map<string, string>>(new Map());
   const inFlightRef = useRef<Map<string, Promise<CrownlineDetail | null>>>(new Map());
@@ -94,6 +95,7 @@ export function useAtlasDetails(
     immediateSeqRef.current += 1;
     deferredSeqRef.current += 1;
     cacheRef.current = new Map();
+    dirtyCacheRef.current = false;
     absentRef.current = new Set();
     errorsRef.current = new Map();
     inFlightRef.current = new Map();
@@ -110,6 +112,7 @@ export function useAtlasDetails(
     }
     if (cacheRef.current.get(entityId) === detail) return;
     cacheRef.current.set(entityId, detail);
+    dirtyCacheRef.current = false;
     setDetails(new Map(cacheRef.current));
   }, []);
 
@@ -190,6 +193,7 @@ export function useAtlasDetails(
         }
         if (!cacheRef.current.has(entityId)) {
           cacheRef.current.set(entityId, detail);
+          dirtyCacheRef.current = false;
           setDetails(new Map(cacheRef.current));
         }
       },
@@ -218,7 +222,13 @@ export function useAtlasDetails(
         !errorsRef.current.has(id)
     );
     const seq = ++deferredSeqRef.current;
-    if (missing.length === 0) return;
+    if (missing.length === 0) {
+      if (dirtyCacheRef.current) {
+        dirtyCacheRef.current = false;
+        setDetails(new Map(cacheRef.current));
+      }
+      return;
+    }
 
     let cancelled = false;
     const gen = loaderGenRef.current;
@@ -240,13 +250,15 @@ export function useAtlasDetails(
           if (isStale() || !detail) return;
           if (!cacheRef.current.has(entityId)) {
             cacheRef.current.set(entityId, detail);
+            dirtyCacheRef.current = true;
             batchChanged = true;
           }
         },
         isStale
       ).finally(() => {
-        // 整批完成后一次性提交，避免左下共时君主字幕条逐条跳动重排。
-        if (!isStale() && batchChanged) {
+        // 整批完成后一次性提交；若批次中途被取消，已合法写入缓存的条目也须同步暴露给状态，避免被卡在 cacheRef 中。
+        if (batchChanged && mountedRef.current && gen === loaderGenRef.current) {
+          dirtyCacheRef.current = false;
           setDetails(new Map(cacheRef.current));
         }
       });

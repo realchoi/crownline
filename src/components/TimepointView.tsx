@@ -33,6 +33,7 @@ interface TimepointViewProps {
   comparisonEntityIds: string[];
   yearBounds?: HistoricalYearBounds;
   onSelectYear?: (year: number) => void;
+  onEnterAtlas?: () => void;
   onToggleComparison: (entityId: string) => void;
   onSelect: (entityId: string) => void;
 }
@@ -62,6 +63,11 @@ function TimepointCard({
   // 中国阶段与历史地区合并为一行；世界政权没有阶段时只显示地区，避免重复。
   const placement = [section?.title, regionNames.join(" · ")].filter(Boolean).join(" · ");
   const isPolity = entity.entityKind === "polity";
+  const chronologyNotes = [
+    isApproximate ? "年代约略" : null,
+    entity.chronologyStatus === "disputed" ? "年代有争议" : null
+  ].filter(Boolean);
+
   return (
     <div
       className={`timepoint-card-shell${comparisonSelected ? " is-comparison-selected" : ""}${isPolity ? " has-comparison-toggle" : ""}`}
@@ -72,14 +78,15 @@ function TimepointCard({
         aria-label={`${formatEntityNameWithLocal(entity.names)}，${periods}，${DISPLAY_CATEGORY_NAMES[entity.displayCategory]}。点击查看详情。`}
         onClick={() => onSelect(entity.id)}
       >
-        <span className="timepoint-card-topline">
-          <span className={`type-badge detail-${entity.displayCategory}`}>
-            {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
-          </span>
-        </span>
         <strong className="timepoint-card-name">{entity.names.primary}</strong>
         <EntityLocalName names={entity.names} className="timepoint-local-name" />
-        <span className="timepoint-card-periods">{periods}</span>
+        <span className="timepoint-card-meta-row">
+          <span className={`timepoint-category-label detail-${entity.displayCategory}`}>
+            <i className="category-marker-dot" aria-hidden="true" />
+            {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
+          </span>
+          <span className="timepoint-card-periods">{periods}</span>
+        </span>
         {lifespan.segments.length > 0 && (
           <span className="timepoint-lifespan">
             <span className="timepoint-lifespan-track" aria-hidden="true">
@@ -101,13 +108,15 @@ function TimepointCard({
             <span className="timepoint-lifespan-label">{lifespan.summaryLabel}</span>
           </span>
         )}
-        <span className="timepoint-card-regions">{placement}</span>
-        {(isApproximate || entity.chronologyStatus === "disputed") && (
-          <span className="timepoint-card-flags">
-            {isApproximate && <span>年代约略</span>}
-            {entity.chronologyStatus === "disputed" && <span>年代有争议</span>}
-          </span>
-        )}
+        <span className="timepoint-card-regions">
+          <span>{placement}</span>
+          {chronologyNotes.map((note) => (
+            <span key={note} className="timepoint-card-note">
+              <span aria-hidden="true"> · </span>
+              <span>{note}</span>
+            </span>
+          ))}
+        </span>
       </button>
       {/* 对比入口叠放在卡片右上角；按钮不能嵌套，所以与卡片按钮互为兄弟节点。 */}
       {isPolity && (
@@ -133,6 +142,7 @@ export function TimepointView({
   comparisonEntityIds,
   yearBounds,
   onSelectYear,
+  onEnterAtlas,
   onToggleComparison,
   onSelect
 }: TimepointViewProps) {
@@ -177,8 +187,19 @@ export function TimepointView({
   return (
     <section className="timepoint-view" aria-label={`${formattedYear} 年时间点结果`}>
       <header className="timepoint-heading">
-        <p className="timepoint-kicker">历史切片</p>
-        <h2>{formattedYear}年 · 当时存在</h2>
+        <div className="timepoint-heading-top">
+          <h2>{formattedYear}年 · 当时存在</h2>
+          {onEnterAtlas && (
+            <button type="button" className="timepoint-atlas-button" onClick={onEnterAtlas}>
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="6" stroke="currentColor" strokeWidth="1.4" />
+                <ellipse cx="8" cy="8" rx="2.9" ry="6" stroke="currentColor" strokeWidth="1.2" />
+                <path d="M2.4 8h11.2" stroke="currentColor" strokeWidth="1.2" />
+              </svg>
+              <span>在文明图谱中查看该年</span>
+            </button>
+          )}
+        </div>
         <p className="timepoint-heading-note">依据当前收录数据与“年份内任一时刻存在”的统一口径。</p>
         {onSelectYear && (
           <div className="timepoint-era-nav" role="group" aria-label="快捷年份跳转">
@@ -309,9 +330,9 @@ export function TimepointView({
         {historicalPeriods.length > 0 ? (
           <>
             <div className="timepoint-section-heading">
-              <div>
-                <p className="timepoint-kicker">不计入政权结果</p>
+              <div className="timepoint-context-title">
                 <h3>历史背景</h3>
+                <span className="timepoint-context-note">分期不计入政权结果</span>
               </div>
               <span className="timepoint-section-count">{historicalPeriods.length} 条</span>
             </div>

@@ -39,50 +39,44 @@
   color-scheme: light dark;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --page: #f5f0e8;
-  --surface: rgba(255, 252, 246, 0.92);
-  --surface-strong: #fffdf8;
-  --surface-soft: #eee5d8;
-  --text: #261d19;
-  --muted: #74645b;
-  --border: #d8cbbd;
+  /* 馆藏素纸浅色令牌：拉开纸面、底纹与前景墨色层次，满足 WCAG AA 对比度。 */
+  --page: #f7f5f1;
+  --surface: rgba(255, 254, 251, 0.94);
+  --surface-strong: #ffffff;
+  --surface-soft: #efece6;
+  --text: #241b17;
+  --muted: #5c5049;
+  --border: #ddd5ca;
   --accent: #8b2f2f;
   --accent-hover: #6f2020;
-  --accent-soft: #f2d9d4;
+  --accent-soft: #f5e2de;
   --parallel: #9a6a24;
-  --period: #496a69;
-  --regional: #6b5b8b;
-  --shadow: 0 18px 50px rgba(72, 45, 29, 0.09);
-  /* 分层阴影与遮罩：控件选中态、卡片悬停、浮动工具条、底部快捷栏、弹窗、抽屉与地图标记。 */
-  --shadow-control: 0 3px 12px rgba(72, 45, 29, 0.1);
-  --shadow-card-hover: 0 12px 28px rgba(72, 45, 29, 0.1);
-  --shadow-floating: 0 8px 24px rgba(38, 29, 25, 0.11);
-  --shadow-tray: 0 14px 38px rgba(32, 23, 19, 0.24);
+  --period: #3a5d5c;
+  --regional: #5d4d7d;
+  --shadow: 0 12px 32px rgba(36, 27, 23, 0.06);
+  /* 分层阴影与遮罩：控件选中态、卡片悬停、浮动工具条、底部快捷栏、弹窗与抽屉。 */
+  --shadow-control: 0 2px 8px rgba(36, 27, 23, 0.08);
+  --shadow-card-hover: 0 10px 24px rgba(36, 27, 23, 0.09);
+  --shadow-floating: 0 8px 24px rgba(36, 27, 23, 0.11);
+  --shadow-tray: 0 14px 38px rgba(32, 23, 19, 0.22);
   --shadow-dialog: 0 30px 90px rgba(0, 0, 0, 0.28);
   --shadow-sheet: 0 -20px 70px rgba(20, 15, 12, 0.28);
-  --shadow-marker: 0 3px 12px rgba(38, 29, 25, 0.3);
-  --shadow-marker-active: 0 5px 18px rgba(38, 29, 25, 0.4);
-  --shadow-marker-small: 0 2px 6px rgba(38, 29, 25, 0.24);
-  --spine-shade: rgba(72, 45, 29, 0.06);
-  --backdrop: rgba(20, 14, 10, 0.58);
+  --spine-shade: rgba(72, 45, 29, 0.05);
+  --backdrop: rgba(20, 14, 10, 0.56);
   /* 浅色底徽标上的文字色；深色模式改用更亮的色阶以保证对比度。 */
   --accent-on-soft: var(--accent);
   --parallel-on-soft: #6d4a18;
   /* 时间轴刻度网格线；引用 --muted，深色模式随之切换。 */
-  --track-grid: color-mix(in srgb, var(--muted) 26%, transparent);
+  --track-grid: color-mix(in srgb, var(--muted) 22%, transparent);
   /* 交互动效曲线：快起缓落用于进出与按压，顺滑加减速用于屏内位移，抽屉曲线用于侧栏/底抽屉。 */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-  /* 字号阶梯（1rem 及以下）；--text-2xs 是全站最小字号，保证中文小字可读。
-     标题等展示字号仍在各组件中按需设置。 */
-  --text-2xs: 0.72rem;
-  --text-xs: 0.76rem;
-  --text-sm: 0.82rem;
-  --text-md: 0.86rem;
-  --text-lg: 0.92rem;
-  --text-base: 1rem;
-  --radius-lg: 20px;
+  /* 正文与界面严格 3 档字号阶梯（<h1> 展示字标与图谱大年代水印豁免）；全站可见文本不低于 13px。 */
+  --text-heading: 1.0625rem;
+  --text-body: 0.875rem;
+  --text-meta: 0.8125rem;
+  --radius-lg: 16px;
   --radius-md: 12px;
   --radius-sm: 8px;
   --radius-control: 8px;
@@ -127,24 +121,14 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background:
-    radial-gradient(
-      ellipse 48rem 26rem at 10% 0%,
-      color-mix(in srgb, var(--accent) 9%, transparent),
-      transparent 72%
-    ),
-    radial-gradient(
-      ellipse 42rem 24rem at 92% 4%,
-      color-mix(in srgb, var(--parallel) 8%, transparent),
-      transparent 70%
-    ),
-    linear-gradient(
-      180deg,
-      color-mix(in srgb, var(--surface-strong) 45%, var(--page)) 0%,
-      var(--page) 28rem
-    );
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--surface-strong) 48%, var(--page)) 0%,
+    var(--page) 16rem
+  );
   background-color: var(--page);
   color: var(--text);
+  font-size: var(--text-body);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -165,8 +149,8 @@ select {
   cursor: pointer;
 }
 
-/* 触感按压反馈：保持零特异性以免覆盖专用控件，并排除依赖定位位移的地图点位与时间条。 */
-:where(button:not(.map-marker):not(.timeline-bar):not(.command-palette-item)) {
+/* 触感按压反馈：保持零特异性以免覆盖专用控件，并排除依赖定位位移的时间条与命令列表。 */
+:where(button:not(.timeline-bar):not(.command-palette-item)) {
   transition:
     transform 140ms var(--ease-out),
     border-color 140ms ease,
@@ -174,16 +158,12 @@ select {
     color 140ms ease;
 }
 
-:where(
-  button:not(.map-marker):not(.timeline-bar):not(.command-palette-item):active:not(:disabled)
-) {
+:where(button:not(.timeline-bar):not(.command-palette-item):active:not(:disabled)) {
   transform: scale(0.97);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :where(
-    button:not(.map-marker):not(.timeline-bar):not(.command-palette-item):active:not(:disabled)
-  ) {
+  :where(button:not(.timeline-bar):not(.command-palette-item):active:not(:disabled)) {
     transform: none;
   }
 }
@@ -243,4 +223,40 @@ a:hover {
 .site-shell {
   width: min(1360px, calc(100% - 40px));
   margin: 0 auto;
+}
+
+/* 文明图谱按需加载期间的极简全屏容器与加载占位（完整图谱样式随 AtlasView 按需拆包）。 */
+html:has(.atlas-main-shell),
+body:has(.atlas-main-shell) {
+  overflow: hidden;
+}
+
+.atlas-main-shell {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  outline: none;
+}
+
+.atlas-lazy-loading {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: var(--page);
+  color: var(--muted);
+  font-size: var(--text-body);
+}
+
+/* 非交互分类标记：仅以小色点 + 排版层级表达，不套胶囊边框。 */
+.category-marker-dot {
+  display: inline-block;
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
 }

@@ -73,14 +73,14 @@ export function AtlasEventBeaconPanel({
     >
       <header className="atlas-inspector-header atlas-core-header">
         <div className="atlas-inspector-title-group">
-          <div className="atlas-inspector-badges">
-            <span className="atlas-event-kicker-pill">历史事件时空信标</span>
-            <span className={`atlas-event-type-pill is-type-${beacon.event.type}`}>
+          <h2>{beacon.event.title}</h2>
+          <p className="atlas-inspector-meta-line">
+            <span className={`atlas-event-type-text is-type-${beacon.event.type}`}>
               {beacon.typeLabel}
             </span>
-            <span className="atlas-form-pill">{beacon.confidenceLabel}</span>
-          </div>
-          <h2>{beacon.event.title}</h2>
+            <span aria-hidden="true">·</span>
+            <span>{beacon.confidenceLabel}</span>
+          </p>
           <p className="atlas-inspector-periods">
             {beacon.periodLabel} · {beacon.precisionLabel}
           </p>

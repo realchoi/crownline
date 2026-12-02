@@ -45,9 +45,41 @@ export function AtlasChronoDock({
   const [isPlaying, setIsPlaying] = useState(false);
   const [step, setStep] = useState<AtlasStepOption>(25);
   const [fineMode, setFineMode] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [shiftHeld, setShiftHeld] = useState(false);
   const [snappedTitle, setSnappedTitle] = useState<string | null>(null);
   const captionId = useId();
+  const settingsId = useId();
+  const settingsWrapRef = useRef<HTMLDivElement>(null);
+  const settingsPopoverRef = useRef<HTMLElement>(null);
+  const settingsTriggerRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!settingsOpen) return;
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null;
+      if (
+        target &&
+        (settingsWrapRef.current?.contains(target) || settingsPopoverRef.current?.contains(target))
+      ) {
+        return;
+      }
+      setSettingsOpen(false);
+    };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      event.stopPropagation();
+      setSettingsOpen(false);
+      settingsTriggerRef.current?.focus({ preventScroll: true });
+    };
+    document.addEventListener("pointerdown", handlePointerDown);
+    window.addEventListener("keydown", handleKeyDown, true);
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      window.removeEventListener("keydown", handleKeyDown, true);
+    };
+  }, [settingsOpen]);
 
   const minOrdinal = toOrdinal(yearBounds.min);
   const maxOrdinal = toOrdinal(yearBounds.max);
@@ -189,28 +221,6 @@ export function AtlasChronoDock({
         </div>
 
         <div className="atlas-chrono-right">
-          <div className="atlas-step-group" role="group" aria-label="播放步长">
-            {ATLAS_STEP_OPTIONS.map((option) => (
-              <button
-                key={option}
-                type="button"
-                aria-pressed={step === option}
-                onClick={() => setStep(option)}
-              >
-                {option}年
-              </button>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            className="atlas-fine-toggle"
-            aria-pressed={fineMode}
-            onClick={() => setFineMode((current) => !current)}
-          >
-            逐年微调
-          </button>
-
           {fineMode && (
             <div className="atlas-fine-steps" role="group" aria-label="逐年微调步进">
               <button
@@ -232,6 +242,19 @@ export function AtlasChronoDock({
             </div>
           )}
 
+          <div className="atlas-chrono-settings-wrap" ref={settingsWrapRef}>
+            <button
+              ref={settingsTriggerRef}
+              type="button"
+              className={`atlas-chrono-settings-trigger${fineMode ? " is-active" : ""}`}
+              aria-expanded={settingsOpen}
+              aria-controls={settingsId}
+              onClick={() => setSettingsOpen((current) => !current)}
+            >
+              <span>{fineMode ? "逐年微调" : `步长 ${step}年`}</span>
+            </button>
+          </div>
+
           {!isOverview && (
             <button
               type="button"
@@ -247,6 +270,42 @@ export function AtlasChronoDock({
           )}
         </div>
       </div>
+
+      {settingsOpen && (
+        <section
+          ref={settingsPopoverRef}
+          id={settingsId}
+          className="atlas-chrono-settings-popover"
+          aria-label="漫游步长与微调设置"
+        >
+          <div className="atlas-chrono-settings-row">
+            <span className="atlas-chrono-settings-label">播放步长</span>
+            <div className="atlas-step-group" role="group" aria-label="播放步长">
+              {ATLAS_STEP_OPTIONS.map((option) => (
+                <button
+                  key={option}
+                  type="button"
+                  aria-pressed={step === option}
+                  onClick={() => setStep(option)}
+                >
+                  {option}年
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="atlas-chrono-settings-row">
+            <span className="atlas-chrono-settings-label">单年细调</span>
+            <button
+              type="button"
+              className="atlas-fine-toggle"
+              aria-pressed={fineMode}
+              onClick={() => setFineMode((current) => !current)}
+            >
+              {fineMode ? "已开启逐年微调" : "开启逐年微调"}
+            </button>
+          </div>
+        </section>
+      )}
 
       <div className="atlas-chrono-track-wrap">
         <svg
@@ -348,15 +407,19 @@ export function AtlasChronoDock({
         />
       </div>
 
+      <p className="visually-hidden" id={captionId}>
+        柱高反映已收录样本分布，菱标可一键跳转经典年代，按住 Shift 或开启逐年微调可跳过磁吸。
+      </p>
+
       <div className="atlas-chrono-footer">
         <span className="atlas-chrono-bound" aria-hidden="true">
           {minLabel}
         </span>
-        <p className="atlas-chrono-caption" id={captionId}>
-          {snappedTitle
-            ? `已吸附经典节点：${snappedTitle}（按住 Shift 或开启逐年微调可精细定位）`
-            : "柱高反映已收录样本分布，菱标可一键跳转经典年代（按住 Shift 可跳过磁吸）"}
-        </p>
+        {snappedTitle && (
+          <span className="atlas-chrono-snap-pill" role="status" aria-live="polite">
+            已吸附：{snappedTitle}
+          </span>
+        )}
         <span className="atlas-chrono-bound" aria-hidden="true">
           {maxLabel}
         </span>

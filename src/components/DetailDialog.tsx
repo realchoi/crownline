@@ -148,15 +148,21 @@ export function DetailDialog({
 
         <div className="dialog-head">
           <div>
-            <span className={`type-badge detail-${entity.displayCategory}`}>
-              {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
-            </span>
             <h2 className="dialog-title" id="detail-name">
               {entity.names.primary}
             </h2>
             <EntityLocalName names={entity.names} />
-            <p className="dialog-years">
-              {formatPeriods(entity.existencePeriods, entity.displayRangeOverride)}
+            <p className="dialog-meta-line">
+              <span className={`category-marker detail-${entity.displayCategory}`}>
+                <i className="category-marker-dot" aria-hidden="true" />
+                {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
+              </span>
+              <span className="dialog-meta-sep" aria-hidden="true">
+                ·
+              </span>
+              <span className="dialog-years">
+                {formatPeriods(entity.existencePeriods, entity.displayRangeOverride)}
+              </span>
             </p>
           </div>
           <button
@@ -192,7 +198,7 @@ export function DetailDialog({
                   />
                   <circle cx="8" cy="6" r="1.4" stroke="currentColor" strokeWidth="1.5" />
                 </svg>
-                <span>在地图上定位</span>
+                <span>在文明图谱定位</span>
               </button>
             )}
             {onFocusTimelineWindow && (

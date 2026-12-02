@@ -74,26 +74,26 @@ describe("世界历史图谱跨模块交互集成", () => {
     fireEvent.keyDown(document.body, { key: "/" });
     expect(screen.queryByRole("dialog", { name: "快捷跳转" })).not.toBeInTheDocument();
 
-    // 关闭详情后使用快捷操作切换到地图视图。
+    // 关闭详情后使用快捷操作切换到文明图谱。
     await user.click(screen.getByRole("button", { name: "关闭详情" }));
     fireEvent.keyDown(window, { key: "k", ctrlKey: true });
     const actionPalette = screen.getByRole("dialog", { name: "快捷跳转" });
-    await user.click(within(actionPalette).getByRole("option", { name: /切换到地图视图/ }));
-    expect(
-      await screen.findByRole("region", { name: "当前年份历史政权示意地图" })
-    ).toBeInTheDocument();
-    expect(new URLSearchParams(window.location.search).get("view")).toBe("map");
+    await user.click(within(actionPalette).getByRole("option", { name: /切换到文明图谱/ }));
+    expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
   });
 
-  it("精选历史切片联动更新范围、视图模式与年份并高亮当前切片", async () => {
+  it("精选历史切片联动更新范围、视图模式与年份，点击图谱切片直接进入文明图谱并启动镜头剧场", async () => {
     const user = setupUser();
     renderApp();
 
-    const momentsBar = screen.getByRole("group", { name: "经典历史切片" });
-    const mingQingButton = within(momentsBar).getByRole("button", { name: /1644\s+明清易代/ });
+    const momentsTrigger = screen.getByRole("button", { name: /历史切片/ });
+    await user.click(momentsTrigger);
+    const momentsMenu = screen.getByRole("region", { name: "经典历史切片" });
+    const mingQingButton = within(momentsMenu).getByRole("button", { name: /1644.*明清易代/ });
     await user.click(mingQingButton);
 
-    expect(mingQingButton).toHaveAttribute("aria-pressed", "true");
+    expect(momentsTrigger).toHaveTextContent("明清易代");
     expect(screen.getByRole("heading", { name: "1644年 · 当时存在" })).toBeInTheDocument();
     const chinaParams = new URLSearchParams(window.location.search);
     expect(chinaParams.get("scope")).toBe("china");
@@ -101,23 +101,24 @@ describe("世界历史图谱跨模块交互集成", () => {
     expect(chinaParams.get("year")).toBe("1644");
     expect(chinaParams.has("view")).toBe(false);
 
-    const tangAbbasidButton = within(momentsBar).getByRole("button", {
-      name: /751\s+盛唐与阿拔斯/
+    await user.click(momentsTrigger);
+    const reopenedMenu = screen.getByRole("region", { name: "经典历史切片" });
+    const tangAbbasidButton = within(reopenedMenu).getByRole("button", {
+      name: /751.*盛唐与阿拔斯/
     });
     await user.click(tangAbbasidButton);
 
-    expect(tangAbbasidButton).toHaveAttribute("aria-pressed", "true");
-    expect(mingQingButton).toHaveAttribute("aria-pressed", "false");
+    expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
     expect(
-      await screen.findByRole("region", { name: "当前年份历史政权示意地图" })
+      await screen.findByRole("complementary", { name: "历史切片剧场：盛唐与阿拔斯" })
     ).toBeInTheDocument();
-    const mapParams = new URLSearchParams(window.location.search);
-    expect(mapParams.get("view")).toBe("map");
-    expect(mapParams.get("year")).toBe("751");
-    expect(mapParams.has("scope")).toBe(false);
+    const atlasParams = new URLSearchParams(window.location.search);
+    expect(atlasParams.get("view")).toBe("atlas");
+    expect(atlasParams.get("year")).toBe("751");
+    expect(atlasParams.has("scope")).toBe(false);
   });
 
-  it("详情抽屉支持加入对比、相关政权下钻与面包屑返回、跨范围地图定位及聚焦年代窗口", async () => {
+  it("详情抽屉支持加入对比、相关政权下钻与面包屑返回、跨范围文明图谱定位及聚焦年代窗口", async () => {
     window.history.replaceState(null, "", "/?scope=china&q=忽必烈&detail=polity-cn-yuan");
     const user = setupUser();
     renderApp();
@@ -150,29 +151,26 @@ describe("世界历史图谱跨模块交互集成", () => {
     const returnedYuan = screen.getByRole("dialog", { name: "元" });
     expect(within(returnedYuan).queryByRole("navigation", { name: "详情浏览历史" })).toBeNull();
 
-    // 再次进入素可泰王国详情并触发“在地图上定位”：自动放开中国范围与搜索词，切入地图并缩放高亮目标点位。
+    // 再次进入素可泰王国详情并触发“在文明图谱定位”：自动放开中国范围与搜索词，切入文明图谱并展开情报卡。
     const relatedAgain = await within(returnedYuan).findByRole("region", { name: "相关政权" });
     await user.click(within(relatedAgain).getByRole("button", { name: "查看素可泰王国详情" }));
     const sukhothaiAgain = screen.getByRole("dialog", { name: "素可泰王国" });
-    await user.click(within(sukhothaiAgain).getByRole("button", { name: "在地图上定位" }));
+    await user.click(within(sukhothaiAgain).getByRole("button", { name: "在文明图谱定位" }));
 
     expect(screen.queryByRole("dialog", { name: "素可泰王国" })).not.toBeInTheDocument();
-    const mapRegion = await screen.findByRole("region", { name: "全时期历史政权总览地图" });
+    await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
     const locateParams = new URLSearchParams(window.location.search);
-    expect(locateParams.get("view")).toBe("map");
+    expect(locateParams.get("view")).toBe("atlas");
     expect(locateParams.has("scope")).toBe(false);
     expect(locateParams.has("q")).toBe(false);
-    const resultList = screen.getByRole("region", { name: "地图结果列表" });
-    await waitFor(() => {
-      const highlightedItem = resultList.querySelector(".map-result-item.is-map-highlighted");
-      expect(highlightedItem).not.toBeNull();
-      expect(highlightedItem).toHaveTextContent("素可泰王国");
-      expect(mapRegion).toHaveTextContent(/另有 \d+ 个在视野外/);
+    const sukhothaiInspector = await screen.findByRole("complementary", {
+      name: "时空情报卡：素可泰王国"
     });
+    expect(sukhothaiInspector).toBeInTheDocument();
 
-    // 从地图列表打开素可泰王国详情并触发“聚焦年代窗口”，切回带留白窗口的时间轴全览。
-    await user.click(within(resultList).getByRole("button", { name: /^素可泰王国/ }));
-    const detailForWindow = screen.getByRole("dialog", { name: "素可泰王国" });
+    // 从情报卡打开素可泰王国完整详情并触发“聚焦年代窗口”，切回带留白窗口的时间轴全览。
+    await user.click(within(sukhothaiInspector).getByRole("button", { name: "展开完整考据档案" }));
+    const detailForWindow = await screen.findByRole("dialog", { name: "素可泰王国" });
     await user.click(within(detailForWindow).getByRole("button", { name: "聚焦年代窗口" }));
 
     expect(screen.queryByRole("dialog", { name: "素可泰王国" })).not.toBeInTheDocument();
@@ -184,7 +182,7 @@ describe("世界历史图谱跨模块交互集成", () => {
     expect(screen.getByRole("group", { name: /^时间窗口刻度：/ })).toBeInTheDocument();
   });
 
-  it("指定年份不命中目标政权时“在地图上定位”自动切回全时期，并支持对比台空槽位 B 原地补选", async () => {
+  it("指定年份不命中目标政权时“在文明图谱定位”自动切回全时期，并支持对比台空槽位 B 原地补选", async () => {
     // 1900 年素可泰王国已不存在，且当前为中国范围与主线类别筛选；定位应自动放宽条件保证点位可见。
     window.history.replaceState(
       null,
@@ -195,12 +193,13 @@ describe("世界历史图谱跨模块交互集成", () => {
     const firstApp = renderApp();
 
     const detail = screen.getByRole("dialog", { name: "素可泰王国" });
-    await user.click(within(detail).getByRole("button", { name: "在地图上定位" }));
+    await user.click(within(detail).getByRole("button", { name: "在文明图谱定位" }));
+    expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
     expect(
-      await screen.findByRole("region", { name: "全时期历史政权总览地图" })
+      await screen.findByRole("complementary", { name: "时空情报卡：素可泰王国" })
     ).toBeInTheDocument();
     const params = new URLSearchParams(window.location.search);
-    expect(params.get("view")).toBe("map");
+    expect(params.get("view")).toBe("atlas");
     expect(params.has("mode")).toBe(false);
     expect(params.has("scope")).toBe(false);
     expect(params.has("type")).toBe(false);
@@ -255,32 +254,30 @@ describe("世界历史图谱跨模块交互集成", () => {
     expect(new URLSearchParams(window.location.search).get("year")).toBe(String(jumpedYear + 50));
   });
 
-  it("地图时代漫游控件与已校订政权关系弧线支持联动切换年份与拉起双政权对比", async () => {
+  it("旧链接 ?view=map 平滑映射为文明图谱，时空操控坞与关系弧线支持联动切换年份与拉起双政权对比", async () => {
     window.history.replaceState(null, "", "/?view=map&mode=point&year=1292");
     const user = setupUser();
     const detailLoader = vi.fn(loadGeneratedDetail);
     renderApp(detailLoader);
 
-    const mapRegion = await screen.findByRole("region", { name: "当前年份历史政权示意地图" });
-    const scrubber = within(mapRegion).getByRole("region", { name: "地图时代漫游" });
-    expect(scrubber).toHaveTextContent("1292年");
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
+    expect(atlas).toHaveTextContent("公元 1292 年");
 
-    // 快速步进 +10 年并验证 URL 与视图读数联动，再返回 1292 年。
-    await user.click(within(scrubber).getByRole("button", { name: "+10" }));
-    expect(scrubber).toHaveTextContent("1302年");
+    // 快速步进 +10 年并验证 URL 规范化为 view=atlas 与视图读数联动，再返回 1292 年。
+    await user.click(within(dock).getByRole("button", { name: "+10" }));
+    expect(atlas).toHaveTextContent("公元 1302 年");
+    expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
     expect(new URLSearchParams(window.location.search).get("year")).toBe("1302");
-    await user.click(within(scrubber).getByRole("button", { name: "−10" }));
-    expect(scrubber).toHaveTextContent("1292年");
+    await user.click(within(dock).getByRole("button", { name: "−10" }));
+    expect(atlas).toHaveTextContent("公元 1292 年");
 
-    // 开启政权关系弧线层，点击元与素可泰王国关系弧线直接进入双政权对比弹窗。
-    const toggleRelationships = within(mapRegion).getByRole("button", { name: "政权关系" });
-    await user.click(toggleRelationships);
-    expect(toggleRelationships).toHaveAttribute("aria-pressed", "true");
+    // 通过「图册工具」浮层开启全局关系网，点击元与素可泰王国关系弧线直接进入双政权对比弹窗。
+    await user.click(within(atlas).getByRole("button", { name: /图册工具/ }));
+    const toolsMenu = screen.getByRole("region", { name: "图册工具与空间透镜" });
+    await user.click(within(toolsMenu).getByRole("button", { name: "全局关系网" }));
 
-    const arcLayer = await within(mapRegion).findByRole("group", {
-      name: "已校订政权关系弧线示意"
-    });
-    const yuanSukhothaiArc = within(arcLayer).getByRole("button", {
+    const yuanSukhothaiArc = await within(atlas).findByRole("button", {
       name: /对比.*(?:元.*素可泰王国|素可泰王国.*元)/
     });
     await user.click(yuanSukhothaiArc);
@@ -292,11 +289,9 @@ describe("世界历史图谱跨模块交互集成", () => {
     );
     await user.click(within(comparisonDialog).getByRole("button", { name: "关闭对比" }));
 
-    // 点击“返回总览”回到全时期总览地图。
-    await user.click(within(scrubber).getByRole("button", { name: "返回总览" }));
-    expect(
-      await screen.findByRole("region", { name: "全时期历史政权总览地图" })
-    ).toBeInTheDocument();
+    // 点击“返回总览”回到全时期总览图谱。
+    await user.click(within(dock).getByRole("button", { name: "返回总览" }));
+    expect(atlas).toHaveTextContent("全时期总览");
     expect(new URLSearchParams(window.location.search).has("mode")).toBe(false);
   });
 

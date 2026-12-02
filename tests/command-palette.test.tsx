@@ -229,7 +229,7 @@ describe("CommandPalette", () => {
           entities={artifacts.index.entities}
           regions={artifacts.index.regions}
           yearBounds={yearBounds}
-          browseState={createBrowseState({ viewMode: "map", regionScope: { mode: "china" } })}
+          browseState={createBrowseState({ viewMode: "atlas", regionScope: { mode: "china" } })}
           onSelectEntity={vi.fn()}
           onSelectYear={vi.fn()}
           onApplyMoment={vi.fn()}
@@ -252,45 +252,92 @@ describe("CommandPalette", () => {
   });
 });
 
-describe("AppHeader 快捷跳转入口", () => {
-  it("提供 onOpenCommandPalette 时渲染带 ⌘K 提示的按钮，缺省时不渲染", async () => {
+describe("AppHeader 融合顶栏与快捷跳转入口", () => {
+  it("桌面端渲染品牌字标、双模式导航、观测范围与统一搜索/⌘K 入口；移动端渲染精简报头", async () => {
     const user = setupUser();
     const onOpen = vi.fn();
-    const { rerender } = render(<AppHeader polityCount={134} historicalPeriodCount={3} />);
+    const onQueryChange = vi.fn();
+    const onViewModeChange = vi.fn();
+    const { rerender } = render(
+      <AppHeader
+        viewMode="timeline"
+        query=""
+        regions={artifacts.index.regions}
+        regionScope={{ mode: "global" }}
+        isMobile={false}
+        onViewModeChange={onViewModeChange}
+        onQueryChange={onQueryChange}
+        onRegionScopeChange={vi.fn()}
+      />
+    );
 
     expect(screen.queryByRole("button", { name: "快捷跳转（⌘K）" })).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: "Crownline · 王冠纪" })).toBeVisible();
 
     rerender(
       <AppHeader
-        polityCount={148}
-        historicalPeriodCount={3}
-        dateRangeLabel="约前2686—1922"
+        viewMode="timeline"
+        query=""
+        regions={artifacts.index.regions}
+        regionScope={{ mode: "global" }}
+        isMobile={false}
+        onViewModeChange={onViewModeChange}
+        onQueryChange={onQueryChange}
+        onRegionScopeChange={vi.fn()}
         onOpenCommandPalette={onOpen}
       />
     );
     const button = screen.getByRole("button", { name: "快捷跳转（⌘K）" });
-    expect(button).toHaveTextContent("快捷跳转");
     expect(button.querySelector("kbd")).toHaveTextContent("⌘K");
-    expect(screen.getByText("约前2686—1922")).toBeInTheDocument();
-
     await user.click(button);
     expect(onOpen).toHaveBeenCalledTimes(1);
+
+    await user.click(screen.getByRole("button", { name: "文明图谱" }));
+    expect(onViewModeChange).toHaveBeenCalledWith("atlas");
+
+    rerender(
+      <AppHeader
+        viewMode="timeline"
+        query=""
+        regions={artifacts.index.regions}
+        regionScope={{ mode: "global" }}
+        isMobile
+        onViewModeChange={onViewModeChange}
+        onQueryChange={onQueryChange}
+        onRegionScopeChange={vi.fn()}
+        onOpenCommandPalette={onOpen}
+      />
+    );
+    const mobileBtn = screen.getByRole("button", { name: "快捷跳转（⌘K）" });
+    expect(mobileBtn).toHaveTextContent("快捷跳转");
+    expect(screen.queryByRole("searchbox")).not.toBeInTheDocument();
   });
 });
 
 describe("CuratedMomentsBar 与控制台集成", () => {
-  it("桌面端在主控制台内渲染单行经典历史切片，点击切入目标年份并更新激活态", async () => {
+  it("桌面端在主控制台内通过历史切片浮层选择经典切片，支持切入目标年份与 Escape 退出", async () => {
     mockMobileViewport(false);
     const user = setupUser();
     renderApp();
 
-    const momentsGroup = screen.getByRole("group", { name: "经典历史切片" });
-    expect(momentsGroup.closest(".full-exploration-console")).not.toBeNull();
-    const qinButton = within(momentsGroup).getByRole("button", { name: /秦统一与欧亚/ });
+    const trigger = screen.getByRole("button", { name: /历史切片/ });
+    expect(trigger.closest(".full-exploration-console")).not.toBeNull();
+    expect(trigger).toHaveAttribute("aria-expanded", "false");
+
+    await user.click(trigger);
+    expect(trigger).toHaveAttribute("aria-expanded", "true");
+    await user.keyboard("{Escape}");
+    expect(trigger).toHaveAttribute("aria-expanded", "false");
+    expect(trigger).toHaveFocus();
+
+    await user.click(trigger);
+    const momentsMenu = screen.getByRole("region", { name: "经典历史切片" });
+    const qinButton = within(momentsMenu).getByRole("button", { name: /秦统一与欧亚/ });
     expect(qinButton).toHaveAttribute("aria-pressed", "false");
 
     await user.click(qinButton);
-    expect(qinButton).toHaveAttribute("aria-pressed", "true");
+    expect(trigger).toHaveAttribute("aria-expanded", "false");
+    expect(trigger).toHaveTextContent("秦统一与欧亚");
     const params = new URLSearchParams(window.location.search);
     expect(params.get("mode")).toBe("point");
     expect(params.get("year")).toBe("-221");
@@ -325,7 +372,7 @@ describe("CuratedMomentsBar 与控制台集成", () => {
         browseState={createBrowseState({
           timeRange: "year",
           year: 751,
-          viewMode: "map",
+          viewMode: "atlas",
           regionScope: { mode: "global" }
         })}
         yearBounds={yearBounds}

@@ -149,6 +149,24 @@ test.describe("Crownline 浏览器冒烟", () => {
           const name = first.querySelector<HTMLElement>(".row-name")!;
           const years = first.querySelector<HTMLElement>(".row-years")!;
           const compare = first.querySelector<HTMLElement>(".comparison-toggle")!;
+          const yearInput = document.querySelector<HTMLInputElement>(
+            ".mobile-explore-bar .year-number-input"
+          )!;
+          const yearControls = document.querySelector<HTMLElement>(
+            ".mobile-explore-bar .year-field-controls"
+          )!;
+          const yearUnit = document.querySelector<HTMLElement>(
+            ".mobile-explore-bar .year-field-unit"
+          )!;
+          const inputStyle = getComputedStyle(yearInput);
+          const canvasCtx = document.createElement("canvas").getContext("2d")!;
+          canvasCtx.font = `${inputStyle.fontWeight} ${inputStyle.fontSize} ${inputStyle.fontFamily}`;
+          const inputAvailable =
+            yearInput.clientWidth -
+            parseFloat(inputStyle.paddingLeft) -
+            parseFloat(inputStyle.paddingRight);
+          const controlsRect = yearControls.getBoundingClientRect();
+          const unitRect = yearUnit.getBoundingClientRect();
           return {
             hasOverflow:
               document.documentElement.scrollWidth > document.documentElement.clientWidth,
@@ -160,6 +178,13 @@ test.describe("Crownline 浏览器冒烟", () => {
             labelBottom: label.getBoundingClientRect().bottom,
             trackWidth: track.getBoundingClientRect().width,
             rowWidth: first.getBoundingClientRect().width,
+            yearPlaceholderFits:
+              canvasCtx.measureText(yearInput.placeholder).width <= inputAvailable,
+            yearUnitVisible:
+              unitRect.width > 0 &&
+              unitRect.left >= controlsRect.left - 1 &&
+              unitRect.right <= controlsRect.right + 1,
+            yearControlsHeight: controlsRect.height,
             clippedLabels: rows
               .flatMap((row) =>
                 Array.from(row.querySelectorAll<HTMLElement>(".row-name, .row-years"))
@@ -169,8 +194,11 @@ test.describe("Crownline 浏览器冒烟", () => {
         });
         expect(metrics.hasOverflow).toBe(false);
         expect(metrics.clippedLabels).toBe(0);
+        expect(metrics.yearPlaceholderFits, `${width}px 年份占位文字被截断`).toBe(true);
+        expect(metrics.yearUnitVisible, `${width}px 年份单位“年”不可见或被裁切`).toBe(true);
+        expect(metrics.yearControlsHeight).toBeGreaterThanOrEqual(44);
         expect(metrics.nameSize).toBeGreaterThanOrEqual(15);
-        expect(metrics.yearsSize).toBeGreaterThanOrEqual(12);
+        expect(metrics.yearsSize).toBeGreaterThanOrEqual(13);
         expect(metrics.compareHeight).toBeGreaterThanOrEqual(44);
         expect(metrics.trackTop).toBeGreaterThan(metrics.labelBottom);
         expect(metrics.trackWidth).toBeCloseTo(metrics.rowWidth, 0);
@@ -182,8 +210,8 @@ test.describe("Crownline 浏览器冒烟", () => {
       }
     }
 
-    await page.getByRole("button", { name: "地图", exact: true }).click();
-    await expect(page.getByRole("region", { name: "全时期历史政权总览地图" })).toBeVisible();
+    await page.getByRole("button", { name: "文明图谱", exact: true }).click();
+    await expect(page.getByRole("region", { name: "文明图谱沉浸式探索" })).toBeVisible();
     await expect(page.getByRole("dialog", { name: "筛选条件" })).toHaveCount(0);
     await page.getByRole("button", { name: "时间轴", exact: true }).click();
     await expect(page.getByRole("button", { name: "时间轴", exact: true })).toHaveAttribute(
@@ -242,7 +270,8 @@ test.describe("Crownline 浏览器冒烟", () => {
       await page.screenshot({ path: testInfo.outputPath("related-comparison.png") });
       await expect(page).toHaveURL(/compare=polity-cn-yuan&compare=polity-sukhothai-kingdom/);
       expect(new URL(page.url()).searchParams.get("custom")).toBe("keep");
-      expect(new URL(page.url()).searchParams.get("view")).toBe("map");
+      expect(new URL(page.url()).searchParams.get("view")).toBe("atlas");
+      expect(new URL(page.url()).searchParams.get("proj")).toBeNull();
       expect(new URL(page.url()).searchParams.get("year")).toBe("1292");
       expect(new URL(page.url()).searchParams.get("q")).toBe("元");
       await expectNoSeriousA11yViolations(page);
@@ -302,16 +331,41 @@ test.describe("Crownline 浏览器冒烟", () => {
     await expect.poll(() => new URL(page.url()).searchParams.get("detail")).toBeNull();
   });
 
-  test("探索状态在刷新、后退和前进后与 URL 一致", async ({ page, isMobile }) => {
+  test("探索状态在刷新、后退和前进后与 URL 一致（含旧 ?view=map 链接平滑映射）", async ({
+    page,
+    isMobile
+  }) => {
     await installBoundaryFixture(page);
     await page.goto("/?view=map&year=800&scope=china&layer=boundaries");
     await waitForAppReady(page);
-    // 图层开关位于地图结果区，先于打开控制台检查（移动抽屉为模态）。
-    await expect(page.getByRole("button", { name: "疆域示意" })).toHaveAttribute(
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect.poll(() => new URL(page.url()).searchParams.get("view")).toBe("atlas");
+    expect(new URL(page.url()).searchParams.get("proj")).toBeNull();
+    expect(new URL(page.url()).searchParams.get("layer")).toBe("boundaries");
+
+    await expect(page.getByRole("button", { name: "文明图谱", exact: true })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
-    const getControls = async () => {
+    await expect(atlas).toContainText("公元 800 年");
+    await expect(atlas.getByRole("button", { name: /^范围与视角/ })).toContainText("中国");
+
+    await page.reload();
+    await waitForAppReady(page);
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 800 年");
+    await expect(atlas.getByRole("button", { name: /^范围与视角/ })).toContainText("中国");
+
+    await page.evaluate(() => {
+      window.history.pushState(null, "", "/?scope=global");
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    });
+    await expect(page.getByRole("button", { name: "时间轴", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    const getTimelineControls = async () => {
       if (!isMobile) {
         await openRegionScope(page);
         return page;
@@ -322,57 +376,29 @@ test.describe("Crownline 浏览器冒烟", () => {
       }
       return page.getByRole("dialog", { name: "筛选条件" });
     };
-    let controls = await getControls();
-
-    await expect(page.getByRole("button", { name: "地图", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-    await expect(controls.getByRole("button", { name: "全时期" })).toHaveAttribute(
-      "aria-pressed",
-      "false"
-    );
-    await expect(controls.getByRole("textbox", { name: "年份" })).toHaveValue("800");
-    await expect(controls.getByRole("button", { name: "中国", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-
-    await page.reload();
-    await waitForAppReady(page);
-    controls = await getControls();
-    await expect(controls.getByRole("textbox", { name: "年份" })).toHaveValue("800");
-    await expect(controls.getByRole("button", { name: "中国", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-
-    await page.evaluate(() => {
-      window.history.pushState(null, "", "/?scope=global");
-      window.dispatchEvent(new PopStateEvent("popstate"));
-    });
-    await expect(page.getByRole("button", { name: "时间轴", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-    await expect(controls.getByRole("button", { name: "全时期" })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-
-    await page.goBack();
-    await expect(controls.getByRole("textbox", { name: "年份" })).toHaveValue("800");
-    await expect(page.getByRole("button", { name: "地图", exact: true })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
-
-    await page.goForward();
+    const controls = await getTimelineControls();
     await expect(controls.getByRole("button", { name: "全时期" })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
     await expect(controls.getByRole("button", { name: "全球已收录", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    if (isMobile) {
+      await page.keyboard.press("Escape");
+    }
+
+    await page.goBack();
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 800 年");
+    await expect(page.getByRole("button", { name: "文明图谱", exact: true })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+
+    await page.goForward();
+    await expect(page.getByRole("button", { name: "时间轴", exact: true })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
@@ -409,148 +435,34 @@ test.describe("Crownline 浏览器冒烟", () => {
     await expectNoSeriousA11yViolations(page);
   });
 
-  test("地图聚合弹层打开时无严重无障碍问题", async ({ page, isMobile }) => {
-    test.skip(isMobile, "聚合弹层在桌面项目覆盖");
-
-    await page.goto("/?view=map&year=1368&scope=global");
-    await waitForAppReady(page);
-    await expect(page.getByRole("region", { name: "当前年份历史政权示意地图" })).toBeVisible();
-
-    await page
-      .getByRole("button", { name: /此处有 \d+ 个历史点位/ })
-      .first()
-      .evaluate((element) => (element as HTMLButtonElement).click());
-    await expect(page.getByRole("region", { name: "聚合历史点位" })).toBeVisible();
-    await expect(page.locator(".historical-map")).toHaveClass(/is-cluster-expanded/);
-    await expect
-      .poll(() =>
-        page.locator(".historical-map").evaluate((element) => getComputedStyle(element).position)
-      )
-      .toBe("static");
-    await expectNoSeriousA11yViolations(page);
-  });
-
-  test("手机端聚合点位面板完整显示并可关闭", async ({ page, isMobile }) => {
-    test.skip(!isMobile, "仅在 mobile-chrome 项目覆盖");
-
-    await page.goto("/?view=map&year=1368&scope=global");
-    await waitForAppReady(page);
-    const cluster = page.getByRole("button", { name: /此处有 \d+ 个历史点位/ }).first();
-    await cluster.evaluate((element) => (element as HTMLButtonElement).click());
-
-    const panel = page.getByRole("region", { name: "聚合历史点位" });
-    await expect(panel).toBeVisible();
-    await expect(panel.getByRole("button", { name: "关闭聚合点位" })).toBeVisible();
-    const box = await panel.boundingBox();
-    const viewport = page.viewportSize();
-    expect(box).not.toBeNull();
-    expect((box?.width ?? 0) / (viewport?.width ?? 1)).toBeGreaterThan(0.8);
-    expect((box?.height ?? 0) / (viewport?.height ?? 1)).toBeLessThan(0.6);
-    await expectNoSeriousA11yViolations(page);
-    await panel.getByRole("button", { name: "关闭聚合点位" }).click();
-    await expect(panel).toHaveCount(0);
-  });
-
-  test("桌面端疆域图层恢复年份与 URL，并支持详情和双政权高亮", async ({ page, isMobile }) => {
-    test.skip(isMobile, "桌面疆域图层交互仅在 desktop 项目覆盖");
-
-    await installBoundaryFixture(page);
-    await page.goto("/?view=map&year=800&layer=boundaries");
-    await waitForAppReady(page);
-    await expect(page.getByRole("region", { name: "当前年份历史政权示意地图" })).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: /拜占庭帝国，800—1025，疆域示意/ })
-    ).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: /阿拔斯哈里发，750—861，疆域示意/ })
-    ).toBeVisible();
-    await expect.poll(() => new URL(page.url()).searchParams.get("layer")).toBe("boundaries");
-
-    await page
-      .getByRole("button", { name: /将拜占庭帝国.*加入对比/ })
-      .evaluate((element) => (element as HTMLButtonElement).click());
-    await page
-      .getByRole("button", { name: /将阿拔斯哈里发.*加入对比/ })
-      .evaluate((element) => (element as HTMLButtonElement).click());
-    await expect
-      .poll(() => page.locator(".map-boundary-shape.is-comparison").count())
-      .toBeGreaterThan(0);
-    const comparedIds = await page
-      .locator(".map-boundary-shape.is-comparison")
-      .evaluateAll((paths) => [
-        ...new Set(paths.map((path) => path.getAttribute("data-entity-id")))
-      ]);
-    expect(comparedIds).toEqual(
-      expect.arrayContaining(["polity-byzantine-empire", "polity-abbasid-caliphate"])
-    );
-
-    await page
-      .getByRole("button", { name: /拜占庭帝国，800—1025，疆域示意/ })
-      .evaluate((element) => (element as HTMLButtonElement).click());
-    await expect(page.getByRole("dialog", { name: "拜占庭帝国" })).toBeVisible();
-    await expectNoSeriousA11yViolations(page);
-  });
-
-  test("手机端通过疆域结果列表完成详情和对比", async ({ page, isMobile }) => {
-    test.skip(!isMobile, "仅在 mobile-chrome 项目运行");
-
-    await installBoundaryFixture(page);
-    await page.goto("/?view=map&year=800&layer=boundaries");
-    await waitForAppReady(page);
-    const list = page.getByRole("region", { name: "地图结果列表" });
-    await expect(
-      list.getByRole("button", { name: /拜占庭帝国，800—1025，疆域示意/ })
-    ).toBeVisible();
-    await list.getByRole("button", { name: /将拜占庭帝国.*加入对比/ }).click();
-    await list.getByRole("button", { name: /将阿拔斯哈里发.*加入对比/ }).click();
-    await list.getByRole("button", { name: /拜占庭帝国，800—1025，疆域示意/ }).click();
-    await expect(page.getByRole("dialog", { name: "拜占庭帝国" })).toBeVisible();
-    await expectNoSeriousA11yViolations(page);
-    await expect
-      .poll(() =>
-        page.evaluate(
-          () => document.documentElement.scrollWidth <= document.documentElement.clientWidth
-        )
-      )
-      .toBe(true);
-  });
-
-  test("无生产疆域时将全时期旧图层链接降级为点位", async ({ page }) => {
+  test("无生产疆域时将旧图层链接与旧地图链接平滑降级至文明图谱", async ({ page }) => {
     await page.goto("/?view=map&layer=boundaries");
     await waitForAppReady(page);
     await expect.poll(() => new URL(page.url()).searchParams.get("layer")).toBeNull();
-    await expect(page.getByRole("region", { name: "全时期历史政权总览地图" })).toBeVisible();
-    await expect(page.locator(".map-boundary-shape")).toHaveCount(0);
+    await expect.poll(() => new URL(page.url()).searchParams.get("view")).toBe("atlas");
+    expect(new URL(page.url()).searchParams.get("proj")).toBeNull();
+    await expect(page.getByRole("region", { name: "文明图谱沉浸式探索" })).toBeVisible();
   });
 
-  test("生产疆域退役后保留缺口说明和点位详情入口", async ({ page }) => {
+  test("生产疆域退役后旧链接进入文明图谱并保留点位详情入口", async ({ page }) => {
     await page.goto("/?view=map&year=800&layer=combined");
     await waitForAppReady(page);
     await expect.poll(() => new URL(page.url()).searchParams.get("layer")).toBeNull();
-    await expect(page.locator(".map-boundary-shape")).toHaveCount(0);
-    await expect(page.getByRole("group", { name: "地图图层" })).toHaveCount(0);
-    const list = page.getByRole("region", { name: "地图结果列表" });
-    await list.getByRole("button", { name: /^拜占庭帝国.*，.*都城/ }).click();
+    await expect.poll(() => new URL(page.url()).searchParams.get("view")).toBe("atlas");
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await atlas.getByRole("button", { name: /政权名录/ }).click();
+    const list = page.getByRole("complementary", { name: "文明图谱政权名录" });
+    await list.getByRole("button", { name: /^拜占庭帝国/ }).click();
+    const inspector = page.getByRole("complementary", { name: "时空情报卡：拜占庭帝国" });
+    await expect(inspector).toBeVisible();
+    await inspector.getByRole("button", { name: "展开完整考据档案" }).click();
     await expect(page.getByRole("dialog", { name: "拜占庭帝国" })).toBeVisible();
     await expectNoSeriousA11yViolations(page);
   });
 
-  test("桌面端地图图层说明保持横向可读布局", async ({ page, isMobile }) => {
-    test.skip(isMobile, "桌面横向控件布局仅在 desktop 项目覆盖");
-
-    // 图层入口只在存在疆域数据时出现，布局检查使用疆域 fixture。
-    await installBoundaryFixture(page);
-    await page.goto("/?view=map");
-    await waitForAppReady(page);
-    const help = page.locator(".map-layer-help");
-    const box = await help.boundingBox();
-    expect(box).not.toBeNull();
-    expect(box?.width ?? 0).toBeGreaterThan(240);
-    expect(box?.height ?? Number.POSITIVE_INFINITY).toBeLessThan(90);
-  });
-
-  test("桌面控制台首行完整显示搜索示例，页签、观测范围与搜索同排", async ({ page, isMobile }) => {
-    test.skip(isMobile, "桌面工具条仅在 desktop-chromium 项目覆盖");
+  test("桌面统一顶栏同排对齐且完整显示搜索示例", async ({ page, isMobile }) => {
+    test.skip(isMobile, "桌面统一顶栏仅在 desktop-chromium 项目覆盖");
     for (const [width, query] of [
       [1024, ""],
       [1280, ""],
@@ -579,7 +491,8 @@ test.describe("Crownline 浏览器冒烟", () => {
       });
       expect(fits, `${width}px${query} 搜索示例被截断`).toBe(true);
 
-      const [searchBox, scopeBox, tabsBox] = await Promise.all([
+      const [brandBox, searchBox, scopeBox, tabsBox] = await Promise.all([
+        page.getByRole("heading", { name: "Crownline · 王冠纪" }).boundingBox(),
         search.boundingBox(),
         page.getByRole("button", { name: /^观测范围/ }).boundingBox(),
         page.getByRole("group", { name: "呈现方式选择" }).first().boundingBox()
@@ -588,7 +501,11 @@ test.describe("Crownline 浏览器冒烟", () => {
       expect(Math.abs(middle(searchBox!) - middle(scopeBox!))).toBeLessThan(4);
       expect(
         Math.abs(middle(searchBox!) - middle(tabsBox!)),
-        `${width}px${query} 控制台首行折行`
+        `${width}px${query} 顶栏折行`
+      ).toBeLessThan(8);
+      expect(
+        Math.abs(middle(brandBox!) - middle(tabsBox!)),
+        `${width}px${query} 品牌字标与模式切换未同排`
       ).toBeLessThan(8);
       expect(
         await page.evaluate(
@@ -646,27 +563,6 @@ test.describe("Crownline 浏览器冒烟", () => {
       return context.measureText(element.placeholder).width <= available;
     });
     expect(fits).toBe(true);
-  });
-
-  test("地图点位图例中的聚合数字在图标内垂直居中", async ({ page }) => {
-    await page.goto("/?view=map");
-    await waitForAppReady(page);
-    const symbol = page.locator(".map-legend-cluster");
-    await expect(symbol).toBeVisible();
-    await page.evaluate(() => document.fonts.ready);
-
-    const offset = await symbol.evaluate((element) => {
-      const box = element.getBoundingClientRect();
-      const range = document.createRange();
-      range.selectNodeContents(element);
-      const glyph = range.getBoundingClientRect();
-      return {
-        vertical: glyph.top + glyph.height / 2 - (box.top + box.height / 2),
-        overflow: glyph.height > box.height
-      };
-    });
-    expect(Math.abs(offset.vertical)).toBeLessThanOrEqual(1);
-    expect(offset.overflow).toBe(false);
   });
 
   test("年份框为紧凑组合控件，错误提示不推动同行控件", async ({ page, isMobile }) => {
@@ -826,6 +722,33 @@ test.describe("Crownline 浏览器冒烟", () => {
         return Math.abs((axisBox?.y ?? -100) - ((headerBox?.y ?? 0) + (headerBox?.height ?? 0)));
       })
       .toBeLessThanOrEqual(2);
+    if (!isMobile) {
+      // 桌面滚动吸顶态必须遮蔽工具条上方 8px 顶缝，且工具条与坐标轴均为实底不透字。
+      const stickyMaskCheck = await page.evaluate(() => {
+        const isOpaque = (color: string) => {
+          const rgba = color.match(/^rgba\(\s*[\d.]+,\s*[\d.]+,\s*[\d.]+,\s*([\d.]+)\s*\)$/);
+          if (rgba) return Number(rgba[1]) >= 0.99;
+          return color !== "transparent" && color.startsWith("rgb(");
+        };
+        const slot = document.querySelector<HTMLElement>(".compact-console-slot")!;
+        const bar = document.querySelector<HTMLElement>(".compact-console-bar")!;
+        const sharedAxis = document.querySelector<HTMLElement>(".timeline-shared-axis")!;
+        const mask = getComputedStyle(slot, "::before");
+        return {
+          barOpaque: isOpaque(getComputedStyle(bar).backgroundColor),
+          axisOpaque: isOpaque(getComputedStyle(sharedAxis).backgroundColor),
+          maskPresent: mask.content !== "none" && isOpaque(mask.backgroundColor),
+          maskTop: parseFloat(mask.top),
+          maskHeight: parseFloat(mask.height),
+          barBottom: bar.getBoundingClientRect().bottom
+        };
+      });
+      expect(stickyMaskCheck.barOpaque).toBe(true);
+      expect(stickyMaskCheck.axisOpaque).toBe(true);
+      expect(stickyMaskCheck.maskPresent).toBe(true);
+      expect(stickyMaskCheck.maskTop).toBeLessThanOrEqual(-8);
+      expect(stickyMaskCheck.maskHeight).toBeGreaterThanOrEqual(stickyMaskCheck.barBottom - 1);
+    }
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth > document.documentElement.clientWidth
@@ -923,9 +846,13 @@ test.describe("Crownline 浏览器冒烟", () => {
     await expect(page.getByLabel("活跃筛选")).toHaveCount(0);
   });
 
-  test("四个验收尺寸无横向溢出且首屏可见历史条目", async ({ page, isMobile }, testInfo) => {
+  test("五个验收尺寸无横向溢出、首屏无小于 13px 文字且可见历史条目", async ({
+    page,
+    isMobile
+  }, testInfo) => {
     test.skip(isMobile, "尺寸矩阵在 desktop 项目单次覆盖");
     const sizes = [
+      { width: 320, height: 568 },
       { width: 390, height: 844 },
       { width: 768, height: 1024 },
       { width: 1280, height: 720 },
@@ -941,15 +868,35 @@ test.describe("Crownline 浏览器冒烟", () => {
         await page.screenshot({ path: testInfo.outputPath("homepage-desktop.png") });
       }
       const metrics = await page.evaluate(() => {
-        const firstResult = document.querySelector(
-          ".timeline-row, .timepoint-card, .historical-map-shell"
-        );
+        const firstResult = document.querySelector(".timeline-row, .timepoint-card");
+        const tinyTexts: string[] = [];
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        let node: Node | null;
+        while ((node = walker.nextNode())) {
+          const text = node.textContent?.trim();
+          if (!text) continue;
+          const el = node.parentElement;
+          if (!el) continue;
+          const cs = getComputedStyle(el);
+          if (cs.display === "none" || cs.visibility === "hidden" || Number(cs.opacity) === 0) {
+            continue;
+          }
+          const rect = el.getBoundingClientRect();
+          if (rect.width <= 1 || rect.height <= 1) continue;
+          if (el.closest(".visually-hidden, .skip-link")) continue;
+          const sizePx = parseFloat(cs.fontSize);
+          if (sizePx < 12.95) {
+            tinyTexts.push(`${el.tagName}.${el.className}(${sizePx.toFixed(1)}px): ${text}`);
+          }
+        }
         return {
           firstResultTop: firstResult?.getBoundingClientRect().top ?? Number.POSITIVE_INFINITY,
-          hasOverflow: document.documentElement.scrollWidth > document.documentElement.clientWidth
+          hasOverflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+          tinyTexts
         };
       });
       expect(metrics.hasOverflow, `${size.width}×${size.height} 出现横向溢出`).toBe(false);
+      expect(metrics.tinyTexts, `${size.width}×${size.height} 存在小于 13px 文字`).toEqual([]);
       expect(
         metrics.firstResultTop,
         `${size.width}×${size.height} 的首条历史记录未进入首个视口`
@@ -960,18 +907,30 @@ test.describe("Crownline 浏览器冒烟", () => {
         await expect(page.getByRole("region", { name: "浏览与筛选工具" })).toBeVisible();
       }
     }
+
+    // 验证时间点视图的「在文明图谱中查看该年」入口可平滑进入文明图谱并保持对应年份。
+    await page.setViewportSize({ width: 1280, height: 720 });
+    await page.goto("/?mode=point&year=751");
+    await waitForAppReady(page);
+    await page.getByRole("button", { name: "在文明图谱中查看该年" }).click();
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toContainText("公元 751 年");
+    await expect.poll(() => new URL(page.url()).searchParams.get("view")).toBe("atlas");
   });
 
-  test("深色模式下地图视图可切换且无严重无障碍问题", async ({ page, browserName, isMobile }) => {
+  test("深色模式下时间轴可切换至文明图谱且无严重无障碍问题", async ({ page, browserName }) => {
     test.skip(browserName !== "chromium", "深色模式探测仅在 Chromium 项目运行");
 
     await page.emulateMedia({ colorScheme: "dark" });
     await page.goto("/");
     await waitForAppReady(page);
 
-    // 手机端视图页签常驻首屏，与桌面同样直接切换。
-    await page.getByRole("button", { name: "地图", exact: true }).click();
-    await expect(page.getByRole("region", { name: "全时期历史政权总览地图" })).toBeVisible();
+    // 手机端视图页签常驻首屏，与桌面同样直接切换至文明图谱。
+    await page.getByRole("button", { name: "文明图谱", exact: true }).click();
+    const atlas = page.getByRole("region", { name: "文明图谱沉浸式探索" });
+    await expect(atlas).toBeVisible();
+    await expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
 
     const pageBackground = await page.evaluate(
       () => getComputedStyle(document.body).backgroundColor

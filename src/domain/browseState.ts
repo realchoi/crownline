@@ -12,7 +12,7 @@ import { sanitizeTimeWindow, type TimeWindow } from "./timeWindow";
 
 /** 用户选择的时间范围；URL 继续使用旧的 mode=point 契约。 */
 export type TimeRange = "all" | "year";
-export type ViewMode = "timeline" | "map" | "atlas";
+export type ViewMode = "timeline" | "atlas";
 export type MapLayer = "points" | "boundaries" | "combined";
 /** 文明图谱投影方式：默认 3D 古典地球仪，可无缝切换至 2D 墨卡托平面。 */
 export type AtlasProjection = "globe" | "mercator";
@@ -241,8 +241,10 @@ export function readBrowseState(
   const rawCategory = params.get("type") ?? "all";
   const mappedCategory = LEGACY_CATEGORY_MAP[rawCategory] ?? rawCategory;
   const rawView = params.get("view");
-  const viewMode: ViewMode = rawView === "map" ? "map" : rawView === "atlas" ? "atlas" : "timeline";
-  const isSpatialView = viewMode === "map" || viewMode === "atlas";
+  // 旧链接 `?view=map` 平滑降级映射到文明图谱（默认 3D 地球，保留显式 proj=mercator 与其他参数），
+  // 并在重新序列化时规范写入 `view=atlas`。
+  const viewMode: ViewMode = rawView === "atlas" || rawView === "map" ? "atlas" : "timeline";
+  const isSpatialView = viewMode === "atlas";
   const rawProj = params.get("proj");
   const atlasProjection: AtlasProjection | undefined =
     viewMode === "atlas" && rawProj === "mercator" ? "mercator" : undefined;
@@ -348,7 +350,6 @@ export function writeBrowseState(
     "to"
   ].forEach((name) => params.delete(name));
 
-  if (state.viewMode === "map") params.set("view", "map");
   if (state.viewMode === "atlas") {
     params.set("view", "atlas");
     if (state.atlasProjection === "mercator") {
@@ -364,9 +365,9 @@ export function writeBrowseState(
     } else if (state.atlasCoverage) {
       params.set("cov", "1");
     }
-  }
-  if ((state.viewMode === "map" || state.viewMode === "atlas") && state.mapLayer !== "points") {
-    params.set("layer", state.mapLayer);
+    if (state.mapLayer !== "points") {
+      params.set("layer", state.mapLayer);
+    }
   }
   if (state.timeRange === "year") params.set("mode", "point");
   if (state.timeRange === "year" && state.year !== bounds.max) {

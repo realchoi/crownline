@@ -42,21 +42,59 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
+async function openSpatialMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /范围与视角/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: screen.getByRole("region", { name: "范围与视角设置" })
+  };
+}
+
+async function openToolsMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /图册工具/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: screen.getByRole("region", { name: "图册工具与空间透镜" })
+  };
+}
+
+async function openDockSettings(user: ReturnType<typeof setupUser>, dock: HTMLElement) {
+  const trigger = within(dock).getByRole("button", { name: /^(步长 \d+年|逐年微调)$/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: screen.getByRole("region", { name: "漫游步长与微调设置" })
+  };
+}
+
 describe("文明图谱（Civilization Atlas）集成流程", () => {
-  it("支持从呈现方式页签与轻量地图一键进入图谱，并保留共享浏览状态与返回时间轴", async () => {
+  it("支持双模式顶栏无缝切换与时间点直达图谱，并兼容旧链接 ?view=map 降级", async () => {
     window.history.replaceState(null, "", "/?mode=point&year=751&custom=keep");
     const user = setupUser();
     renderApp();
 
-    // 从轻量地图的一键入口切入沉浸式文明图谱。
-    await user.click(screen.getByRole("button", { name: "地图" }));
-    const enterButton = await screen.findByRole("button", { name: "进入沉浸式文明图谱" });
+    // 从时间点视图的轻入口直达文明图谱。
+    const enterButton = screen.getByRole("button", { name: "在文明图谱中查看该年" });
     await user.click(enterButton);
 
     const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
     expect(atlas).toBeInTheDocument();
-    // 进入图谱后隐藏常规 Hero 与页脚，占满全屏。
-    expect(screen.queryByRole("heading", { name: "Crownline · 王冠纪" })).not.toBeInTheDocument();
+    // 图谱顶栏保留统一品牌与「时间轴 | 文明图谱」二元切换，不渲染独立页脚。
+    expect(
+      within(atlas).getByRole("heading", { level: 1, name: "Crownline · 王冠纪" })
+    ).toBeInTheDocument();
+    expect(within(atlas).getByRole("button", { name: "文明图谱" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
     expect(atlas).toHaveTextContent("公元 751 年");
     const params = new URLSearchParams(window.location.search);
     expect(params.get("view")).toBe("atlas");
@@ -64,23 +102,24 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     expect(params.get("custom")).toBe("keep");
     expect(params.has("proj")).toBe(false);
 
-    // 切换 2D 平面写入 proj=mercator，切回 3D 地球省略 proj。
-    const projGroup = within(atlas).getByRole("group", { name: "地球与平面投影切换" });
+    // 打开「图册工具」切换 2D 平面（写入 proj=mercator）与 3D 地球（省略 proj），以及宣纸 / 暗木主题。
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    const projGroup = within(toolsMenu).getByRole("group", { name: "地球与平面投影切换" });
     await user.click(within(projGroup).getByRole("button", { name: "2D 平面" }));
     expect(new URLSearchParams(window.location.search).get("proj")).toBe("mercator");
     await user.click(within(projGroup).getByRole("button", { name: "3D 地球" }));
     expect(new URLSearchParams(window.location.search).has("proj")).toBe(false);
 
-    // 切换宣纸 / 暗木图册主题。
-    const themeGroup = within(atlas).getByRole("group", { name: "图册视觉主题" });
+    const themeGroup = within(toolsMenu).getByRole("group", { name: "图册视觉主题" });
     await user.click(within(themeGroup).getByRole("button", { name: "暗木" }));
     expect(atlas).toHaveAttribute("data-atlas-theme", "dark");
     await user.click(within(themeGroup).getByRole("button", { name: "宣纸" }));
     expect(atlas).toHaveAttribute("data-atlas-theme", "light");
+    await user.keyboard("{Escape}");
 
-    // 返回时间轴保留年份与未知参数，再从一级“文明图谱”页签重新进入。
-    await user.click(within(atlas).getByRole("button", { name: "返回时间轴" }));
-    expect(screen.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeInTheDocument();
+    // 通过共享顶栏「时间轴」切回，保留年份与未知参数，再从顶栏「文明图谱」重新进入。
+    await user.click(within(atlas).getByRole("button", { name: "时间轴" }));
+    expect(screen.getByRole("region", { name: "751 年时间点结果" })).toBeInTheDocument();
     expect(new URLSearchParams(window.location.search).get("year")).toBe("751");
     expect(new URLSearchParams(window.location.search).get("custom")).toBe("keep");
     expect(new URLSearchParams(window.location.search).has("view")).toBe(false);
@@ -89,7 +128,21 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
   });
 
-  it("支持大区飞镜、政权名录侧栏、时空情报卡按需统治者加载、对比与完整考据档案", async () => {
+  it("兼容旧地图深链 ?view=map&layer=boundaries（生产疆域为 0 时安全降级并进入图谱）", async () => {
+    window.history.replaceState(
+      null,
+      "",
+      "/?view=map&layer=boundaries&mode=point&year=800&ref=legacy"
+    );
+    renderApp();
+
+    const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    expect(atlas).toHaveTextContent("公元 800 年");
+    const params = new URLSearchParams(window.location.search);
+    expect(params.get("ref")).toBe("legacy");
+  });
+
+  it("支持合并后的范围与视角浮层、政权名录视野内外分组、时空情报卡按需统治者加载、对比与完整考据档案", async () => {
     window.history.replaceState(null, "", "/?view=atlas&mode=point&year=751");
     const user = setupUser();
     let detailAttempts = 0;
@@ -102,17 +155,23 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
 
     const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
 
-    // 点击大区飞镜预设“东亚”。
-    const presetNav = within(atlas).getByRole("navigation", { name: "大区飞镜预设" });
-    const eastAsiaBtn = within(presetNav).getByRole("button", { name: "东亚" });
-    await user.click(eastAsiaBtn);
-    expect(eastAsiaBtn).toHaveAttribute("aria-pressed", "true");
+    // 打开合并后的「范围与视角」浮层并点击大区飞镜预设“东亚”。
+    const { trigger: spatialTrigger, menu: spatialMenu } = await openSpatialMenu(user, atlas);
+    const presetGroup = within(spatialMenu).getByRole("group", { name: "快捷区域视角" });
+    await user.click(within(presetGroup).getByRole("button", { name: "东亚" }));
+    expect(spatialTrigger).toHaveTextContent("东亚");
 
-    // 打开等价政权名录侧栏，按类别筛选并定位唐朝打开非阻塞时空情报卡。
+    // 打开等价政权名录侧栏，验证缩放至东亚后按「视野内 / 视野外」清晰分区，且支持定位唐朝打开情报卡。
     const listToggle = within(atlas).getByRole("button", { name: /政权名录/ });
     await user.click(listToggle);
     const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
+    await waitFor(() => {
+      expect(within(listPanel).getByRole("heading", { level: 3, name: /视野内/ })).toBeVisible();
+      expect(within(listPanel).getByRole("heading", { level: 3, name: /视野外/ })).toBeVisible();
+    });
     const tangRowBtn = await within(listPanel).findByRole("button", { name: /^唐/ });
+    fireEvent.mouseEnter(tangRowBtn);
+    fireEvent.mouseLeave(tangRowBtn);
     await user.click(tangRowBtn);
 
     const inspector = screen.getByRole("complementary", { name: "时空情报卡：唐" });
@@ -146,7 +205,7 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     ).not.toBeInTheDocument();
   });
 
-  it("时空操控坞支持跨年步进、跳过公元 0 年的逐年微调、经典年代锚点跳转、自动播放与返回总览", async () => {
+  it("时空操控坞支持跨年步进、折叠微调浮层、跳过公元 0 年的逐年微调、经典年代锚点跳转、自动播放与返回总览", async () => {
     window.history.replaceState(null, "", "/?view=atlas&mode=point&year=-1");
     const user = setupUser();
     renderApp();
@@ -155,8 +214,10 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
     expect(atlas).toHaveTextContent("公元前 1 年");
 
-    // 开启逐年微调，+1 直接从公元前 1 年跃至公元 1 年，绝不出现公元 0 年。
-    await user.click(within(dock).getByRole("button", { name: "逐年微调" }));
+    // 打开折叠的「步长 / 微调」浮层并开启逐年微调，+1 直接从公元前 1 年跃至公元 1 年，绝不出现公元 0 年。
+    const { menu: settingsMenu } = await openDockSettings(user, dock);
+    await user.click(within(settingsMenu).getByRole("button", { name: "开启逐年微调" }));
+    await user.keyboard("{Escape}");
     await user.click(within(dock).getByRole("button", { name: "下一年" }));
     expect(atlas).toHaveTextContent("公元 1 年");
     expect(new URLSearchParams(window.location.search).get("year")).toBe("1");
@@ -311,8 +372,10 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
 
     // 切换播放步长与拖动年份滑杆（靠近 751 自动吸附，按住 Shift 跳过磁吸）。
-    await user.click(within(dock).getByRole("button", { name: "10年" }));
-    await user.click(within(dock).getByRole("button", { name: "50年" }));
+    const { menu: settingsMenu } = await openDockSettings(user, dock);
+    await user.click(within(settingsMenu).getByRole("button", { name: "10年" }));
+    await user.click(within(settingsMenu).getByRole("button", { name: "50年" }));
+    await user.keyboard("{Escape}");
     const slider = within(dock).getByRole("slider", { name: "文明图谱年份滑杆" });
     fireEvent.change(slider, { target: { value: "754" } });
     expect(atlas).toHaveTextContent("公元 751 年");
@@ -336,11 +399,11 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     expect(new URLSearchParams(window.location.search).has("q")).toBe(false);
     expect(new URLSearchParams(window.location.search).has("type")).toBe(false);
 
-    // 点击列表中的“档案”按钮直接打开完整详情，并验证“在地图上定位”留在图谱模式。
+    // 点击列表中的“档案”按钮直接打开完整详情，并验证“在文明图谱定位”留在图谱模式。
     const tangDetailBtn = await within(listPanel).findByRole("button", { name: "查看唐完整详情" });
     await user.click(tangDetailBtn);
     const detailDialog = await screen.findByRole("dialog", { name: "唐" });
-    await user.click(within(detailDialog).getByRole("button", { name: "在地图上定位" }));
+    await user.click(within(detailDialog).getByRole("button", { name: "在文明图谱定位" }));
     expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
     expect(screen.getByRole("complementary", { name: "时空情报卡：唐" })).toBeInTheDocument();
   });
@@ -391,12 +454,13 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     expect(atlas).toHaveTextContent("公元前 221 年");
     expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
 
-    // popstate 切换投影参数同步更新按钮状态。
+    // popstate 切换投影参数同步更新「图册工具」浮层内按钮状态。
     act(() => {
       window.history.pushState(null, "", "/?view=atlas&proj=mercator&mode=point&year=751");
       window.dispatchEvent(new PopStateEvent("popstate"));
     });
-    const projGroup = within(atlas).getByRole("group", { name: "地球与平面投影切换" });
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    const projGroup = within(toolsMenu).getByRole("group", { name: "地球与平面投影切换" });
     await waitFor(() =>
       expect(within(projGroup).getByRole("button", { name: "2D 平面" })).toHaveAttribute(
         "aria-pressed",
@@ -405,32 +469,31 @@ describe("文明图谱（Civilization Atlas）集成流程", () => {
     );
   });
 
-  it("移动端名录提供观测范围切换，且关闭底部情报卡时将焦点归还至有效按钮", async () => {
+  it("移动端通过合并后的「范围与视角」浮层切换观测范围，且关闭底部情报卡时将焦点归还至有效按钮", async () => {
     mockMediaQueries({ mobile: true, dark: false });
     window.history.replaceState(null, "", "/?view=atlas&mode=point&year=751");
     const user = setupUser();
     renderApp();
 
     const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
-    const listToggle = within(atlas).getByRole("button", { name: /政权名录/ });
-    await user.click(listToggle);
 
-    const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
-    // 移动端观测范围弹层按 Escape 仅关闭弹层并归还焦点，不得连带关闭政权名录。
-    const scopeTrigger = within(listPanel).getByRole("button", { name: /观测范围/ });
-    await user.click(scopeTrigger);
-    expect(scopeTrigger).toHaveAttribute("aria-expanded", "true");
+    // 移动端通过顶栏「范围与视角」浮层按 Escape 仅关闭弹层并归还焦点。
+    const { trigger: spatialTrigger, menu: spatialMenu } = await openSpatialMenu(user, atlas);
+    expect(spatialTrigger).toHaveAttribute("aria-expanded", "true");
+    expect(spatialMenu).toBeInTheDocument();
     await user.keyboard("{Escape}");
-    expect(scopeTrigger).toHaveAttribute("aria-expanded", "false");
-    expect(document.activeElement).toBe(scopeTrigger);
-    expect(screen.getByRole("complementary", { name: "文明图谱政权名录" })).toBeInTheDocument();
+    expect(spatialTrigger).toHaveAttribute("aria-expanded", "false");
+    expect(document.activeElement).toBe(spatialTrigger);
 
-    // 移动端可在名录内切换观测范围。
-    await user.click(scopeTrigger);
-    await user.click(within(listPanel).getByRole("button", { name: "中国" }));
+    // 移动端切换观测范围为「中国」。
+    const { menu: reopenedSpatial } = await openSpatialMenu(user, atlas);
+    await user.click(within(reopenedSpatial).getByRole("button", { name: "中国" }));
     expect(new URLSearchParams(window.location.search).get("scope")).toBe("china");
 
-    // 选择唐打开移动端底部抽屉（同时名录收起），按 Escape 关闭抽屉时焦点回到有效触发按钮而非 body。
+    // 打开名录选择唐进入移动端底部抽屉（同时名录收起），按 Escape 关闭抽屉时焦点回到有效触发按钮而非 body。
+    const listToggle = within(atlas).getByRole("button", { name: /政权名录/ });
+    await user.click(listToggle);
+    const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
     await user.click(await within(listPanel).findByRole("button", { name: /^唐/ }));
     expect(screen.getByRole("complementary", { name: "时空情报卡：唐" })).toBeInTheDocument();
     await user.keyboard("{Escape}");

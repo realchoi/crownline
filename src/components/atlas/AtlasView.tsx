@@ -1,3 +1,5 @@
+import "../../styles/atlas.css";
+
 import {
   useCallback,
   useEffect,
@@ -49,6 +51,7 @@ import {
   type AtlasEventBeacon
 } from "../../domain/atlasEventBeacons";
 import { computeAtlasCameraForCoordinates } from "../../domain/atlasGeo";
+import type { ScreenRect } from "../../domain/atlasLabels";
 import { computePolityLifecycleMap } from "../../domain/atlasLifecycle";
 import {
   buildAllMigrationTrajectories,
@@ -126,6 +129,9 @@ export interface AtlasViewProps {
   loadDetail: CrownlineDetailLoader;
   focusEntityId: string | null;
   onFocusEntityHandled: () => void;
+  /** 从时间轴或命令面板选择经典图谱切片时传入的一次性剧场 ID。 */
+  pendingVoyageMomentId?: string | null;
+  onPendingVoyageHandled?: () => void;
   onRetryGeography: () => void;
   onRetryBoundaries: () => void;
   onExitToTimeline: () => void;
@@ -171,6 +177,7 @@ const LIFECYCLE_RIPPLE_DURATION_MS = 1450;
 const MIGRATION_REPLAY_INTERVAL_MS = 1850;
 const DEFAULT_VOYAGE_DWELL_MS = 5400;
 const OVERVIEW_MAX_GLOBAL_ARCS = 24;
+const EMPTY_ENTITY_SET: ReadonlySet<string> = new Set();
 
 const ROLE_PRIORITY: Record<GeographicRole, number> = {
   capital: 0,
@@ -232,6 +239,8 @@ export function AtlasView({
   loadDetail,
   focusEntityId,
   onFocusEntityHandled,
+  pendingVoyageMomentId = null,
+  onPendingVoyageHandled,
   onRetryGeography,
   onRetryBoundaries,
   onExitToTimeline,
@@ -434,7 +443,10 @@ export function AtlasView({
     stopIndex: number | null;
   }>({ playing: false, stopIndex: null });
   const [migrationPulses, setMigrationPulses] = useState<MigrationPulse[]>([]);
-  const [visibleEntityIds, setVisibleEntityIds] = useState<ReadonlySet<string>>(() => new Set());
+  const [visibleEntityIdsState, setVisibleEntityIdsState] = useState<ReadonlySet<string> | null>(
+    null
+  );
+  const visibleEntityIds = visibleEntityIdsState ?? EMPTY_ENTITY_SET;
   const [voyageState, setVoyageState] = useState<ActiveVoyageState | null>(null);
   const [hoveredArcTooltip, setHoveredArcTooltip] = useState<HoveredArcTooltipData | null>(null);
   const [cameraStopSignal, setCameraStopSignal] = useState(0);
@@ -486,11 +498,14 @@ export function AtlasView({
   const [cameraRequest, setCameraRequest] = useState<AtlasCameraRequest | null>(null);
   const shellRef = useRef<HTMLElement>(null);
   const topHudRef = useRef<HTMLElement>(null);
+  const activeLensBarRef = useRef<HTMLDivElement>(null);
+  const listScrollRef = useRef<HTMLDivElement>(null);
   const watermarkRef = useRef<HTMLDivElement>(null);
   const voyageCardRef = useRef<HTMLElement>(null);
+  const [topBarBottomOffset, setTopBarBottomOffset] = useState<number | null>(null);
   const [hudBottomOffset, setHudBottomOffset] = useState<number | null>(null);
   const [voyageCardHeight, setVoyageCardHeight] = useState<number | null>(null);
-  const [watermarkTop, setWatermarkTop] = useState<number | null>(null);
+  const [watermarkRect, setWatermarkRect] = useState<ScreenRect | null>(null);
   const [mobileDrawerTop, setMobileDrawerTop] = useState<number | null>(null);
   const [desktopVoyageMaxHeight, setDesktopVoyageMaxHeight] = useState<number | null>(null);
   const prevStrataRenderModeRef = useRef<StrataRenderMode>(
@@ -503,9 +518,7 @@ export function AtlasView({
   );
   const listTriggerRef = useRef<HTMLButtonElement>(null);
   const voyageTriggerRef = useRef<HTMLButtonElement>(null);
-  const coreTriggerRef = useRef<HTMLButtonElement>(null);
-  const strataTriggerRef = useRef<HTMLButtonElement>(null);
-  const coverageTriggerRef = useRef<HTMLButtonElement>(null);
+  const toolsTriggerRef = useRef<HTMLButtonElement>(null);
   const inspectorTriggerRef = useRef<HTMLElement | null>(null);
   const pendingInspectorFocusRef = useRef<HTMLElement | null>(null);
   const shouldRestoreInspectorFocusRef = useRef(false);
@@ -603,16 +616,7 @@ export function AtlasView({
         : typeof window !== "undefined" && window.innerHeight > 0
           ? window.innerHeight
           : 800;
-    let topInsetPx = hudBottomOffset ?? 210;
-    // 矮横屏或 320px 超窄竖屏移动端展开底部抽屉时会同步隐藏大区预设条，提前扣除其高度使首次飞镜即精准落于可视带中轴。
-    if (height <= 460 || (width <= 380 && height <= 600)) {
-      const presetRect = topHudRef.current
-        ?.querySelector<HTMLElement>(".atlas-preset-bar")
-        ?.getBoundingClientRect();
-      if (presetRect && presetRect.height > 0) {
-        topInsetPx = Math.max(88, topInsetPx - Math.ceil(presetRect.height) - 6);
-      }
-    }
+    const topInsetPx = hudBottomOffset ?? 68;
     const bottomInsetPx = estimateMobileDrawerHeight(height, topInsetPx);
     return {
       viewport: { width, height },
@@ -1295,6 +1299,7 @@ export function AtlasView({
       interruptVoyageAutoPlay();
       setActivePresetId(presetId);
       setMigrationReplay((current) => (current.playing ? { ...current, playing: false } : current));
+      if (listScrollRef.current) listScrollRef.current.scrollTop = 0;
       const baseCam = getAtlasPresetCamera(presetId, projection);
       issueCameraFly(
         strataRenderMode === "3d-columns" ? getStrataCamera(baseCam, projection) : baseCam
@@ -1434,7 +1439,7 @@ export function AtlasView({
       setCoreSampleState(null);
       setFocusedCoreStratumId(null);
       if (restoreFocus) {
-        coreTriggerRef.current?.focus({ preventScroll: true });
+        toolsTriggerRef.current?.focus({ preventScroll: true });
       }
     },
     [setCoreSampleState]
@@ -1445,7 +1450,7 @@ export function AtlasView({
       setCoverageLensState(false);
       setActiveCoverageRegionId(null);
       if (restoreFocus) {
-        coverageTriggerRef.current?.focus({ preventScroll: true });
+        toolsTriggerRef.current?.focus({ preventScroll: true });
       }
     },
     [setCoverageLensState]
@@ -1484,7 +1489,7 @@ export function AtlasView({
         );
       }
       if (restoreFocus) {
-        strataTriggerRef.current?.focus({ preventScroll: true });
+        toolsTriggerRef.current?.focus({ preventScroll: true });
       }
     },
     [issueCameraFly, projection, setStrataEnabledState]
@@ -1509,7 +1514,7 @@ export function AtlasView({
       const target = event.target instanceof Element ? event.target : null;
       if (
         target?.closest(
-          ".region-scope-popover-wrap, .atlas-cluster-popover, .atlas-voyage-menu-wrap"
+          ".region-scope-popover-wrap, .atlas-cluster-popover, .atlas-voyage-menu-wrap, .atlas-spatial-menu-wrap, .atlas-tools-menu-wrap, .atlas-chrono-settings-wrap"
         )
       ) {
         return;
@@ -1528,7 +1533,7 @@ export function AtlasView({
           exitStrataMode(true);
         } else {
           setStrataListOpen(false);
-          strataTriggerRef.current?.focus({ preventScroll: true });
+          toolsTriggerRef.current?.focus({ preventScroll: true });
         }
       } else if (listOpen) {
         setListOpen(false);
@@ -1599,6 +1604,7 @@ export function AtlasView({
         voyageRestoreRef.current.userChangedRegion = true;
       }
       onRegionScopeChange(scope);
+      if (listScrollRef.current) listScrollRef.current.scrollTop = 0;
       const suggested = getPresetIdForRegionScope(scope);
       setActivePresetId(suggested);
       const baseCam = getAtlasPresetCamera(suggested, projection);
@@ -1767,6 +1773,16 @@ export function AtlasView({
       yearBounds
     ]
   );
+
+  // 从时间轴或快捷跳转选择经典图谱切片进入文明图谱时，顺滑触发对应历史切片镜头剧场。
+  useEffect(() => {
+    if (!pendingVoyageMomentId) return;
+    const moment = CURATED_MOMENTS.find((item) => item.id === pendingVoyageMomentId);
+    onPendingVoyageHandled?.();
+    if (moment?.voyage) {
+      handleStartVoyage(moment);
+    }
+  }, [handleStartVoyage, onPendingVoyageHandled, pendingVoyageMomentId]);
 
   const jumpVoyageWaypoint = useCallback(
     (nextIndex: number, keepAutoPlay: boolean) => {
@@ -2538,10 +2554,14 @@ export function AtlasView({
     showStrataPanel
   );
 
-  // 动态同步顶部 HUD 下沿、剧场卡片实际高度、移动端抽屉实测上沿及桌面端剧场卡防压盖底部可见元素（水印/对比快捷栏/操控坞）的最大可用高度。
+  const hasActiveLens =
+    relationMode !== "off" || Boolean(coreSample) || strataEnabled || coverageLensOpen;
+
+  // 动态同步顶部 HUD 下沿（含激活透镜芯片条）、剧场卡片实际高度、移动端抽屉实测上沿及桌面端剧场卡防压盖底部可见元素的最大可用高度。
   useLayoutEffect(() => {
     const shellNode = shellRef.current;
     const hudNode = topHudRef.current;
+    const lensBarNode = activeLensBarRef.current;
     const watermarkNode = watermarkRef.current;
     const cardNode = voyageCardRef.current;
     const drawerNode =
@@ -2552,13 +2572,33 @@ export function AtlasView({
         : null;
 
     const syncChromeMetrics = () => {
+      let nextTopBarBottom: number | null = null;
       let nextHudBottom: number | null = null;
       if (hudNode) {
         const hudRect = hudNode.getBoundingClientRect();
         if (hudRect.height > 0) {
-          nextHudBottom = Math.ceil(hudRect.bottom) + 6;
-          setHudBottomOffset((prev) => (prev === nextHudBottom ? prev : nextHudBottom));
+          nextTopBarBottom = Math.ceil(hudRect.bottom) + 6;
+          nextHudBottom = nextTopBarBottom;
         }
+      }
+      if (lensBarNode) {
+        const lensStyle = window.getComputedStyle(lensBarNode);
+        const lensVisible =
+          lensStyle.display !== "none" &&
+          lensStyle.visibility !== "hidden" &&
+          Number(lensStyle.opacity) > 0.05;
+        if (lensVisible) {
+          const lensRect = lensBarNode.getBoundingClientRect();
+          if (lensRect.height > 0) {
+            nextHudBottom = Math.max(nextHudBottom ?? 0, Math.ceil(lensRect.bottom) + 6);
+          }
+        }
+      }
+      if (nextTopBarBottom !== null) {
+        setTopBarBottomOffset((prev) => (prev === nextTopBarBottom ? prev : nextTopBarBottom));
+      }
+      if (nextHudBottom !== null) {
+        setHudBottomOffset((prev) => (prev === nextHudBottom ? prev : nextHudBottom));
       }
 
       if (voyageOpen && cardNode) {
@@ -2580,16 +2620,32 @@ export function AtlasView({
       if (watermarkNode) {
         const wmStyle = window.getComputedStyle(watermarkNode);
         const wmRect = watermarkNode.getBoundingClientRect();
-        const nextWmTop =
+        const wmVisible =
           wmStyle.display !== "none" &&
           wmStyle.visibility !== "hidden" &&
-          Number(wmStyle.opacity) > 0.05 &&
-          wmRect.height > 0
-            ? Math.floor(wmRect.top)
-            : null;
-        setWatermarkTop((prev) => (prev === nextWmTop ? prev : nextWmTop));
+          wmRect.width > 0 &&
+          wmRect.height > 0;
+        const nextWmRect: ScreenRect | null = wmVisible
+          ? {
+              left: Math.floor(wmRect.left),
+              top: Math.floor(wmRect.top),
+              right: Math.ceil(wmRect.right),
+              bottom: Math.ceil(wmRect.bottom)
+            }
+          : null;
+        setWatermarkRect((prev) =>
+          prev === nextWmRect ||
+          (prev !== null &&
+            nextWmRect !== null &&
+            prev.left === nextWmRect.left &&
+            prev.top === nextWmRect.top &&
+            prev.right === nextWmRect.right &&
+            prev.bottom === nextWmRect.bottom)
+            ? prev
+            : nextWmRect
+        );
       } else {
-        setWatermarkTop((prev) => (prev === null ? prev : null));
+        setWatermarkRect((prev) => (prev === null ? prev : null));
       }
 
       if (!isMobile && voyageOpen && nextHudBottom !== null) {
@@ -2630,6 +2686,7 @@ export function AtlasView({
     }
     const observer = new ResizeObserver(syncChromeMetrics);
     if (hudNode) observer.observe(hudNode);
+    if (lensBarNode) observer.observe(lensBarNode);
     if (watermarkNode) observer.observe(watermarkNode);
     if (cardNode) observer.observe(cardNode);
     if (drawerNode) observer.observe(drawerNode);
@@ -2638,6 +2695,8 @@ export function AtlasView({
       observer.disconnect();
     };
   }, [
+    contemporaryRulers.length,
+    hasActiveLens,
     hasComparisonTray,
     hasRulerMarquee,
     inspectedEntityId,
@@ -2648,9 +2707,11 @@ export function AtlasView({
     showCoveragePanel,
     showEventBeaconPanel,
     showStrataPanel,
+    subtitle,
     voyageOpen,
     voyageState?.momentId,
-    voyageState?.waypointIndex
+    voyageState?.waypointIndex,
+    yearHeading
   ]);
 
   const handleComparePairFromAtlas = useCallback(
@@ -2678,8 +2739,17 @@ export function AtlasView({
   );
 
   const shellStyle = useMemo<CSSProperties | undefined>(() => {
-    if (hudBottomOffset === null && desktopVoyageMaxHeight === null) return undefined;
+    if (
+      topBarBottomOffset === null &&
+      hudBottomOffset === null &&
+      desktopVoyageMaxHeight === null
+    ) {
+      return undefined;
+    }
     const vars: Record<string, string> = {};
+    if (topBarBottomOffset !== null) {
+      vars["--atlas-top-bar-offset"] = `${topBarBottomOffset}px`;
+    }
     if (hudBottomOffset !== null) {
       vars["--atlas-hud-offset"] = `${hudBottomOffset}px`;
     }
@@ -2687,7 +2757,7 @@ export function AtlasView({
       vars["--atlas-voyage-max-height"] = `${desktopVoyageMaxHeight}px`;
     }
     return vars as CSSProperties;
-  }, [desktopVoyageMaxHeight, hudBottomOffset]);
+  }, [desktopVoyageMaxHeight, hudBottomOffset, topBarBottomOffset]);
 
   const hasCulturalArc = relationshipArcs.some((arc) => arc.visual.group === "cultural");
   const visibleLegendItems = useMemo(
@@ -2708,16 +2778,16 @@ export function AtlasView({
             : `${relationshipArcs.length} 条已校订关系 · 点击弧线对比`
           : "当前视野暂无已校订关系";
 
-  const tooltipSafeTop = hudBottomOffset ?? (isMobile ? (voyageOpen ? 124 : 164) : 112);
+  const tooltipSafeTop = hudBottomOffset ?? (isMobile ? 70 : 68);
   const tooltipSafeBottom = isMobile
     ? voyageOpen
-      ? (voyageCardHeight ?? 258) + 16
+      ? (voyageCardHeight ?? 250) + 16
       : hasComparisonTray
-        ? 276
-        : 206
+        ? 256
+        : 184
     : hasComparisonTray
-      ? 226
-      : 150;
+      ? 204
+      : 132;
 
   const coreSampleVisual = useMemo(
     () =>
@@ -2767,7 +2837,7 @@ export function AtlasView({
         voyageCardVisible={voyageOpen}
         hudBottomOffset={hudBottomOffset}
         voyageCardHeight={voyageCardHeight}
-        watermarkTop={watermarkTop}
+        watermarkRect={watermarkRect}
         mobileDrawerTop={mobileDrawerTop}
         coreSample={coreSampleVisual}
         strataRenderMode={strataRenderMode}
@@ -2782,7 +2852,7 @@ export function AtlasView({
         onRendererModeChange={setStageRendererMode}
         onCameraChange={handleStageCameraChange}
         onUserCameraInteract={handleUserCameraInteract}
-        onVisibleEntitiesChange={setVisibleEntityIds}
+        onVisibleEntitiesChange={setVisibleEntityIdsState}
         onHoveredArcChange={setHoveredArcTooltip}
         {...(onComparePair ? { onComparePair: handleComparePairFromAtlas } : {})}
         onTriggerCoreSampleAt={triggerCoreSampleAt}
@@ -2829,9 +2899,7 @@ export function AtlasView({
         hudRef={topHudRef}
         listTriggerRef={listTriggerRef}
         voyageTriggerRef={voyageTriggerRef}
-        coreTriggerRef={coreTriggerRef}
-        strataTriggerRef={strataTriggerRef}
-        coverageTriggerRef={coverageTriggerRef}
+        toolsTriggerRef={toolsTriggerRef}
         onExitToTimeline={onExitToTimeline}
         onOpenCommandPalette={handleOpenCommandPaletteFromAtlas}
         onRegionScopeChange={handleRegionScopeChange}
@@ -2848,6 +2916,56 @@ export function AtlasView({
         onToggleStrata={handleToggleStrata}
         onToggleCoverageLens={handleToggleCoverageLens}
       />
+
+      {hasActiveLens && (
+        <div
+          ref={activeLensBarRef}
+          className="atlas-active-lens-bar"
+          role="region"
+          aria-label="当前开启的空间透镜"
+        >
+          {relationMode !== "off" && (
+            <span className="atlas-active-lens-chip">
+              <span>{relationMode === "global" ? "全局关系网" : "关系星图"}</span>
+              <button
+                type="button"
+                aria-label="关闭关系弧线"
+                onClick={() => handleUserRelationModeChange("off")}
+              >
+                <span aria-hidden="true">×</span>
+              </button>
+            </span>
+          )}
+          {coreSample && (
+            <span className="atlas-active-lens-chip">
+              <span>时空探针</span>
+              <button type="button" aria-label="退出时空探针" onClick={() => closeCoreSample(true)}>
+                <span aria-hidden="true">×</span>
+              </button>
+            </span>
+          )}
+          {strataEnabled && (
+            <span className="atlas-active-lens-chip">
+              <span>时空地层</span>
+              <button type="button" aria-label="退出时空地层" onClick={() => exitStrataMode(true)}>
+                <span aria-hidden="true">×</span>
+              </button>
+            </span>
+          )}
+          {coverageLensOpen && (
+            <span className="atlas-active-lens-chip">
+              <span>覆盖口径</span>
+              <button
+                type="button"
+                aria-label="退出覆盖口径"
+                onClick={() => closeCoverageLens(true)}
+              >
+                <span aria-hidden="true">×</span>
+              </button>
+            </span>
+          )}
+        </div>
+      )}
 
       <div className="atlas-share-toast-wrap" role="status" aria-live="polite" aria-atomic="true">
         {shareToast && (
@@ -3001,17 +3119,17 @@ export function AtlasView({
         open={listOpen}
         points={points}
         missingEntities={missingEntities}
-        regions={data.regions}
-        regionScope={browseState.regionScope}
-        isMobile={isMobile}
         category={browseState.category}
         query={browseState.query}
         comparisonEntityIds={browseState.compareEntityIds}
         inspectedEntityId={inspectedEntityId}
+        highlightedPointId={highlightedPointId}
+        visibleEntityIds={visibleEntityIdsState}
         isOverview={browseState.timeRange === "all"}
-        onRegionScopeChange={handleRegionScopeChange}
+        scrollContainerRef={listScrollRef}
         onCategoryChange={onCategoryChange}
         onClearAdditionalFilters={onClearAdditionalFilters}
+        onHighlightPoint={setHighlightedPointId}
         onFocusPolity={handleFocusPolityFromList}
         onOpenDetail={handleOpenFullDetailFromAtlas}
         onToggleComparison={onToggleComparison}
@@ -3126,7 +3244,7 @@ export function AtlasView({
               exitStrataMode(true);
             } else {
               setStrataListOpen(false);
-              strataTriggerRef.current?.focus({ preventScroll: true });
+              toolsTriggerRef.current?.focus({ preventScroll: true });
             }
           }}
         />

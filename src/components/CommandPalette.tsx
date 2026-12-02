@@ -47,8 +47,8 @@ const GROUP_ORDER: ReadonlyArray<{ kind: CommandItem["kind"]; label: string }> =
 
 function isCurrentQuickAction(browseState: BrowseState, actionId: CommandActionId): boolean {
   switch (actionId) {
-    case "view-map":
-      return browseState.viewMode === "map";
+    case "view-atlas":
+      return browseState.viewMode === "atlas";
     case "view-timeline":
       return browseState.viewMode === "timeline";
     case "scope-global":

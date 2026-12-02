@@ -53,6 +53,28 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+async function openToolsMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /^图册工具/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: within(atlas).getByRole("region", { name: "图册工具与空间透镜" })
+  };
+}
+
+async function openSpatialMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /^范围与视角/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return {
+    trigger,
+    menu: within(atlas).getByRole("region", { name: "范围与视角设置" })
+  };
+}
+
 describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据覆盖诚实度透镜", () => {
   it("地理历史钻芯支持工具栏开启、半径调节、文化圈切换、拖拽与键盘微移、点击政权跳年聚焦及 Escape 收起", async () => {
     window.history.replaceState(null, "", "/?view=atlas");
@@ -64,10 +86,10 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(container.querySelector(".atlas-pin-button, .atlas-cluster-button")).not.toBeNull();
     });
 
-    // 1. 点击工具栏「时空探针」打开右侧地层剖面并展示诚实口径说明。
-    const probeToggle = within(atlas).getByRole("button", { name: "时空探针" });
-    await user.click(probeToggle);
-    expect(probeToggle).toHaveAttribute("aria-pressed", "true");
+    // 1. 打开「图册工具」点击「时空探针」展开右侧地层剖面，边缘出现激活状态芯片并展示诚实口径说明。
+    const { trigger: toolsTrigger, menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: /^时空探针/ }));
+    expect(within(atlas).getByRole("button", { name: "退出时空探针" })).toBeInTheDocument();
 
     const corePanel = screen.getByRole("complementary", { name: "此地历代政权地层剖面" });
     expect(corePanel).toBeInTheDocument();
@@ -121,7 +143,7 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(new URLSearchParams(window.location.search).get("year")).toBe("618");
     });
 
-    // 通过地层卡片的「情报」按钮切入唐朝时空情报卡，关闭后再按 Escape 收起钻芯面板并归还焦点。
+    // 通过地层卡片的「情报」按钮切入唐朝时空情报卡，关闭后再按 Escape 收起钻芯面板并归还焦点至「图册工具」。
     const tangInfoBtn = within(corePanel).getAllByRole("button", { name: "查看唐情报卡" })[0]!;
     await user.click(tangInfoBtn);
     expect(screen.getByRole("complementary", { name: "时空情报卡：唐" })).toBeInTheDocument();
@@ -133,7 +155,7 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(
       screen.queryByRole("complementary", { name: "此地历代政权地层剖面" })
     ).not.toBeInTheDocument();
-    expect(document.activeElement).toBe(probeToggle);
+    expect(document.activeElement).toBe(toolsTrigger);
   });
 
   it("画布支持右键单击与长按快速触发时空探针，同时区分右键拖拽不误触", async () => {
@@ -244,9 +266,9 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(container.querySelector(".atlas-pin-button, .atlas-cluster-button")).not.toBeNull();
     });
 
-    const strataBtn = within(atlas).getByRole("button", { name: "时空地层" });
-    await user.click(strataBtn);
-    expect(strataBtn).toHaveAttribute("aria-pressed", "true");
+    const { trigger: toolsTrigger, menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: /^时空地层/ }));
+    expect(within(atlas).getByRole("button", { name: "退出时空地层" })).toBeInTheDocument();
     expect(atlas).toHaveAttribute("data-strata-mode", "compact-2d");
 
     const strataPanel = screen.getByRole("complementary", { name: "时空地层列表" });
@@ -265,12 +287,12 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     await user.click(tangLayerBtn);
     expect(screen.getByRole("complementary", { name: "时空情报卡：唐" })).toBeInTheDocument();
 
-    // 关闭情报卡后按 Escape 退出紧凑地层模式并归还焦点。
+    // 关闭情报卡后按 Escape 退出紧凑地层模式并归还焦点至「图册工具」。
     await user.keyboard("{Escape}");
     expect(screen.getByRole("complementary", { name: "时空地层列表" })).toBeInTheDocument();
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("complementary", { name: "时空地层列表" })).not.toBeInTheDocument();
-    expect(document.activeElement).toBe(strataBtn);
+    expect(document.activeElement).toBe(toolsTrigger);
   });
 
   it("桌面 WebGL 环境下「时空地层」平稳倾斜至 50°、升起 2.5D 历史年轮柱并支持拖拽年代切片标高实时高亮/退暗", async () => {
@@ -384,8 +406,8 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     const atlas = screen.getByRole("region", { name: "文明图谱沉浸式探索" });
 
     // 开启「时空地层」，校验镜头平稳倾斜至 50° 且渲染 2.5D 年轮柱与可拖动玻璃切片标尺。
-    const strataToggle = within(atlas).getByRole("button", { name: "时空地层" });
-    await user.click(strataToggle);
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: /^时空地层/ }));
 
     await waitFor(() => {
       expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
@@ -459,8 +481,8 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(screen.getByRole("complementary", { name: /时空情报卡：/ })).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "关闭情报卡" }));
 
-    // 再次点击「时空地层」退出并恢复原先俯仰角，且重新挂载后的政权标点滚轮缩放依旧正常透传。
-    await user.click(strataToggle);
+    // 点击边缘状态芯片「退出时空地层」并恢复原先俯仰角，且重新挂载后的政权标点滚轮缩放依旧正常透传。
+    await user.click(within(atlas).getByRole("button", { name: "退出时空地层" }));
     expect(atlas).toHaveAttribute("data-strata-mode", "off");
     expect(flyToSpy).toHaveBeenLastCalledWith(expect.objectContaining({ pitch: 18 }));
 
@@ -473,7 +495,8 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(wheelSpy).toHaveBeenCalledTimes(wheelBeforeExitCheck + 1);
 
     // 覆盖度透镜点选「南部非洲」应飞镜至南部非洲真实锚点而非赤道中非预设。
-    await user.click(within(atlas).getByRole("button", { name: "覆盖口径" }));
+    const { menu: covToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(covToolsMenu).getByRole("button", { name: /^覆盖口径/ }));
     const covPanel = screen.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
     await user.click(within(covPanel).getByRole("button", { name: /^南部非洲/ }));
     const lastCam = flyToSpy.mock.calls.at(-1)?.[0] as {
@@ -484,7 +507,7 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(lastCam.latitude).toBeLessThan(-15);
     expect(lastCam.longitude).toBeGreaterThan(25);
 
-    // 覆盖度透镜点选「大洋洲」应同步高亮顶部「大洋洲」预设并复用大洋洲预设镜头（-170°, -1°, zoom 2.15, pitch 10）完整框住汤加与夏威夷，
+    // 覆盖度透镜点选「大洋洲」应同步高亮「范围与视角」内的「大洋洲」预设并复用大洋洲预设镜头（-170°, -1°, zoom 2.15, pitch 10）完整框住汤加与夏威夷，
     // 且紧接切换 3D ↔ 2D 投影时中心保持一致不发生跳变。
     await user.click(within(covPanel).getByRole("button", { name: /^大洋洲/ }));
     const oceaniaCam = flyToSpy.mock.calls.at(-1)?.[0] as {
@@ -497,13 +520,16 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     expect(oceaniaCam.longitude).toBeCloseTo(-170, 2);
     expect(oceaniaCam.zoom).toBeCloseTo(2.15, 2);
     expect(oceaniaCam.pitch).toBeCloseTo(10, 2);
+
+    const { menu: spatialMenu } = await openSpatialMenu(user, atlas);
     expect(
-      within(within(atlas).getByRole("navigation", { name: "大区飞镜预设" })).getByRole("button", {
+      within(within(spatialMenu).getByRole("group", { name: "快捷区域视角" })).getByRole("button", {
         name: /大洋洲/
       })
     ).toHaveAttribute("aria-pressed", "true");
 
-    await user.click(within(atlas).getByRole("button", { name: "2D 平面" }));
+    const { menu: projToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(projToolsMenu).getByRole("button", { name: "2D 平面" }));
     const oceania2dCam = flyToSpy.mock.calls.at(-1)?.[0] as {
       latitude: number;
       longitude: number;
@@ -526,9 +552,9 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(container.querySelector(".atlas-pin-button, .atlas-cluster-button")).not.toBeNull();
     });
 
-    const covBtn = within(atlas).getByRole("button", { name: "覆盖口径" });
-    await user.click(covBtn);
-    expect(covBtn).toHaveAttribute("aria-pressed", "true");
+    const { trigger: toolsTrigger, menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: /^覆盖口径/ }));
+    expect(within(atlas).getByRole("button", { name: "退出覆盖口径" })).toBeInTheDocument();
 
     const covPanel = screen.getByRole("complementary", { name: "数据覆盖诚实度透镜" });
     expect(covPanel).toHaveTextContent("刻意不设「完整覆盖」");
@@ -553,12 +579,12 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     );
     expect(within(overlayGroup).getByRole("button", { name: /东亚：阶段性覆盖/ })).toBeVisible();
 
-    // 按 Escape 关闭覆盖度透镜并归还焦点至「覆盖口径」按钮。
+    // 按 Escape 关闭覆盖度透镜并归还焦点至「图册工具」按钮。
     await user.keyboard("{Escape}");
     expect(
       screen.queryByRole("complementary", { name: "数据覆盖诚实度透镜" })
     ).not.toBeInTheDocument();
-    expect(document.activeElement).toBe(covBtn);
+    expect(document.activeElement).toBe(toolsTrigger);
   });
 
   it("高纬度极区 2D 墨卡托钻芯透镜自动断开跨极跳变，绝不绘出横穿屏幕的错误弦线", async () => {
@@ -571,7 +597,8 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(container.querySelector(".atlas-fallback-canvas")).not.toBeNull();
     });
 
-    await user.click(within(atlas).getByRole("button", { name: "时空探针" }));
+    const { menu: toolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: /^时空探针/ }));
     const corePanel = screen.getByRole("complementary", { name: "此地历代政权地层剖面" });
     const radiusGroup = within(corePanel).getByRole("group", { name: "钻芯采样半径" });
     await user.click(within(radiusGroup).getByRole("button", { name: "800 km" }));
@@ -714,12 +741,13 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     const { container } = render(<StrataRegressionHarness />);
     const atlas = screen.getByRole("region", { name: "文明图谱沉浸式探索" });
 
-    // 1. 先打开「时空探针」，不关闭直接点击「时空地层」：应自动关闭钻芯面板并露出 2.5D 年代切片标尺。
-    await user.click(within(atlas).getByRole("button", { name: "时空探针" }));
+    // 1. 先打开「时空探针」，不关闭直接开启「时空地层」：应自动关闭钻芯面板并露出 2.5D 年代切片标尺。
+    const { menu: probeToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(probeToolsMenu).getByRole("button", { name: /^时空探针/ }));
     expect(screen.getByRole("complementary", { name: "此地历代政权地层剖面" })).toBeInTheDocument();
 
-    const strataBtn = within(atlas).getByRole("button", { name: "时空地层" });
-    await user.click(strataBtn);
+    const { menu: strataToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(strataToolsMenu).getByRole("button", { name: /^时空地层/ }));
     await waitFor(() => {
       expect(atlas).toHaveAttribute("data-strata-mode", "3d-columns");
       expect(
@@ -744,15 +772,16 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(flyToSpy).toHaveBeenCalledWith(expect.objectContaining({ pitch: 50 }));
     });
 
-    // 3. 退出地层、打开政权时空情报卡后，再直接点击「时空地层」：应自动关闭情报卡并露出标尺。
-    await user.click(strataBtn);
+    // 3. 退出地层、打开政权时空情报卡后，再直接开启「时空地层」：应自动关闭情报卡并露出标尺。
+    await user.click(within(atlas).getByRole("button", { name: "退出时空地层" }));
     expect(atlas).toHaveAttribute("data-strata-mode", "off");
     const firstPin = container.querySelector<HTMLButtonElement>(".atlas-pin-button")!;
     expect(firstPin).not.toBeNull();
     await user.click(firstPin);
     expect(screen.getByRole("complementary", { name: /时空情报卡：/ })).toBeInTheDocument();
 
-    await user.click(strataBtn);
+    const { menu: strataToolsMenu2 } = await openToolsMenu(user, atlas);
+    await user.click(within(strataToolsMenu2).getByRole("button", { name: /^时空地层/ }));
     await waitFor(() => {
       expect(screen.queryByRole("complementary", { name: /时空情报卡：/ })).not.toBeInTheDocument();
       expect(screen.getByRole("slider", { name: "拖动 2.5D 年代切片标高" })).toBeInTheDocument();
@@ -769,15 +798,16 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
     await user.click(within(tangInspector).getByRole("button", { name: /迁都轨迹/ }));
     expect(flyToSpy).toHaveBeenLastCalledWith(expect.objectContaining({ pitch: 50 }));
 
-    // 5. 退出地层、启动「历史剧场」卡片后再直接点击「时空地层」：应自动收起剧场卡并露出 2.5D 年代切片标尺。
-    await user.click(strataBtn);
+    // 5. 退出地层、启动「历史剧场」卡片后再直接开启「时空地层」：应自动收起剧场卡并露出 2.5D 年代切片标尺。
+    await user.click(within(atlas).getByRole("button", { name: "退出时空地层" }));
     expect(atlas).toHaveAttribute("data-strata-mode", "off");
     await user.click(within(atlas).getByRole("button", { name: "历史剧场" }));
     const voyageMenu = screen.getByRole("region", { name: "史诗历史切片镜头剧场列表" });
     await user.click(within(voyageMenu).getAllByRole("button")[0]!);
     expect(screen.getByRole("complementary", { name: /历史切片剧场：/ })).toBeInTheDocument();
 
-    await user.click(strataBtn);
+    const { menu: strataToolsMenu3 } = await openToolsMenu(user, atlas);
+    await user.click(within(strataToolsMenu3).getByRole("button", { name: /^时空地层/ }));
     await waitFor(() => {
       expect(
         screen.queryByRole("complementary", { name: /历史切片剧场：/ })
@@ -799,7 +829,8 @@ describe("文明图谱第三阶段：钻芯探针、2.5D 时空地层与数据�
       expect(container.querySelector(".atlas-pin-button, .atlas-cluster-button")).not.toBeNull();
     });
 
-    await user.click(within(atlas).getByRole("button", { name: "时空探针" }));
+    const { menu: mobileToolsMenu } = await openToolsMenu(user, atlas);
+    await user.click(within(mobileToolsMenu).getByRole("button", { name: /^时空探针/ }));
     const corePanel = screen.getByRole("complementary", { name: "此地历代政权地层剖面" });
     await user.click(within(corePanel).getByRole("button", { name: /跳转至唐（618—690/ }));
 

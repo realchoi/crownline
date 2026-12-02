@@ -10,6 +10,30 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
+async function openToolsMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /图册工具/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return screen.getByRole("region", { name: "图册工具与空间透镜" });
+}
+
+async function openSpatialMenu(user: ReturnType<typeof setupUser>, atlas: HTMLElement) {
+  const trigger = within(atlas).getByRole("button", { name: /范围与视角/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return screen.getByRole("region", { name: "范围与视角设置" });
+}
+
+async function openDockSettings(user: ReturnType<typeof setupUser>, dock: HTMLElement) {
+  const trigger = within(dock).getByRole("button", { name: /^(步长 \d+年|逐年微调)$/ });
+  if (trigger.getAttribute("aria-expanded") !== "true") {
+    await user.click(trigger);
+  }
+  return screen.getByRole("region", { name: "漫游步长与微调设置" });
+}
+
 describe("文明图谱第二阶段：空间动态流动集成测试", () => {
   it("政权迁都轨迹开关、中断期披露、单政权回放与跨迁都年份动态鎏金脉冲", async () => {
     // 1. 西秦在 412 年存在且有 7 处分期点位 + 401—408 中断期。
@@ -65,7 +89,9 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     // 910 年唐已灭亡（907），验证切回 903 -> +1 至 904 年（唐当年存续）触发迁都脉冲。
     fireEvent.change(slider, { target: { value: "903" } });
     await waitFor(() => expect(atlas).toHaveTextContent("公元 903 年"));
-    await user.click(within(dock).getByRole("button", { name: "逐年微调" }));
+    const settingsMenu = await openDockSettings(user, dock);
+    await user.click(within(settingsMenu).getByRole("button", { name: "开启逐年微调" }));
+    await user.keyboard("{Escape}");
     await user.click(within(dock).getByRole("button", { name: "下一年" }));
     await waitFor(() => {
       expect(atlas).toHaveTextContent("公元 904 年");
@@ -80,7 +106,8 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     const { container } = renderApp();
 
     const atlas = await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
-    const relationGroup = within(atlas).getByRole("group", { name: "政权关系弧线模式" });
+    const toolsMenu = await openToolsMenu(user, atlas);
+    const relationGroup = within(toolsMenu).getByRole("group", { name: "政权关系弧线模式" });
 
     // 未选政权且对比栏为空时，切入「关系星图」给出克制引导提示。
     await user.click(within(relationGroup).getByRole("button", { name: "关系星图" }));
@@ -88,6 +115,7 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
 
     // 开启「全局关系网」，验证图例与 1453 年奥斯曼↔拜占庭战争弧线出现。
     await user.click(within(relationGroup).getByRole("button", { name: "全局关系网" }));
+    await user.keyboard("{Escape}");
     expect(
       within(atlas).getByRole("complementary", { name: "政权关系弧线图例" })
     ).toBeInTheDocument();
@@ -115,7 +143,8 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     await user.click(within(comparisonDialog).getByRole("button", { name: "关闭对比" }));
 
     // 切换至「关系星图」并选中明朝，聚焦明朝关系星图，验证键盘 Enter 触发对比及情报卡内关系星图开关。
-    await user.click(within(relationGroup).getByRole("button", { name: "关系星图" }));
+    const toolsAgain = await openToolsMenu(user, atlas);
+    await user.click(within(toolsAgain).getByRole("button", { name: "关系星图" }));
     await user.click(within(atlas).getByRole("button", { name: /政权名录/ }));
     const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
     await user.click(await within(listPanel).findByRole("button", { name: /^明/ }));
@@ -132,7 +161,8 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
 
     const mingInspector = screen.getByRole("complementary", { name: "时空情报卡：明" });
     await user.click(within(mingInspector).getByRole("button", { name: "已展开关系星图" }));
-    expect(within(relationGroup).getByRole("button", { name: "关闭关系弧线" })).toHaveAttribute(
+    const toolsCheck = await openToolsMenu(user, atlas);
+    expect(within(toolsCheck).getByRole("button", { name: "关闭关系弧线" })).toHaveAttribute(
       "aria-pressed",
       "true"
     );
@@ -283,11 +313,8 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     await waitFor(() => {
       expect(new URLSearchParams(window.location.search).get("scope")).toBeNull();
     });
-    const relationGroup = within(atlas).getByRole("group", { name: "政权关系弧线模式" });
-    expect(within(relationGroup).getByRole("button", { name: "全局关系网" })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
+    const activeLensBar = within(atlas).getByRole("region", { name: "当前开启的空间透镜" });
+    expect(activeLensBar).toHaveTextContent("全局关系网");
 
     // 在政权标点按钮上触发 pointerdown，必须首帧立即打断自动导览。
     const firstPin = container.querySelector<HTMLElement>(".atlas-pin-button")!;
@@ -297,10 +324,9 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
 
     // 跳至第 3 站（showRelationships=false），关系模式应自动退回剧场前的关闭状态。
     await user.click(within(voyageCard).getByRole("button", { name: /跳转第 3 站/ }));
-    expect(within(relationGroup).getByRole("button", { name: "关闭关系弧线" })).toHaveAttribute(
-      "aria-pressed",
-      "true"
-    );
+    expect(
+      within(atlas).queryByRole("region", { name: "当前开启的空间透镜" })
+    ).not.toBeInTheDocument();
 
     // 退出剧场后恢复原先的「中国范围」（URL 回到 scope=china），且再次切换回全球范围以测 751 年全局关系网。
     await user.click(within(voyageCard).getByRole("button", { name: "退出剧场" }));
@@ -309,14 +335,16 @@ describe("文明图谱第二阶段：空间动态流动集成测试", () => {
     });
 
     // 2. 751 年「全局关系网」包含文化交流弧线时，图例同步显示「文化交流」项；唐迁都轨迹显式标注 691—704 中断复建。
-    await user.click(within(atlas).getByRole("button", { name: /观测范围/ }));
-    await user.click(screen.getByRole("button", { name: "全球已收录" }));
+    const spatialMenu = await openSpatialMenu(user, atlas);
+    await user.click(within(spatialMenu).getByRole("button", { name: "全球已收录" }));
     const dock = within(atlas).getByRole("region", { name: "时空操控坞" });
     const slider = within(dock).getByRole("slider", { name: "文明图谱年份滑杆" });
     fireEvent.change(slider, { target: { value: "751" } });
     await waitFor(() => expect(atlas).toHaveTextContent("公元 751 年"));
 
-    await user.click(within(relationGroup).getByRole("button", { name: "全局关系网" }));
+    const toolsMenu = await openToolsMenu(user, atlas);
+    await user.click(within(toolsMenu).getByRole("button", { name: "全局关系网" }));
+    await user.keyboard("{Escape}");
     await waitFor(() => {
       const legend = within(atlas).getByRole("complementary", { name: "政权关系弧线图例" });
       expect(legend).toHaveTextContent("文化交流");

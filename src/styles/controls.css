@@ -5,12 +5,50 @@ main {
 .view-mode-control {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
 }
 
-.view-mode-control .field-label {
-  margin: 0;
-  font-size: var(--text-2xs);
+.view-mode-atlas-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+/* 双模式顶栏共享的一级二元切换（时间轴 ↔ 文明图谱）。 */
+.view-nav-switch {
+  display: inline-grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius-control) + 2px);
+  background: var(--surface-soft);
+}
+
+.view-nav-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--muted);
+  padding: 4px 13px;
+  font-size: var(--text-body);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.view-nav-switch button:hover:not([aria-pressed="true"]) {
+  color: var(--text);
+}
+
+.view-nav-switch button[aria-pressed="true"] {
+  background: var(--surface-strong);
+  color: var(--accent);
+  box-shadow: var(--shadow-control);
 }
 
 .controls-panel {
@@ -29,7 +67,7 @@ main {
 
 .mode-switch {
   display: inline-grid;
-  grid-template-columns: repeat(3, auto);
+  grid-template-columns: repeat(2, auto);
   padding: 2px;
   border: 1px solid var(--border);
   border-radius: var(--radius-control);
@@ -37,14 +75,19 @@ main {
 }
 
 .mode-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   min-height: 34px;
   border: 0;
   border-radius: calc(var(--radius-control) - 2px);
   background: transparent;
   color: var(--muted);
   padding: 4px 12px;
-  font-size: var(--text-xs);
-  font-weight: 750;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .mode-switch button[aria-pressed="true"] {
@@ -68,8 +111,8 @@ main {
   background: transparent;
   color: var(--muted);
   padding: 4px 14px;
-  font-size: var(--text-sm);
-  font-weight: 750;
+  font-size: var(--text-body);
+  font-weight: 700;
 }
 
 .time-all-button:hover:not([aria-pressed="true"]) {
@@ -124,21 +167,22 @@ main {
 }
 
 .year-field .year-era-select {
+  flex: none;
   border-right: 1px solid var(--border);
   background: var(--surface-soft);
   color: var(--muted);
   padding-inline: 8px 4px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .year-field .year-number-input {
   /* 用 rem 固定宽度：显示占位文字时字号会变小，em 宽度会随之收窄并截断占位文字。 */
-  width: 4.7rem;
+  width: 5.1rem;
   background: transparent;
   color: var(--accent);
   padding: 2px 4px 2px 10px;
   font-family: var(--font-display);
-  font-size: 1.12rem;
+  font-size: var(--text-heading);
   font-weight: 700;
 }
 
@@ -147,30 +191,34 @@ main {
    因此空值时让输入框本身改用与“年”相同的正文字体和字号。 */
 .year-field .year-number-input:placeholder-shown {
   font-family: var(--font-body);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 500;
 }
 
 .year-field .year-number-input::placeholder {
   color: var(--muted);
-  opacity: 0.75;
+  opacity: 0.78;
 }
 
 .year-field-unit {
+  flex: none;
   display: flex;
   align-items: center;
   padding-right: 10px;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
+  white-space: nowrap;
 }
 
 .year-field .year-jump-button {
+  flex: none;
   border-left: 1px solid var(--border);
   background: var(--surface-soft);
   color: var(--accent);
   padding-inline: 12px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .year-field .year-input-error {
@@ -210,8 +258,8 @@ main {
   border-radius: var(--radius-control);
   background: var(--surface-soft);
   color: var(--accent);
-  font-size: 1.12rem;
-  font-weight: 750;
+  font-size: var(--text-heading);
+  font-weight: 700;
 }
 
 .year-step-button:hover:not(:disabled) {
@@ -241,7 +289,7 @@ main {
   color: var(--surface-strong);
   box-shadow: var(--shadow-floating);
   padding: 2px 9px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1.4;
@@ -404,10 +452,10 @@ main {
 /* 刻度按滑杆拇指半宽内缩，使刻度与拇指中心的轨迹对齐。 */
 .year-ruler-ticks {
   position: relative;
-  height: 1.15rem;
+  height: 1.35rem;
   margin-inline: 8px;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
 }
 
@@ -434,7 +482,7 @@ main {
   grid-template-columns: auto 1fr auto;
   gap: 12px;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
 }
 
@@ -444,65 +492,6 @@ main {
 
 .region-scope-control {
   min-width: 0;
-}
-
-.map-layer-control {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: auto auto minmax(0, 1fr);
-  gap: 6px 14px;
-  align-items: center;
-  min-width: 0;
-  margin: 0;
-  border: 0;
-  padding: 0;
-}
-
-.map-layer-control .field-label {
-  grid-column: 1;
-  grid-row: 1;
-  display: block;
-  margin: 0;
-}
-
-.map-layer-switch {
-  grid-column: 2;
-  grid-row: 1;
-  justify-self: start;
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  padding: 2px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-control);
-  background: var(--surface-soft);
-}
-
-.map-layer-switch button {
-  min-height: 34px;
-  border: 0;
-  border-radius: calc(var(--radius-control) - 2px);
-  background: transparent;
-  color: var(--muted);
-  padding: 4px 12px;
-  font-size: var(--text-xs);
-  font-weight: 750;
-}
-
-.map-layer-switch button[aria-pressed="true"] {
-  background: var(--surface-strong);
-  color: var(--accent);
-  box-shadow: var(--shadow-control);
-}
-
-.map-layer-help {
-  grid-column: 3;
-  grid-row: 1;
-  min-width: 0;
-  margin: 0;
-  color: var(--muted);
-  font-size: var(--text-xs);
-  line-height: 1.5;
 }
 
 .region-scope-heading {
@@ -528,8 +517,8 @@ main {
   background: transparent;
   color: var(--muted);
   padding: 4px 12px;
-  font-size: var(--text-xs);
-  font-weight: 750;
+  font-size: var(--text-meta);
+  font-weight: 700;
 }
 
 .scope-switch button[aria-pressed="true"] {
@@ -541,7 +530,7 @@ main {
 .region-coverage-note {
   margin: 0;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   line-height: 1.5;
 }
 
@@ -555,7 +544,7 @@ main {
 .region-options legend {
   padding: 0;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
 }
 
@@ -575,7 +564,7 @@ main {
   border-radius: 999px;
   background: var(--surface-soft);
   padding: 5px 10px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .region-option-list label:has(input:checked) {
@@ -589,7 +578,7 @@ main {
 
 .region-option-list small {
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 
 .controls-grid {
@@ -602,7 +591,7 @@ main {
   display: block;
   margin-bottom: 4px;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 650;
 }
 
@@ -614,6 +603,7 @@ main {
   background: var(--surface-strong);
   color: var(--text);
   padding: 7px 10px;
+  font-size: var(--text-body);
   outline: none;
 }
 
@@ -656,7 +646,7 @@ a:focus-visible {
 
 .category-filter .field-label {
   margin: 0;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 
 .category-filter-list {
@@ -670,14 +660,14 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  min-height: 30px;
+  min-height: 32px;
   border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;
   color: var(--chip-text, var(--chip-color, var(--text)));
-  padding: 3px 11px 3px 9px;
-  font-size: var(--text-xs);
-  font-weight: 700;
+  padding: 3px 10px 3px 8px;
+  font-size: var(--text-meta);
+  font-weight: 650;
   transition:
     transform 140ms var(--ease-out),
     color 0.15s ease,
@@ -733,8 +723,8 @@ a:focus-visible {
 }
 
 .category-swatch {
-  width: 22px;
-  height: 8px;
+  width: 18px;
+  height: 7px;
   border-radius: 999px;
   background: var(--chip-color, currentColor);
 }
@@ -747,7 +737,7 @@ a:focus-visible {
 
 .comparison-toggle {
   display: inline-flex;
-  min-height: 24px;
+  min-height: 26px;
   align-items: center;
   justify-content: center;
   margin-top: 5px;
@@ -755,11 +745,10 @@ a:focus-visible {
   border-radius: 999px;
   background: transparent;
   color: var(--period);
-  padding: 2px 8px;
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.04em;
-  line-height: 1;
+  padding: 2px 9px;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .comparison-toggle:hover:not(:disabled) {
@@ -789,29 +778,10 @@ a:focus-visible {
   stroke-linejoin: round;
 }
 
-/* 桌面控制台分三层：呈现方式页签与观测范围、搜索同排；时间独占全宽刻度尺；类别筛选兼作图例。 */
+/* 桌面精简控制带：融入页面流，仅保留全宽时间操控带与类别/切片单行条。 */
 .console-toolbar {
   display: block;
-  padding: 0 14px 8px;
-}
-
-.console-toolbar-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
-  justify-content: space-between;
-  gap: 0 16px;
-  border-bottom: 1px solid var(--border);
-}
-
-.console-toolbar .view-mode-control .field-label,
-.console-toolbar .search-field .field-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
+  padding: 0;
 }
 
 .view-tabs {
@@ -820,16 +790,19 @@ a:focus-visible {
 }
 
 .view-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   margin-bottom: -1px;
   border: 0;
   border-bottom: 3px solid transparent;
   background: transparent;
   color: var(--muted);
-  padding: 12px 14px 9px;
+  padding: 10px 12px 8px;
   font-family: var(--font-display);
-  font-size: 1.08rem;
+  font-size: var(--text-heading);
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
 }
 
 .view-tabs button:hover:not([aria-pressed="true"]) {
@@ -841,33 +814,13 @@ a:focus-visible {
   color: var(--accent);
 }
 
-.console-toolbar-filters {
-  display: flex;
-  flex: 1 1 auto;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 10px;
-  min-width: 0;
-  padding-block: 8px;
-}
-
-/* 搜索框最小宽度容纳完整的搜索示例与内置清除按钮（16px 字号，避免 iPad 聚焦时缩放）。 */
-.console-toolbar .search-field {
-  flex: 0 1 17rem;
-  min-width: 14.5rem;
-}
-
-.console-toolbar .search-field .text-input {
-  min-height: 38px;
-}
-
-/* 行首标签统一宽度，时间、类别与历史切片的控件左缘对齐。 */
+/* 行首标签统一宽度，时间与类别左缘对齐。 */
 .console-toolbar .time-range-label,
 .console-toolbar .category-filter > .field-label {
   flex: none;
-  width: 4.6em;
+  width: 4.2em;
   margin: 0;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 
 .console-toolbar .time-range-control {
@@ -875,8 +828,8 @@ a:focus-visible {
   grid-template-columns: auto auto minmax(0, 1fr);
   align-items: start;
   gap: 12px;
-  border-bottom: 1px solid var(--border);
-  padding: 12px 0 6px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 74%, transparent);
+  padding: 10px 0 6px;
 }
 
 .console-toolbar .time-range-label {
@@ -907,70 +860,190 @@ a:focus-visible {
   bottom: calc(100% - 6px);
 }
 
-.console-toolbar .category-filter {
-  padding-top: 8px;
+.console-filter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 7px 0 4px;
 }
 
-/* 经典历史切片条：桌面保持紧凑单行，不挤压 1280×720 首屏。 */
-.curated-moments-bar {
-  display: flex;
+.console-toolbar .category-filter {
+  flex: 1 1 auto;
+  padding-top: 0;
+}
+
+/* 桌面端历史切片轻量导览下拉，替代常驻 8 枚胶囊墙。 */
+.curated-moments-popover-wrap {
+  position: relative;
+  flex: none;
+}
+
+.curated-moments-trigger {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 7px;
+  min-height: 34px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface-strong);
+  color: var(--text);
+  padding: 4px 11px;
+  font-size: var(--text-meta);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.curated-moments-trigger:hover,
+.curated-moments-trigger[aria-expanded="true"],
+.curated-moments-trigger.has-active {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+}
+
+.curated-moments-trigger-label {
+  color: var(--muted);
+}
+
+.curated-moments-trigger-active {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.curated-moments-chevron {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-right: 1.75px solid var(--muted);
+  border-bottom: 1.75px solid var(--muted);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 140ms var(--ease-out);
+}
+
+.curated-moments-trigger[aria-expanded="true"] .curated-moments-chevron {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.curated-moments-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 32;
+  width: min(26rem, calc(100vw - 32px));
+  max-height: min(440px, calc(100dvh - 140px));
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+  box-shadow: var(--shadow-floating);
+  padding: 6px;
+}
+
+.curated-moments-menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.curated-moments-menu li + li {
+  border-top: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
+}
+
+.curated-moment-option {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text);
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.curated-moment-option:hover {
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface-soft));
+}
+
+.curated-moment-option.is-active {
+  background: color-mix(in srgb, var(--accent) 11%, var(--surface-soft));
+}
+
+.curated-moment-option-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.curated-moment-year {
+  color: var(--accent);
+  font-size: var(--text-meta);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.curated-moment-title {
+  color: var(--text);
+  font-size: var(--text-body);
+  font-weight: 700;
+}
+
+.curated-moment-view-tag {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: var(--text-meta);
+  white-space: nowrap;
+}
+
+.curated-moment-subtitle {
+  color: var(--muted);
+  font-size: var(--text-meta);
+  line-height: 1.45;
+}
+
+/* 抽屉内的精选历史切片列表。 */
+.curated-moments-bar {
+  display: grid;
+  gap: 8px;
   min-width: 0;
   border-top: 1px solid color-mix(in srgb, var(--border) 72%, transparent);
-  padding: 6px 14px;
+  padding: 12px 16px 14px;
 }
 
 .curated-moments-label {
-  flex: none;
-  width: 4.6em;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
-  white-space: nowrap;
 }
 
 .curated-moments-list {
   display: flex;
-  flex: 1;
-  flex-wrap: nowrap;
-  align-items: center;
-  gap: 6px;
+  flex-wrap: wrap;
+  gap: 8px;
   min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.curated-moments-list::-webkit-scrollbar {
-  display: none;
 }
 
 .curated-moment-chip {
   flex: none;
   display: inline-flex;
   align-items: baseline;
-  gap: 5px;
-  min-height: 26px;
-  border: 1px solid color-mix(in srgb, var(--border) 88%, transparent);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--surface-soft) 55%, var(--surface-strong));
+  gap: 6px;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface-soft);
   color: var(--text);
-  padding: 2px 10px;
-  font-size: var(--text-2xs);
-  font-weight: 600;
+  padding: 8px 12px;
+  font-size: var(--text-meta);
+  font-weight: 650;
   line-height: 1.35;
-  white-space: nowrap;
 }
 
 .curated-moment-chip:hover:not([aria-pressed="true"]) {
   border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
   background: var(--surface-strong);
-}
-
-.curated-moment-year {
-  color: var(--accent);
-  font-weight: 750;
-  font-variant-numeric: tabular-nums;
 }
 
 .curated-moment-chip[aria-pressed="true"] {
@@ -979,31 +1052,9 @@ a:focus-visible {
   color: var(--surface-strong);
 }
 
-.curated-moment-chip[aria-pressed="true"] .curated-moment-year {
+.curated-moment-chip[aria-pressed="true"] .curated-moment-year,
+.curated-moment-chip[aria-pressed="true"] .curated-moment-title {
   color: inherit;
-}
-
-.filter-sheet .curated-moments-bar {
-  display: grid;
-  gap: 8px;
-  padding: 12px 16px 14px;
-}
-
-.filter-sheet .curated-moments-label {
-  width: auto;
-  font-size: var(--text-xs);
-}
-
-.filter-sheet .curated-moments-list {
-  flex-wrap: wrap;
-  overflow-x: visible;
-  gap: 8px;
-}
-
-.filter-sheet .curated-moment-chip {
-  min-height: 44px;
-  padding: 8px 12px;
-  font-size: var(--text-xs);
 }
 
 /* 工具条与紧凑时间控件内的错误提示浮在年份框下方，不撑高整行。 */
@@ -1054,14 +1105,14 @@ a:focus-visible {
 
 .region-scope-trigger-label {
   color: var(--muted);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-meta);
+  font-weight: 650;
 }
 
 .region-scope-trigger strong {
   overflow: hidden;
   color: var(--period);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   text-overflow: ellipsis;
 }
 
@@ -1102,24 +1153,18 @@ a:focus-visible {
   }
 }
 
-/* 控制台与结果共享页面流，滚动工具条不占首屏空间。 */
+/* 控制台融入页面流，去除重边框大卡片压迫首屏。 */
 .exploration-controls {
   display: contents;
 }
 
 .full-exploration-console {
   position: relative;
-  margin-block: 10px;
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--accent);
-  border-radius: var(--radius-md);
-  background: var(--surface-strong);
+  margin: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+  background: transparent;
+  padding-bottom: 4px;
   outline: none;
-}
-
-.full-exploration-console > :last-child {
-  border-bottom-right-radius: calc(var(--radius-md) - 1px);
-  border-bottom-left-radius: calc(var(--radius-md) - 1px);
 }
 
 .full-exploration-console:focus-visible {
@@ -1127,46 +1172,19 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-.controls-panel-heading {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 8px;
-}
-
-.console-kicker {
-  color: var(--accent);
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
-.controls-panel-heading h2 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: var(--text-base);
-  letter-spacing: 0.04em;
-}
-
 .active-filter-bar {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-top: 1px solid var(--border);
-  background: color-mix(in srgb, var(--surface-soft) 42%, transparent);
-  padding: 7px 14px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 68%, transparent);
+  padding: 7px 0 4px;
 }
 
 .active-filter-label {
   flex: none;
   color: var(--muted);
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.08em;
+  font-size: var(--text-meta);
+  font-weight: 700;
 }
 
 .active-filter-list {
@@ -1185,7 +1203,7 @@ a:focus-visible {
   border-radius: var(--radius-sm);
   background: var(--surface-strong);
   color: var(--text);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   line-height: 1;
 }
 
@@ -1206,7 +1224,7 @@ a:focus-visible {
   border-left: 1px solid var(--border);
   background: transparent;
   color: var(--accent);
-  font-size: var(--text-base);
+  font-size: var(--text-heading);
 }
 
 .filter-chip-region {
@@ -1225,7 +1243,7 @@ a:focus-visible {
   background: transparent;
   color: var(--accent);
   padding: 3px 1px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
 }
 
@@ -1238,19 +1256,32 @@ a:focus-visible {
   pointer-events: none;
 }
 
+/* 遮蔽吸顶工具条上方 8px 顶缝与圆角外缘，避免滚过的时间轴条目从缝隙透出。 */
+.compact-console-slot:has(.compact-console-bar)::before {
+  position: absolute;
+  top: -8px;
+  right: -2px;
+  left: -2px;
+  height: calc(var(--sticky-header-offset, 62px) + 1px);
+  background: var(--page);
+  pointer-events: none;
+  content: "";
+}
+
 .compact-console-bar {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 56px;
+  min-height: 54px;
   border: 1px solid color-mix(in srgb, var(--border) 90%, var(--accent));
   border-top: 2px solid var(--accent);
   border-radius: var(--radius-md);
-  background: color-mix(in srgb, var(--surface-strong) 94%, transparent);
+  background: var(--surface-strong);
   box-shadow: var(--shadow-floating);
-  padding: 6px 8px 6px 14px;
+  padding: 6px 8px 6px 12px;
   pointer-events: auto;
-  backdrop-filter: blur(15px);
   animation: console-bar-in 150ms var(--ease-out);
 }
 
@@ -1263,15 +1294,6 @@ a:focus-visible {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-.compact-console-bar .view-mode-control .field-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
 }
 
 .console-status-items {
@@ -1292,7 +1314,7 @@ a:focus-visible {
   border-left: 1px solid var(--border);
   padding: 0 14px;
   font-family: var(--font-display);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 700;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1306,22 +1328,21 @@ a:focus-visible {
 .console-status-items small {
   color: var(--muted);
   font-family: var(--font-body);
-  font-size: var(--text-2xs);
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: var(--text-meta);
+  font-weight: 650;
 }
 
 .expand-console-button,
 .open-filter-button {
   flex: none;
-  min-height: 40px;
+  min-height: 38px;
   border: 1px solid var(--accent);
   border-radius: var(--radius-control);
   background: var(--accent);
   color: var(--surface-strong);
-  padding: 7px 14px;
-  font-size: var(--text-xs);
-  font-weight: 750;
+  padding: 6px 14px;
+  font-size: var(--text-meta);
+  font-weight: 700;
 }
 
 .compact-console-bar .expand-console-button {
@@ -1332,9 +1353,9 @@ a:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 0 20px;
-  align-items: start;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 14px;
+  align-items: center;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 64%, transparent);
+  margin-bottom: 10px;
 }
 
 .results-context {
@@ -1344,12 +1365,12 @@ a:focus-visible {
 .scope-note summary {
   display: flex;
   align-items: center;
-  gap: 9px;
-  min-height: 44px;
+  gap: 8px;
+  min-height: 38px;
   color: var(--muted);
   padding: 1px 2px;
   cursor: pointer;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   list-style: none;
 }
 
@@ -1361,7 +1382,7 @@ a:focus-visible {
   margin-left: auto;
   color: var(--accent);
   content: "＋";
-  font-size: var(--text-lg);
+  font-size: var(--text-body);
 }
 
 .scope-note[open] summary::after {
@@ -1393,16 +1414,16 @@ a:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  border-top: 4px solid var(--accent);
+  border-top: 3px solid var(--accent);
   border-bottom: 1px solid var(--border);
   background: var(--surface-strong);
-  padding: 10px 12px 9px 16px;
+  padding: 10px 12px 10px 16px;
 }
 
 .filter-sheet-heading h2 {
-  margin: 1px 0 0;
+  margin: 0;
   font-family: var(--font-display);
-  font-size: 1.24rem;
+  font-size: var(--text-heading);
 }
 
 .filter-sheet-heading > button {
@@ -1414,7 +1435,7 @@ a:focus-visible {
   border-radius: 50%;
   background: transparent;
   color: var(--accent);
-  font-size: 1.6rem;
+  font-size: 1.5rem;
   line-height: 1;
 }
 
@@ -1507,7 +1528,7 @@ dialog.command-palette::backdrop {
   border: 0;
   background: transparent;
   color: var(--text);
-  font-size: var(--text-base);
+  font-size: var(--text-heading);
   outline: none;
 }
 
@@ -1555,9 +1576,8 @@ dialog.command-palette::backdrop {
 .command-palette-group-label {
   padding: 4px 10px;
   color: var(--muted);
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.08em;
+  font-size: var(--text-meta);
+  font-weight: 700;
 }
 
 .command-palette-item {
@@ -1602,21 +1622,21 @@ dialog.command-palette::backdrop {
 
 .command-palette-item-title {
   color: var(--text);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
   font-weight: 700;
   line-height: 1.3;
 }
 
 .command-palette-local {
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   line-height: 1.3;
 }
 
 .command-palette-item-subtitle {
   overflow: hidden;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
   line-height: 1.35;
   text-overflow: ellipsis;
@@ -1625,25 +1645,18 @@ dialog.command-palette::backdrop {
 
 .command-palette-badge {
   flex: none;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface-soft);
   color: var(--muted);
-  padding: 2px 8px;
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  padding: 2px 4px;
+  font-size: var(--text-meta);
+  font-weight: 650;
   white-space: nowrap;
 }
 
 .command-palette-badge-year {
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: var(--accent-soft);
   color: var(--accent-on-soft);
 }
 
 .command-palette-badge.is-current {
-  border-color: color-mix(in srgb, var(--period) 55%, var(--border));
-  background: color-mix(in srgb, var(--period) 12%, var(--surface-strong));
   color: var(--period);
 }
 
@@ -1651,7 +1664,7 @@ dialog.command-palette::backdrop {
   margin: 0;
   padding: 28px 18px;
   color: var(--muted);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   text-align: center;
 }
 
@@ -1663,7 +1676,7 @@ dialog.command-palette::backdrop {
   background: color-mix(in srgb, var(--surface-soft) 50%, var(--surface-strong));
   padding: 7px 16px;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 
 @media (max-width: 640px) {
@@ -1730,9 +1743,9 @@ dialog.command-palette::backdrop {
 .scope-note p {
   margin: 0;
   border-top: 1px dashed var(--border);
-  padding: 10px 31px 12px;
+  padding: 10px 0 12px;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   line-height: 1.65;
 }
 
@@ -1742,14 +1755,14 @@ dialog.command-palette::backdrop {
   gap: 16px;
   min-width: 0;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   align-items: baseline;
   margin: 0;
-  padding: 12px 0;
+  padding: 8px 0;
 }
 
 .year-input-error {
   margin: 0;
   color: var(--accent);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }

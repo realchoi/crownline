@@ -404,14 +404,20 @@ export function AtlasInspector({
 
         <header className="atlas-inspector-header">
           <div className="atlas-inspector-title-group">
-            <div className="atlas-inspector-badges">
-              <span className={`atlas-category-pill is-${entity.displayCategory}`}>
-                {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
-              </span>
-              {formsLabel && <span className="atlas-form-pill">{formsLabel}</span>}
-            </div>
             <h2>{entity.names.primary}</h2>
             <EntityLocalName names={entity.names} className="atlas-inspector-local" />
+            <p className="atlas-inspector-meta-line">
+              <span className={`atlas-meta-category is-${entity.displayCategory}`}>
+                <i className="category-marker-dot" aria-hidden="true" />
+                {DISPLAY_CATEGORY_NAMES[entity.displayCategory]}
+              </span>
+              {formsLabel && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <span>{formsLabel}</span>
+                </>
+              )}
+            </p>
             <p className="atlas-inspector-periods">{periodsLabel}</p>
           </div>
           <button

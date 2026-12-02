@@ -48,14 +48,14 @@
 
 .comparison-tray-status span {
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
 }
 
 .comparison-tray-status strong {
   color: var(--text);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-variant-numeric: tabular-nums;
 }
 
@@ -86,7 +86,7 @@
 .comparison-tray-entities li > span {
   overflow: hidden;
   padding-left: 11px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 750;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -99,7 +99,7 @@
   border-left: 1px solid var(--border);
   background: transparent;
   color: var(--muted);
-  font-size: 1.15rem;
+  font-size: var(--text-heading);
 }
 
 .comparison-tray-entities button:hover {
@@ -113,7 +113,7 @@
   border-style: dashed;
   color: var(--muted);
   padding: 0 11px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 
 .comparison-tray-clear {
@@ -122,7 +122,7 @@
   background: transparent;
   color: var(--muted);
   padding: 8px 12px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   white-space: nowrap;
   transition:
@@ -224,14 +224,6 @@
   margin-bottom: 18px;
 }
 
-.comparison-kicker {
-  margin-bottom: 2px;
-  color: var(--accent);
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.12em;
-}
-
 .comparison-panel-heading h2,
 .comparison-column h3 {
   font-family: var(--font-display);
@@ -241,7 +233,7 @@
 
 .comparison-panel-heading h2 {
   margin-bottom: 0;
-  font-size: clamp(1.55rem, 4vw, 2.35rem);
+  font-size: clamp(1.45rem, 3.4vw, 2rem);
 }
 
 .comparison-clear,
@@ -251,8 +243,8 @@
   border-radius: 999px;
   background: var(--surface-strong);
   color: var(--muted);
-  padding: 6px 11px;
-  font-size: var(--text-2xs);
+  padding: 6px 12px;
+  font-size: var(--text-meta);
   font-weight: 700;
   transition:
     transform 140ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
@@ -317,6 +309,7 @@
 .comparison-slot small {
   grid-column: 2 / -1;
   color: var(--muted);
+  font-size: var(--text-meta);
 }
 .comparison-slot.is-filled {
   border-style: solid;
@@ -358,21 +351,21 @@
 .comparison-summary p {
   margin-bottom: 2px;
   color: var(--muted);
-  font-size: var(--text-2xs);
-  letter-spacing: 0.1em;
+  font-size: var(--text-meta);
+  letter-spacing: 0.04em;
 }
 .comparison-summary strong {
   font-family: var(--font-display);
-  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  font-size: var(--text-heading);
 }
 .comparison-summary span {
   color: var(--muted);
-  font-size: var(--text-md);
+  font-size: var(--text-body);
 }
 .comparison-summary em {
   margin-top: 6px;
   color: var(--accent);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-style: normal;
   font-weight: 750;
 }
@@ -427,7 +420,7 @@
   background: var(--accent-soft);
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 700;
 }
 
@@ -632,7 +625,7 @@
   background: var(--surface-strong);
   color: var(--muted);
   padding: 2px 10px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -651,7 +644,7 @@
   background: var(--surface-strong);
   color: var(--accent);
   padding: 4px 11px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 750;
   white-space: nowrap;
   transition:
@@ -690,7 +683,7 @@
   background: color-mix(in srgb, var(--parallel) 10%, var(--surface-strong));
   color: var(--parallel-on-soft);
   padding: 4px 10px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1.3;
@@ -758,14 +751,14 @@
   background: var(--accent-soft);
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: var(--text-lg);
+  font-size: var(--text-body);
   font-weight: 700;
 }
 .comparison-column h3 {
   flex: 1;
   min-width: 0;
   margin: 0;
-  font-size: clamp(1.5rem, 3.4vw, 2.2rem);
+  font-size: clamp(1.35rem, 2.8vw, 1.85rem);
 }
 .comparison-column-actions {
   display: flex;
@@ -782,7 +775,7 @@
   background: var(--surface-strong);
   color: var(--muted);
   padding: 6px 11px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   white-space: nowrap;
   transition:
@@ -812,7 +805,7 @@
   background: var(--surface-strong);
   color: var(--accent);
   padding: 6px 11px;
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 700;
   white-space: nowrap;
   transition:
@@ -864,7 +857,7 @@
   background: var(--surface);
   color: var(--text);
   padding: 6px 10px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .comparison-picker-search:focus-visible {
@@ -896,7 +889,7 @@
   background: transparent;
   color: var(--text);
   padding: 6px 8px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   text-align: left;
   transition:
     background-color 120ms ease,
@@ -915,7 +908,7 @@
 .comparison-picker-option > small {
   flex: none;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -934,12 +927,12 @@
 .comparison-picker-empty {
   margin: 8px 4px 2px;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
   text-align: center;
 }
 .comparison-column header > span {
   color: var(--muted);
-  font-size: var(--text-sm);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
 }
 
@@ -957,11 +950,11 @@
 }
 .comparison-column dt {
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 .comparison-column dd {
   margin: 0;
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 700;
   text-align: right;
 }
@@ -974,12 +967,12 @@
 }
 
 .comparison-current-ruler strong {
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
 }
 .comparison-current-ruler p {
   margin: 2px 0 0;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .comparison-rulers {
@@ -987,7 +980,7 @@
 }
 .comparison-rulers summary {
   color: var(--text);
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
   font-weight: 750;
 }
 .comparison-rulers ul {
@@ -1003,7 +996,7 @@
   gap: 12px;
   border-radius: 8px;
   padding: 7px 8px;
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 .comparison-rulers li.is-current {
   background: color-mix(in srgb, var(--accent-soft) 52%, transparent);
@@ -1019,17 +1012,18 @@
 }
 .comparison-rulers small {
   color: var(--muted);
+  font-size: var(--text-meta);
 }
 .comparison-rulers em {
   color: var(--accent);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-style: normal;
   font-weight: 750;
 }
 .comparison-rulers > p {
   margin: 9px 0 0;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .comparison-load-state {
@@ -1038,7 +1032,7 @@
   background: var(--surface-soft);
   color: var(--muted);
   padding: 12px 14px;
-  font-size: var(--text-sm);
+  font-size: var(--text-body);
 }
 
 .comparison-load-state p {
@@ -1050,9 +1044,9 @@
 
 .historical-relationships {
   position: relative;
-  margin-top: clamp(28px, 5vw, 48px);
+  margin-top: clamp(28px, 5vw, 44px);
   border-top: 1px solid var(--border);
-  padding-top: clamp(22px, 4vw, 34px);
+  padding-top: clamp(22px, 4vw, 32px);
 }
 
 .historical-relationships-heading {
@@ -1060,28 +1054,28 @@
   align-items: end;
   justify-content: space-between;
   gap: 18px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .historical-relationships-heading p {
   margin: 0 0 2px;
   color: var(--period);
-  font-size: var(--text-2xs);
-  font-weight: 750;
-  letter-spacing: 0.12em;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .historical-relationships-heading h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-size: var(--text-heading);
   line-height: 1.25;
 }
 
 .historical-relationships-heading span,
 .historical-relationships-heading > strong {
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .historical-relationships-heading > strong {
@@ -1109,8 +1103,8 @@
   border-left: 3px solid var(--period);
   padding: 5px 0 5px 10px;
   color: var(--period);
-  font-size: var(--text-xs);
-  letter-spacing: 0.12em;
+  font-size: var(--text-meta);
+  letter-spacing: 0.06em;
 }
 
 .relationship-group.is-war h4 {
@@ -1146,22 +1140,30 @@
 
 .relationship-meta > strong {
   font-family: var(--font-display);
-  font-size: var(--text-base);
+  font-size: var(--text-heading);
   font-variant-numeric: tabular-nums;
 }
 
 .relationship-confidence {
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 3px 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   color: var(--muted);
-  font-size: var(--text-2xs);
-  font-weight: 750;
+  font-size: var(--text-meta);
+  font-weight: 700;
+}
+
+.relationship-confidence::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 .relationship-confidence.is-disputed,
 .relationship-confidence.is-low {
-  border-color: color-mix(in srgb, var(--accent) 56%, var(--border));
   color: var(--accent);
 }
 
@@ -1172,7 +1174,7 @@
   margin: 0 0 10px;
   padding: 0;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   list-style: none;
 }
 
@@ -1181,7 +1183,7 @@
 }
 .relationship-summary {
   margin: 0;
-  font-size: var(--text-md);
+  font-size: var(--text-body);
 }
 
 .relationship-note {
@@ -1193,19 +1195,19 @@
 
 .relationship-note > strong {
   color: var(--parallel);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 .relationship-note p {
   margin: 2px 0 0;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 
 .relationship-events {
   margin-top: 14px;
 }
 .relationship-events > strong {
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 .relationship-events ul {
   display: grid;
@@ -1225,24 +1227,24 @@
 
 .relationship-events li > span {
   color: var(--period);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-variant-numeric: tabular-nums;
 }
 
 .relationship-events li strong {
-  font-size: var(--text-xs);
+  font-size: var(--text-body);
 }
 .relationship-events li p {
   margin: 1px 0 0;
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 .relationship-sources {
   margin-top: 13px;
 }
 .relationship-sources summary {
   color: var(--text);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 750;
 }
 .relationship-sources ul {
@@ -1259,15 +1261,15 @@
 }
 .relationship-sources cite {
   color: var(--muted);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-style: normal;
 }
 .relationship-sources small {
   color: var(--period);
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
 }
 .relationship-sources a {
-  font-size: var(--text-2xs);
+  font-size: var(--text-meta);
   font-weight: 750;
 }
 
@@ -1279,13 +1281,13 @@
 }
 
 .relationship-empty strong {
-  font-size: var(--text-md);
+  font-size: var(--text-body);
 }
 .relationship-empty p,
 .relationship-warning {
   margin: 2px 0 0;
   color: var(--muted);
-  font-size: var(--text-xs);
+  font-size: var(--text-meta);
 }
 .relationship-warning {
   margin-top: 12px;
@@ -1356,7 +1358,7 @@ dialog.comparison-dialog::backdrop {
 #comparison-dialog-note {
   margin: 2px 0 0;
   color: var(--muted);
-  font-size: var(--text-sm);
+  font-size: var(--text-meta);
 }
 
 .comparison-dialog-actions {

@@ -32,7 +32,6 @@ export function ComparisonDialog({
       <div className="comparison-dialog-shell">
         <header className="comparison-dialog-head">
           <div>
-            <p className="comparison-kicker">时间与历史关系</p>
             <h2 id="comparison-title">政权时间对比</h2>
             <p id="comparison-dialog-note">关闭后保留已选政权，继续浏览。</p>
           </div>

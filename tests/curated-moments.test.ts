@@ -42,7 +42,7 @@ describe("curatedMoments", () => {
     const bronzeMoment = CURATED_MOMENTS.find((moment) => moment.id === "moment-late-bronze-age");
     expect(bronzeMoment).toBeDefined();
     expect(bronzeMoment?.year).toBe(-1250);
-    expect(bronzeMoment?.viewMode).toBe("map");
+    expect(bronzeMoment?.viewMode).toBe("atlas");
     expect(bronzeMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toEqual(
       expect.arrayContaining([
         "polity-cn-shang",
@@ -56,7 +56,7 @@ describe("curatedMoments", () => {
     );
     expect(africaMoment).toBeDefined();
     expect(africaMoment?.year).toBe(973);
-    expect(africaMoment?.viewMode).toBe("map");
+    expect(africaMoment?.viewMode).toBe("atlas");
     expect(africaMoment?.voyage?.waypoints.flatMap((wp) => wp.highlightEntityIds)).toEqual(
       expect.arrayContaining([
         "polity-ghana-empire",
@@ -105,7 +105,7 @@ describe("curatedMoments", () => {
     }
 
     expect(CURATED_MOMENTS.some((moment) => moment.year < 0)).toBe(true);
-    expect(CURATED_MOMENTS.some((moment) => moment.viewMode === "map")).toBe(true);
+    expect(CURATED_MOMENTS.some((moment) => moment.viewMode === "atlas")).toBe(true);
     expect(CURATED_MOMENTS.some((moment) => moment.viewMode === "timeline")).toBe(true);
     expect(CURATED_MOMENTS.some((moment) => moment.regionScope.mode === "china")).toBe(true);
     expect(CURATED_MOMENTS.some((moment) => moment.regionScope.mode === "global")).toBe(true);
@@ -127,7 +127,7 @@ describe("curatedMoments", () => {
 
     expect(next.timeRange).toBe("year");
     expect(next.year).toBe(751);
-    expect(next.viewMode).toBe("map");
+    expect(next.viewMode).toBe("atlas");
     expect(next.regionScope).toEqual({ mode: "global" });
     expect(next.detailEntityId).toBeNull();
     expect(next.comparisonOpen).toBe(false);
@@ -171,7 +171,7 @@ describe("curatedMoments", () => {
       false
     );
     expect(isCuratedMomentActive({ ...activeState, year: -220 }, qin, defaultBounds)).toBe(false);
-    expect(isCuratedMomentActive({ ...activeState, viewMode: "map" }, qin, defaultBounds)).toBe(
+    expect(isCuratedMomentActive({ ...activeState, viewMode: "atlas" }, qin, defaultBounds)).toBe(
       false
     );
     expect(
@@ -184,12 +184,12 @@ describe("curatedMoments", () => {
       title: "欧亚双区",
       subtitle: "测试自定义地区集合",
       regionScope: { mode: "custom", regionIds: ["region-china", "region-europe"] },
-      viewMode: "map"
+      viewMode: "atlas"
     };
     const customState = createBrowseState({
       timeRange: "year",
       year: 800,
-      viewMode: "map",
+      viewMode: "atlas",
       regionScope: { mode: "custom", regionIds: ["region-europe", "region-china"] }
     });
     expect(isCuratedMomentActive(customState, customMoment, defaultBounds)).toBe(true);

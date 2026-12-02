@@ -119,7 +119,7 @@ describe("DetailDialog 档案检视抽屉与操作条", () => {
     });
 
     const actionBar = screen.getByRole("group", { name: "快捷操作" });
-    await user.click(within(actionBar).getByRole("button", { name: "在地图上定位" }));
+    await user.click(within(actionBar).getByRole("button", { name: "在文明图谱定位" }));
     expect(onLocateOnMap).toHaveBeenCalledExactlyOnceWith(yuan);
 
     await user.click(within(actionBar).getByRole("button", { name: "聚焦年代窗口" }));
@@ -175,7 +175,7 @@ describe("DetailDialog 档案检视抽屉与操作条", () => {
 
     const actionBar = screen.getByRole("group", { name: "快捷操作" });
     expect(within(actionBar).getAllByRole("button")).toHaveLength(1);
-    await user.click(within(actionBar).getByRole("button", { name: "在地图上定位" }));
+    await user.click(within(actionBar).getByRole("button", { name: "在文明图谱定位" }));
     expect(onLocateOnMap).toHaveBeenCalledExactlyOnceWith(yuan);
   });
 

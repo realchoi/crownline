@@ -37,38 +37,47 @@ export interface BrowseControlsProps {
   yearBounds: HistoricalYearBounds;
   regions: Region[];
   resultCount: number;
+  isMobile?: boolean;
+  onApplyMoment?: (moment: CuratedMoment) => void;
 }
 
 const MOBILE_CONTROLS_QUERY = "(max-width: 800px)";
 
-function useMobileControls() {
+function useMobileControls(externalIsMobile?: boolean) {
   const [isMobile, setIsMobile] = useState(() => {
+    if (externalIsMobile !== undefined) return externalIsMobile;
     return typeof window !== "undefined" && typeof window.matchMedia === "function"
       ? window.matchMedia(MOBILE_CONTROLS_QUERY).matches
       : false;
   });
 
   useEffect(() => {
+    if (externalIsMobile !== undefined) {
+      setIsMobile(externalIsMobile);
+      return;
+    }
     if (typeof window.matchMedia !== "function") return;
     const media = window.matchMedia(MOBILE_CONTROLS_QUERY);
     const sync = () => setIsMobile(media.matches);
     sync();
     media.addEventListener("change", sync);
     return () => media.removeEventListener("change", sync);
-  }, []);
+  }, [externalIsMobile]);
 
-  return isMobile;
+  return externalIsMobile ?? isMobile;
 }
 
-/** 完整控制台、滚动后工具条和响应式筛选面板的页面级组合。 */
+/** 精简时间轴控制带、滚动吸顶工具条和响应式筛选面板的页面级组合。 */
 export function BrowseControls({
   browseState,
   setBrowseState,
   yearBounds,
   regions,
-  resultCount
+  resultCount,
+  isMobile: externalIsMobile,
+  onApplyMoment
 }: BrowseControlsProps) {
-  const isMobile = useMobileControls();
+  const isMobile = useMobileControls(externalIsMobile);
   const [isCompact, setIsCompact] = useState(false);
   const [isSheetOpen, setIsSheetOpen] = useState(false);
   const fullConsoleRef = useRef<HTMLElement>(null);
@@ -163,17 +172,20 @@ export function BrowseControls({
 
   const handleSelectMoment = useCallback(
     (moment: CuratedMoment, shouldCloseSheet = false) => {
-      setBrowseState((current) => applyCuratedMoment(current, moment, yearBounds));
+      if (onApplyMoment) {
+        onApplyMoment(moment);
+      } else {
+        setBrowseState((current) => applyCuratedMoment(current, moment, yearBounds));
+      }
       if (shouldCloseSheet) setIsSheetOpen(false);
     },
-    [setBrowseState, yearBounds]
+    [onApplyMoment, setBrowseState, yearBounds]
   );
 
   const renderConsole = (layout: "full" | "toolbar", includeCuratedMoments: boolean) => (
     <>
       <FilterPanel
         layout={layout}
-        viewMode={browseState.viewMode}
         timeRange={browseState.timeRange}
         year={browseState.year}
         yearBounds={yearBounds}
@@ -181,18 +193,30 @@ export function BrowseControls({
         category={browseState.category}
         regions={regions}
         regionScope={browseState.regionScope}
-        onViewModeChange={updateState.onViewModeChange}
         onTimeRangeChange={updateState.onTimeRangeChange}
         onYearChange={updateState.onYearChange}
         onQueryChange={updateState.onQueryChange}
         onCategoryChange={updateState.onCategoryChange}
         onRegionScopeChange={updateState.onRegionScopeChange}
+        {...(layout === "toolbar" && includeCuratedMoments
+          ? {
+              toolbarAccessory: (
+                <CuratedMomentsBar
+                  variant="popover"
+                  browseState={browseState}
+                  yearBounds={yearBounds}
+                  onSelectMoment={(moment) => handleSelectMoment(moment, false)}
+                />
+              )
+            }
+          : {})}
       />
-      {includeCuratedMoments && (
+      {layout === "full" && includeCuratedMoments && (
         <CuratedMomentsBar
+          variant="list"
           browseState={browseState}
           yearBounds={yearBounds}
-          onSelectMoment={(moment) => handleSelectMoment(moment, layout === "full")}
+          onSelectMoment={(moment) => handleSelectMoment(moment, true)}
         />
       )}
       <ActiveFilterChips
@@ -323,17 +347,12 @@ export function BrowseControls({
       >
         <div className="filter-sheet-frame">
           <header className="filter-sheet-heading">
-            <div>
-              <span className="console-kicker">Explore / 探索</span>
-              <h2 id="filter-sheet-title">筛选条件</h2>
-            </div>
+            <h2 id="filter-sheet-title">筛选条件</h2>
             <button ref={sheetCloseRef} type="button" aria-label="关闭筛选" onClick={closeSheet}>
               <span aria-hidden="true">×</span>
             </button>
           </header>
-          <div className="filter-sheet-scroll">
-            {isSheetOpen && renderConsole("full", isMobile)}
-          </div>
+          <div className="filter-sheet-scroll">{isSheetOpen && renderConsole("full", true)}</div>
           <footer className="filter-sheet-footer">
             <button type="button" onClick={closeSheet}>
               查看 {resultCount} 个结果

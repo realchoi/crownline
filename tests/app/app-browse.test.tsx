@@ -18,10 +18,11 @@ describe("Crownline 浏览", () => {
 
     expect(screen.getByRole("status")).toHaveTextContent("显示 171 / 171 个条目");
     expect(screen.getByRole("heading", { name: "Crownline · 王冠纪" })).toBeInTheDocument();
-    const overview = within(screen.getByLabelText("时间轴概览"));
-    expect(overview.getByText("约前2686—1922")).toBeInTheDocument();
-    expect(overview.getByText("168 个政权")).toBeInTheDocument();
-    expect(overview.getByText("3 个历史分期")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "时间轴" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: "文明图谱" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
     expect(screen.getByRole("region", { name: "探索控制区" })).toBeInTheDocument();
     expect(screen.getByRole("region", { name: "当前范围和结果摘要" })).toBeInTheDocument();
     expect(screen.getByRole("region", { name: "主要探索内容" })).toBeInTheDocument();
@@ -163,18 +164,19 @@ describe("Crownline 浏览", () => {
     expect(getYearInput()).toHaveValue("1401");
   });
 
-  it("在时间轴和地图间切换时保持时间范围、年份和观测范围", async () => {
+  it("在时间轴和文明图谱间切换时保持时间范围、年份和观测范围，时间点视图提供直达图谱入口", async () => {
     const user = setupUser();
     renderApp();
 
     await chooseRegionPreset(user, "中国");
     await enterYear(user, 1400);
-    await user.click(screen.getByRole("button", { name: "地图" }));
+    await user.click(screen.getByRole("button", { name: "在文明图谱中查看该年" }));
 
-    expect(getYearInput()).toHaveValue("1400");
-    expect(screen.getByRole("button", { name: "全时期" })).toHaveAttribute("aria-pressed", "false");
-    expect(screen.getByRole("button", { name: /^观测范围/ })).toHaveTextContent("中国");
-    expect(new URLSearchParams(window.location.search).get("view")).toBe("map");
+    expect(await screen.findByRole("region", { name: "文明图谱沉浸式探索" })).toBeInTheDocument();
+    expect(new URLSearchParams(window.location.search).get("view")).toBe("atlas");
+    expect(new URLSearchParams(window.location.search).get("year")).toBe("1400");
+    expect(new URLSearchParams(window.location.search).get("scope")).toBe("china");
+    expect(screen.getByRole("button", { name: /范围与视角/ })).toHaveTextContent("中国");
 
     await user.click(screen.getByRole("button", { name: "时间轴" }));
 
@@ -359,7 +361,7 @@ describe("Crownline 浏览", () => {
     expect(timeline).not.toHaveTextContent("尚未收录代表性政权");
   });
 
-  it("类别筛选默认可见，时间轴视图带色标兼作图例，地图视图不显示色标", async () => {
+  it("类别筛选默认可见，时间轴视图带色标兼作图例，文明图谱名录同样带色标图例", async () => {
     window.history.replaceState(null, "", "/?mode=point&year=978");
     const user = setupUser();
     renderApp();
@@ -368,11 +370,12 @@ describe("Crownline 浏览", () => {
     expect(categories).toBeVisible();
     expect(categories.querySelectorAll(".category-swatch")).toHaveLength(4);
 
-    await user.click(screen.getByRole("button", { name: "地图" }));
-    expect(screen.getByRole("group", { name: "显示类别" })).toBeVisible();
-    expect(
-      screen.getByRole("group", { name: "显示类别" }).querySelectorAll(".category-swatch")
-    ).toHaveLength(0);
+    await user.click(screen.getByRole("button", { name: "文明图谱" }));
+    await screen.findByRole("region", { name: "文明图谱沉浸式探索" });
+    await user.click(screen.getByRole("button", { name: /政权名录/ }));
+    const listPanel = screen.getByRole("complementary", { name: "文明图谱政权名录" });
+    expect(within(listPanel).getByRole("group", { name: "显示类别" })).toBeVisible();
+    expect(listPanel.querySelectorAll(".category-swatch")).toHaveLength(4);
   });
 
   it("从时间点 URL 恢复并把历史分期与政权分开呈现", () => {

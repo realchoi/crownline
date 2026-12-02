@@ -444,7 +444,8 @@ export function TimelineStage({
             }}
           >
             <div className="timeline-hover-card-head">
-              <span className={`type-badge detail-${previewInfo.entity.displayCategory}`}>
+              <span className={`category-marker detail-${previewInfo.entity.displayCategory}`}>
+                <i className="category-marker-dot" aria-hidden="true" />
                 {previewInfo.categoryLabel}
               </span>
               <span className="timeline-hover-card-duration">{previewInfo.durationLabel}</span>

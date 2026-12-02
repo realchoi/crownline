@@ -1,43 +1,9 @@
 /* 响应式覆盖集中在此文件，按断点从宽到窄排列，窄断点在后以覆盖宽断点：
-   - min-width: 981px  桌面双栏地图：结果列表高度跟随地图卡片
-   - max-width: 980px  地图与结果改为单栏
    - max-width: 800px  平板竖屏及以下：控制台改为抽屉（与 BrowseControls.tsx 的 MOBILE_CONTROLS_QUERY 一致）
    - max-width: 760px  平板竖屏内容重排：结果网格减列、对比两栏改单栏
    - max-width: 640px  手机：时间轴紧凑行、对比弹窗与快捷栏全屏布局
    - max-width: 460px  小屏手机
    之后是触屏、减少动态效果与打印。 */
-@media (min-width: 981px) {
-  .historical-map-shell {
-    align-items: stretch;
-  }
-
-  /* 结果列表不参与行高计算，高度跟随地图卡片并在卡片内滚动；
-     否则上百条结果会把整行撑高，在地图下方留出大块空白。 */
-  .map-results {
-    contain: size;
-    min-height: 420px;
-    max-height: none;
-  }
-}
-
-/* 桌面鼠标环境下位置说明先收成两行，键盘聚焦到该行时完整展开；触屏设备保持全文。 */
-@media (min-width: 981px) and (hover: hover) {
-  .map-result-detail small {
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-  }
-  .map-result-item:focus-within .map-result-detail small {
-    display: block;
-  }
-}
-@media (max-width: 980px) {
-  .historical-map-shell {
-    grid-template-columns: 1fr;
-    scroll-margin-top: 20px;
-  }
-}
 @media (max-width: 800px) {
   /* 探索控制台在平板竖屏及以下切换为专用抽屉。 */
   .mobile-explore-bar {
@@ -47,8 +13,7 @@
     display: block;
     margin: 0;
     border-bottom: 1px solid var(--border);
-    background: color-mix(in srgb, var(--page) 96%, transparent);
-    backdrop-filter: blur(16px);
+    background: var(--page);
   }
 
   .mobile-explore-heading {
@@ -65,14 +30,14 @@
   }
 
   .mobile-explore-heading .view-tabs {
-    gap: 2px;
+    gap: 4px;
   }
 
   .mobile-explore-heading .view-tabs button {
     min-width: 44px;
     min-height: 44px;
-    padding: 8px 8px 7px;
-    font-size: 0.96rem;
+    padding: 8px 10px 7px;
+    font-size: var(--text-body);
     white-space: nowrap;
   }
 
@@ -115,7 +80,7 @@
     background: var(--surface-strong);
     border-color: var(--border);
     color: var(--text);
-    font-size: var(--text-md);
+    font-size: var(--text-body);
   }
 
   .mobile-explore-bar .active-filter-bar {
@@ -276,14 +241,14 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 3px;
-    padding-block: 10px;
-    font-size: var(--text-xs);
+    padding-block: 8px;
+    font-size: var(--text-meta);
   }
 
   .results-context {
     display: block;
     color: var(--text);
-    font-size: var(--text-sm);
+    font-size: var(--text-meta);
     font-weight: 650;
     overflow-wrap: anywhere;
   }
@@ -294,45 +259,12 @@
 
   .scope-note summary {
     min-height: 44px;
-    font-size: var(--text-xs);
+    font-size: var(--text-meta);
   }
 
   .scope-note p {
     padding-inline: 0;
-    font-size: var(--text-sm);
-  }
-  .hero {
-    display: block;
-    padding: 14px 0 10px;
-  }
-
-  h1 {
-    margin-bottom: 6px;
-  }
-
-  .site-title-brand {
-    font-size: clamp(1.8rem, 8.2vw, 2.6rem);
-  }
-
-  .site-title-sub {
-    margin-top: 6px;
-    font-size: var(--text-md);
-    letter-spacing: 0.06em;
-  }
-
-  .hero-aside {
-    width: 100%;
-    justify-content: space-between;
-    gap: 6px 10px;
-  }
-
-  .hero-stats {
-    gap: 4px 10px;
-    font-size: var(--text-xs);
-  }
-
-  .hero-stats span + span {
-    padding-left: 10px;
+    font-size: var(--text-meta);
   }
 
   .filter-sheet .curated-moment-chip {
@@ -340,38 +272,6 @@
   }
 }
 @media (max-width: 760px) {
-  .map-layer-control {
-    grid-template-columns: 1fr;
-  }
-  .map-layer-control .field-label,
-  .map-layer-switch,
-  .map-layer-help {
-    grid-column: 1;
-    grid-row: auto;
-  }
-  .map-layer-switch {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .map-cluster-panel {
-    max-height: min(420px, 52vh);
-    margin-top: 10px;
-    padding: 12px;
-  }
-  .map-cluster-panel-heading {
-    gap: 10px;
-  }
-  .map-cluster-panel-heading h2 {
-    font-size: 1.08rem;
-  }
-  .map-cluster-panel-list {
-    grid-template-columns: 1fr;
-  }
-  .map-cluster-panel-item {
-    grid-template-columns: 28px minmax(0, 1fr) auto;
-    min-height: 84px;
-    padding: 10px;
-  }
   .region-scope-heading {
     grid-template-columns: 1fr;
     gap: 10px;
@@ -421,9 +321,6 @@
   }
   .sequence-detail {
     padding-left: max(8px, calc(32% + 3px));
-  }
-  .map-results-list {
-    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 640px) {
@@ -507,11 +404,11 @@
   }
 
   .stage-title {
-    font-size: 1.25rem;
+    font-size: var(--text-heading);
   }
 
   .stage-range {
-    font-size: var(--text-sm);
+    font-size: var(--text-meta);
   }
 
   .timeline-shared-axis,
@@ -543,7 +440,7 @@
   }
 
   .axis-labels {
-    font-size: var(--text-xs);
+    font-size: var(--text-meta);
   }
 
   /* 窄轨道隔一个显示刻度文字，刻度线与网格线全部保留。 */
@@ -553,7 +450,7 @@
 
   .axis-row {
     margin-inline: 0;
-    background: color-mix(in srgb, var(--page) 92%, transparent);
+    background: var(--page);
     padding: 6px 0 2px;
   }
 
@@ -581,7 +478,7 @@
     background: var(--surface-strong);
     color: var(--accent);
     padding: 8px 12px;
-    font-size: var(--text-md);
+    font-size: var(--text-body);
     font-weight: 700;
   }
 
@@ -603,14 +500,14 @@
 
   .row-name {
     min-height: 44px;
-    font-size: var(--text-base);
+    font-size: var(--text-heading);
     line-height: 1.3;
   }
 
   /* 多段或带说明的年代较长时在右侧换行，不挤压名称。 */
   .row-years {
     max-width: 11rem;
-    font-size: var(--text-sm);
+    font-size: var(--text-meta);
     line-height: 1.4;
     text-align: right;
   }
@@ -618,7 +515,7 @@
   .row-regions {
     margin-top: -6px;
     padding-bottom: 2px;
-    font-size: var(--text-xs);
+    font-size: var(--text-meta);
   }
 
   .row-label .comparison-toggle {
@@ -644,23 +541,6 @@
     outline: 1px solid var(--accent);
     outline-offset: 3px;
   }
-
-  /* 窄屏地图视野按钮单行横向滚动，缩放按钮固定在右侧。 */
-  .map-viewport-controls {
-    flex-wrap: nowrap;
-  }
-
-  .map-viewport-presets {
-    flex: 1;
-    flex-wrap: nowrap;
-    min-width: 0;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  .map-viewport-presets button {
-    flex: none;
-  }
 }
 @media (max-width: 460px) {
   .related-polity {
@@ -679,8 +559,8 @@
     gap: 6px;
   }
   .mobile-explore-heading .view-tabs button {
-    padding: 8px 6px 7px;
-    font-size: 0.88rem;
+    padding: 8px 8px 7px;
+    font-size: var(--text-body);
     letter-spacing: 0.01em;
   }
   .open-filter-button {
@@ -814,48 +694,44 @@
     grid-template-columns: 1fr;
     gap: 2px;
   }
-  .historical-map {
-    padding: 8px;
-  }
-  .map-viewport-controls {
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .map-viewport-presets {
-    flex: 1 1 100%;
-  }
-  .map-viewport-actions {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .map-chrono-quick-steps,
-  .map-chrono-step-selector {
-    max-width: 100%;
-  }
-  .map-chrono-quick-steps button,
-  .map-chrono-step-selector button {
-    padding-inline: 6px;
-  }
-  .map-results {
-    padding: 0 16px 16px;
-  }
-  .map-results-heading {
-    margin-inline: -16px;
-  }
-  .map-result-detail {
-    padding-right: 62px;
-    scroll-margin-top: 20px;
-  }
-  .map-result-item > .comparison-toggle {
-    top: 4px;
-    right: 4px;
-    min-width: 52px;
-    min-height: 44px;
-  }
   .filter-sheet[open] {
     width: 100%;
     height: 96dvh;
     border-inline: 0;
+  }
+}
+@media (max-width: 380px) {
+  /* 超窄屏将年份框与“全时期”排在首行，确保“输入年份”与单位“年”完整可见，
+     同时维持 >= 44px 触控目标与零横向溢出。 */
+  .mobile-explore-bar .time-range-control.is-compact {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 6px;
+    padding-block: 6px;
+  }
+
+  .mobile-explore-bar .time-range-control.is-compact .time-all-button {
+    padding-inline: 10px;
+  }
+
+  .mobile-explore-bar .time-range-control.is-compact .year-field .year-number-input {
+    padding-inline: 8px 4px;
+  }
+
+  .mobile-explore-bar .time-range-control.is-compact .year-step-pair {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .mobile-explore-bar .time-range-control.is-compact .year-step-button {
+    width: 100%;
+  }
+
+  /* 全时期下步进按钮本就不可用，超窄屏收起以保住首屏时间轴可视区；进入指定年份后立即可用。 */
+  .mobile-explore-bar .time-range-control.is-compact.is-overview .year-step-pair {
+    display: none;
   }
 }
 @media (pointer: coarse) {
@@ -882,11 +758,6 @@
     min-width: 44px;
     min-height: 44px;
   }
-  .map-viewport-presets button,
-  .map-zoom-controls button {
-    min-width: 44px;
-    min-height: 44px;
-  }
   .command-palette-close {
     width: 44px;
     min-height: 44px;
@@ -910,10 +781,12 @@
   }
   .controls-panel,
   .curated-moments-bar,
+  .curated-moments-popover-wrap,
   .hero-command-trigger,
-  .map-chrono-scrubber,
+  .hero-search-shell,
   .timepoint-era-nav,
   .timepoint-order-toggle,
+  .timepoint-atlas-button,
   .timeline-hover-card,
   .timeline-crosshair-overlay,
   .scope-note,

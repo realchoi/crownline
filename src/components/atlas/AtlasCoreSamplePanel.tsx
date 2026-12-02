@@ -71,12 +71,9 @@ export function AtlasCoreSamplePanel({
     >
       <header className="atlas-inspector-header atlas-core-header">
         <div className="atlas-inspector-title-group">
-          <div className="atlas-inspector-badges">
-            <span className="atlas-core-kicker-pill">地理历史钻芯</span>
-            <span className="atlas-core-coord-pill">{result.coordinatesLabel}</span>
-          </div>
           <h2>此地历代政权地层剖面</h2>
           <p className="atlas-inspector-periods" role="status" aria-live="polite">
+            {result.coordinatesLabel} ·{" "}
             {result.stratumCount > 0
               ? `半径 ${result.radiusKm} km · ${result.polityCount} 个政权 · ${result.stratumCount} 段驻点${result.spanLabel ? `（${result.spanLabel}）` : ""}`
               : `半径 ${result.radiusKm} km 内暂无已收录驻点`}
