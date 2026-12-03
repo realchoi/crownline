@@ -44,9 +44,20 @@ h1 {
 
 .site-title-brand {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
+  gap: 0.36em;
   font-size: clamp(1.42rem, 2.1vw, 1.78rem);
   white-space: nowrap;
+}
+
+.site-title-brand .brand-mark {
+  width: 1.14em;
+  height: 1.14em;
+}
+
+.brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
 }
 
 .brand-latin {

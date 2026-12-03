@@ -1,6 +1,7 @@
 import type { ViewMode } from "../domain/browseState";
 import type { RegionScope } from "../domain/regionScope";
 import type { Region } from "../domain/types";
+import { BrandMark } from "../components/BrandMark";
 import { RegionScopePopover } from "../components/RegionScopePopover";
 import { ViewModeControl } from "../components/ViewModeControl";
 
@@ -41,11 +42,14 @@ export function AppHeader({
       <div className="hero-start">
         <h1 aria-label="Crownline · 王冠纪">
           <span className="site-title-brand">
-            <span className="brand-latin">Crownline</span>
-            <span className="brand-dot" aria-hidden="true">
-              ·
+            <BrandMark />
+            <span className="brand-wordmark">
+              <span className="brand-latin">Crownline</span>
+              <span className="brand-dot" aria-hidden="true">
+                ·
+              </span>
+              <span className="brand-zh">王冠纪</span>
             </span>
-            <span className="brand-zh">王冠纪</span>
           </span>
         </h1>
         {showDesktopNav && onViewModeChange && (

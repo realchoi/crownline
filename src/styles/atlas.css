@@ -669,8 +669,8 @@ body:has(.atlas-main-shell) {
 
 .atlas-brand-title {
   display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
+  align-items: center;
+  gap: 7px;
   margin: 0;
   padding-inline: 2px;
   font-family: var(--font-display);
@@ -680,6 +680,17 @@ body:has(.atlas-main-shell) {
   line-height: 1.1;
   color: var(--atlas-ink);
   white-space: nowrap;
+}
+
+.atlas-brand-title .brand-mark {
+  width: 1.22em;
+  height: 1.22em;
+}
+
+.atlas-brand-title .brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
 }
 
 .atlas-brand-title .brand-dot {

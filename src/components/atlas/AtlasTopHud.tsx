@@ -8,6 +8,7 @@ import { CURATED_MOMENTS, type CuratedMoment } from "../../domain/curatedMoments
 import type { MapViewportPresetId } from "../../domain/mapViewport";
 import { getRegionScopeLabel, type RegionScope } from "../../domain/regionScope";
 import type { Region } from "../../domain/types";
+import { BrandMark } from "../BrandMark";
 import { RegionScopeControl } from "../RegionScopeControl";
 import { ViewModeControl } from "../ViewModeControl";
 import type { AtlasTheme } from "./atlasMapStyle";
@@ -158,11 +159,14 @@ export function AtlasTopHud({
       <div className="atlas-hud-primary">
         <div className="atlas-hud-brand">
           <h1 className="atlas-brand-title" aria-label="Crownline · 王冠纪">
-            <span className="brand-latin">Crownline</span>
-            <span className="brand-dot" aria-hidden="true">
-              ·
+            <BrandMark />
+            <span className="brand-wordmark">
+              <span className="brand-latin">Crownline</span>
+              <span className="brand-dot" aria-hidden="true">
+                ·
+              </span>
+              <span className="brand-zh">王冠纪</span>
             </span>
-            <span className="brand-zh">王冠纪</span>
           </h1>
           <ViewModeControl
             value="atlas"

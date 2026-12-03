@@ -260,3 +260,24 @@ body:has(.atlas-main-shell) {
   border-radius: 50%;
   background: currentColor;
 }
+
+/* 品牌徽标（「金文王印」）：随浅/深色与文明图谱主题变量自适应。 */
+.brand-mark {
+  display: block;
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+}
+
+.brand-mark-primary {
+  fill: var(--accent);
+}
+
+.brand-mark-stroke {
+  fill: none;
+  stroke: var(--accent);
+}
+
+.brand-mark-gold {
+  fill: var(--parallel);
+}
