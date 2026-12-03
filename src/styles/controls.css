@@ -1629,6 +1629,7 @@ dialog.command-palette::backdrop {
 
 .command-palette-local {
   color: var(--muted);
+  font-family: system-ui, sans-serif;
   font-size: var(--text-meta);
   line-height: 1.3;
 }

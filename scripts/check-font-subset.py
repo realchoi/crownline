@@ -11,6 +11,8 @@ from font_charsets import (
     DATA_EXCLUDED_KEYS,
     collect_checked_chars,
     collect_display_chars,
+    collect_latin_display_chars,
+    is_latin_body_char,
     strip_comments,
 )
 
@@ -78,13 +80,21 @@ def main() -> int:
     for ch in sorted(usage, key=ord):
         if ord(ch) not in body_cover:
             problems.append(f"正文子集缺失 U+{ord(ch):04X} {ch} ← {sorted(usage[ch])[:3]}")
+        elif is_latin_body_char(ch) and ord(ch) not in latin_body:
+            problems.append(f"拉丁正文子集缺失 U+{ord(ch):04X} {ch} ← {sorted(usage[ch])[:3]}")
+    display_chars = collect_display_chars(ROOT, data)
     display_cover = song | latin
     # 标题字符集覆盖全部源码静态文案与实际使用的动态名称。
-    for ch in sorted(collect_display_chars(ROOT, data), key=ord):
+    for ch in sorted(display_chars, key=ord):
         if ord(ch) not in display_cover:
             origins = sorted(usage.get(ch, set()))[:3]
             suffix = f" ← {origins}" if origins else ""
             problems.append(f"标题子集缺失 U+{ord(ch):04X} {ch}{suffix}")
+    for ch in sorted(collect_latin_display_chars(display_chars), key=ord):
+        if ch.strip() and ord(ch) not in latin:
+            origins = sorted(usage.get(ch, set()))[:3]
+            suffix = f" ← {origins}" if origins else ""
+            problems.append(f"拉丁标题子集缺失 U+{ord(ch):04X} {ch}{suffix}")
     for ch in "0123456789":
         if ord(ch) not in latin:
             problems.append(f"拉丁衬线子集缺失数字 {ch}(当前年份等标题数字会用系统字体渲染)")

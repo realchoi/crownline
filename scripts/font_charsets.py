@@ -93,6 +93,8 @@ def collect_display_chars(root: Path, data: dict) -> set[str]:
     strings += [person["names"]["primary"] for person in data["persons"]]
     strings += [section["title"] for section in data["timelineSections"]]
     strings += [region["names"]["primary"] for region in data["regions"]]
+    strings += [event["title"] for event in data.get("events", [])]
+    strings += [snapshot["placeName"] for snapshot in data.get("geographicSnapshots", [])]
     dynamic_chars = {
         char
         for string in strings
@@ -102,9 +104,16 @@ def collect_display_chars(root: Path, data: dict) -> set[str]:
     return (static_chars | dynamic_chars) - {"·"}
 
 
+def collect_latin_display_chars(display_chars: set[str]) -> set[str]:
+    """收集标题字体中应由拉丁衬线子集承接的字符，避免带变音符拉丁地名落回中文字体或系统字体。"""
+    return ASCII | {"·", "–", "—"} | {
+        char for char in display_chars if is_latin_body_char(char)
+    }
+
+
 def collect_font_charsets(root: Path, data: dict) -> tuple[set[str], set[str], set[str]]:
     """返回正文、中文标题与拉丁标题字体的统一生成字符集。"""
     sans = collect_source_chars(root) | collect_data_chars(data) | ASCII
     song = collect_display_chars(root, data)
-    latin = ASCII | {"·", "–", "—"}
+    latin = collect_latin_display_chars(song)
     return sans, song, latin

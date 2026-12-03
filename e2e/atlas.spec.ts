@@ -1692,6 +1692,26 @@ test.describe("文明图谱（Civilization Atlas）浏览器验证", () => {
     await page.mouse.move(12, 12);
     await expect(arcTooltip).toHaveCount(0);
 
+    // 鼠标按压、打开对比弹窗后关闭归还焦点及键盘聚焦关系弧线时，均不得出现浏览器默认矩形聚焦框。
+    await page.mouse.move(hitPoint!.x, hitPoint!.y);
+    await page.mouse.down();
+    const pressedArcState = await targetArc.evaluate((el) => ({
+      focused: el.matches(":focus"),
+      outlineStyle: getComputedStyle(el).outlineStyle
+    }));
+    expect(pressedArcState).toEqual({ focused: true, outlineStyle: "none" });
+    await page.mouse.up();
+
+    const comparisonDialog = page.getByRole("dialog", { name: "政权时间对比" });
+    await expect(comparisonDialog).toBeVisible();
+    await comparisonDialog.getByRole("button", { name: "关闭对比" }).click();
+    await expect(comparisonDialog).toHaveCount(0);
+    expect(await targetArc.evaluate((el) => getComputedStyle(el).outlineStyle)).toBe("none");
+
+    await targetArc.focus();
+    expect(await targetArc.evaluate((el) => getComputedStyle(el).outlineStyle)).toBe("none");
+    await targetArc.blur();
+
     expect(pageErrors).toEqual([]);
   });
 

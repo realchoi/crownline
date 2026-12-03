@@ -438,6 +438,16 @@ body:has(.atlas-main-shell) {
   letter-spacing: 0.02em;
 }
 
+/* 实体与人物外文/繁体历史自称（local）不进入 WOFF2 子集，统一使用系统无衬线字体避免同词混排。 */
+.atlas-pin-local,
+.atlas-cluster-local,
+.atlas-inspector-local,
+.atlas-ruler-local,
+.atlas-polity-local,
+.atlas-core-stratum-local {
+  font-family: system-ui, sans-serif;
+}
+
 .atlas-pin-local {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -2738,10 +2748,27 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
 .atlas-arc-hit {
   pointer-events: stroke;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
+/* SVG 可聚焦路径在 Chromium/WebKit 的 UA 样式表中由 :focus（而非 :focus-visible）施加矩形聚焦框；
+   须同时在 :focus 与 :focus-visible 关闭矩形外框，并改由弧线本体光晕承接键盘聚焦反馈。 */
+.atlas-arc-hit:focus,
 .atlas-arc-hit:focus-visible {
   outline: none;
+}
+
+.atlas-arc-group:has(.atlas-arc-hit:focus-visible) {
+  opacity: 1;
+}
+
+.atlas-arc-group:has(.atlas-arc-hit:focus-visible) .atlas-arc-glow {
+  opacity: 0.36;
+}
+
+.atlas-arc-group:has(.atlas-arc-hit:focus-visible) .atlas-arc-path {
+  opacity: 1;
+  filter: drop-shadow(0 0 4px currentColor);
 }
 
 /* 关系弧线悬停摘要与关联事件浮卡（挂载于壳层顶层，始终位于标点/水印/图例之上） */
@@ -4673,6 +4700,7 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   stroke-width: 1.9;
   cursor: pointer;
   pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
   transition:
     fill 160ms ease,
     stroke-width 160ms ease,
@@ -4685,8 +4713,12 @@ body:has(.atlas-shell[data-atlas-theme="dark"].has-comparison-tray) .comparison-
   stroke-width: 2.5;
 }
 
+.atlas-strata-ring-disc:focus,
 .atlas-strata-ring-disc:focus-visible {
   outline: none;
+}
+
+.atlas-strata-ring-disc:focus-visible {
   stroke-width: 3;
   filter: drop-shadow(0 0 6px var(--ring-color));
 }
